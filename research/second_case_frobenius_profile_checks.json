@@ -1,0 +1,54 @@
+{
+  "rank_and_norm_cases": 171,
+  "finite_field_examples": [
+    {
+      "p": 7,
+      "ell": 127,
+      "f": 1,
+      "dimension": 12,
+      "points": 98,
+      "distinct_profiles": 98,
+      "compatible_profiles": 13841287201,
+      "min_count_among_observed": 1,
+      "max_count_among_observed": 1
+    },
+    {
+      "p": 7,
+      "ell": 67,
+      "f": 3,
+      "dimension": 5,
+      "points": 65,
+      "distinct_profiles": 65,
+      "compatible_profiles": 16807,
+      "min_count_among_observed": 1,
+      "max_count_among_observed": 1
+    },
+    {
+      "p": 7,
+      "ell": 5003,
+      "f": 6,
+      "dimension": 3,
+      "points": 5001,
+      "distinct_profiles": 343,
+      "compatible_profiles": 343,
+      "min_count_among_observed": 6,
+      "max_count_among_observed": 22
+    },
+    {
+      "p": 7,
+      "ell": 10009,
+      "f": 2,
+      "dimension": 7,
+      "points": 10007,
+      "distinct_profiles": 9973,
+      "compatible_profiles": 823543,
+      "min_count_among_observed": 1,
+      "max_count_among_observed": 3
+    }
+  ],
+  "input_sha256": {
+    "SECOND_CASE_FROBENIUS_PROFILE_QUOTIENT.md": "1583276c2c3819eecb5a2e9bf959f2a5f3782b088923b5d24dde17387cab614f",
+    "second_case_frobenius_profile_checks.py": "e4b66ab680df1e5506b7e84b98b2518e0977b789170db5eb809fcc68b2fcc475",
+    "second_case_three_pair_spectra_checks.py": "71f503d51999835b85bb03a92065c96362ed0b1643c455e745021ca950cc624d"
+  }
+}

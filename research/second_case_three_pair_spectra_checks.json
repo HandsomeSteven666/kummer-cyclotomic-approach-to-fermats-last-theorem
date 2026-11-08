@@ -1,0 +1,90 @@
+{
+  "seed": {
+    "p": 631,
+    "ell": 47,
+    "f": 45,
+    "e_mod_p": 26,
+    "field_modulus": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "detection": {
+      "80": 0,
+      "226": 506
+    },
+    "old_survivors": [
+      [
+        1,
+        34,
+        0
+      ]
+    ],
+    "new_survivors": [],
+    "asymmetric_j_and_two_symbols": [
+      1,
+      469,
+      257
+    ]
+  },
+  "finite_field_relation_checks": [
+    {
+      "p": 7,
+      "ell": 127,
+      "noncuspidal_affine_points": 98
+    },
+    {
+      "p": 11,
+      "ell": 67,
+      "noncuspidal_affine_points": 242
+    }
+  ],
+  "input_sha256": {
+    "SECOND_CASE_THREE_PAIR_SPECTRA.md": "6e9e59e63cd60fc3ea6626429424de073add0cdba72ea1fb619795d2b9278ddf",
+    "second_case_three_pair_spectra_checks.py": "71f503d51999835b85bb03a92065c96362ed0b1643c455e745021ca950cc624d",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "p": 37,
+      "ell": 11471,
+      "f": 1,
+      "e": 310,
+      "root": "1305",
+      "modulus": null,
+      "irregular_indices": [
+        32
+      ],
+      "character_values": {
+        "32": 14
+      },
+      "fermat_residue_count": 555,
+      "symmetric_residues": [
+        1
+      ],
+      "survivors": [],
+      "first_forbidden_mode_and_coefficient": {
+        "1": [
+          2,
+          29
+        ]
+      },
+      "nonconsecutive_intersection_count_if_split": 15
+    },
+    {
+      "p": 67,
+      "ell": 29,
+      "f": 3,
+      "e": 364,
+      "root": "11*w^2 + 26*w + 27",
+      "modulus": [
+        27,
+        2,
+        0,
+        1
+      ],
+      "irregular_indices": [
+        58
+      ],
+      "character_values": {
+        "58": 42
+      },
+      "fermat_residue_count": 27,
+      "symmetric_residues": [
+        1
+      ],
+      "survivors": [],
+      "first_forbidden_mode_and_coefficient": {
+        "1": [
+          4,
+          37
+        ]
+      },
+      "nonconsecutive_intersection_count_if_split": null
+    },
+    {
+      "p": 631,
+      "ell": 2,
+      "f": 45,
+      "e": 55759702201,
+      "root": "w^44 + w^43 + w^42 + w^41 + w^39 + w^34 + w^33 + w^31 + w^27 + w^26 + w^25 + w^23 + w^22 + w^21 + w^20 + w^17 + w^16 + w^15 + w^14 + w^13 + w^10 + w^8 + w^7 + w^5 + w^3 + w^2 + 1",
+      "modulus": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "irregular_indices": [
+        80,
+        226
+      ],
+      "character_values": {
+        "80": 0,
+        "226": 137
+      },
+      "fermat_residue_count": 0,
+      "symmetric_residues": [],
+      "survivors": [],
+      "first_forbidden_mode_and_coefficient": {},
+      "nonconsecutive_intersection_count_if_split": null
+    }
+  ],
+  "input_sha256": {
+    "SECOND_CASE_SPECTRAL_AUXILIARY_SEED.md": "a83bde03bc91a727ccecb0a805fe772b5d4af97a209200b1f4db39a9083ba3e5",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}

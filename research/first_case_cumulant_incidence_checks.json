@@ -1,0 +1,23 @@
+{
+  "weight_limit": 36,
+  "order_limit": 12,
+  "prime_limit": 211,
+  "weight_orbit_pairs_checked": 26118,
+  "common_zero_orbits": {
+    "even/2 points": 23,
+    "even/6 points": 2,
+    "odd/2 points": 5,
+    "odd/3 points": 5
+  },
+  "small_order_common_zero_orbits": {
+    "even/2 points": 23,
+    "odd/2 points": 5,
+    "odd/3 points": 5
+  },
+  "input_sha256": {
+    "FIRST_CASE_CUMULANT_INCIDENCE.md": "b47dfa18e3a6ba2272e751966449220206c9f515364c7382f4ca5a761da548b3",
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "first_case_cumulant_incidence_checks.py": "0a62ab80a93469af3014e62468f1fa7f5bd7b731a2f72fdd24637d7f2e2b2f86"
+  }
+}

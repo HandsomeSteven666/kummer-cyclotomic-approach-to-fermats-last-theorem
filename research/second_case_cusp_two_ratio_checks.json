@@ -1,0 +1,222 @@
+{
+  "split_support": [
+    {
+      "p": 37,
+      "ell": 5477,
+      "e": 148,
+      "root": 4191,
+      "ratios": [
+        1,
+        5476
+      ],
+      "inverse_powers": [
+        1,
+        5476
+      ],
+      "character_2": 17,
+      "irregular_characters": {
+        "32": 36
+      },
+      "nonconsecutive_intersection_size": 0
+    },
+    {
+      "p": 67,
+      "ell": 17957,
+      "e": 268,
+      "root": 14921,
+      "ratios": [
+        1,
+        17956
+      ],
+      "inverse_powers": [
+        1,
+        17956
+      ],
+      "character_2": 58,
+      "irregular_characters": {
+        "58": 39
+      },
+      "nonconsecutive_intersection_size": 0
+    },
+    {
+      "p": 103,
+      "ell": 42437,
+      "e": 412,
+      "root": 38960,
+      "ratios": [
+        1,
+        42436
+      ],
+      "inverse_powers": [
+        1,
+        42436
+      ],
+      "character_2": 9,
+      "irregular_characters": {
+        "24": 27
+      },
+      "nonconsecutive_intersection_size": 12
+    },
+    {
+      "p": 157,
+      "ell": 98597,
+      "e": 628,
+      "root": 22507,
+      "ratios": [
+        1,
+        98596
+      ],
+      "inverse_powers": [
+        1,
+        98596
+      ],
+      "character_2": 1,
+      "irregular_characters": {
+        "62": 52,
+        "110": 11
+      },
+      "nonconsecutive_intersection_size": 12
+    }
+  ],
+  "pair_only": {
+    "p": 7,
+    "ell": 379,
+    "root": 125,
+    "ratios": [
+      121,
+      341,
+      347
+    ],
+    "inverse_powers": [
+      61,
+      193,
+      294
+    ]
+  },
+  "nonsplit": [
+    {
+      "p": 67,
+      "ell": 29,
+      "residue_degree": 3,
+      "modulus": [
+        27,
+        2,
+        0,
+        1
+      ],
+      "root": [
+        27,
+        26,
+        11
+      ],
+      "ratios": []
+    },
+    {
+      "p": 631,
+      "ell": 47,
+      "residue_degree": 45,
+      "modulus": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "root": [
+        14,
+        20,
+        11,
+        45,
+        41,
+        7,
+        41,
+        19,
+        37,
+        34,
+        36,
+        25,
+        43,
+        31,
+        38,
+        42,
+        39,
+        16,
+        18,
+        17,
+        3,
+        4,
+        12,
+        14,
+        35,
+        46,
+        30,
+        8,
+        38,
+        11,
+        46,
+        17,
+        46,
+        23,
+        16,
+        4,
+        36,
+        5,
+        37,
+        42,
+        26,
+        27,
+        28,
+        33,
+        43
+      ],
+      "ratios": []
+    }
+  ],
+  "sha256": {
+    "SECOND_CASE_CUSP_AND_TWO_RATIO_SEEDS.md": "b5275a739b5e5bbc481ddf4834300f1bc544c032dbedf526ae7c102a76099817",
+    "second_case_cusp_two_ratio_checks.py": "d125bb04a72b2582ba3ac5fb701c565c42dee33e5f78008c37cb5efb2ee3f50b",
+    "second_case_split_two_wrap_checks.py": "218a36e83a2f5ca789d34c3d9244ddf945a80dda85ff66a4a17faf690485c649",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}
