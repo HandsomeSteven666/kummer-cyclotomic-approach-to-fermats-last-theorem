@@ -1,0 +1,88 @@
+{
+  "slope": 10,
+  "uniform_cutoff": 929,
+  "total_below_cutoff_by_quotient": {
+    "0": 5701,
+    "1": 5122,
+    "2": 4958,
+    "3": 4737,
+    "4": 4714,
+    "5": 4679,
+    "6": 4627,
+    "7": 4502,
+    "8": 4439,
+    "9": 4367,
+    "10": 23
+  },
+  "finite_checks_by_quotient": {
+    "1": 7,
+    "2": 29,
+    "3": 83,
+    "4": 173,
+    "5": 333,
+    "6": 570,
+    "7": 859,
+    "8": 1290,
+    "9": 1835,
+    "10": 15
+  },
+  "finite_checks_p_divides_e_by_quotient": {
+    "4": 4,
+    "6": 5,
+    "10": 15
+  },
+  "finite_check_count": 5194,
+  "extra_ratio_sets": [
+    {
+      "p": 7,
+      "ell": 379,
+      "e": 54,
+      "ratios": [
+        121,
+        341,
+        347
+      ],
+      "inverse_powers": [
+        61,
+        193,
+        294
+      ]
+    }
+  ],
+  "larger_support_examples": [
+    {
+      "p": 2003,
+      "e": 36576,
+      "ell": 73261729,
+      "root": 67393997,
+      "ratios": [],
+      "covered_by_length": false,
+      "character_2": 943,
+      "irregular_characters": {
+        "60": 506,
+        "600": 665
+      }
+    },
+    {
+      "p": 4001,
+      "e": 64016,
+      "ell": 256128017,
+      "root": 215564592,
+      "ratios": [
+        1,
+        256128016
+      ],
+      "covered_by_length": true,
+      "character_2": 3485,
+      "irregular_characters": {
+        "534": 3509
+      }
+    }
+  ],
+  "sha256": {
+    "SECOND_CASE_SHIFT_DETERMINANT_BOUND.md": "61df6b8e6fa3f534b31435bd1ae1cf14a1760dc3cea2c9bf21f80f60d9755a32",
+    "second_case_shift_determinant_checks.py": "40abfd35dd540cf68a5c4df911cbe0ad3d75d0c1af67dd14fdb3d4497f36ea74",
+    "second_case_split_two_wrap_checks.py": "218a36e83a2f5ca789d34c3d9244ddf945a80dda85ff66a4a17faf690485c649",
+    "second_case_cusp_two_ratio_checks.py": "d125bb04a72b2582ba3ac5fb701c565c42dee33e5f78008c37cb5efb2ee3f50b"
+  }
+}

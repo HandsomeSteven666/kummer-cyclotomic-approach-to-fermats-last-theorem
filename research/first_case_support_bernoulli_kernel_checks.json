@@ -1,0 +1,121 @@
+{
+  "basis_coefficient_checks": {
+    "7": 3,
+    "13": 15,
+    "37": 153,
+    "67": 528,
+    "103": 1275
+  },
+  "actual_examples": [
+    {
+      "p": 91367,
+      "k": 58720,
+      "m": 32647,
+      "cutoff": 32648,
+      "low_indices": [
+        11882
+      ],
+      "all_irregular_indices": [
+        11882,
+        58720
+      ],
+      "kernel_index": 20766,
+      "odd_inversion_coefficient": 0,
+      "even_derivative_coefficient": 61989,
+      "propagating_weights_under_plus_vanishing": [
+        16035,
+        24341,
+        32647
+      ],
+      "propagating_weights_with_regular_reflected_index": [
+        16035,
+        24341
+      ],
+      "polylog_nonzero_arguments_checked": 91366,
+      "polylog_zeros_except_one": [
+        91366
+      ],
+      "direct_polylog_values": {
+        "1": 0,
+        "2": 77820,
+        "3": 56182,
+        "91366": 0
+      },
+      "polylog_zero_gcd": [
+        91366,
+        0,
+        1
+      ],
+      "regular_row_test": {
+        "low_index": 58720,
+        "even_index": 32648,
+        "cumulant_target": 29384,
+        "candidates": [],
+        "direct_polylog_values": {
+          "1": 0,
+          "2": 19525,
+          "3": 79,
+          "91366": 37658
+        },
+        "gcd": [
+          91366,
+          1
+        ]
+      }
+    },
+    {
+      "p": 465173,
+      "k": 155058,
+      "m": 310115,
+      "cutoff": 310116,
+      "low_indices": [
+        155058
+      ],
+      "all_irregular_indices": [
+        155058
+      ],
+      "kernel_index": 155058,
+      "odd_inversion_coefficient": 0,
+      "even_derivative_coefficient": 0,
+      "propagating_weights_under_plus_vanishing": [],
+      "propagating_weights_with_regular_reflected_index": [],
+      "polylog_nonzero_arguments_checked": 465172,
+      "polylog_zeros_except_one": [
+        465172
+      ],
+      "direct_polylog_values": {
+        "1": 0,
+        "2": 81867,
+        "3": 267546,
+        "465172": 0
+      },
+      "polylog_zero_gcd": [
+        465172,
+        0,
+        1
+      ],
+      "regular_row_test": {
+        "low_index": 155058,
+        "even_index": 310116,
+        "cumulant_target": 418184,
+        "candidates": [],
+        "direct_polylog_values": {
+          "1": 0,
+          "2": 390221,
+          "3": 451277,
+          "465172": 461092
+        },
+        "gcd": [
+          465172,
+          1
+        ]
+      }
+    }
+  ],
+  "sha256": {
+    "FIRST_CASE_SUPPORT_BERNOULLI_KERNEL.md": "09d04cfd7dfe98956ab94318ff11207e5fb77cdefbfd8a1e006d2feae909108a",
+    "first_case_support_bernoulli_kernel_checks.py": "3e632913e626b637f27435aaf2c774bc4bdec7ab4fdea281f61d8c7390444805",
+    "FIRST_CASE_SUPPORT_TRANSLATION_AND_CLASS_ORDERS.md": "e99ca8a94af59776cbe515f2612cbade203c21bc9ab640bea8e10fa7021f3193",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276"
+  }
+}

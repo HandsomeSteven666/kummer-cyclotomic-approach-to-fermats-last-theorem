@@ -1,0 +1,92 @@
+{
+  "local_models": [
+    {
+      "p": 7,
+      "ell": 197,
+      "root": 104,
+      "degree": 4,
+      "symbol_at_zero": 4,
+      "highest_even_character_value": 2
+    },
+    {
+      "p": 37,
+      "ell": 5477,
+      "root": 4191,
+      "degree": 34,
+      "symbol_at_zero": 30,
+      "highest_even_character_value": 19
+    },
+    {
+      "p": 67,
+      "ell": 17957,
+      "root": 14921,
+      "degree": 64,
+      "symbol_at_zero": 61,
+      "highest_even_character_value": 47
+    },
+    {
+      "p": 103,
+      "ell": 42437,
+      "root": 38960,
+      "degree": 100,
+      "symbol_at_zero": 60,
+      "highest_even_character_value": 44
+    },
+    {
+      "p": 157,
+      "ell": 98597,
+      "root": 22507,
+      "degree": 154,
+      "symbol_at_zero": 70,
+      "highest_even_character_value": 115
+    }
+  ],
+  "generalized_bernoulli": [
+    {
+      "p": 37,
+      "m": 5,
+      "primitive_root": 2,
+      "bernoulli_mod_p_squared": 851,
+      "quotient_mod_p": 23,
+      "ordinary_bernoulli_index": 1148
+    },
+    {
+      "p": 67,
+      "m": 9,
+      "primitive_root": 2,
+      "bernoulli_mod_p_squared": 2278,
+      "quotient_mod_p": 34,
+      "ordinary_bernoulli_index": 3820
+    },
+    {
+      "p": 103,
+      "m": 79,
+      "primitive_root": 5,
+      "bernoulli_mod_p_squared": 103,
+      "quotient_mod_p": 1,
+      "ordinary_bernoulli_index": 2370
+    },
+    {
+      "p": 16843,
+      "m": 3,
+      "primitive_root": 2,
+      "bernoulli_mod_p_squared": 243078176,
+      "quotient_mod_p": 14432,
+      "ordinary_bernoulli_index": 283619278
+    },
+    {
+      "p": 2124679,
+      "m": 3,
+      "primitive_root": 3,
+      "bernoulli_mod_p_squared": 828227495027,
+      "quotient_mod_p": 389813,
+      "ordinary_bernoulli_index": 4514252354326
+    }
+  ],
+  "sha256": {
+    "FIRST_CASE_SUPPORT_TRANSLATION_AND_CLASS_ORDERS.md": "e99ca8a94af59776cbe515f2612cbade203c21bc9ab640bea8e10fa7021f3193",
+    "first_case_support_translation_checks.py": "fe305423884c39c20df22e7dc73313e63a84c8b736e7dacff2d76ed37e8cb8d3",
+    "FIRST_CASE_FOURTH_TEICH_LIFT.md": "632d0eea0e9f844fb7b3616e0bddd16af42395a77ec607d39509ca7b3f38a98c",
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7"
+  }
+}

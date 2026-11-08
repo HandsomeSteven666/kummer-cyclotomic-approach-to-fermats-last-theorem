@@ -1,0 +1,10 @@
+{
+  "lower_inclusive": 500000,
+  "upper_exclusive": 163577356,
+  "prime_count": 9122259,
+  "last_prime": 163577341,
+  "maximum_least_multiplier": 314,
+  "first_prime_at_maximum": 160561133,
+  "least_split_prime_at_maximum": 50416195763,
+  "rolling_checksum": "e980889f1896fc09"
+}
