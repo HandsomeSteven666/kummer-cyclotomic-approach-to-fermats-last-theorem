@@ -1,0 +1,160 @@
+{
+  "scope": "Bounded first case only, with separate general local equivalence.",
+  "harmonic_screen": {
+    "bound": 100000,
+    "primes": 9590,
+    "pairs": 227193471,
+    "survivors": [
+      16843
+    ]
+  },
+  "lift_profiles": [
+    {
+      "p": 7,
+      "mod_p2_roots": [
+        3,
+        5
+      ],
+      "mod_p3_roots": [
+        3,
+        5
+      ],
+      "sixth_roots": [
+        3,
+        5
+      ],
+      "q_p_3": 6
+    },
+    {
+      "p": 59,
+      "mod_p2_roots": [
+        4,
+        5,
+        12,
+        15,
+        16,
+        21,
+        39,
+        44,
+        45,
+        48,
+        55,
+        56
+      ],
+      "mod_p3_roots": [],
+      "sixth_roots": [],
+      "q_p_3": 41
+    },
+    {
+      "p": 79,
+      "mod_p2_roots": [
+        12,
+        24,
+        33,
+        37,
+        43,
+        47,
+        56,
+        68
+      ],
+      "mod_p3_roots": [
+        24,
+        56
+      ],
+      "sixth_roots": [
+        24,
+        56
+      ],
+      "q_p_3": 54
+    },
+    {
+      "p": 83,
+      "mod_p2_roots": [
+        9,
+        31,
+        37,
+        47,
+        53,
+        75
+      ],
+      "mod_p3_roots": [],
+      "sixth_roots": [],
+      "q_p_3": 64
+    },
+    {
+      "p": 1093,
+      "mod_p2_roots": [
+        2,
+        126,
+        152,
+        282,
+        374,
+        377,
+        530,
+        531,
+        547,
+        563,
+        564,
+        717,
+        720,
+        812,
+        942,
+        968,
+        1092
+      ],
+      "mod_p3_roots": [
+        152,
+        942
+      ],
+      "sixth_roots": [
+        152,
+        942
+      ],
+      "q_p_3": 312
+    },
+    {
+      "p": 3511,
+      "mod_p2_roots": [
+        2,
+        757,
+        1756,
+        2755,
+        3510
+      ],
+      "mod_p3_roots": [
+        757,
+        2755
+      ],
+      "sixth_roots": [
+        757,
+        2755
+      ],
+      "q_p_3": 7
+    },
+    {
+      "p": 16843,
+      "mod_p2_roots": [
+        6423,
+        10421
+      ],
+      "mod_p3_roots": [
+        6423,
+        10421
+      ],
+      "sixth_roots": [
+        6423,
+        10421
+      ],
+      "q_p_3": 9972
+    }
+  ],
+  "input_sha256": {
+    "FIRST_CASE_THIRD_TEICH_LIFT.md": "0d1c74cce697c101131e9516d1dc9ce006c046e5f903fa9b3d705e4a9efb0007",
+    "first_case_third_teich_checks.py": "01dbf8467107630b0b4a2db6737169d61e4727024a2b799e401bf09991a09766",
+    "first_case_harmonic_screen.cpp": "e72172c5a65ec191cf82b969cfa214adebb58ae6ea60c4de11739c1c3e286602",
+    "FIRST_CASE_CARRY_EQUIVALENCE.md": "c753d88ae78a7723092195d541fa8ae46a4588baa8484f23b79aceb81870faf4",
+    "FIRST_CASE_TEICH_SUBGROUP_RESULTANT.md": "50e1b9ebd84a1f7fe5e2715d9399f8660a98c2c3c194120fd86eb7dc69aff8e3",
+    "TRILOG_DEPENDENCY_AUDIT.md": "db3ba16a7f524ce1a7d8d33bcac092fb1f899060e20fe24b9bd1d1083a331122"
+  },
+  "full_FLT_proved": false
+}

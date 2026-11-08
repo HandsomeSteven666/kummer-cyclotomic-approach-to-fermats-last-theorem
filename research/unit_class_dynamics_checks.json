@@ -1,0 +1,182 @@
+{
+  "scope": "Finite checks of uniform paper identities, not complete FLT or an assertion of original historical states.",
+  "cases": [
+    {
+      "p": 7,
+      "Omega_exponents_eta_2_through_eta_h": [
+        -6,
+        -3
+      ],
+      "log_Omega_S_coefficients_through_4": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "coefficient_S4_inverse_60": 2,
+      "complete_local_log_crosscheck": null
+    },
+    {
+      "p": 13,
+      "Omega_exponents_eta_2_through_eta_h": [
+        -6,
+        -3,
+        -4,
+        -4,
+        -4
+      ],
+      "log_Omega_S_coefficients_through_4": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "coefficient_S4_inverse_60": 5,
+      "complete_local_log_crosscheck": null
+    },
+    {
+      "p": 37,
+      "Omega_exponents_eta_2_through_eta_h": [
+        -6,
+        -3,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "log_Omega_S_coefficients_through_4": [
+        0,
+        0,
+        0,
+        0,
+        29
+      ],
+      "coefficient_S4_inverse_60": 29,
+      "complete_local_log_crosscheck": [
+        0,
+        0,
+        0,
+        0,
+        29
+      ]
+    },
+    {
+      "p": 157,
+      "Omega_exponents_eta_2_through_eta_h": [
+        -6,
+        -3,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "log_Omega_S_coefficients_through_4": [
+        0,
+        0,
+        0,
+        0,
+        123
+      ],
+      "coefficient_S4_inverse_60": 123,
+      "complete_local_log_crosscheck": [
+        0,
+        0,
+        0,
+        0,
+        123
+      ]
+    }
+  ],
+  "symbolic_identities": {
+    "affine_class_transition": "0",
+    "class_balance_mod_p": "0",
+    "geometric_class_iteration": "0",
+    "initial_high_factor_exponent": "0"
+  },
+  "p5_exception": "eta_3=-eta_2, so Omega=eta_2^(-5)",
+  "sha256": "8afda6ca8138612f0075f8c5b87c97015b066f1a9c8c041049157f04c5749a50"
+}

@@ -1,0 +1,300 @@
+{
+  "scope": "Exact symbolic identities, small rational-map examples, and support checks; not Fermat solutions or all-prime computational proof.",
+  "identities": {
+    "new_ratio_from_quadratic_forms": "0",
+    "quadratic_over_new_ratio": "0",
+    "cross_difference": "0",
+    "covariance_error_if_state_is_frozen": "0",
+    "normalized_factor_pair_difference": "0"
+  },
+  "rational_map_examples": [
+    {
+      "p": 5,
+      "x": 1,
+      "y": 1,
+      "c": "2",
+      "degree": 2,
+      "minimal_polynomial_of_R": "Y**2 + 18*Y + 1",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 5,
+      "x": 1,
+      "y": 2,
+      "c": "5/2",
+      "degree": 2,
+      "minimal_polynomial_of_R": "11*Y**2 + 103*Y + 11",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 5,
+      "x": 1,
+      "y": -2,
+      "c": "-5/2",
+      "degree": 2,
+      "minimal_polynomial_of_R": "31*Y**2 + 63*Y + 31",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 7,
+      "x": 1,
+      "y": 1,
+      "c": "2",
+      "degree": 3,
+      "minimal_polynomial_of_R": "Y**3 + 19*Y**2 + 83*Y + 1",
+      "absolute_norm_R": -1
+    },
+    {
+      "p": 7,
+      "x": 1,
+      "y": 2,
+      "c": "5/2",
+      "degree": 3,
+      "minimal_polynomial_of_R": "43*Y**3 + 453*Y**2 + 1182*Y + 43",
+      "absolute_norm_R": -1
+    },
+    {
+      "p": 7,
+      "x": 1,
+      "y": -2,
+      "c": "-5/2",
+      "degree": 3,
+      "minimal_polynomial_of_R": "-127*Y**3 - 397*Y**2 - 398*Y - 127",
+      "absolute_norm_R": -1
+    },
+    {
+      "p": 13,
+      "x": 1,
+      "y": 1,
+      "c": "2",
+      "degree": 6,
+      "minimal_polynomial_of_R": "Y**6 + 102*Y**5 + 1423*Y**4 + 6740*Y**3 + 10639*Y**2 + 1126*Y + 1",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 13,
+      "x": 1,
+      "y": 2,
+      "c": "5/2",
+      "degree": 6,
+      "minimal_polynomial_of_R": "2731*Y**6 + 66363*Y**5 + 551427*Y**4 + 1876634*Y**3 + 2294466*Y**2 + 376917*Y + 2731",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 13,
+      "x": 1,
+      "y": -2,
+      "c": "-5/2",
+      "degree": 6,
+      "minimal_polynomial_of_R": "8191*Y**6 + 55443*Y**5 + 150247*Y**4 + 208214*Y**3 + 154666*Y**2 + 57637*Y + 8191",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 17,
+      "x": 1,
+      "y": 1,
+      "c": "2",
+      "degree": 8,
+      "minimal_polynomial_of_R": "Y**8 + 168*Y**7 + 4188*Y**6 + 40984*Y**5 + 180678*Y**4 + 323224*Y**3 + 117340*Y**2 + 3368*Y + 1",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 17,
+      "x": 1,
+      "y": 2,
+      "c": "5/2",
+      "degree": 8,
+      "minimal_polynomial_of_R": "43691*Y**8 + 1402447*Y**7 + 17367053*Y**6 + 105162796*Y**5 + 321314741*Y**4 + 444047194*Y**3 + 180025178*Y**2 + 11228638*Y + 43691",
+      "absolute_norm_R": 1
+    },
+    {
+      "p": 17,
+      "x": 1,
+      "y": -2,
+      "c": "-5/2",
+      "degree": 8,
+      "minimal_polynomial_of_R": "131071*Y**8 + 1227687*Y**7 + 4851993*Y**6 + 10569016*Y**5 + 13848321*Y**4 + 11118394*Y**3 + 5287618*Y**2 + 1334978*Y + 131071",
+      "absolute_norm_R": 1
+    }
+  ],
+  "order_two_norm_support": [
+    {
+      "p": 5,
+      "u": 2,
+      "coefficients": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "norm_T_plus_one_is_rational": true
+    },
+    {
+      "p": 13,
+      "u": 5,
+      "coefficients": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "norm_T_plus_one_is_rational": false
+    },
+    {
+      "p": 17,
+      "u": 4,
+      "coefficients": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "norm_T_plus_one_is_rational": false
+    },
+    {
+      "p": 29,
+      "u": 12,
+      "coefficients": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "norm_T_plus_one_is_rational": false
+    },
+    {
+      "p": 37,
+      "u": 6,
+      "coefficients": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "norm_T_plus_one_is_rational": false
+    }
+  ],
+  "relative_norm_examples": [
+    {
+      "p": 5,
+      "x": 1,
+      "y": 2,
+      "order_sigma2_on_real_field": 2,
+      "relative_norm_R": 1
+    },
+    {
+      "p": 7,
+      "x": 1,
+      "y": 2,
+      "order_sigma2_on_real_field": 3,
+      "relative_norm_R": -1
+    },
+    {
+      "p": 13,
+      "x": 1,
+      "y": 2,
+      "order_sigma2_on_real_field": 6,
+      "relative_norm_R": 1
+    },
+    {
+      "p": 17,
+      "x": 1,
+      "y": 2,
+      "order_sigma2_on_real_field": 4,
+      "relative_norm_R": 1
+    }
+  ],
+  "abstract_average_example": {
+    "field": 7,
+    "group_order": 3,
+    "orbit": [
+      1,
+      2,
+      4
+    ],
+    "sum_mod_7": 0,
+    "scope": "Abstract representation example; not a claim about the actual obstruction space at p=7."
+  },
+  "sha256": "214e01f1b5b1d29ed6abd1c88408917fb918178ebe67f8e86e488fc584cb1483"
+}

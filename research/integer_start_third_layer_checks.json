@@ -1,0 +1,331 @@
+{
+  "scope": "Synthetic character modules and rational projector sums only; no actual deep field or Fermat solution",
+  "vectors": 29941,
+  "projector_checks": 11,
+  "cases": [
+    {
+      "p": 7,
+      "indices": [
+        2,
+        4
+      ],
+      "synthetic_depths": [
+        2,
+        3
+      ],
+      "vectors": 49,
+      "collision_vectors": 1,
+      "restored_collision_vectors": 1,
+      "nonzero_examples": {
+        "no_collision_W3": {
+          "vector": [
+            0,
+            1
+          ],
+          "stabilizer_order": 1,
+          "unordered_pairs": 0,
+          "obstructions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "no_collision_outside_W3": {
+          "vector": [
+            1,
+            0
+          ],
+          "stabilizer_order": 1,
+          "unordered_pairs": 0,
+          "obstructions": [
+            [
+              5,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "p": 11,
+      "indices": [
+        2,
+        4,
+        8
+      ],
+      "synthetic_depths": [
+        2,
+        3,
+        2
+      ],
+      "vectors": 1331,
+      "collision_vectors": 1,
+      "restored_collision_vectors": 1,
+      "nonzero_examples": {
+        "no_collision_outside_W3": {
+          "vector": [
+            0,
+            0,
+            1
+          ],
+          "stabilizer_order": 1,
+          "unordered_pairs": 0,
+          "obstructions": [
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ]
+        },
+        "no_collision_W3": {
+          "vector": [
+            0,
+            1,
+            0
+          ],
+          "stabilizer_order": 1,
+          "unordered_pairs": 0,
+          "obstructions": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "p": 13,
+      "indices": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "synthetic_depths": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "vectors": 28561,
+      "collision_vectors": 181,
+      "restored_collision_vectors": 169,
+      "nonzero_examples": {
+        "collision_W3": {
+          "vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "stabilizer_order": 2,
+          "unordered_pairs": 3,
+          "obstructions": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "collision_outside_W3": {
+          "vector": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "stabilizer_order": 3,
+          "unordered_pairs": 6,
+          "obstructions": [
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ]
+          ]
+        },
+        "no_collision_outside_W3": {
+          "vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "stabilizer_order": 1,
+          "unordered_pairs": 0,
+          "obstructions": [
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "universal_initial_W3_membership_proved": false,
+  "sha256": {
+    "INTEGER_START_THIRD_LAYER.md": "28abfcb964477940096471c542bdb12a3dd9aac5b9b44e11c82c6fd52341c641",
+    "integer_start_third_layer_checks.py": "9761d7e8be0599c66d126b5bbe78ef7e4f2b4c1da5afce836bfdedb899adc551",
+    "DEEP_RESTORATION_TRANSFER.md": "819e925b51ec37e5e2b70c53350586952e1aeeaebb79229db6247d40873601f3",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a",
+    "NORM_DEPTH_TRANSFER.md": "5c03e066c823b5f64547cd84de53a6983dd1a3688255e8c852e6cd2576f3b9c9",
+    "BERNOULLI_DEPTH_BRIDGE.md": "767f7bd583b150a5549c4956d0aad20010863e712c6e4e6b11ac3b96ace96f7b"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Bounded first case and finite precision local models.",
+  "screen": {
+    "bound": 10000000,
+    "primes": 664577,
+    "base_2": [
+      1093,
+      3511
+    ],
+    "base_3_quotients": {
+      "1093": 312,
+      "3511": 7
+    }
+  },
+  "local_models": 196,
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_FOURTH_TEICH_LIFT.md": "632d0eea0e9f844fb7b3616e0bddd16af42395a77ec607d39509ca7b3f38a98c",
+    "first_case_fourth_teich_checks.py": "1997f29bd63cccf4a84c30c7c623c69c1f0a497fb7684394c32a020a50568a58",
+    "FIRST_CASE_THIRD_TEICH_LIFT.md": "0d1c74cce697c101131e9516d1dc9ce006c046e5f903fa9b3d705e4a9efb0007",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "SPECTRAL_POSITION_OBSTRUCTION.md": "56cdd2ffb3fc7478184ae318eaaabda2d6da1d3e6b82308cc4cb4d7909dc7268"
+  }
+}

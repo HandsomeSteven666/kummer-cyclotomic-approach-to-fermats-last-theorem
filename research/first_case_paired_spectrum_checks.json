@@ -1,0 +1,33 @@
+{
+  "scope": "Finite-field even pole ranks and index pairing. No class-group computations.",
+  "counts": {
+    "six_point_orbits": 2304,
+    "pairwise_even_residue_checks": 6912,
+    "even_series_ranks": 2287,
+    "golden_even_series_ranks": 33,
+    "non_golden_collapse_series_ranks": 24,
+    "triple_even_residue_checks": 2243,
+    "paired_index_classes": 12163
+  },
+  "extra_even_pair_collisions": [
+    [
+      13,
+      3,
+      [
+        3,
+        4
+      ]
+    ]
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7",
+    "FIRST_CASE_CONGRUENCE_SPECTRUM.md": "7e6cba1640e0b51b13466ab59dee840bbc2f18d1da5b884efaae806aaa8580d7",
+    "FIRST_CASE_FULL_THREE_ORBIT_RANK.md": "30fa7d20b6818c832192c71a85aa47ecf8039c06eae480403876cd282fb574f3",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "first_case_paired_spectrum_checks.py": "0db99c289f4e0d2904d0ab7036735d23325fc8552914cc65db47698d9b670375",
+    "first_case_tied_pole_checks.py": "189f72e95e5f032c2381c2b7a75081871a35555b13c6643f2fa084f101297bee",
+    "first_case_full_three_orbit_checks.py": "02b97113e0fb4e23440a161967c2594a143dbd997d4b4f57cd29f47ef60252f5",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

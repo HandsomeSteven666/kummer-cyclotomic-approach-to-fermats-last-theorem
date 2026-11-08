@@ -1,0 +1,91 @@
+{
+  "scope": "Finite inputs for the written class-field and descent proof; not machine verification of class field theory or all FLT",
+  "all_odd_theta2_eigenvalues": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      7,
+      36
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      15,
+      21
+    ],
+    [
+      17,
+      25
+    ],
+    [
+      19,
+      11
+    ],
+    [
+      21,
+      23
+    ],
+    [
+      23,
+      9
+    ],
+    [
+      25,
+      30
+    ],
+    [
+      27,
+      28
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      31,
+      24
+    ],
+    [
+      33,
+      26
+    ],
+    [
+      35,
+      14
+    ]
+  ],
+  "u0_mod_149": 57,
+  "u_mod_149": 6,
+  "nontrivial_artin_symbol": 104,
+  "two_symbol": 16,
+  "norm": 149,
+  "generation_justification": "The written proof first bounds the class quotient dimension by one via Kummer duality and real units; a nonzero symbol then proves generation",
+  "sha256": {
+    "SECOND_CASE_AUXILIARY_GENERATORS.md": "775643ed335b8a4564fdd84ad91af66c8c8f489c2d2d6e48a075cdab98241a7a",
+    "auxiliary_generator37_checks.py": "5d6bb77cb3a54d95629ebae7793623d330a09dac69e8387e1118079ac04fa1ca",
+    "GLOBAL37_INPUTS.md": "9e5a2b04ca00fcbc261e9614793468487a44a629e9931604900aa70524c40c9a",
+    "UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "SMALL_RESIDUE_BOUNDARY.md": "cbb386facbec85348feb913a6280a63be8e6edc789b08c731f8971aac93f5cb4"
+  }
+}

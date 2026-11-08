@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Uniform conditional criterion, exact two-prime diagnostics and source-scope audit. Full FLT goal remains incomplete.",
+  "proved_on_paper": [
+    "Deep rational p-th-power congruence iff real unit (p-1)-st power is 1 modulo p^2",
+    "Under prime-to-p circular-unit index: deep-unit conclusion iff scaled-left-inverse saturation criterion",
+    "Equivalence with Smith exponent bound and injectivity of the lift map delta",
+    "Identification H/(H intersect E^p) with ker delta"
+  ],
+  "finite_checks": [
+    {
+      "p": 37,
+      "independent_lambda_logarithms": 17,
+      "plain_integer_scaled_inverse_verified": true,
+      "irregular_indices_from_exact_rational_recurrence": [
+        32
+      ],
+      "integer_lift_square_minor_det_valuation": 1,
+      "smith_exponents_zero": 16,
+      "smith_exponents_one": 1
+    },
+    {
+      "p": 157,
+      "independent_lambda_logarithms": 77,
+      "plain_integer_scaled_inverse_verified": true,
+      "irregular_indices_from_exact_rational_recurrence": [
+        62,
+        110
+      ],
+      "integer_lift_square_minor_det_valuation": 2,
+      "smith_exponents_zero": 75,
+      "smith_exponents_one": 2
+    }
+  ],
+  "formalization": "No new claim of full or generic Lean formalization; previous p=37 finite kernel checks remain separate.",
+  "unproved_uniform_inputs": [
+    "Prime-to-p real cyclotomic class numbers for all p",
+    "Injectivity of delta for all p or exclusion of its nonzero special Fermat classes",
+    "Uniform first-case exclusion"
+  ],
+  "full_goal_achieved": false,
+  "sha256": {
+    "UNIT_LOG_SATURATION_CRITERION.md": "1d2a45fae31749d2a06144ea39db06dbfec2621b0953a1caeb7a4b953e811663",
+    "unit_log_saturation.py": "11cd02a15c925c3a0af4e79de684f8f45a5b2a2ab52da5462ec8c3922489b33e",
+    "generic_unit_log_certificate.py": "833385e81028b09b2c1b8b820044e8d7ee81076057d18636bd95d2e6a930a43e",
+    "verify_generic_unit_logs.py": "cc42bb5c345308b3054758cac1f8ea1b55923ce65a542aaf95db5e1ba4847681",
+    "generic_unit_log_37.json": "a306c97ef5fc46f68fb4749cd52d806d3488fed2df057618d83324d6ad50054f",
+    "generic_unit_log_157.json": "2c8c7a5a968ce1f0933081a82c8f868d89d4317ec4af6894cd567c353f163e66",
+    "generic_unit_log_verification.json": "9316cbf405e8617602a6cf1149947220ab2f283284883acc5de043ad4eaf130d",
+    "unit_log_saturation_examples.json": "efb29389c3672845fb9930702de946950f5f73652359cbe44724ace91011da74",
+    "regulator_source_scope_2026-11-05.json": "46978913d19929ef5c1b5b2f3242acc6336033bb9c8e6363ae97602e7316ac00"
+  }
+}

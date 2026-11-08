@@ -1,0 +1,90 @@
+{
+  "finite_elimination": {
+    "12": {
+      "resultant": -1396739821416576000,
+      "factors": {
+        "2": 10,
+        "3": 1,
+        "5": 3,
+        "7": 3,
+        "13": 9
+      },
+      "candidate_base_2_quotients": {
+        "13": 3
+      }
+    },
+    "30": {
+      "resultant": -2589188570171333946299047815574368769836932968301285628502492649632780152675057075953103481194751957446598264986009600000000,
+      "factors": {
+        "2": 50,
+        "3": 1,
+        "5": 8,
+        "7": 3,
+        "11": 9,
+        "31": 27,
+        "61": 12,
+        "151": 3,
+        "271": 6,
+        "331": 3
+      },
+      "candidate_base_2_quotients": {
+        "31": 6,
+        "61": 36,
+        "151": 56,
+        "271": 109,
+        "331": 139
+      }
+    },
+    "42": {
+      "resultant": -22098372334889655990191841240189771661541853598852062464245789257368974270355548710039490176327143571932973062154371495376252247282537513040885598269587684955994073090730509927724349674080655902908840418687262614208916313517756954172411309195264,
+      "factors": {
+        "2": 26,
+        "3": 1,
+        "7": 44,
+        "13": 6,
+        "29": 6,
+        "43": 39,
+        "127": 9,
+        "211": 6,
+        "337": 3,
+        "379": 6,
+        "463": 6,
+        "547": 6,
+        "2269": 6,
+        "5419": 3
+      },
+      "candidate_base_2_quotients": {
+        "43": 25,
+        "127": 18,
+        "211": 109,
+        "337": 153,
+        "379": 2,
+        "463": 150,
+        "547": 255,
+        "2269": 1360,
+        "5419": 3115
+      }
+    }
+  },
+  "counts": {
+    "six_point_orbits": 12522,
+    "series_ranks_computed": 1251,
+    "golden_series_ranks_computed": 21
+  },
+  "non_golden_residue_exceptions": {
+    "12": 1,
+    "30": 1,
+    "42": 1
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_FULL_THREE_ORBIT_RANK.md": "30fa7d20b6818c832192c71a85aa47ecf8039c06eae480403876cd282fb574f3",
+    "FIRST_CASE_DYADIC_ORBITS.md": "cf5ac1653aa5f80982e21a2109f81c8810b0e6796e8e590025f5de3261555f8e",
+    "FIRST_CASE_TIED_POLE_RESIDUES.md": "8180b23c80436b252e7793ab20c712f09e500867cded9219176cc846652e8ce0",
+    "FIRST_CASE_FOURTH_TEICH_LIFT.md": "632d0eea0e9f844fb7b3616e0bddd16af42395a77ec607d39509ca7b3f38a98c",
+    "first_case_full_three_orbit_checks.py": "02b97113e0fb4e23440a161967c2594a143dbd997d4b4f57cd29f47ef60252f5",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b",
+    "first_case_tied_pole_checks.py": "189f72e95e5f032c2381c2b7a75081871a35555b13c6643f2fa084f101297bee",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

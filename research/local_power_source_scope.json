@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-05",
+  "source": "https://www.numdam.org/article/PMB_2010____85_0.pdf",
+  "title": "Analysis of the classical cyclotomic approach to Fermat's last Theorem",
+  "publication_year": 2010,
+  "pages": 35,
+  "total_chars": 85094,
+  "start": 9500,
+  "returned_chars": 12000,
+  "truncated": true,
+  "inspected_sections": [
+    "Lemma 2.1",
+    "Theorem 2.2",
+    "Remark 2.3"
+  ],
+  "scope": "Metadata for a paginated parsed-text read; no claim of a full-document audit or raw-byte archive. Local power filtration proofs are given independently."
+}

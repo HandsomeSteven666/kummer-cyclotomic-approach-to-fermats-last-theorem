@@ -1,0 +1,14 @@
+{
+  "scope": "One nontrivial residue-symbol witness; neither a class-group generator certificate nor a Fermat deep-unit example",
+  "u0_mod_149": 57,
+  "u_mod_149": 6,
+  "symbol": 104,
+  "zeta_discrete_exponent": 14,
+  "class_p_squared_torsion_image_is_zero": true,
+  "sha256": {
+    "SECOND_CASE_ARTIN_COLLISION.md": "b3668b232d1dab528df5ff48d36befd1a8ae150d5a007c5d8a1ddfb30e5657cb",
+    "artin_collision_checks.py": "7c300657ccd93d231eca7cb89f5227b6cf4352431729577d0de87532d6e38f5b",
+    "UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd"
+  }
+}

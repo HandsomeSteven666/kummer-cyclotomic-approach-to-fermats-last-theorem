@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "six_point_orbits": 3579,
+    "quadratic_different_high_orders": 32,
+    "q_at_least_3": 2054,
+    "q2_even": 325,
+    "cubic_9_divides": 5,
+    "q2_odd": 848,
+    "cubic_3_absent": 20,
+    "equal_orders": 274,
+    "quadratic_same_high_orders": 13,
+    "cubic_3_exact": 8,
+    "quadratic_lift_primes": 609,
+    "depth_2_zero": 0,
+    "depth_3_zero": 0,
+    "depth_4_zero": 0
+  },
+  "examples": {
+    "quadratic_different_high_orders": {
+      "p": 11,
+      "v": 3,
+      "orders": [
+        5,
+        10,
+        5
+      ]
+    },
+    "q_at_least_3": {
+      "p": 13,
+      "v": 3,
+      "orders": [
+        3,
+        4,
+        12
+      ]
+    },
+    "q2_even": {
+      "p": 17,
+      "v": 3,
+      "orders": [
+        16,
+        16,
+        8
+      ]
+    },
+    "cubic_9_divides": {
+      "p": 19,
+      "v": 3,
+      "orders": [
+        18,
+        3,
+        9
+      ]
+    },
+    "q2_odd": {
+      "p": 23,
+      "v": 3,
+      "orders": [
+        11,
+        11,
+        22
+      ]
+    },
+    "cubic_3_absent": {
+      "p": 23,
+      "v": 4,
+      "orders": [
+        11,
+        11,
+        22
+      ]
+    },
+    "equal_orders": {
+      "p": 23,
+      "v": 5,
+      "orders": [
+        22,
+        22,
+        22
+      ]
+    },
+    "quadratic_same_high_orders": {
+      "p": 41,
+      "v": 6,
+      "orders": [
+        40,
+        40,
+        20
+      ]
+    },
+    "cubic_3_exact": {
+      "p": 43,
+      "v": 4,
+      "orders": [
+        7,
+        42,
+        21
+      ]
+    }
+  },
+  "scope": "Finite-field orbit ranks and split quadratic lifts.",
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_DYADIC_ORBITS.md": "cf5ac1653aa5f80982e21a2109f81c8810b0e6796e8e590025f5de3261555f8e",
+    "FIRST_CASE_TIED_POLE_RESIDUES.md": "8180b23c80436b252e7793ab20c712f09e500867cded9219176cc846652e8ce0",
+    "FIRST_CASE_FOURTH_TEICH_LIFT.md": "632d0eea0e9f844fb7b3616e0bddd16af42395a77ec607d39509ca7b3f38a98c",
+    "first_case_dyadic_checks.py": "92f1977ba5c4d46c47e72628229eda65e665d58dd9efcdd849843b737660ee0c",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b",
+    "first_case_tied_pole_checks.py": "189f72e95e5f032c2381c2b7a75081871a35555b13c6643f2fa084f101297bee",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

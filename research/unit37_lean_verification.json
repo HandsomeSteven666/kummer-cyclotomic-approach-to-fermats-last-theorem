@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-05",
+  "lean_version": "Lean (version 4.34.0, x86_64-w64-windows-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)",
+  "command": [
+    "lean",
+    "research/lean/Unit37Counterexample.lean"
+  ],
+  "exit_code": 0,
+  "verified_theorems": 13,
+  "multiplication_steps": 89,
+  "stdout": "'Unit37Counterexample.eta_inputs' depends on axioms: [propext]\n'Unit37Counterexample.multiplication_trace' depends on axioms: [propext]\n'Unit37Counterexample.weight_trace' depends on axioms: [propext]\n'Unit37Counterexample.input_weights' depends on axioms: [propext]\n'Unit37Counterexample.initial_node' depends on axioms: [propext]\n'Unit37Counterexample.initial_weight' depends on axioms: [propext]\n'Unit37Counterexample.ordered_steps' depends on axioms: [propext]\n'Unit37Counterexample.final_node' depends on axioms: [propext]\n'Unit37Counterexample.final_weight' depends on axioms: [propext]\n'Unit37Counterexample.residue' depends on axioms: [propext]\n'Unit37Counterexample.normalized_reduction' does not depend on any axioms\n'Unit37Counterexample.nonpower_witness' does not depend on any axioms\n'Unit37Counterexample.witness_ne_one' does not depend on any axioms\n",
+  "scope": "Finite arithmetic certificates only. Paper proofs interpret the circuit in a quotient ring and establish the global/local number-field conclusions.",
+  "prior_attempt": {
+    "file": "research/lean/Unit37Counterexample.first-attempt.lean.txt",
+    "exit_code": 1,
+    "reason": "decide did not reduce the nested polynomial power expression; no theorem from that failed run is counted"
+  },
+  "sha256": {
+    "research/unit37_counterexample.py": "2aa7ada4db7cf3a4d10285b1df72f590369abb0a328ac27b70d8f72d1fe60ea9",
+    "research/unit37_counterexample.json": "adc9e51f4f1ddc9fc677982be220ab2ddf34c684c7fcd9a75201fa1725675ec9",
+    "research/generate_unit37_lean.py": "ac4c0f674f036886a3319a5094494f78b66e0c3ad292a63f879c1f1ee3619a58",
+    "research/unit37_circuit.json": "bea569e9a65bd3028ff64ada4351b18b094f08390f16e14f32f5009cbf97650f",
+    "research/lean/Unit37Counterexample.lean": "21ad37ffae63147ab78486cc5b406dda0aacf43aa443be18eef99bbb498a1550",
+    "research/lean/Unit37Counterexample.check.txt": "e2ec79f43057e4491cee58f87194af337fdf72aa6baec22f74475154b624ee4e"
+  }
+}

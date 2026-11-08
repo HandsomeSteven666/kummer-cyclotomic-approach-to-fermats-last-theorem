@@ -1,0 +1,32 @@
+{
+  "scope": "Finite-field parity matrices and an artificial reflection spectrum.",
+  "counts": {
+    "top_matrices_pair": 3320,
+    "top_matrices_orbit_3": 78,
+    "gap_matrices_pair": 3194,
+    "top_matrices_orbit_2": 38,
+    "gap_matrices_orbit_2": 156,
+    "top_matrices_orbit_6": 1068,
+    "gap_matrices_orbit_3": 28,
+    "gap_matrices_orbit_6": 14
+  },
+  "synthetic_spectrum": {
+    "p": 1009,
+    "gap": [
+      955,
+      966
+    ],
+    "total_count_tested_gaps": 354,
+    "even_above": 13,
+    "odd_above": 21
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_PARITY_GAPS.md": "f36798702084a007d57cd6dfa38bdb634043f8cd930328935e6fe05c9a77be12",
+    "FIRST_CASE_TRANSLATION_GAPS.md": "293e74ba1e09c66f318ee696e2a4743f41bc8af00b5a53e35086a690d8b5e07e",
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7",
+    "first_case_parity_gap_checks.py": "b83bf4d20a2d1e27a543d56adb13596a6660ee27d41a1d4b6d72cde4bff70f12",
+    "first_case_translation_gap_checks.py": "1ab345a1522842a2d0b2ea328d184f3cbb257172a733c2bf95bb302fe54f16bb",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

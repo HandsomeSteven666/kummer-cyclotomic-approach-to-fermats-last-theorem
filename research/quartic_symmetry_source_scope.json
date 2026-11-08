@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-05",
+  "generalized_finite_polylogs": {
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3AC45196118F3412180E05CCFE13A67F/S0017089520000026a.pdf/generalized_finite_polylogarithms.pdf",
+    "observed_read_ranges": [
+      {
+        "start": 0,
+        "returned_chars": 13000
+      },
+      {
+        "start": 13000,
+        "returned_chars": 9000
+      },
+      {
+        "start": 22000,
+        "returned_chars": 5000
+      }
+    ],
+    "total_chars": 42322,
+    "truncated": true,
+    "scope": "Selected displayed passages, title/abstract, Section 3.1 equation (8) and adjacent material; not whole-paper audit",
+    "publication": "online 2020-02-19; Glasgow Math. J. 63 (2021), 66–80"
+  },
+  "besser": {
+    "url": "https://arxiv.org/abs/math/0006051",
+    "scope": "abstract and version record; no full proof audit"
+  },
+  "recent_grassmannian": {
+    "doi": "10.1016/j.jnt.2025.08.011",
+    "publication": "J. Number Theory 280 (2026), 537–582",
+    "scope": "publisher and author-institution indexed primary excerpts; direct opens returned 403",
+    "related_preprint": "https://arxiv.org/abs/1909.13869v2",
+    "preprint_scope": "abstract and submission history, v2 2022-08-02; not assumed identical to final publication"
+  },
+  "raw_copyrighted_text_archived": false,
+  "novelty_established": false,
+  "all_prime_Fermat_proof": false
+}

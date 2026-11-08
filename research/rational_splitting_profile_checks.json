@@ -1,0 +1,474 @@
+{
+  "scope": "Finite group identities and existing finite-residue examples; no density-to-FLT implication",
+  "semidirect_cases": [
+    {
+      "p": 7,
+      "k": 2,
+      "m": 5,
+      "kernel_size": 1,
+      "elements": 36,
+      "relative_split_density": [
+        6,
+        7
+      ],
+      "absolute_split_density": [
+        1,
+        42
+      ],
+      "automatic_elements": 35
+    },
+    {
+      "p": 7,
+      "k": 4,
+      "m": 3,
+      "kernel_size": 3,
+      "elements": 24,
+      "relative_split_density": [
+        4,
+        7
+      ],
+      "absolute_split_density": [
+        1,
+        42
+      ],
+      "automatic_elements": 21
+    },
+    {
+      "p": 11,
+      "k": 2,
+      "m": 9,
+      "kernel_size": 1,
+      "elements": 100,
+      "relative_split_density": [
+        10,
+        11
+      ],
+      "absolute_split_density": [
+        1,
+        110
+      ],
+      "automatic_elements": 99
+    },
+    {
+      "p": 11,
+      "k": 4,
+      "m": 7,
+      "kernel_size": 1,
+      "elements": 100,
+      "relative_split_density": [
+        10,
+        11
+      ],
+      "absolute_split_density": [
+        1,
+        110
+      ],
+      "automatic_elements": 99
+    },
+    {
+      "p": 11,
+      "k": 6,
+      "m": 5,
+      "kernel_size": 5,
+      "elements": 60,
+      "relative_split_density": [
+        6,
+        11
+      ],
+      "absolute_split_density": [
+        1,
+        110
+      ],
+      "automatic_elements": 55
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "m": 3,
+      "kernel_size": 1,
+      "elements": 100,
+      "relative_split_density": [
+        10,
+        11
+      ],
+      "absolute_split_density": [
+        1,
+        110
+      ],
+      "automatic_elements": 99
+    },
+    {
+      "p": 13,
+      "k": 2,
+      "m": 11,
+      "kernel_size": 1,
+      "elements": 144,
+      "relative_split_density": [
+        12,
+        13
+      ],
+      "absolute_split_density": [
+        1,
+        156
+      ],
+      "automatic_elements": 143
+    },
+    {
+      "p": 13,
+      "k": 4,
+      "m": 9,
+      "kernel_size": 3,
+      "elements": 120,
+      "relative_split_density": [
+        10,
+        13
+      ],
+      "absolute_split_density": [
+        1,
+        156
+      ],
+      "automatic_elements": 117
+    },
+    {
+      "p": 13,
+      "k": 6,
+      "m": 7,
+      "kernel_size": 1,
+      "elements": 144,
+      "relative_split_density": [
+        12,
+        13
+      ],
+      "absolute_split_density": [
+        1,
+        156
+      ],
+      "automatic_elements": 143
+    },
+    {
+      "p": 13,
+      "k": 8,
+      "m": 5,
+      "kernel_size": 1,
+      "elements": 144,
+      "relative_split_density": [
+        12,
+        13
+      ],
+      "absolute_split_density": [
+        1,
+        156
+      ],
+      "automatic_elements": 143
+    },
+    {
+      "p": 13,
+      "k": 10,
+      "m": 3,
+      "kernel_size": 3,
+      "elements": 120,
+      "relative_split_density": [
+        10,
+        13
+      ],
+      "absolute_split_density": [
+        1,
+        156
+      ],
+      "automatic_elements": 117
+    },
+    {
+      "p": 37,
+      "k": 2,
+      "m": 35,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 4,
+      "m": 33,
+      "kernel_size": 3,
+      "elements": 1224,
+      "relative_split_density": [
+        34,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1221
+    },
+    {
+      "p": 37,
+      "k": 6,
+      "m": 31,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 8,
+      "m": 29,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 10,
+      "m": 27,
+      "kernel_size": 9,
+      "elements": 1008,
+      "relative_split_density": [
+        28,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 999
+    },
+    {
+      "p": 37,
+      "k": 12,
+      "m": 25,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 14,
+      "m": 23,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 16,
+      "m": 21,
+      "kernel_size": 3,
+      "elements": 1224,
+      "relative_split_density": [
+        34,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1221
+    },
+    {
+      "p": 37,
+      "k": 18,
+      "m": 19,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 20,
+      "m": 17,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 22,
+      "m": 15,
+      "kernel_size": 3,
+      "elements": 1224,
+      "relative_split_density": [
+        34,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1221
+    },
+    {
+      "p": 37,
+      "k": 24,
+      "m": 13,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 26,
+      "m": 11,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 28,
+      "m": 9,
+      "kernel_size": 9,
+      "elements": 1008,
+      "relative_split_density": [
+        28,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 999
+    },
+    {
+      "p": 37,
+      "k": 30,
+      "m": 7,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 32,
+      "m": 5,
+      "kernel_size": 1,
+      "elements": 1296,
+      "relative_split_density": [
+        36,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1295
+    },
+    {
+      "p": 37,
+      "k": 34,
+      "m": 3,
+      "kernel_size": 3,
+      "elements": 1224,
+      "relative_split_density": [
+        34,
+        37
+      ],
+      "absolute_split_density": [
+        1,
+        1332
+      ],
+      "automatic_elements": 1221
+    }
+  ],
+  "group_elements_checked": 23948,
+  "all_circular_split_examples": [
+    {
+      "p": 7,
+      "ell": 14197,
+      "lower_bound": 57
+    }
+  ],
+  "source": {
+    "url": "https://www.jmilne.org/math/CourseNotes/ANT.pdf",
+    "version": "3.08, 2020-07-19",
+    "read_scope": "Theorem 8.31 and Corollary 8.32 statements with nearby explanation; not whole theorem proof"
+  },
+  "sha256": {
+    "RATIONAL_PRIME_SPLITTING_PROFILE.md": "5201fa757594811a12caddbf43bf504c758efcfe51eccf157db969eb3dd5a475",
+    "rational_splitting_profile_checks.py": "ab5c833d95419db5e6cb8609671164074cedcc8b13da9273a77d263467251877",
+    "SUPPORT_CLASS_INVARIANT.md": "d15de16d8163cb4c46d61a3470655710b4d5a9893349affb91c9e0e513372cc6",
+    "support_class_invariant_checks.json": "f6fbfcdb1f9ac1be2bba9b621dcbcd1d05b00380715fd50fa0b9074222e30200",
+    "SECOND_CASE_PRIMARY_RADICAL.md": "44ddb2e0366bf103a1927de29d89d5882a8cb13d66ae22b10f0c7b3aea7f147d",
+    "SMALL_RESIDUE_BOUNDARY.md": "cbb386facbec85348feb913a6280a63be8e6edc789b08c731f8971aac93f5cb4"
+  }
+}

@@ -1,0 +1,2 @@
+# Keep byte-level SHA-256 inputs intact across platforms.
+* -text

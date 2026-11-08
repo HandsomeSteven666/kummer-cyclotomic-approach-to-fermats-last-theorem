@@ -1,0 +1,13 @@
+'Unit37Counterexample.eta_inputs' depends on axioms: [propext]
+'Unit37Counterexample.multiplication_trace' depends on axioms: [propext]
+'Unit37Counterexample.weight_trace' depends on axioms: [propext]
+'Unit37Counterexample.input_weights' depends on axioms: [propext]
+'Unit37Counterexample.initial_node' depends on axioms: [propext]
+'Unit37Counterexample.initial_weight' depends on axioms: [propext]
+'Unit37Counterexample.ordered_steps' depends on axioms: [propext]
+'Unit37Counterexample.final_node' depends on axioms: [propext]
+'Unit37Counterexample.final_weight' depends on axioms: [propext]
+'Unit37Counterexample.residue' depends on axioms: [propext]
+'Unit37Counterexample.normalized_reduction' does not depend on any axioms
+'Unit37Counterexample.nonpower_witness' does not depend on any axioms
+'Unit37Counterexample.witness_ne_one' does not depend on any axioms

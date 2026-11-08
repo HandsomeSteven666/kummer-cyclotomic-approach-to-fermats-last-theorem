@@ -1,0 +1,40 @@
+{
+  "p": 3511,
+  "prime_verified": true,
+  "Li2_roots_excluding_0_1": [
+    2,
+    1756,
+    3510
+  ],
+  "Li2_full_orbit_candidates": [
+    2,
+    1756,
+    3510
+  ],
+  "Li2_Li4_full_orbit_candidates": [],
+  "orbit_of_2": [
+    2,
+    1756,
+    3510
+  ],
+  "values_on_orbit_of_2": [
+    {
+      "v": 2,
+      "Li2": 0,
+      "Li4": 2971
+    },
+    {
+      "v": 1756,
+      "Li2": 0,
+      "Li4": 3241
+    },
+    {
+      "v": 3510,
+      "Li2": 0,
+      "Li4": 0
+    }
+  ],
+  "eigen_p_minus_2": 439,
+  "eigen_p_minus_4": 384,
+  "cumulant_bridge_equalities_checked": 0
+}

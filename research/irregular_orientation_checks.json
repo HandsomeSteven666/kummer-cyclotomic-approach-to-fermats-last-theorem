@@ -1,0 +1,45 @@
+{
+  "scope": "Finite coefficient and index checks only; P+ and unit-index assumptions remain separate",
+  "cases": [
+    {
+      "p": 7,
+      "irregular_even_indices": [],
+      "complementary_odd_indices": [],
+      "unit_coefficients_checked": 4
+    },
+    {
+      "p": 11,
+      "irregular_even_indices": [],
+      "complementary_odd_indices": [],
+      "unit_coefficients_checked": 16
+    },
+    {
+      "p": 13,
+      "irregular_even_indices": [],
+      "complementary_odd_indices": [],
+      "unit_coefficients_checked": 25
+    },
+    {
+      "p": 19,
+      "irregular_even_indices": [],
+      "complementary_odd_indices": [],
+      "unit_coefficients_checked": 64
+    },
+    {
+      "p": 37,
+      "irregular_even_indices": [
+        32
+      ],
+      "complementary_odd_indices": [
+        5
+      ],
+      "unit_coefficients_checked": 289
+    }
+  ],
+  "sha256": {
+    "IRREGULAR_PAIR_ORIENTATION.md": "3affa900ebe851d0d00caa4768a162e4d9dce67ae802a22eec1b55c12a652754",
+    "irregular_orientation_checks.py": "6a26556818c5ad0f9ed27c40aff7574f8bdf5e67740c7af09590d9bfdc995632",
+    "first_case_log_checks.py": "8a9d76512c3e50b3ee38eb20c502b210236575138412b4fdc8c6c96bbf5f2767",
+    "exact_cyclotomic_checks.py": "c0e0ed88a91ead038d82a6c57d8e91b31f06702fd1706acb9384b10b3824f5ed"
+  }
+}

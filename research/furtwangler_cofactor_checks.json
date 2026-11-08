@@ -1,0 +1,150 @@
+{
+  "scope": "Finite residue, inequality and local congruence checks; general necessary conditions have a written proof",
+  "residue_examples": [
+    {
+      "p": 7,
+      "ell": 14197,
+      "circular_symbols": [
+        1,
+        1
+      ],
+      "all_circular_trivial": true,
+      "primitive_roots_are_pth_powers": false
+    },
+    {
+      "p": 7,
+      "ell": 197,
+      "circular_symbols": [
+        191,
+        178
+      ],
+      "all_circular_trivial": false,
+      "primitive_roots_are_pth_powers": true
+    },
+    {
+      "p": 7,
+      "ell": 60271,
+      "circular_symbols": [
+        1,
+        1
+      ],
+      "all_circular_trivial": true,
+      "primitive_roots_are_pth_powers": true
+    }
+  ],
+  "real_inequality_cases": [
+    [
+      5,
+      1,
+      4
+    ],
+    [
+      5,
+      2,
+      3
+    ],
+    [
+      5,
+      -2,
+      7
+    ],
+    [
+      5,
+      10,
+      -5
+    ],
+    [
+      5,
+      -10,
+      5
+    ],
+    [
+      7,
+      1,
+      4
+    ],
+    [
+      7,
+      2,
+      3
+    ],
+    [
+      7,
+      -2,
+      7
+    ],
+    [
+      7,
+      10,
+      -5
+    ],
+    [
+      7,
+      -10,
+      5
+    ],
+    [
+      11,
+      1,
+      4
+    ],
+    [
+      11,
+      2,
+      3
+    ],
+    [
+      11,
+      -2,
+      7
+    ],
+    [
+      11,
+      10,
+      -5
+    ],
+    [
+      11,
+      -10,
+      5
+    ]
+  ],
+  "local_models": [
+    {
+      "p": 5,
+      "precision": 14,
+      "z": 25,
+      "y_modulus": 1953124,
+      "root_of_x_minus_z_mod_p6": 14821,
+      "scope": "Finite p-adic congruence model, not an integer Fermat solution"
+    },
+    {
+      "p": 7,
+      "precision": 18,
+      "z": 49,
+      "y_modulus": 96889010406,
+      "root_of_x_minus_z_mod_p6": 57814,
+      "scope": "Finite p-adic congruence model, not an integer Fermat solution"
+    },
+    {
+      "p": 11,
+      "precision": 26,
+      "z": 121,
+      "y_modulus": 7400249944258160101210,
+      "root_of_x_minus_z_mod_p6": 1329054,
+      "scope": "Finite p-adic congruence model, not an integer Fermat solution"
+    }
+  ],
+  "source": {
+    "url": "https://arxiv.org/pdf/1304.6179",
+    "version": "2013-04-23 v1",
+    "read_scope": "Lemma 2.1 with proof only; no other global result imported"
+  },
+  "sha256": {
+    "FURTWANGLER_COFACTOR_CONGRUENCES.md": "e5b2f83ee833d5cd20d5332aee9c0e414f3c4868740b92c857b8d20313ea8ce2",
+    "furtwangler_cofactor_checks.py": "da6857307263172cf03fdfd30f7ba886ea159d29b34db79c0106ccf260fb5fd5",
+    "SECOND_CASE_PRIMARY_RADICAL.md": "44ddb2e0366bf103a1927de29d89d5882a8cb13d66ae22b10f0c7b3aea7f147d",
+    "RATIONAL_PRIME_SPLITTING_PROFILE.md": "5201fa757594811a12caddbf43bf504c758efcfe51eccf157db969eb3dd5a475",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a"
+  }
+}

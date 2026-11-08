@@ -1,0 +1,224 @@
+{
+  "scope": "Finite cross-checks; general proof is written, no full FLT or class field formal verification",
+  "examples": [
+    {
+      "p": 7,
+      "q": 71,
+      "g": 7,
+      "z": 45,
+      "e": 10,
+      "old_bound": 6,
+      "H": [
+        1,
+        5,
+        14,
+        17,
+        25,
+        46,
+        54,
+        57,
+        66,
+        70
+      ],
+      "additive_intersection": [],
+      "circular_symbols": [
+        [
+          2,
+          37
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "supported_r": [
+        1
+      ],
+      "recurrence_checks": 24
+    },
+    {
+      "p": 7,
+      "q": 113,
+      "g": 3,
+      "z": 49,
+      "e": 16,
+      "old_bound": 6,
+      "H": [
+        1,
+        15,
+        18,
+        35,
+        40,
+        42,
+        44,
+        48,
+        65,
+        69,
+        71,
+        73,
+        78,
+        95,
+        98,
+        112
+      ],
+      "additive_intersection": [],
+      "circular_symbols": [
+        [
+          2,
+          28
+        ],
+        [
+          3,
+          109
+        ]
+      ],
+      "supported_r": [
+        1
+      ],
+      "recurrence_checks": 24
+    },
+    {
+      "p": 37,
+      "q": 1481,
+      "g": 3,
+      "z": 1217,
+      "e": 40,
+      "old_bound": 36,
+      "H": [
+        1,
+        98,
+        111,
+        136,
+        220,
+        276,
+        286,
+        300,
+        341,
+        390,
+        443,
+        465,
+        473,
+        507,
+        511,
+        645,
+        655,
+        668,
+        718,
+        724,
+        757,
+        763,
+        813,
+        826,
+        836,
+        970,
+        974,
+        1008,
+        1016,
+        1038,
+        1091,
+        1140,
+        1181,
+        1195,
+        1205,
+        1261,
+        1345,
+        1370,
+        1383,
+        1480
+      ],
+      "additive_intersection": [],
+      "circular_symbols": [
+        [
+          2,
+          1148
+        ],
+        [
+          3,
+          784
+        ],
+        [
+          4,
+          28
+        ],
+        [
+          5,
+          200
+        ],
+        [
+          6,
+          1217
+        ],
+        [
+          7,
+          795
+        ],
+        [
+          8,
+          364
+        ],
+        [
+          9,
+          1295
+        ],
+        [
+          10,
+          1306
+        ],
+        [
+          11,
+          784
+        ],
+        [
+          12,
+          585
+        ],
+        [
+          13,
+          516
+        ],
+        [
+          14,
+          89
+        ],
+        [
+          15,
+          1148
+        ],
+        [
+          16,
+          231
+        ],
+        [
+          17,
+          585
+        ],
+        [
+          18,
+          585
+        ]
+      ],
+      "supported_r": [
+        1
+      ],
+      "recurrence_checks": 1224
+    }
+  ],
+  "unit37": {
+    "u0": 684,
+    "u": 831,
+    "symbol": 1011
+  },
+  "source": {
+    "url": "https://isa-afp.org/browser_info/current/AFP/Sophie_Germain/SG_Generalization.html",
+    "accessed": "2026-11-05",
+    "read_scope": "Opening NC, PPP and aux_prime definitions only; external project not built"
+  },
+  "sha256": {
+    "SECOND_CASE_CIRCULAR_RESIDUE_CRITERION.md": "f15e44ac93b89dd6e4902baaa0fa613f0b0bbac0572ab7a1185617d6d16dcc30",
+    "circular_residue_checks.py": "6ef66f1e0ebbde33ffd946a9939cd8fb72ee5e01e3a41af82a10034a15e8697c",
+    "SECOND_CASE_AUXILIARY_GENERATORS.md": "775643ed335b8a4564fdd84ad91af66c8c8f489c2d2d6e48a075cdab98241a7a",
+    "UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "SECOND_CASE_ARTIN_COLLISION.md": "b3668b232d1dab528df5ff48d36befd1a8ae150d5a007c5d8a1ddfb30e5657cb"
+  }
+}

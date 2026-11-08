@@ -1,0 +1,46 @@
+{
+  "scope": "Endpoint identities and selected finite checks, not a theorem at e=p-1 or full FLT",
+  "cases": [
+    {
+      "p": 7,
+      "N": 29,
+      "e": 4,
+      "old_bound_covers": false,
+      "new_bound_covers": true,
+      "surviving_ratios": [
+        1,
+        28
+      ],
+      "infinity_survives": false
+    },
+    {
+      "p": 11,
+      "N": 89,
+      "e": 8,
+      "old_bound_covers": false,
+      "new_bound_covers": true,
+      "surviving_ratios": [
+        1,
+        88
+      ],
+      "infinity_survives": false
+    },
+    {
+      "p": 7,
+      "N": 43,
+      "e": 6,
+      "old_bound_covers": false,
+      "new_bound_covers": false,
+      "surviving_ratios": [
+        1,
+        42
+      ],
+      "infinity_survives": false
+    }
+  ],
+  "sha256": {
+    "SMALL_RESIDUE_ENDPOINT_REFINEMENT.md": "a1d9fe713f042020b57c8bebcc029a360e6f19ce13e5b0814ed4db5bb69f3efb",
+    "residue_endpoint_checks.py": "10f872a18032543ec5f6666bef5be9f95f29e70b2afc0a1ab5a268e3279f47ac",
+    "SECOND_CASE_SMALL_RESIDUE.md": "bbb8e5e2d5f9ec8abdd6edcfbc3fdef03869dcb10f2aaa4cb7013df0a47a6915"
+  }
+}

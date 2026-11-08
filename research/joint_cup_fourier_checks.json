@@ -1,0 +1,1357 @@
+{
+  "scope": "Written conditional joint criterion and exact synthetic Fourier decomposition checks",
+  "mode_transport_entry_checks": 1149,
+  "profiles": [
+    {
+      "name": "odd_source_all_pairs",
+      "p": 37,
+      "synthetic_character_labels": [
+        2,
+        4,
+        6
+      ],
+      "synthetic_deep_labels": [
+        2,
+        4,
+        6
+      ],
+      "synthetic_alpha": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "max_single_pair_rank": 2,
+      "anchored_unknowns": 51,
+      "direct_joint_rank": 51,
+      "block_rank_sum": 51,
+      "constant_configurations_only": true,
+      "fixed_ratios_forced_by_blocks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "fixed_ratio_direct_checks": 3,
+      "blocks": [
+        {
+          "character": 0,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                29,
+                0,
+                7
+              ],
+              [
+                0,
+                3,
+                12
+              ],
+              [
+                0,
+                30,
+                12
+              ]
+            ],
+            "determinant_mod_p": 2
+          }
+        },
+        {
+          "character": 2,
+          "rank": 2,
+          "expected_rank": 2,
+          "constant_column": 0,
+          "certificate": {
+            "row_indices": [
+              0,
+              1
+            ],
+            "column_indices": [
+              1,
+              2
+            ],
+            "minor": [
+              [
+                8,
+                24
+              ],
+              [
+                0,
+                14
+              ]
+            ],
+            "determinant_mod_p": 1
+          }
+        },
+        {
+          "character": 4,
+          "rank": 2,
+          "expected_rank": 2,
+          "constant_column": 1,
+          "certificate": {
+            "row_indices": [
+              1,
+              0
+            ],
+            "column_indices": [
+              0,
+              2
+            ],
+            "minor": [
+              [
+                2,
+                25
+              ],
+              [
+                0,
+                27
+              ]
+            ],
+            "determinant_mod_p": 17
+          }
+        },
+        {
+          "character": 6,
+          "rank": 2,
+          "expected_rank": 2,
+          "constant_column": 2,
+          "certificate": {
+            "row_indices": [
+              1,
+              0
+            ],
+            "column_indices": [
+              0,
+              1
+            ],
+            "minor": [
+              [
+                21,
+                0
+              ],
+              [
+                0,
+                35
+              ]
+            ],
+            "determinant_mod_p": 32
+          }
+        },
+        {
+          "character": 8,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                35,
+                0,
+                3
+              ],
+              [
+                0,
+                16,
+                21
+              ],
+              [
+                0,
+                1,
+                5
+              ]
+            ],
+            "determinant_mod_p": 30
+          }
+        },
+        {
+          "character": 10,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                20,
+                0,
+                13
+              ],
+              [
+                0,
+                2,
+                17
+              ],
+              [
+                0,
+                8,
+                22
+              ]
+            ],
+            "determinant_mod_p": 10
+          }
+        },
+        {
+          "character": 12,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                7,
+                0,
+                34
+              ],
+              [
+                0,
+                17,
+                16
+              ],
+              [
+                0,
+                17,
+                28
+              ]
+            ],
+            "determinant_mod_p": 22
+          }
+        },
+        {
+          "character": 14,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                13,
+                0,
+                30
+              ],
+              [
+                0,
+                30,
+                25
+              ],
+              [
+                0,
+                18,
+                4
+              ]
+            ],
+            "determinant_mod_p": 2
+          }
+        },
+        {
+          "character": 16,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                33,
+                0,
+                29
+              ],
+              [
+                0,
+                24,
+                18
+              ],
+              [
+                0,
+                14,
+                26
+              ]
+            ],
+            "determinant_mod_p": 29
+          }
+        },
+        {
+          "character": 18,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                4,
+                7
+              ],
+              [
+                0,
+                30,
+                12
+              ]
+            ],
+            "determinant_mod_p": 23
+          }
+        },
+        {
+          "character": 20,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                30,
+                0,
+                31
+              ],
+              [
+                0,
+                36,
+                32
+              ],
+              [
+                0,
+                3,
+                31
+              ]
+            ],
+            "determinant_mod_p": 1
+          }
+        },
+        {
+          "character": 22,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                28,
+                0,
+                20
+              ],
+              [
+                0,
+                7,
+                29
+              ],
+              [
+                0,
+                0,
+                29
+              ]
+            ],
+            "determinant_mod_p": 23
+          }
+        },
+        {
+          "character": 24,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                9,
+                0,
+                8
+              ],
+              [
+                0,
+                9,
+                19
+              ],
+              [
+                0,
+                12,
+                0
+              ]
+            ],
+            "determinant_mod_p": 20
+          }
+        },
+        {
+          "character": 26,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                32,
+                0,
+                5
+              ],
+              [
+                0,
+                28,
+                35
+              ],
+              [
+                0,
+                1,
+                5
+              ]
+            ],
+            "determinant_mod_p": 30
+          }
+        },
+        {
+          "character": 28,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                10,
+                0,
+                32
+              ],
+              [
+                0,
+                5,
+                2
+              ],
+              [
+                0,
+                8,
+                22
+              ]
+            ],
+            "determinant_mod_p": 15
+          }
+        },
+        {
+          "character": 30,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                23,
+                0,
+                11
+              ],
+              [
+                0,
+                27,
+                3
+              ],
+              [
+                0,
+                17,
+                28
+              ]
+            ],
+            "determinant_mod_p": 9
+          }
+        },
+        {
+          "character": 32,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                17,
+                0,
+                15
+              ],
+              [
+                0,
+                14,
+                31
+              ],
+              [
+                0,
+                18,
+                4
+              ]
+            ],
+            "determinant_mod_p": 13
+          }
+        },
+        {
+          "character": 34,
+          "rank": 3,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1,
+              0,
+              3
+            ],
+            "column_indices": [
+              0,
+              1,
+              2
+            ],
+            "minor": [
+              [
+                34,
+                0,
+                16
+              ],
+              [
+                0,
+                20,
+                1
+              ],
+              [
+                0,
+                14,
+                26
+              ]
+            ],
+            "determinant_mod_p": 36
+          }
+        }
+      ],
+      "is_actual_cyclotomic_cup": false
+    },
+    {
+      "name": "isolated_direction_control",
+      "p": 37,
+      "synthetic_character_labels": [
+        2,
+        4,
+        6
+      ],
+      "synthetic_deep_labels": [
+        2,
+        4,
+        6
+      ],
+      "synthetic_alpha": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "max_single_pair_rank": 2,
+      "anchored_unknowns": 51,
+      "direct_joint_rank": 34,
+      "block_rank_sum": 34,
+      "constant_configurations_only": false,
+      "fixed_ratios_forced_by_blocks": [],
+      "fixed_ratio_direct_checks": 3,
+      "blocks": [
+        {
+          "character": 0,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 2,
+          "rank": 1,
+          "expected_rank": 2,
+          "constant_column": 0,
+          "certificate": null
+        },
+        {
+          "character": 4,
+          "rank": 1,
+          "expected_rank": 2,
+          "constant_column": 1,
+          "certificate": null
+        },
+        {
+          "character": 6,
+          "rank": 2,
+          "expected_rank": 2,
+          "constant_column": 2,
+          "certificate": {
+            "row_indices": [
+              1,
+              0
+            ],
+            "column_indices": [
+              0,
+              1
+            ],
+            "minor": [
+              [
+                21,
+                0
+              ],
+              [
+                0,
+                35
+              ]
+            ],
+            "determinant_mod_p": 32
+          }
+        },
+        {
+          "character": 8,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 10,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 12,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 14,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 16,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 18,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 20,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 22,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 24,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 26,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 28,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 30,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 32,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 34,
+          "rank": 2,
+          "expected_rank": 3,
+          "constant_column": null,
+          "certificate": null
+        }
+      ],
+      "is_actual_cyclotomic_cup": false
+    },
+    {
+      "name": "proper_deep_subspace",
+      "p": 37,
+      "synthetic_character_labels": [
+        2,
+        4,
+        6
+      ],
+      "synthetic_deep_labels": [
+        2
+      ],
+      "synthetic_alpha": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "max_single_pair_rank": 1,
+      "anchored_unknowns": 17,
+      "direct_joint_rank": 17,
+      "block_rank_sum": 17,
+      "constant_configurations_only": true,
+      "fixed_ratios_forced_by_blocks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "fixed_ratio_direct_checks": 3,
+      "blocks": [
+        {
+          "character": 0,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                29
+              ]
+            ],
+            "determinant_mod_p": 29
+          }
+        },
+        {
+          "character": 2,
+          "rank": 0,
+          "expected_rank": 0,
+          "constant_column": 0,
+          "certificate": {
+            "row_indices": [],
+            "column_indices": [],
+            "minor": [],
+            "determinant_mod_p": 1
+          }
+        },
+        {
+          "character": 4,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                2
+              ]
+            ],
+            "determinant_mod_p": 2
+          }
+        },
+        {
+          "character": 6,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                21
+              ]
+            ],
+            "determinant_mod_p": 21
+          }
+        },
+        {
+          "character": 8,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                35
+              ]
+            ],
+            "determinant_mod_p": 35
+          }
+        },
+        {
+          "character": 10,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                20
+              ]
+            ],
+            "determinant_mod_p": 20
+          }
+        },
+        {
+          "character": 12,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                7
+              ]
+            ],
+            "determinant_mod_p": 7
+          }
+        },
+        {
+          "character": 14,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                13
+              ]
+            ],
+            "determinant_mod_p": 13
+          }
+        },
+        {
+          "character": 16,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                33
+              ]
+            ],
+            "determinant_mod_p": 33
+          }
+        },
+        {
+          "character": 18,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                1
+              ]
+            ],
+            "determinant_mod_p": 1
+          }
+        },
+        {
+          "character": 20,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                30
+              ]
+            ],
+            "determinant_mod_p": 30
+          }
+        },
+        {
+          "character": 22,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                28
+              ]
+            ],
+            "determinant_mod_p": 28
+          }
+        },
+        {
+          "character": 24,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                9
+              ]
+            ],
+            "determinant_mod_p": 9
+          }
+        },
+        {
+          "character": 26,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                32
+              ]
+            ],
+            "determinant_mod_p": 32
+          }
+        },
+        {
+          "character": 28,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                10
+              ]
+            ],
+            "determinant_mod_p": 10
+          }
+        },
+        {
+          "character": 30,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                23
+              ]
+            ],
+            "determinant_mod_p": 23
+          }
+        },
+        {
+          "character": 32,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                17
+              ]
+            ],
+            "determinant_mod_p": 17
+          }
+        },
+        {
+          "character": 34,
+          "rank": 1,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": {
+            "row_indices": [
+              1
+            ],
+            "column_indices": [
+              0
+            ],
+            "minor": [
+              [
+                34
+              ]
+            ],
+            "determinant_mod_p": 34
+          }
+        }
+      ],
+      "is_actual_cyclotomic_cup": false
+    },
+    {
+      "name": "single_direction_invisible",
+      "p": 11,
+      "synthetic_character_labels": [
+        2
+      ],
+      "synthetic_deep_labels": [
+        2
+      ],
+      "synthetic_alpha": [
+        [
+          0
+        ]
+      ],
+      "max_single_pair_rank": 0,
+      "anchored_unknowns": 4,
+      "direct_joint_rank": 0,
+      "block_rank_sum": 0,
+      "constant_configurations_only": false,
+      "fixed_ratios_forced_by_blocks": [],
+      "fixed_ratio_direct_checks": 3,
+      "blocks": [
+        {
+          "character": 0,
+          "rank": 0,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 2,
+          "rank": 0,
+          "expected_rank": 0,
+          "constant_column": 0,
+          "certificate": {
+            "row_indices": [],
+            "column_indices": [],
+            "minor": [],
+            "determinant_mod_p": 1
+          }
+        },
+        {
+          "character": 4,
+          "rank": 0,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 6,
+          "rank": 0,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": null
+        },
+        {
+          "character": 8,
+          "rank": 0,
+          "expected_rank": 1,
+          "constant_column": null,
+          "certificate": null
+        }
+      ],
+      "is_actual_cyclotomic_cup": false
+    }
+  ],
+  "actual_global_cup_values_computed": false,
+  "universal_block_rank_proved": false,
+  "all_exponents_proved": false,
+  "sha256": {
+    "JOINT_CUP_CONFIGURATION_AND_FOURIER_BLOCKS.md": "d436eede6e36c251437b15a4595eff26f2c8ff651df43aca257041d418d5e06a",
+    "joint_cup_fourier_checks.py": "3b9a0f247e90044bde77e8330f422aa9c08ea531177b956122cc3d31740b9c14",
+    "CUP_CHARACTER_MATRIX_AND_TWO_DIRECTION_CRITERION.md": "910e6c80a6e4a27fb67efe36e91c19c2aabfce56e9f2d3c80eea45f574eccd01",
+    "GLOBAL_CUP_CONSTRAINT_FROM_FERMAT_STATE.md": "95e2eff8d85614a88c75b2cedb98dee49393b62cb130e3ce4eaa5349cb5dca9f",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd"
+  }
+}

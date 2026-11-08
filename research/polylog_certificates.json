@@ -1,0 +1,83 @@
+{
+  "scope": "Finite arithmetic certificates, not a theorem for all primes.",
+  "cases": [
+    {
+      "p": 37,
+      "prime_verified": true,
+      "Li2_roots_excluding_0_1": [
+        13,
+        20,
+        36
+      ],
+      "Li2_full_orbit_candidates": [],
+      "Li2_Li4_full_orbit_candidates": [],
+      "orbit_of_2": [
+        2,
+        19,
+        36
+      ],
+      "values_on_orbit_of_2": [
+        {
+          "v": 2,
+          "Li2": 36,
+          "Li4": 28
+        },
+        {
+          "v": 19,
+          "Li2": 18,
+          "Li4": 14
+        },
+        {
+          "v": 36,
+          "Li2": 0,
+          "Li4": 0
+        }
+      ],
+      "eigen_p_minus_2": 14,
+      "eigen_p_minus_4": 26,
+      "cumulant_bridge_equalities_checked": 595
+    },
+    {
+      "p": 1093,
+      "prime_verified": true,
+      "Li2_roots_excluding_0_1": [
+        2,
+        449,
+        547,
+        667,
+        1092
+      ],
+      "Li2_full_orbit_candidates": [
+        2,
+        547,
+        1092
+      ],
+      "Li2_Li4_full_orbit_candidates": [],
+      "orbit_of_2": [
+        2,
+        547,
+        1092
+      ],
+      "values_on_orbit_of_2": [
+        {
+          "v": 2,
+          "Li2": 0,
+          "Li4": 141
+        },
+        {
+          "v": 547,
+          "Li2": 0,
+          "Li4": 617
+        },
+        {
+          "v": 1092,
+          "Li2": 0,
+          "Li4": 0
+        }
+      ],
+      "eigen_p_minus_2": 410,
+      "eigen_p_minus_4": 222,
+      "cumulant_bridge_equalities_checked": 0
+    }
+  ]
+}

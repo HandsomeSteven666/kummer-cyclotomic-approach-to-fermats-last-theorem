@@ -1,0 +1,12 @@
+{
+  "scope": "Synthetic finite-field parameters, not actual Fermat states.",
+  "six_point_orbits": 169,
+  "mixed_columns": 1626,
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_MIXED_ORBIT_POLES.md": "cd8fa3da7d43635dd6bee4579644ca41034707d6f8cb7816e3182e3af4513a13",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b",
+    "FIRST_CASE_ORBIT_RANK.md": "56bff17d360de6402968fa9e78554ab4c087b82fabc8304ad59e7d67481ff2c1",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808"
+  }
+}

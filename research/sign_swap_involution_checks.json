@@ -1,0 +1,81 @@
+{
+  "scope": "Exact algebraic and finite-module checks of a written conditional descent; not whole proof formalization",
+  "ring_cases": [
+    {
+      "p": 5,
+      "a": 2,
+      "tau_exponent": 3,
+      "nonzero_indices": 4,
+      "unit_symmetrization": true,
+      "twisted_lift_square": "complex conjugation",
+      "scope": "Ordinary exact ring elements; not a historical state"
+    },
+    {
+      "p": 13,
+      "a": 5,
+      "tau_exponent": 8,
+      "nonzero_indices": 12,
+      "unit_symmetrization": true,
+      "twisted_lift_square": "complex conjugation",
+      "scope": "Ordinary exact ring elements; not a historical state"
+    },
+    {
+      "p": 17,
+      "a": 4,
+      "tau_exponent": 13,
+      "nonzero_indices": 16,
+      "unit_symmetrization": true,
+      "twisted_lift_square": "complex conjugation",
+      "scope": "Ordinary exact ring elements; not a historical state"
+    },
+    {
+      "p": 37,
+      "a": 6,
+      "tau_exponent": 31,
+      "nonzero_indices": 36,
+      "unit_symmetrization": true,
+      "twisted_lift_square": "complex conjugation",
+      "scope": "Ordinary exact ring elements; not a historical state"
+    }
+  ],
+  "normalized_factor_checks": 68,
+  "finite_unit_class_checks": 2665,
+  "support_minus_checks": 2665,
+  "character_checks": 30,
+  "negative_control": {
+    "p": 7,
+    "C": [
+      0,
+      1
+    ],
+    "sigma_C": [
+      0,
+      6
+    ],
+    "scope": "Nonzero minus-direction model; no actual deep field asserted"
+  },
+  "p37": {
+    "irregular_indices": [
+      32
+    ],
+    "involution_exponent": 6,
+    "global_input_dependency": "GLOBAL37_INPUTS.md section 2 only",
+    "uses_precision2_unit_logs": false,
+    "uses_B1184": false,
+    "uses_auxiliary_class_generators": false
+  },
+  "conditional_proof_scope": "P+ and involution acting trivially on V; optional support-relative version",
+  "all_primes_covered": false,
+  "external_peer_review": false,
+  "sha256": {
+    "SIGN_SWAP_INVOLUTION_DESCENT.md": "63cd3c523fbfb78e6e6e3718d2dc691f1bdec274994128513d2bce013fb684ce",
+    "sign_swap_involution_checks.py": "bfc9935b08633d1a4510dc3867968c412e966d8d409be95c0a239ac652fd1f7e",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "HISTORICAL_DESCENT_CONDITIONAL.md": "332970e6f43d6e5fee5dfa9683d9476588baef3e879fbeb6cc9017eb00349a87",
+    "REAL_REFLECTION_PRINCIPALIZATION.md": "c209bee2948495aa33f6b8979a7c971fa7da2cf7732dbd5ff92c542a50c3745f",
+    "SUPPORT_CLASS_INVARIANT.md": "d15de16d8163cb4c46d61a3470655710b4d5a9893349affb91c9e0e513372cc6",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "GLOBAL37_INPUTS.md": "9e5a2b04ca00fcbc261e9614793468487a44a629e9931604900aa70524c40c9a"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "scope": "Exact small local-ring checks of written transfer; no target-collision existence theorem",
+  "local_ring_models": [
+    {
+      "p": 5,
+      "k": 2,
+      "epsilon": [
+        7,
+        0,
+        25,
+        25
+      ],
+      "r": [
+        31,
+        0,
+        60,
+        60
+      ],
+      "B": [
+        68,
+        0,
+        0,
+        0
+      ],
+      "Bprime": [
+        61,
+        0,
+        120,
+        120
+      ],
+      "projection_checks": [
+        [
+          2,
+          0,
+          100,
+          10,
+          2
+        ]
+      ],
+      "gauge_combination_invariant": true,
+      "scope": "Actual local ring model and global units; not a historical state"
+    },
+    {
+      "p": 7,
+      "k": 2,
+      "epsilon": [
+        325,
+        0,
+        196,
+        147,
+        147,
+        196
+      ],
+      "r": [
+        204,
+        0,
+        336,
+        273,
+        273,
+        336
+      ],
+      "B": [
+        214,
+        0,
+        294,
+        294,
+        294,
+        294
+      ],
+      "Bprime": [
+        15,
+        0,
+        133,
+        252,
+        252,
+        133
+      ],
+      "projection_checks": [
+        [
+          2,
+          196,
+          147,
+          14,
+          2
+        ],
+        [
+          4,
+          196,
+          196,
+          0,
+          0
+        ]
+      ],
+      "gauge_combination_invariant": true,
+      "scope": "Actual local ring model and global units; not a historical state"
+    },
+    {
+      "p": 7,
+      "k": 4,
+      "epsilon": [
+        325,
+        0,
+        196,
+        147,
+        147,
+        196
+      ],
+      "r": [
+        57,
+        0,
+        77,
+        91,
+        91,
+        77
+      ],
+      "B": [
+        214,
+        0,
+        245,
+        0,
+        0,
+        245
+      ],
+      "Bprime": [
+        113,
+        0,
+        154,
+        182,
+        182,
+        154
+      ],
+      "projection_checks": [
+        [
+          2,
+          147,
+          147,
+          0,
+          0
+        ],
+        [
+          4,
+          245,
+          196,
+          14,
+          2
+        ]
+      ],
+      "gauge_combination_invariant": true,
+      "scope": "Actual local ring model and global units; not a historical state"
+    }
+  ],
+  "scalar_checks": 5,
+  "synthetic_deep_models": [
+    {
+      "p": 7,
+      "alpha": 1,
+      "w": 3,
+      "collision_common_class": 2,
+      "obstruction": 2,
+      "restores": false,
+      "scope": "Synthetic deep-character model; no actual deep number field asserted"
+    },
+    {
+      "p": 7,
+      "alpha": 1,
+      "w": 3,
+      "collision_common_class": 3,
+      "obstruction": 0,
+      "restores": true,
+      "scope": "Synthetic deep-character model; no actual deep number field asserted"
+    },
+    {
+      "p": 7,
+      "alpha": 0,
+      "w": 3,
+      "collision_common_class": 2,
+      "obstruction": 6,
+      "restores": false,
+      "scope": "Synthetic deep-character model; no actual deep number field asserted"
+    }
+  ],
+  "sha256": {
+    "DEEP_RESTORATION_TRANSFER.md": "819e925b51ec37e5e2b70c53350586952e1aeeaebb79229db6247d40873601f3",
+    "deep_restoration_transfer_checks.py": "7bfe09d8deb9129151d471acb14a0833137ec11323d3df0abdd17e88face5cb6",
+    "UNIT_SCALING_AND_DEPTH_OBSTRUCTION.md": "35af98fc5ecaedf4ec747b4a0f194754f7cb15e05852b810115862c4da78bdb5",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a",
+    "ONE_LOG_CHARACTER_DEPTH.md": "4dbcc4115e793fb57e87d86e822881e6fe6eb7ff4595d4d88d6f7bdf4bbee1d4",
+    "BERNOULLI_DEPTH_BRIDGE.md": "767f7bd583b150a5549c4956d0aad20010863e712c6e4e6b11ac3b96ace96f7b",
+    "NORM_DEPTH_TRANSFER.md": "5c03e066c823b5f64547cd84de53a6983dd1a3688255e8c852e6cd2576f3b9c9"
+  }
+}

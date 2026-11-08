@@ -1,0 +1,73 @@
+{
+  "scope": "A local compatibility model and a written field-independence argument; not an integer FLT counterexample",
+  "p": 7,
+  "ell": 60271,
+  "precision": 9,
+  "modulus": 10494834033973934846174092359074538490798831,
+  "r_parameter": 2,
+  "circular_symbols": [
+    1,
+    1
+  ],
+  "p_symbol": 50509,
+  "lambda_symbol": 20788,
+  "local_coordinates": {
+    "x": 1,
+    "y": 329041890230388912004913869471712004111088,
+    "z": 60271,
+    "a": 10481963061780726754046082648710008724718566,
+    "b": 343031279110267485930303430996061584689444,
+    "c": 8110844243837384843555136933469416838324792,
+    "d": 7064908999663271788650547286202221173358575
+  },
+  "hensel_digits": {
+    "y": [
+      34221,
+      36684,
+      20856,
+      45997,
+      56694,
+      56667,
+      39868,
+      1889
+    ],
+    "a": [
+      56062,
+      6640,
+      49211,
+      52550,
+      9073,
+      6861,
+      5004,
+      60197
+    ],
+    "c": [
+      8610,
+      12300,
+      57635,
+      3915,
+      3066,
+      27857,
+      56389,
+      46579
+    ],
+    "d": [
+      28324,
+      47671,
+      21714,
+      33774,
+      791,
+      18384,
+      12801,
+      40573
+    ]
+  },
+  "z_power_nonzero_at_checked_precision": true,
+  "sha256": {
+    "RADICAL_INDEPENDENCE_LOCAL_LIFT.md": "143146c9b28354f72f7d76bce9f348106959083579cf8e9e583020e80ba01c9c",
+    "radical_independence_lift_checks.py": "fdf9fbbcbd418064deb2ec7198b3d992c7b854035b0bb701d972fc870640ce93",
+    "FURTWANGLER_COFACTOR_CONGRUENCES.md": "e5b2f83ee833d5cd20d5332aee9c0e414f3c4868740b92c857b8d20313ea8ce2",
+    "RATIONAL_PRIME_SPLITTING_PROFILE.md": "5201fa757594811a12caddbf43bf504c758efcfe51eccf157db969eb3dd5a475",
+    "HISTORICAL_UNIT_CLASS_DYNAMICS.md": "d587af404987aa83bb11c2d19f535c891af00701a3595814fe442d4e9e9f6baa"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-05",
+  "gras": {
+    "url": "https://www.numdam.org/article/PMB_2010____85_0.pdf",
+    "start": 40000,
+    "returned_chars": 13500,
+    "total_chars": 85094,
+    "truncated": true,
+    "read_scope": "printed pages around 100–106; Lemma 3.1, Theorems 3.5/3.7/3.9, Corollary 3.10 and partial Remark 3.11; not full paper"
+  },
+  "milne": {
+    "url": "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
+    "version": "4.03, 2020-08-06",
+    "read_scope": "III.4.4, printed pp.113–114; VIII.5.8–5.10, printed pp.246–247 and adjoining definitions",
+    "use": "Explicit foundational local Hilbert duality and global reciprocity inputs, not rebuilt in full locally"
+  },
+  "recent": {
+    "url": "https://arxiv.org/abs/2508.17156",
+    "version": "v2, 2026-09-08",
+    "submitted": "2025-08-23",
+    "read_scope": "Abstract, submission history and author publication comments only",
+    "application_to_all_prime_Fermat_proved": false
+  },
+  "novelty_established": false,
+  "actual_Hilbert_symbol_values_computed": false,
+  "raw_copyrighted_text_archived": false
+}

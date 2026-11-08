@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Reproducible finite witnesses and document consistency; no complete FLT proof",
+  "successful_lean_theorems": 13,
+  "mod_37_squared_crosscheck": true,
+  "circuit_shape": {
+    "nodes": 107,
+    "steps": 89,
+    "coefficient_count": 36,
+    "integer_weight_count": 17
+  },
+  "sha256": {
+    "research/unit37_counterexample.py": "2aa7ada4db7cf3a4d10285b1df72f590369abb0a328ac27b70d8f72d1fe60ea9",
+    "research/unit37_counterexample.json": "adc9e51f4f1ddc9fc677982be220ab2ddf34c684c7fcd9a75201fa1725675ec9",
+    "research/unit37_deep_congruence.py": "c7d987f0b1037d2d97202c9ca423e7884c2ab8a7e927b82bfb371e6343231d2a",
+    "research/unit37_deep_congruence.json": "680006d71bcbb160b8fe6fb40d7eed030dbcf5e25c73099ab3f32e1ec2367d39",
+    "research/unit37_circuit.json": "bea569e9a65bd3028ff64ada4351b18b094f08390f16e14f32f5009cbf97650f",
+    "research/generate_unit37_lean.py": "ac4c0f674f036886a3319a5094494f78b66e0c3ad292a63f879c1f1ee3619a58",
+    "research/lean/Unit37Counterexample.lean": "21ad37ffae63147ab78486cc5b406dda0aacf43aa443be18eef99bbb498a1550",
+    "research/unit37_lean_verification.json": "0f5862b61a9c4b42327ffb54b3678eae61d5859d486625455352ee1e0e047567",
+    "research/UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f"
+  }
+}

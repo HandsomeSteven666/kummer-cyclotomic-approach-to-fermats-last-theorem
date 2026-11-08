@@ -1,0 +1,12 @@
+{
+"scope":"Exhaustive bounded prime/parameter search, not a theorem for all primes",
+"prime_bound_inclusive":50000,
+"Li2_orbits":[
+{"p":1093,"orbit":[2,547,1092],"Li4_values":[141,617,0],"passes_Li2_Li4":false},
+{"p":3511,"orbit":[2,1756,3510],"Li4_values":[2971,3241,0],"passes_Li2_Li4":false}
+],
+"prime_count":5130,
+"parameter_count":121003038,
+"Li2_orbit_count":2,
+"Li2_Li4_orbit_count":0
+}

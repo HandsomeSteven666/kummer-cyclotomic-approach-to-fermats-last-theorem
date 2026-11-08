@@ -1,0 +1,503 @@
+{
+  "scope": "General written invertibility theorem in characteristic zero and p>n; exact determinant closed form remains unproved",
+  "integer_profiles": [
+    {
+      "n": 2,
+      "size": 1,
+      "exact_determinant": 2,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 3,
+      "size": 2,
+      "exact_determinant": -12,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 4,
+      "size": 3,
+      "exact_determinant": -48,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 5,
+      "size": 4,
+      "exact_determinant": -240,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 6,
+      "size": 5,
+      "exact_determinant": 2880,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 7,
+      "size": 6,
+      "exact_determinant": 20160,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 8,
+      "size": 7,
+      "exact_determinant": 161280,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 9,
+      "size": 8,
+      "exact_determinant": -2903040,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 10,
+      "size": 9,
+      "exact_determinant": -29030400,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 11,
+      "size": 10,
+      "exact_determinant": -319334400,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 12,
+      "size": 11,
+      "exact_determinant": 7664025600,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 13,
+      "size": 12,
+      "exact_determinant": 99632332800,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 14,
+      "size": 13,
+      "exact_determinant": 1394852659200,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 15,
+      "size": 14,
+      "exact_determinant": -41845579776000,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 16,
+      "size": 15,
+      "exact_determinant": -669529276416000,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 17,
+      "size": 16,
+      "exact_determinant": -11381997699072000,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    },
+    {
+      "n": 18,
+      "size": 17,
+      "exact_determinant": 409751917166592000,
+      "integer_column_transform_verified": true,
+      "reflection_basis_verified": true
+    }
+  ],
+  "finite_profiles": [
+    {
+      "p": 3,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "determinant_mod_p": 3
+    },
+    {
+      "p": 5,
+      "n": 4,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 7,
+      "n": 3,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 7,
+      "n": 4,
+      "determinant_mod_p": 1
+    },
+    {
+      "p": 7,
+      "n": 5,
+      "determinant_mod_p": 5
+    },
+    {
+      "p": 7,
+      "n": 6,
+      "determinant_mod_p": 3
+    },
+    {
+      "p": 11,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 11,
+      "n": 3,
+      "determinant_mod_p": 10
+    },
+    {
+      "p": 11,
+      "n": 4,
+      "determinant_mod_p": 7
+    },
+    {
+      "p": 11,
+      "n": 5,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 11,
+      "n": 6,
+      "determinant_mod_p": 9
+    },
+    {
+      "p": 11,
+      "n": 7,
+      "determinant_mod_p": 8
+    },
+    {
+      "p": 11,
+      "n": 8,
+      "determinant_mod_p": 9
+    },
+    {
+      "p": 11,
+      "n": 9,
+      "determinant_mod_p": 3
+    },
+    {
+      "p": 11,
+      "n": 10,
+      "determinant_mod_p": 8
+    },
+    {
+      "p": 17,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 17,
+      "n": 3,
+      "determinant_mod_p": 5
+    },
+    {
+      "p": 17,
+      "n": 4,
+      "determinant_mod_p": 3
+    },
+    {
+      "p": 17,
+      "n": 5,
+      "determinant_mod_p": 15
+    },
+    {
+      "p": 17,
+      "n": 6,
+      "determinant_mod_p": 7
+    },
+    {
+      "p": 17,
+      "n": 7,
+      "determinant_mod_p": 15
+    },
+    {
+      "p": 17,
+      "n": 8,
+      "determinant_mod_p": 1
+    },
+    {
+      "p": 17,
+      "n": 9,
+      "determinant_mod_p": 16
+    },
+    {
+      "p": 17,
+      "n": 10,
+      "determinant_mod_p": 7
+    },
+    {
+      "p": 17,
+      "n": 11,
+      "determinant_mod_p": 9
+    },
+    {
+      "p": 17,
+      "n": 12,
+      "determinant_mod_p": 5
+    },
+    {
+      "p": 17,
+      "n": 13,
+      "determinant_mod_p": 14
+    },
+    {
+      "p": 17,
+      "n": 14,
+      "determinant_mod_p": 9
+    },
+    {
+      "p": 17,
+      "n": 15,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 17,
+      "n": 16,
+      "determinant_mod_p": 15
+    },
+    {
+      "p": 37,
+      "n": 2,
+      "determinant_mod_p": 2
+    },
+    {
+      "p": 37,
+      "n": 3,
+      "determinant_mod_p": 25
+    },
+    {
+      "p": 37,
+      "n": 4,
+      "determinant_mod_p": 26
+    },
+    {
+      "p": 37,
+      "n": 5,
+      "determinant_mod_p": 19
+    },
+    {
+      "p": 37,
+      "n": 6,
+      "determinant_mod_p": 31
+    },
+    {
+      "p": 37,
+      "n": 7,
+      "determinant_mod_p": 32
+    },
+    {
+      "p": 37,
+      "n": 8,
+      "determinant_mod_p": 34
+    },
+    {
+      "p": 37,
+      "n": 9,
+      "determinant_mod_p": 17
+    },
+    {
+      "p": 37,
+      "n": 10,
+      "determinant_mod_p": 22
+    },
+    {
+      "p": 37,
+      "n": 11,
+      "determinant_mod_p": 20
+    },
+    {
+      "p": 37,
+      "n": 12,
+      "determinant_mod_p": 1
+    },
+    {
+      "p": 37,
+      "n": 13,
+      "determinant_mod_p": 13
+    },
+    {
+      "p": 37,
+      "n": 14,
+      "determinant_mod_p": 34
+    },
+    {
+      "p": 37,
+      "n": 15,
+      "determinant_mod_p": 16
+    },
+    {
+      "p": 37,
+      "n": 16,
+      "determinant_mod_p": 34
+    },
+    {
+      "p": 37,
+      "n": 17,
+      "determinant_mod_p": 23
+    },
+    {
+      "p": 37,
+      "n": 18,
+      "determinant_mod_p": 23
+    },
+    {
+      "p": 37,
+      "n": 19,
+      "determinant_mod_p": 30
+    },
+    {
+      "p": 37,
+      "n": 20,
+      "determinant_mod_p": 8
+    },
+    {
+      "p": 37,
+      "n": 21,
+      "determinant_mod_p": 34
+    },
+    {
+      "p": 37,
+      "n": 22,
+      "determinant_mod_p": 8
+    },
+    {
+      "p": 37,
+      "n": 23,
+      "determinant_mod_p": 36
+    },
+    {
+      "p": 37,
+      "n": 24,
+      "determinant_mod_p": 11
+    },
+    {
+      "p": 37,
+      "n": 25,
+      "determinant_mod_p": 16
+    },
+    {
+      "p": 37,
+      "n": 26,
+      "determinant_mod_p": 9
+    },
+    {
+      "p": 37,
+      "n": 27,
+      "determinant_mod_p": 32
+    },
+    {
+      "p": 37,
+      "n": 28,
+      "determinant_mod_p": 8
+    },
+    {
+      "p": 37,
+      "n": 29,
+      "determinant_mod_p": 10
+    },
+    {
+      "p": 37,
+      "n": 30,
+      "determinant_mod_p": 29
+    },
+    {
+      "p": 37,
+      "n": 31,
+      "determinant_mod_p": 11
+    },
+    {
+      "p": 37,
+      "n": 32,
+      "determinant_mod_p": 19
+    },
+    {
+      "p": 37,
+      "n": 33,
+      "determinant_mod_p": 4
+    },
+    {
+      "p": 37,
+      "n": 34,
+      "determinant_mod_p": 25
+    },
+    {
+      "p": 37,
+      "n": 35,
+      "determinant_mod_p": 24
+    },
+    {
+      "p": 37,
+      "n": 36,
+      "determinant_mod_p": 11
+    }
+  ],
+  "small_characteristic_degeneracies": [
+    {
+      "p": 3,
+      "n": 3,
+      "determinant_mod_p": 0
+    },
+    {
+      "p": 5,
+      "n": 5,
+      "determinant_mod_p": 0
+    }
+  ],
+  "polynomial_evaluation_controls": [
+    {
+      "p": 7,
+      "N": 8,
+      "polynomial_nonzero": true,
+      "all_p_squared_evaluations_zero": true
+    },
+    {
+      "p": 11,
+      "N": 12,
+      "polynomial_nonzero": true,
+      "all_p_squared_evaluations_zero": true
+    }
+  ],
+  "uniform_polynomial_independence_proved": true,
+  "exact_determinant_formula_proved": false,
+  "all_wrapped_finite_field_modes_excluded": false,
+  "actual_cup_values_computed": false,
+  "all_exponents_proved": false,
+  "sha256": {
+    "REFLECTION_PROOF_OF_CUP_POLYNOMIAL_INDEPENDENCE.md": "8f6ffcedd2da337fce694783b1665609dbef1ac36947da0227ff8da73a37b813",
+    "reflection_cup_polynomial_checks.py": "ac33dbe2c106dcafbee6f5f431c3e8c12cc9fc1afdb5638a905870f94709e486",
+    "CYCLIC_CUP_ELIMINATION_AND_ISOTROPIC_DEEP_SPACE.md": "f36e386608b8354d460061dc6d2a780e819a92426add286c4d14b1711affb880",
+    "GLOBAL_CUP_CONSTRAINT_FROM_FERMAT_STATE.md": "95e2eff8d85614a88c75b2cedb98dee49393b62cb130e3ce4eaa5349cb5dca9f"
+  }
+}

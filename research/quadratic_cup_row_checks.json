@@ -1,0 +1,2727 @@
+{
+  "scope": "Peeling and triangle ranks are synthetic; Bernoulli profiles are actual shallow indices.",
+  "peeling": {
+    "two_deep_one_shallow": {
+      "steps": [
+        {
+          "blocked": [
+            8
+          ],
+          "removed": [
+            4,
+            6
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    "all_deep": {
+      "steps": [],
+      "remaining": [
+        4,
+        6,
+        8
+      ]
+    },
+    "external_edge_breaks_core": {
+      "steps": [
+        {
+          "blocked": [
+            4,
+            6,
+            8
+          ],
+          "removed": [
+            4
+          ]
+        },
+        {
+          "blocked": [
+            4
+          ],
+          "removed": [
+            6,
+            8
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    "isolated": {
+      "steps": [
+        {
+          "blocked": [
+            8
+          ],
+          "removed": [
+            4,
+            6
+          ]
+        }
+      ],
+      "remaining": [
+        14
+      ]
+    }
+  },
+  "weight_two_support_checks": 58434,
+  "triangle_profiles": [
+    {
+      "p": 5,
+      "triangles": 0,
+      "blocks": 0
+    },
+    {
+      "p": 7,
+      "triangles": 0,
+      "blocks": 0
+    },
+    {
+      "p": 11,
+      "triangles": 1,
+      "blocks": 5
+    },
+    {
+      "p": 13,
+      "triangles": 1,
+      "blocks": 6
+    },
+    {
+      "p": 17,
+      "triangles": 4,
+      "blocks": 32
+    },
+    {
+      "p": 19,
+      "triangles": 6,
+      "blocks": 54
+    },
+    {
+      "p": 23,
+      "triangles": 11,
+      "blocks": 121
+    },
+    {
+      "p": 29,
+      "triangles": 20,
+      "blocks": 280
+    },
+    {
+      "p": 31,
+      "triangles": 24,
+      "blocks": 360
+    },
+    {
+      "p": 37,
+      "triangles": 37,
+      "blocks": 666
+    },
+    {
+      "p": 41,
+      "triangles": 48,
+      "blocks": 960
+    },
+    {
+      "p": 43,
+      "triangles": 54,
+      "blocks": 1134
+    },
+    {
+      "p": 47,
+      "triangles": 67,
+      "blocks": 1541
+    },
+    {
+      "p": 53,
+      "triangles": 88,
+      "blocks": 2288
+    },
+    {
+      "p": 59,
+      "triangles": 113,
+      "blocks": 3277
+    },
+    {
+      "p": 61,
+      "triangles": 121,
+      "blocks": 3630
+    },
+    {
+      "p": 67,
+      "triangles": 150,
+      "blocks": 4950
+    },
+    {
+      "p": 71,
+      "triangles": 171,
+      "blocks": 5985
+    },
+    {
+      "p": 73,
+      "triangles": 181,
+      "blocks": 6516
+    },
+    {
+      "p": 79,
+      "triangles": 216,
+      "blocks": 8424
+    },
+    {
+      "p": 83,
+      "triangles": 241,
+      "blocks": 9881
+    },
+    {
+      "p": 89,
+      "triangles": 280,
+      "blocks": 12320
+    },
+    {
+      "p": 97,
+      "triangles": 337,
+      "blocks": 16176
+    }
+  ],
+  "actual_bernoulli_profiles": [
+    {
+      "p": 5,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 7,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 11,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 13,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 17,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 19,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 23,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 29,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 31,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 37,
+      "irregular_indices": [
+        32
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 41,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 43,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 47,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 53,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 59,
+      "irregular_indices": [
+        44
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 61,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 67,
+      "irregular_indices": [
+        58
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 71,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 73,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 79,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 83,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 89,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 97,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 101,
+      "irregular_indices": [
+        68
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 103,
+      "irregular_indices": [
+        24
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 107,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 109,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 113,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 127,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 131,
+      "irregular_indices": [
+        22
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 137,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 139,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 149,
+      "irregular_indices": [
+        130
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 151,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 157,
+      "irregular_indices": [
+        62,
+        110
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 163,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 167,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 173,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 179,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 181,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 191,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 193,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 197,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 199,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 211,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 223,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 227,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 229,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 233,
+      "irregular_indices": [
+        84
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 239,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 241,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 251,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 257,
+      "irregular_indices": [
+        164
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 263,
+      "irregular_indices": [
+        100
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 269,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 271,
+      "irregular_indices": [
+        84
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 277,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 281,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 283,
+      "irregular_indices": [
+        20
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 293,
+      "irregular_indices": [
+        156
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 307,
+      "irregular_indices": [
+        88
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 311,
+      "irregular_indices": [
+        292
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 313,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 317,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 331,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 337,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 347,
+      "irregular_indices": [
+        280
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 349,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 353,
+      "irregular_indices": [
+        186,
+        300
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 359,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 367,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 373,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 379,
+      "irregular_indices": [
+        100,
+        174
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 383,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 389,
+      "irregular_indices": [
+        200
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 397,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 401,
+      "irregular_indices": [
+        382
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 409,
+      "irregular_indices": [
+        126
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 419,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 421,
+      "irregular_indices": [
+        240
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 431,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 433,
+      "irregular_indices": [
+        366
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 439,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 443,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 449,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 457,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 461,
+      "irregular_indices": [
+        196
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 463,
+      "irregular_indices": [
+        130
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 467,
+      "irregular_indices": [
+        94,
+        194
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 479,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 487,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 491,
+      "irregular_indices": [
+        292,
+        336,
+        338
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 499,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 503,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 509,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 521,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 523,
+      "irregular_indices": [
+        400
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 541,
+      "irregular_indices": [
+        86
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 547,
+      "irregular_indices": [
+        270,
+        486
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 557,
+      "irregular_indices": [
+        222
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 563,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 569,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 571,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 577,
+      "irregular_indices": [
+        52
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 587,
+      "irregular_indices": [
+        90,
+        92
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 593,
+      "irregular_indices": [
+        22
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 599,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 601,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 607,
+      "irregular_indices": [
+        592
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 613,
+      "irregular_indices": [
+        522
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 617,
+      "irregular_indices": [
+        20,
+        174,
+        338
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 619,
+      "irregular_indices": [
+        428
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 631,
+      "irregular_indices": [
+        80,
+        226
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 641,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 643,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 647,
+      "irregular_indices": [
+        236,
+        242,
+        554
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 653,
+      "irregular_indices": [
+        48
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 659,
+      "irregular_indices": [
+        224
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 661,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 673,
+      "irregular_indices": [
+        408,
+        502
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 677,
+      "irregular_indices": [
+        628
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 683,
+      "irregular_indices": [
+        32
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 691,
+      "irregular_indices": [
+        12,
+        200
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 701,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 709,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 719,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 727,
+      "irregular_indices": [
+        378
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 733,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 739,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 743,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 751,
+      "irregular_indices": [
+        290
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 757,
+      "irregular_indices": [
+        514
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 761,
+      "irregular_indices": [
+        260
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 769,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 773,
+      "irregular_indices": [
+        732
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 787,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 797,
+      "irregular_indices": [
+        220
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 809,
+      "irregular_indices": [
+        330,
+        628
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 811,
+      "irregular_indices": [
+        544
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 821,
+      "irregular_indices": [
+        744
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 823,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 827,
+      "irregular_indices": [
+        102
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 829,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 839,
+      "irregular_indices": [
+        66
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 853,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 857,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 859,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 863,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 877,
+      "irregular_indices": [
+        868
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 881,
+      "irregular_indices": [
+        162
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 883,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 887,
+      "irregular_indices": [
+        418
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 907,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 911,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 919,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 929,
+      "irregular_indices": [
+        520,
+        820
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 937,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 941,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 947,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 953,
+      "irregular_indices": [
+        156
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 967,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 971,
+      "irregular_indices": [
+        166
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 977,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 983,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 991,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 997,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1009,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1013,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1019,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1021,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1031,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1033,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1039,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1049,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1051,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1061,
+      "irregular_indices": [
+        474
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1063,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1069,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1087,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1091,
+      "irregular_indices": [
+        888
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1093,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1097,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1103,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1109,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1117,
+      "irregular_indices": [
+        794
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1123,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1129,
+      "irregular_indices": [
+        348
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1151,
+      "irregular_indices": [
+        534,
+        784,
+        968
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1153,
+      "irregular_indices": [
+        802
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1163,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1171,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1181,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1187,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1193,
+      "irregular_indices": [
+        262
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1201,
+      "irregular_indices": [
+        676
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1213,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1217,
+      "irregular_indices": [
+        784,
+        866,
+        1118
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1223,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1229,
+      "irregular_indices": [
+        784
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1231,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1237,
+      "irregular_indices": [
+        874
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1249,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1259,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1277,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1279,
+      "irregular_indices": [
+        518
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1283,
+      "irregular_indices": [
+        510
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1289,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1291,
+      "irregular_indices": [
+        206,
+        824
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1297,
+      "irregular_indices": [
+        202,
+        220
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1301,
+      "irregular_indices": [
+        176
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1303,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1307,
+      "irregular_indices": [
+        382,
+        852
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1319,
+      "irregular_indices": [
+        304
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1321,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1327,
+      "irregular_indices": [
+        466
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1361,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1367,
+      "irregular_indices": [
+        234
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1373,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1381,
+      "irregular_indices": [
+        266
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1399,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1409,
+      "irregular_indices": [
+        358
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1423,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1427,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1429,
+      "irregular_indices": [
+        996
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1433,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1439,
+      "irregular_indices": [
+        574
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1447,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1451,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1453,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1459,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1471,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1481,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1483,
+      "irregular_indices": [
+        224
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1487,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1489,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1493,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1499,
+      "irregular_indices": [
+        94
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1511,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1523,
+      "irregular_indices": [
+        1310
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1531,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1543,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1549,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1553,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1559,
+      "irregular_indices": [
+        862
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1567,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1571,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1579,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1583,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1597,
+      "irregular_indices": [
+        842
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1601,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1607,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1609,
+      "irregular_indices": [
+        1356
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1613,
+      "irregular_indices": [
+        172
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1619,
+      "irregular_indices": [
+        560
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1621,
+      "irregular_indices": [
+        980
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1627,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1637,
+      "irregular_indices": [
+        718
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1657,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1663,
+      "irregular_indices": [
+        270,
+        1508
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1667,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1669,
+      "irregular_indices": [
+        388,
+        1086
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1693,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1697,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1699,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1709,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1721,
+      "irregular_indices": [
+        30
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1723,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1733,
+      "irregular_indices": [
+        810,
+        942
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1741,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1747,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1753,
+      "irregular_indices": [
+        712
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1759,
+      "irregular_indices": [
+        1520
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1777,
+      "irregular_indices": [
+        1192
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1783,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1787,
+      "irregular_indices": [
+        1606
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1789,
+      "irregular_indices": [
+        848,
+        1442
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1801,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1811,
+      "irregular_indices": [
+        550,
+        698,
+        1520
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1823,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1831,
+      "irregular_indices": [
+        1274
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1847,
+      "irregular_indices": [
+        954,
+        1016,
+        1558
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1861,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1867,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1871,
+      "irregular_indices": [
+        1794
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1873,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1877,
+      "irregular_indices": [
+        1026
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1879,
+      "irregular_indices": [
+        1260
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1889,
+      "irregular_indices": [
+        242
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1901,
+      "irregular_indices": [
+        1722
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1907,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1913,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1931,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1933,
+      "irregular_indices": [
+        1058,
+        1320
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1949,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1951,
+      "irregular_indices": [
+        1656
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1973,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 1979,
+      "irregular_indices": [
+        148
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1987,
+      "irregular_indices": [
+        510
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1993,
+      "irregular_indices": [
+        912
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1997,
+      "irregular_indices": [
+        772,
+        1888
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 1999,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2003,
+      "irregular_indices": [
+        60,
+        600
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2011,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2017,
+      "irregular_indices": [
+        1204
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2027,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2029,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2039,
+      "irregular_indices": [
+        1300
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2053,
+      "irregular_indices": [
+        1932
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2063,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2069,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2081,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2083,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2087,
+      "irregular_indices": [
+        376,
+        1298
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2089,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2099,
+      "irregular_indices": [
+        1230
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2111,
+      "irregular_indices": [
+        1038
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2113,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2129,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2131,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2137,
+      "irregular_indices": [
+        1624
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2141,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2143,
+      "irregular_indices": [
+        1916
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2153,
+      "irregular_indices": [
+        1832
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2161,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2179,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2203,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2207,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2213,
+      "irregular_indices": [
+        154
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2221,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2237,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2239,
+      "irregular_indices": [
+        1826
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2243,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2251,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2267,
+      "irregular_indices": [
+        2234
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2269,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2273,
+      "irregular_indices": [
+        876,
+        2166
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2281,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2287,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2293,
+      "irregular_indices": [
+        2040
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2297,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2309,
+      "irregular_indices": [
+        1660,
+        1772
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2311,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2333,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2339,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2341,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2347,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2351,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2357,
+      "irregular_indices": [
+        2204
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2371,
+      "irregular_indices": [
+        242,
+        2274
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2377,
+      "irregular_indices": [
+        1226
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2381,
+      "irregular_indices": [
+        2060
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2383,
+      "irregular_indices": [
+        842,
+        2278
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2389,
+      "irregular_indices": [
+        776
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2393,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2399,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2411,
+      "irregular_indices": [
+        2126
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2417,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2423,
+      "irregular_indices": [
+        290,
+        884
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2437,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2441,
+      "irregular_indices": [
+        366,
+        1750
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2447,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2459,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2467,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2473,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2477,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2503,
+      "irregular_indices": [
+        1044
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2521,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2531,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2539,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2543,
+      "irregular_indices": [
+        2374
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2549,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2551,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2557,
+      "irregular_indices": [
+        1464
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2579,
+      "irregular_indices": [
+        1730
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2591,
+      "irregular_indices": [
+        854,
+        2574
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2593,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2609,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2617,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2621,
+      "irregular_indices": [
+        1772
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2633,
+      "irregular_indices": [
+        1416
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2647,
+      "irregular_indices": [
+        1172
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2657,
+      "irregular_indices": [
+        710
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2659,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2663,
+      "irregular_indices": [
+        1244
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2671,
+      "irregular_indices": [
+        404,
+        2394
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2677,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2683,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2687,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2689,
+      "irregular_indices": [
+        926
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2693,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2699,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2707,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2711,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2713,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2719,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2729,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2731,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2741,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2749,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2753,
+      "irregular_indices": [
+        482
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2767,
+      "irregular_indices": [
+        2528
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2777,
+      "irregular_indices": [
+        1600
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2789,
+      "irregular_indices": [
+        1984,
+        2154
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2791,
+      "irregular_indices": [
+        2554
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2797,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2801,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2803,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2819,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2833,
+      "irregular_indices": [
+        1832
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2837,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2843,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2851,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2857,
+      "irregular_indices": [
+        98
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2861,
+      "irregular_indices": [
+        352
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2879,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2887,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2897,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2903,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2909,
+      "irregular_indices": [
+        400,
+        950
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2917,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2927,
+      "irregular_indices": [
+        242
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2939,
+      "irregular_indices": [
+        332,
+        1102,
+        2748
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2953,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2957,
+      "irregular_indices": [
+        138,
+        788
+      ],
+      "resonant_triples": []
+    },
+    {
+      "p": 2963,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2969,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2971,
+      "irregular_indices": [],
+      "resonant_triples": []
+    },
+    {
+      "p": 2999,
+      "irregular_indices": [
+        776
+      ],
+      "resonant_triples": []
+    }
+  ],
+  "actual_cup_values_computed": false,
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "QUADRATIC_CUP_ROW_PEELING.md": "6648b67828e5c29a16573a937096427545eaacefbb4d905f8eaeb875016b741c",
+    "quadratic_cup_row_checks.py": "1e3d943e23f0c285173fd8e11e7d4e4705f85ea9184d9d08a81bb469c3afe19e",
+    "FINITE_FIELD_CUP_ROW_RIGIDITY.md": "cf599cbb09bbb3e3452918b63f572afe90620374bcd24f25dc5b819d4660c46d",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286",
+    "CYCLIC_CUP_ELIMINATION_AND_ISOTROPIC_DEEP_SPACE.md": "f36e386608b8354d460061dc6d2a780e819a92426add286c4d14b1711affb880"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "repository": "isomorphic-ai/fermat",
+  "ref": "07b35d10984632caa14b1af26ec5dec2363ee920",
+  "scope": "Selected headers and relevant theorem bodies inspected. Full returned file texts archived. External Lean project not built locally.",
+  "files": [
+    {
+      "path": "Fermat/Irregular/VandiverHistoricalStatePrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalStatePrime.lean",
+      "blobSha": "071430e245746d5e8b39ec5fbd324f43a7b01ecb"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverHistoricalEquationEightAPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalEquationEightAPrime.lean",
+      "blobSha": "616cac5816f892c4dd73bdf524400dc4ac78dc03"
+    },
+    {
+      "path": "Fermat/Irregular/TakagiHistoricalPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/TakagiHistoricalPrime.lean",
+      "blobSha": "bf5f752f41b770545dad02b5aebeee3722917dc1"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverPreparedPairPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverPreparedPairPrime.lean",
+      "blobSha": "8f9cb9a6e0587a9f8cdfe5284094e7c342d7e7ff"
+    },
+    {
+      "path": "Fermat/Irregular/TakagiReflectionPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/TakagiReflectionPrime.lean",
+      "blobSha": "94adefc54a33c22eda0b59509f290d55d63fa638"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverEquationNinePrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverEquationNinePrime.lean",
+      "blobSha": "c9304f63dcd63f7e9661032106f9efc83afe6de9"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverEquationTenPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverEquationTenPrime.lean",
+      "blobSha": "d0b7083524a8f798f3dac4fe8031760ffd285ff3"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverGeneratorSupportPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverGeneratorSupportPrime.lean",
+      "blobSha": "ebcd54762926061f68f15d97f4fad71c13af63e7"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverCongruenceSupportPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverCongruenceSupportPrime.lean",
+      "blobSha": "9112e7caca3f166b76840fe7dec5cdf480f01c78"
+    }
+  ]
+}

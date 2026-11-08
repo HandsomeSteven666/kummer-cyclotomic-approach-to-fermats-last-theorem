@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "General paper filtration and conditional historical-state preservation, with exact finite examples. Full FLT goal remains incomplete.",
+  "paper_results": [
+    "Precise local p^k power threshold for real local units",
+    "For global real units, local p^k powers equivalent to logarithm divisibility by p^k via norm and trace",
+    "Every successful historical step outputs two local pth powers",
+    "Next-state local p-squared class depends explicitly on the prepared base mu_2",
+    "Integer second case forces p squared to divide the divisible variable",
+    "Prepared-base norm has quantitative exponent pt-3 at integer origin"
+  ],
+  "finite_checks": {
+    "trace_fields": 5,
+    "local_models": 5,
+    "eta2_logarithms": 2,
+    "norm_precision_examples": 5,
+    "norm_one_nonlocal_power_examples": 5,
+    "unit37_direct_power_valuation": 74,
+    "unit37_logarithm_valuation": 74
+  },
+  "limitations": [
+    "Local models are not integer Fermat counterexamples",
+    "No global pth root is inferred solely from a local root",
+    "No exclusion of all nonzero W_2 classes",
+    "No uniform plus-class nondivisibility proof",
+    "No new full Lean formalization claim"
+  ],
+  "full_goal_achieved": false,
+  "sha256": {
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a",
+    "local_power_checks.py": "064591a8a58af2c485b63dc8d5348baab04a929a6de9ed91c3d98c5e71da640c",
+    "local_power_checks.json": "fd45c506d743abd699b12eb0fd35ecabff69d8e0a08b7a64ed7879de0b76a871",
+    "local_power_source_scope.json": "d40a00eede5cad4eb9fe309b7e7cfe953b9d8c0b3aca137a4998402f3847e45f",
+    "generic_unit_log_37.json": "a306c97ef5fc46f68fb4749cd52d806d3488fed2df057618d83324d6ad50054f",
+    "generic_unit_log_157.json": "2c8c7a5a968ce1f0933081a82c8f868d89d4317ec4af6894cd567c353f163e66",
+    "unit37_deep_congruence.json": "680006d71bcbb160b8fe6fb40d7eed030dbcf5e25c73099ab3f32e1ec2367d39",
+    "unit37_counterexample.json": "adc9e51f4f1ddc9fc677982be220ab2ddf34c684c7fcd9a75201fa1725675ec9"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-05",
+  "source": {
+    "url": "https://arxiv.org/pdf/1012.1308v6",
+    "start": 10000,
+    "returned_chars": 16000,
+    "total_chars": 58451,
+    "truncated": true,
+    "pages": 24,
+    "read_scope": "printed pages around 4–9, equations (6)/(14)/(15), Section 3 and partial Section 4; not the full 24-page paper"
+  },
+  "version_record": {
+    "url": "https://arxiv.org/abs/1012.1308",
+    "version": "v6, 2011-09-22",
+    "publication": "Journal of Number Theory 133 (2013), 131–157"
+  },
+  "html_attempt": {
+    "url": "https://arxiv.org/html/1012.1308v6",
+    "status": "DisabledError; fixed PDF used instead"
+  },
+  "novelty_established": false,
+  "raw_copyrighted_text_archived": false,
+  "finite_equivalence_tests_have_positive_cases": false,
+  "all_prime_zero_exclusion_proved": false
+}

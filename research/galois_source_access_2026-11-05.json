@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Access attempt log only; no assertion that inaccessible originals were read.",
+  "attempts": [
+    {
+      "url": "https://www.ams.org/journals/tran/1929-031-04/S0002-9947-1929-1501503-0/S0002-9947-1929-1501503-0.pdf",
+      "result": "403 Forbidden",
+      "content_read": false
+    },
+    {
+      "url": "https://pmb.centre-mersenne.org/article/PMB_2010____85_0.pdf",
+      "result": "403 Forbidden",
+      "content_read": false
+    }
+  ],
+  "mathematical_work": "New state and unit-class results are direct derivations from the explicitly listed prior foundations, not quotations from these inaccessible files."
+}

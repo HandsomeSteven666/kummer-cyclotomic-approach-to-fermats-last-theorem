@@ -1,0 +1,145 @@
+{
+  "scope": "Independent arithmetic cross-checks of a bounded exact search, not Lean or a theorem for all primes",
+  "prime_bound": 50000,
+  "prime_count": 5130,
+  "parameter_count": 121003038,
+  "polynomial_square_identity_coefficient_checks": [
+    5,
+    7,
+    11,
+    37
+  ],
+  "independent_full_parameter_checks_for_primes_up_to_200": [
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "independent_reproductions_of_all_reported_Li2_orbits": [
+    {
+      "p": 1093,
+      "prime_verified": true,
+      "Li2_roots_excluding_0_1": [
+        2,
+        449,
+        547,
+        667,
+        1092
+      ],
+      "Li2_full_orbit_candidates": [
+        2,
+        547,
+        1092
+      ],
+      "Li2_Li4_full_orbit_candidates": [],
+      "orbit_of_2": [
+        2,
+        547,
+        1092
+      ],
+      "values_on_orbit_of_2": [
+        {
+          "v": 2,
+          "Li2": 0,
+          "Li4": 141
+        },
+        {
+          "v": 547,
+          "Li2": 0,
+          "Li4": 617
+        },
+        {
+          "v": 1092,
+          "Li2": 0,
+          "Li4": 0
+        }
+      ],
+      "eigen_p_minus_2": 410,
+      "eigen_p_minus_4": 222,
+      "cumulant_bridge_equalities_checked": 0
+    },
+    {
+      "p": 3511,
+      "prime_verified": true,
+      "Li2_roots_excluding_0_1": [
+        2,
+        1756,
+        3510
+      ],
+      "Li2_full_orbit_candidates": [
+        2,
+        1756,
+        3510
+      ],
+      "Li2_Li4_full_orbit_candidates": [],
+      "orbit_of_2": [
+        2,
+        1756,
+        3510
+      ],
+      "values_on_orbit_of_2": [
+        {
+          "v": 2,
+          "Li2": 0,
+          "Li4": 2971
+        },
+        {
+          "v": 1756,
+          "Li2": 0,
+          "Li4": 3241
+        },
+        {
+          "v": 3510,
+          "Li2": 0,
+          "Li4": 0
+        }
+      ],
+      "eigen_p_minus_2": 439,
+      "eigen_p_minus_4": 384,
+      "cumulant_bridge_equalities_checked": 0
+    }
+  ],
+  "source_sha256": "81d7a4e5011b281bf489a31566aa14f890efe9b28401575ce55cb90e09f6a237",
+  "report_sha256": "6a99502622deb1544104ede92f80b6a8b5b93b854c06d4df7c94f34def836dc3",
+  "compiled_program_sha256": "295227535858f4eb5905a02b603b884a9e1fe3e1023eaa7f3f1855c6adffa77d",
+  "result": "all specified cross-checks passed"
+}

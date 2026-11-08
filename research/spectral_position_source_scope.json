@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-05",
+  "sources": [
+    {
+      "url": "https://dlmf.nist.gov/24.10.E7",
+      "observed_version": "1.2.8, release date 2026-09-15",
+      "read_scope": "Section 24.10(iii), equation 24.10.7 and applicability conditions; adjacent section metadata also visible",
+      "use": "Cross-check of the classical Voronoi formula; small-index proof independently written",
+      "discovery_date_claim": false
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05090",
+      "observed_version": "v1, submitted 2026-02-04",
+      "read_scope": "Abstract and submission history rechecked",
+      "use": "Exact scope of low-index partial regularity and density-one statement",
+      "local_full_formal_rebuild": false
+    }
+  ],
+  "prior_local_foundation": "FIRST_CASE_ORBIT_RANK.md plus the explicitly stated Stickelberger annihilation theorem",
+  "novelty_established": false,
+  "raw_copyrighted_text_archived": false,
+  "synthetic_examples_are_actual_arithmetic_data": false
+}

@@ -1,0 +1,110 @@
+{
+  "p": 37,
+  "matrices": {
+    "two_depth_one_directions": [
+      [
+        37,
+        0
+      ],
+      [
+        0,
+        37
+      ]
+    ],
+    "one_depth_two_direction": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1369
+      ]
+    ],
+    "rectangular_depth_one": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        37
+      ],
+      [
+        37,
+        0
+      ]
+    ]
+  },
+  "results": {
+    "two_depth_one_directions": {
+      "success": true,
+      "rank_mod_p": 0,
+      "smith_exponents_zero": 0,
+      "smith_exponents_one": 2,
+      "second_level_block": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scaled_left_inverse": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "identity": "W*M = p*I modulo p^2"
+    },
+    "one_depth_two_direction": {
+      "success": false,
+      "rank_mod_p": 1,
+      "second_level_block": [
+        [
+          0
+        ]
+      ],
+      "primitive_kernel_vector_mod_p_squared": [
+        0,
+        1
+      ],
+      "scope": "At least one Smith exponent >=2 or rank deficiency; not a disproof of FLT."
+    },
+    "rectangular_depth_one": {
+      "success": true,
+      "rank_mod_p": 1,
+      "smith_exponents_zero": 1,
+      "smith_exponents_one": 1,
+      "second_level_block": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "scaled_left_inverse": [
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "identity": "W*M = p*I modulo p^2"
+    }
+  },
+  "scope": "Synthetic matrix examples verifying constructive success and failure branches; no assertion that the failing matrix comes from an actual cyclotomic field."
+}

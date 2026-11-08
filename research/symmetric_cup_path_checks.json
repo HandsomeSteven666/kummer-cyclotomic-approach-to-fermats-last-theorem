@@ -1,0 +1,207 @@
+{
+  "scope": "Full-state symmetric necessary relations; uniform conditional three-character path theorem",
+  "exact_symmetric_polynomials": [
+    {
+      "weight": 2,
+      "polynomial": "1"
+    },
+    {
+      "weight": 4,
+      "polynomial": "6*a**2*b**2 + 1"
+    },
+    {
+      "weight": 6,
+      "polynomial": "15*a**4*b**2 + 15*a**2*b**4 + 1"
+    },
+    {
+      "weight": 8,
+      "polynomial": "28*a**6*b**2 + 70*a**4*b**4 + 28*a**2*b**6 + 1"
+    },
+    {
+      "weight": 10,
+      "polynomial": "45*a**8*b**2 + 210*a**6*b**4 + 210*a**4*b**6 + 45*a**2*b**8 + 1"
+    },
+    {
+      "weight": 12,
+      "polynomial": "66*a**10*b**2 + 495*a**8*b**4 + 924*a**6*b**6 + 495*a**4*b**8 + 66*a**2*b**10 + 1"
+    }
+  ],
+  "exact_augmented_determinant": "12*(s - t)*(s - u)*(t - u)",
+  "scalar_profiles": [
+    {
+      "p": 7,
+      "A": 1,
+      "B": 1,
+      "squares": [
+        1,
+        2,
+        4
+      ],
+      "anchored_two_function_unknowns": 4,
+      "odd_relation_rank": 3,
+      "unique_nonconstant_mode": [
+        1,
+        1,
+        5,
+        3
+      ],
+      "symmetric_three_point_system_inconsistent": true,
+      "is_actual_irregular_field_data": false
+    },
+    {
+      "p": 11,
+      "A": 2,
+      "B": 3,
+      "squares": [
+        1,
+        3,
+        4,
+        5,
+        9
+      ],
+      "anchored_two_function_unknowns": 8,
+      "odd_relation_rank": 7,
+      "unique_nonconstant_mode": [
+        9,
+        2,
+        10,
+        3,
+        5,
+        4,
+        2,
+        8
+      ],
+      "symmetric_three_point_system_inconsistent": true,
+      "is_actual_irregular_field_data": false
+    },
+    {
+      "p": 13,
+      "A": 5,
+      "B": 7,
+      "squares": [
+        1,
+        3,
+        4,
+        9,
+        10,
+        12
+      ],
+      "anchored_two_function_unknowns": 10,
+      "odd_relation_rank": 9,
+      "unique_nonconstant_mode": [
+        1,
+        2,
+        10,
+        3,
+        10,
+        8,
+        1,
+        9,
+        0,
+        11
+      ],
+      "symmetric_three_point_system_inconsistent": true,
+      "is_actual_irregular_field_data": false
+    },
+    {
+      "p": 37,
+      "A": 36,
+      "B": 1,
+      "squares": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        12,
+        16,
+        21,
+        25,
+        26,
+        27,
+        28,
+        30,
+        33,
+        34,
+        36
+      ],
+      "anchored_two_function_unknowns": 34,
+      "odd_relation_rank": 33,
+      "unique_nonconstant_mode": [
+        16,
+        2,
+        30,
+        3,
+        22,
+        6,
+        12,
+        8,
+        13,
+        9,
+        18,
+        10,
+        27,
+        11,
+        29,
+        15,
+        29,
+        20,
+        27,
+        24,
+        18,
+        25,
+        13,
+        26,
+        12,
+        27,
+        22,
+        29,
+        30,
+        32,
+        16,
+        33,
+        0,
+        35
+      ],
+      "symmetric_three_point_system_inconsistent": true,
+      "is_actual_irregular_field_data": false
+    }
+  ],
+  "three_point_inconsistency_checks": 847,
+  "p37_old_model_exclusion": {
+    "augmented_rows": [
+      [
+        27,
+        1,
+        13
+      ],
+      [
+        17,
+        1,
+        20
+      ],
+      [
+        11,
+        1,
+        6
+      ]
+    ],
+    "coefficient_rank": 2,
+    "augmented_rank": 3,
+    "augmented_determinant_mod37": 3
+  },
+  "actual_path_cup_hypotheses_verified_for_any_new_prime": false,
+  "actual_cup_nonvanishing_proved": false,
+  "all_exponents_proved": false,
+  "sha256": {
+    "SYMMETRIC_CUP_RELATIONS_REMOVE_PATH_MODE.md": "6bdbfe6f170915a672dc7745e8bb3cdffe4dd3786d2aae67e27ef5fc6205b05a",
+    "symmetric_cup_path_checks.py": "7c1ad56327cbe9ed78fbdd1f1d9afab6efacddbfcc6b2b74ba9433551aedf27d",
+    "GLOBAL_CUP_CONSTRAINT_FROM_FERMAT_STATE.md": "95e2eff8d85614a88c75b2cedb98dee49393b62cb130e3ce4eaa5349cb5dca9f",
+    "CUP_GRAPH_ELIMINATION_AND_INJECTIVE_BOUNDARY.md": "3172408734f85db1bb423a37ffc9cbe833bb36d830e0e80eeb37a4e2095684ad",
+    "cup_graph_boundary_checks.json": "92f35b51864b67fcbbd22a9de791ba92d1efa8320ec0c829ad4901d416759401",
+    "JOINT_CUP_CONFIGURATION_AND_FOURIER_BLOCKS.md": "d436eede6e36c251437b15a4595eff26f2c8ff651df43aca257041d418d5e06a",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd"
+  }
+}

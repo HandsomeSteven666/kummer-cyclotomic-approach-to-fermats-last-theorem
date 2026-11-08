@@ -1,0 +1,408 @@
+{
+  "scope": "Actual conductor-p^2 global circular units with nonzero deep-group H1; not nonzero W2 or Fermat examples",
+  "cases": [
+    {
+      "p": 3,
+      "precision": 3,
+      "real_circular_unit_exponent": 4,
+      "eta": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "eta_inverse": [
+        [
+          1,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "cocycle_u": [
+        [
+          1,
+          0
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          6,
+          21
+        ]
+      ],
+      "normalized_log_class": [
+        0,
+        1,
+        2
+      ],
+      "expected_class": [
+        0,
+        1,
+        2
+      ],
+      "norm_u_one": true,
+      "real_unit": true,
+      "exact_Pi_depth_u_minus_one": 10,
+      "global_unit_coboundary_source_is_deep": false,
+      "is_global_pth_power": true,
+      "zero_in_global_unit_mod_p_class": true,
+      "nonzero_in_deep_group_H1": true,
+      "residue_derivative_at_one": 2
+    },
+    {
+      "p": 5,
+      "precision": 3,
+      "real_circular_unit_exponent": 12,
+      "eta": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "eta_inverse": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          124,
+          0,
+          124,
+          124
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          124,
+          0,
+          0,
+          124
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "cocycle_u": [
+        [
+          101,
+          0,
+          75,
+          75
+        ],
+        [
+          30,
+          10,
+          75,
+          35
+        ],
+        [
+          15,
+          110,
+          100,
+          25
+        ],
+        [
+          110,
+          10,
+          85,
+          95
+        ],
+        [
+          95,
+          5,
+          45,
+          105
+        ]
+      ],
+      "normalized_log_class": [
+        0,
+        2,
+        3,
+        2,
+        3
+      ],
+      "expected_class": [
+        0,
+        2,
+        3,
+        2,
+        3
+      ],
+      "norm_u_one": true,
+      "real_unit": true,
+      "exact_Pi_depth_u_minus_one": 26,
+      "global_unit_coboundary_source_is_deep": false,
+      "is_global_pth_power": true,
+      "zero_in_global_unit_mod_p_class": true,
+      "nonzero_in_deep_group_H1": true,
+      "residue_derivative_at_one": 1
+    },
+    {
+      "p": 7,
+      "precision": 3,
+      "real_circular_unit_exponent": 24,
+      "eta": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "eta_inverse": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          342,
+          0,
+          342,
+          0,
+          0,
+          342
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          342,
+          0,
+          342,
+          0,
+          0,
+          342
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          342,
+          0,
+          342,
+          342,
+          0,
+          342
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "cocycle_u": [
+        [
+          148,
+          0,
+          98,
+          0,
+          0,
+          98
+        ],
+        [
+          105,
+          63,
+          147,
+          210,
+          98,
+          112
+        ],
+        [
+          77,
+          315,
+          294,
+          98,
+          245,
+          0
+        ],
+        [
+          182,
+          329,
+          329,
+          21,
+          294,
+          119
+        ],
+        [
+          161,
+          280,
+          112,
+          182,
+          147,
+          147
+        ],
+        [
+          266,
+          266,
+          168,
+          21,
+          217,
+          238
+        ],
+        [
+          238,
+          7,
+          336,
+          105,
+          42,
+          301
+        ]
+      ],
+      "normalized_log_class": [
+        0,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "expected_class": [
+        0,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "norm_u_one": true,
+      "real_unit": true,
+      "exact_Pi_depth_u_minus_one": 50,
+      "global_unit_coboundary_source_is_deep": false,
+      "is_global_pth_power": true,
+      "zero_in_global_unit_mod_p_class": true,
+      "nonzero_in_deep_group_H1": true,
+      "residue_derivative_at_one": 5
+    }
+  ],
+  "global_deep_vanishing_refuted_in_written_argument": true,
+  "new_base_field_W2_example_found": false,
+  "vandiver_conjecture_resolved": false,
+  "sha256": {
+    "GLOBAL_UNIT_DEEP_COCYCLE.md": "b76b443d37683ffb239a10849e551b4f4694ba740cad0c62485d5f73e36b9b27",
+    "global_unit_deep_cocycle_checks.py": "bd11d8ca577e9a5bb5a73e035861bd9eb5f437ad2c62c01c0160df78b3129304",
+    "WILD_CYCLOTOMIC_COHOMOLOGY_AUDIT.md": "a17b46948fd44cefcdab481eef5092762622b5f27a7e0fafee7dffef1317887b",
+    "wild_cyclotomic_cohomology_checks.py": "328aebcd60719da223f7cea231ed627906ead5e402929c5c20880dd24dd8aac5",
+    "stabilizer_subfield_checks.py": "375e989cc59d469faeef1b4771e6775007396a219d367e28dc7fa444db74dfc1"
+  }
+}

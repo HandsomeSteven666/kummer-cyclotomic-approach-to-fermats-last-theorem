@@ -1,0 +1,10593 @@
+{
+  "bound": 10000,
+  "primes": 1227,
+  "checked_characters": 2866355,
+  "direct_characters": 1237,
+  "irregular_primes": 497,
+  "deep_exceptions": [],
+  "plus_exceptions": [],
+  "profiles": [
+    {
+      "p": 37,
+      "g": 2,
+      "irregular": [
+        32
+      ],
+      "depth_residues": [
+        259
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 149,
+          "z": 16,
+          "covered_count": 17
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 59,
+      "g": 2,
+      "irregular": [
+        44
+      ],
+      "depth_residues": [
+        2714
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 709,
+          "z": 551,
+          "covered_count": 28
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 67,
+      "g": 2,
+      "irregular": [
+        58
+      ],
+      "depth_residues": [
+        3685
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 269,
+          "z": 16,
+          "covered_count": 32
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 101,
+      "g": 2,
+      "irregular": [
+        68
+      ],
+      "depth_residues": [
+        5858
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 607,
+          "z": 64,
+          "covered_count": 48
+        },
+        {
+          "ell": 809,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 103,
+      "g": 5,
+      "irregular": [
+        24
+      ],
+      "depth_residues": [
+        5665
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 619,
+          "z": 64,
+          "covered_count": 50
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 131,
+      "g": 2,
+      "irregular": [
+        22
+      ],
+      "depth_residues": [
+        7729
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 263,
+          "z": 4,
+          "covered_count": 63
+        },
+        {
+          "ell": 787,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 149,
+      "g": 2,
+      "irregular": [
+        130
+      ],
+      "depth_residues": [
+        15347
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1193,
+          "z": 256,
+          "covered_count": 73
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 157,
+      "g": 5,
+      "irregular": [
+        62,
+        110
+      ],
+      "depth_residues": [
+        17898,
+        471
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1571,
+          "z": 1024,
+          "covered_count": 76
+        },
+        {
+          "ell": 3769,
+          "z": 1397,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 233,
+      "g": 3,
+      "irregular": [
+        84
+      ],
+      "depth_residues": [
+        31455
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 467,
+          "z": 4,
+          "covered_count": 113
+        },
+        {
+          "ell": 1399,
+          "z": 64,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 257,
+      "g": 3,
+      "irregular": [
+        164
+      ],
+      "depth_residues": [
+        14135
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1543,
+          "z": 64,
+          "covered_count": 127
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 263,
+      "g": 5,
+      "irregular": [
+        100
+      ],
+      "depth_residues": [
+        40239
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1579,
+          "z": 64,
+          "covered_count": 130
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 271,
+      "g": 6,
+      "irregular": [
+        84
+      ],
+      "depth_residues": [
+        13279
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1627,
+          "z": 64,
+          "covered_count": 134
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 283,
+      "g": 3,
+      "irregular": [
+        20
+      ],
+      "depth_residues": [
+        1132
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1699,
+          "z": 64,
+          "covered_count": 140
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 293,
+      "g": 2,
+      "irregular": [
+        156
+      ],
+      "depth_residues": [
+        43950
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 587,
+          "z": 4,
+          "covered_count": 145
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 307,
+      "g": 5,
+      "irregular": [
+        88
+      ],
+      "depth_residues": [
+        1842
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1229,
+          "z": 16,
+          "covered_count": 152
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 311,
+      "g": 17,
+      "irregular": [
+        292
+      ],
+      "depth_residues": [
+        36698
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1867,
+          "z": 64,
+          "covered_count": 154
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 347,
+      "g": 2,
+      "irregular": [
+        280
+      ],
+      "depth_residues": [
+        1735
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2083,
+          "z": 64,
+          "covered_count": 172
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 353,
+      "g": 3,
+      "irregular": [
+        186,
+        300
+      ],
+      "depth_residues": [
+        73424,
+        34241
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4943,
+          "z": 1555,
+          "covered_count": 175
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 379,
+      "g": 2,
+      "irregular": [
+        100,
+        174
+      ],
+      "depth_residues": [
+        84896,
+        128102
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4549,
+          "z": 4096,
+          "covered_count": 188
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 389,
+      "g": 2,
+      "irregular": [
+        200
+      ],
+      "depth_residues": [
+        150932
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9337,
+          "z": 7964,
+          "covered_count": 192
+        },
+        {
+          "ell": 14783,
+          "z": 10957,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 401,
+      "g": 3,
+      "irregular": [
+        382
+      ],
+      "depth_residues": [
+        93433
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3209,
+          "z": 256,
+          "covered_count": 198
+        },
+        {
+          "ell": 4813,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 409,
+      "g": 21,
+      "irregular": [
+        126
+      ],
+      "depth_residues": [
+        42536
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1637,
+          "z": 16,
+          "covered_count": 201
+        },
+        {
+          "ell": 4091,
+          "z": 1024,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 421,
+      "g": 2,
+      "irregular": [
+        240
+      ],
+      "depth_residues": [
+        104829
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4211,
+          "z": 1024,
+          "covered_count": 209
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 433,
+      "g": 5,
+      "irregular": [
+        366
+      ],
+      "depth_residues": [
+        143323
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1733,
+          "z": 16,
+          "covered_count": 212
+        },
+        {
+          "ell": 5197,
+          "z": 4096,
+          "covered_count": 3
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 461,
+      "g": 2,
+      "irregular": [
+        196
+      ],
+      "depth_residues": [
+        134612
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2767,
+          "z": 64,
+          "covered_count": 228
+        },
+        {
+          "ell": 9221,
+          "z": 6603,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 463,
+      "g": 3,
+      "irregular": [
+        130
+      ],
+      "depth_residues": [
+        119454
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5557,
+          "z": 4096,
+          "covered_count": 230
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 467,
+      "g": 2,
+      "irregular": [
+        94,
+        194
+      ],
+      "depth_residues": [
+        90598,
+        160181
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2803,
+          "z": 64,
+          "covered_count": 232
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 491,
+      "g": 2,
+      "irregular": [
+        292,
+        336,
+        338
+      ],
+      "depth_residues": [
+        174796,
+        227333,
+        218986
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 983,
+          "z": 4,
+          "covered_count": 244
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 523,
+      "g": 2,
+      "irregular": [
+        400
+      ],
+      "depth_residues": [
+        247379
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5231,
+          "z": 1024,
+          "covered_count": 259
+        },
+        {
+          "ell": 6277,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 541,
+      "g": 2,
+      "irregular": [
+        86
+      ],
+      "depth_residues": [
+        144447
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9739,
+          "z": 8930,
+          "covered_count": 269
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 547,
+      "g": 2,
+      "irregular": [
+        270,
+        486
+      ],
+      "depth_residues": [
+        118152,
+        26256
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5471,
+          "z": 1024,
+          "covered_count": 272
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 557,
+      "g": 2,
+      "irregular": [
+        222
+      ],
+      "depth_residues": [
+        55143
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3343,
+          "z": 64,
+          "covered_count": 276
+        },
+        {
+          "ell": 4457,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 577,
+      "g": 5,
+      "irregular": [
+        52
+      ],
+      "depth_residues": [
+        225030
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2309,
+          "z": 16,
+          "covered_count": 286
+        },
+        {
+          "ell": 3463,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 587,
+      "g": 2,
+      "irregular": [
+        90,
+        92
+      ],
+      "depth_residues": [
+        255932,
+        83941
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8219,
+          "z": 8165,
+          "covered_count": 292
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 593,
+      "g": 3,
+      "irregular": [
+        22
+      ],
+      "depth_residues": [
+        120379
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1187,
+          "z": 4,
+          "covered_count": 295
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 607,
+      "g": 3,
+      "irregular": [
+        592
+      ],
+      "depth_residues": [
+        298644
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3643,
+          "z": 64,
+          "covered_count": 301
+        },
+        {
+          "ell": 18211,
+          "z": 3053,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 613,
+      "g": 2,
+      "irregular": [
+        522
+      ],
+      "depth_residues": [
+        183900
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6131,
+          "z": 1024,
+          "covered_count": 305
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 617,
+      "g": 3,
+      "irregular": [
+        20,
+        174,
+        338
+      ],
+      "depth_residues": [
+        191887,
+        333180,
+        15425
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4937,
+          "z": 256,
+          "covered_count": 306
+        },
+        {
+          "ell": 23447,
+          "z": 3660,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 619,
+      "g": 2,
+      "irregular": [
+        428
+      ],
+      "depth_residues": [
+        126895
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2477,
+          "z": 16,
+          "covered_count": 307
+        },
+        {
+          "ell": 13619,
+          "z": 13271,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 631,
+      "g": 3,
+      "irregular": [
+        80,
+        226
+      ],
+      "depth_residues": [
+        183621,
+        307928
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6311,
+          "z": 1024,
+          "covered_count": 314
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 647,
+      "g": 5,
+      "irregular": [
+        236,
+        242,
+        554
+      ],
+      "depth_residues": [
+        31056,
+        169514,
+        296326
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9059,
+          "z": 7325,
+          "covered_count": 322
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 653,
+      "g": 2,
+      "irregular": [
+        48
+      ],
+      "depth_residues": [
+        31997
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1307,
+          "z": 4,
+          "covered_count": 325
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 659,
+      "g": 2,
+      "irregular": [
+        224
+      ],
+      "depth_residues": [
+        214175
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1319,
+          "z": 4,
+          "covered_count": 328
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 673,
+      "g": 5,
+      "irregular": [
+        408,
+        502
+      ],
+      "depth_residues": [
+        214014,
+        304196
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2693,
+          "z": 16,
+          "covered_count": 335
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 677,
+      "g": 2,
+      "irregular": [
+        628
+      ],
+      "depth_residues": [
+        270800
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5417,
+          "z": 256,
+          "covered_count": 337
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 683,
+      "g": 5,
+      "irregular": [
+        32
+      ],
+      "depth_residues": [
+        269102
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1367,
+          "z": 4,
+          "covered_count": 338
+        },
+        {
+          "ell": 4099,
+          "z": 64,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 691,
+      "g": 3,
+      "irregular": [
+        12,
+        200
+      ],
+      "depth_residues": [
+        16584,
+        194862
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6911,
+          "z": 1024,
+          "covered_count": 343
+        },
+        {
+          "ell": 8293,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 727,
+      "g": 5,
+      "irregular": [
+        378
+      ],
+      "depth_residues": [
+        13813
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2909,
+          "z": 16,
+          "covered_count": 361
+        },
+        {
+          "ell": 4363,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 751,
+      "g": 3,
+      "irregular": [
+        290
+      ],
+      "depth_residues": [
+        163718
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4507,
+          "z": 64,
+          "covered_count": 374
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 757,
+      "g": 2,
+      "irregular": [
+        514
+      ],
+      "depth_residues": [
+        444359
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12113,
+          "z": 4971,
+          "covered_count": 377
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 761,
+      "g": 6,
+      "irregular": [
+        260
+      ],
+      "depth_residues": [
+        157527
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1523,
+          "z": 4,
+          "covered_count": 379
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 773,
+      "g": 2,
+      "irregular": [
+        732
+      ],
+      "depth_residues": [
+        156146
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4639,
+          "z": 64,
+          "covered_count": 384
+        },
+        {
+          "ell": 9277,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 797,
+      "g": 2,
+      "irregular": [
+        220
+      ],
+      "depth_residues": [
+        567464
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4783,
+          "z": 64,
+          "covered_count": 396
+        },
+        {
+          "ell": 11159,
+          "z": 5225,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 809,
+      "g": 3,
+      "irregular": [
+        330,
+        628
+      ],
+      "depth_residues": [
+        156946,
+        506434
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1619,
+          "z": 4,
+          "covered_count": 403
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 811,
+      "g": 3,
+      "irregular": [
+        544
+      ],
+      "depth_residues": [
+        246544
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8111,
+          "z": 1024,
+          "covered_count": 404
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 821,
+      "g": 2,
+      "irregular": [
+        744
+      ],
+      "depth_residues": [
+        317727
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6569,
+          "z": 256,
+          "covered_count": 409
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 827,
+      "g": 2,
+      "irregular": [
+        102
+      ],
+      "depth_residues": [
+        87662
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11579,
+          "z": 4805,
+          "covered_count": 411
+        },
+        {
+          "ell": 14887,
+          "z": 9065,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 839,
+      "g": 11,
+      "irregular": [
+        66
+      ],
+      "depth_residues": [
+        617504
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10069,
+          "z": 4096,
+          "covered_count": 418
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 877,
+      "g": 2,
+      "irregular": [
+        868
+      ],
+      "depth_residues": [
+        660381
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14033,
+          "z": 9404,
+          "covered_count": 434
+        },
+        {
+          "ell": 15787,
+          "z": 9552,
+          "covered_count": 3
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 881,
+      "g": 3,
+      "irregular": [
+        162
+      ],
+      "depth_residues": [
+        721539
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15859,
+          "z": 8400,
+          "covered_count": 439
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 887,
+      "g": 5,
+      "irregular": [
+        418
+      ],
+      "depth_residues": [
+        458579
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5323,
+          "z": 64,
+          "covered_count": 442
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 929,
+      "g": 3,
+      "irregular": [
+        520,
+        820
+      ],
+      "depth_residues": [
+        729265,
+        825881
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7433,
+          "z": 256,
+          "covered_count": 463
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 953,
+      "g": 3,
+      "irregular": [
+        156
+      ],
+      "depth_residues": [
+        723327
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 1907,
+          "z": 4,
+          "covered_count": 475
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 971,
+      "g": 6,
+      "irregular": [
+        166
+      ],
+      "depth_residues": [
+        71854
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5827,
+          "z": 64,
+          "covered_count": 484
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1061,
+      "g": 2,
+      "irregular": [
+        474
+      ],
+      "depth_residues": [
+        392570
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6367,
+          "z": 64,
+          "covered_count": 529
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1091,
+      "g": 2,
+      "irregular": [
+        888
+      ],
+      "depth_residues": [
+        200744
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6547,
+          "z": 64,
+          "covered_count": 544
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1117,
+      "g": 2,
+      "irregular": [
+        794
+      ],
+      "depth_residues": [
+        86009
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6703,
+          "z": 64,
+          "covered_count": 556
+        },
+        {
+          "ell": 11171,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1129,
+      "g": 11,
+      "irregular": [
+        348
+      ],
+      "depth_residues": [
+        996907
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4517,
+          "z": 16,
+          "covered_count": 563
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1151,
+      "g": 17,
+      "irregular": [
+        534,
+        784,
+        968
+      ],
+      "depth_residues": [
+        505289,
+        295807,
+        1041655
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6907,
+          "z": 64,
+          "covered_count": 574
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1153,
+      "g": 5,
+      "irregular": [
+        802
+      ],
+      "depth_residues": [
+        456588
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25367,
+          "z": 8749,
+          "covered_count": 574
+        },
+        {
+          "ell": 27673,
+          "z": 7378,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1193,
+      "g": 3,
+      "irregular": [
+        262
+      ],
+      "depth_residues": [
+        716993
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7159,
+          "z": 64,
+          "covered_count": 595
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1201,
+      "g": 11,
+      "irregular": [
+        676
+      ],
+      "depth_residues": [
+        237798
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7207,
+          "z": 64,
+          "covered_count": 598
+        },
+        {
+          "ell": 12011,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1217,
+      "g": 3,
+      "irregular": [
+        784,
+        866,
+        1118
+      ],
+      "depth_residues": [
+        624321,
+        592679,
+        103445
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 29209,
+          "z": 11250,
+          "covered_count": 607
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1229,
+      "g": 2,
+      "irregular": [
+        784
+      ],
+      "depth_residues": [
+        959849
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2459,
+          "z": 4,
+          "covered_count": 613
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1237,
+      "g": 2,
+      "irregular": [
+        874
+      ],
+      "depth_residues": [
+        1307509
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19793,
+          "z": 6157,
+          "covered_count": 617
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1279,
+      "g": 3,
+      "irregular": [
+        518
+      ],
+      "depth_residues": [
+        1121683
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12791,
+          "z": 1024,
+          "covered_count": 637
+        },
+        {
+          "ell": 15349,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1283,
+      "g": 2,
+      "irregular": [
+        510
+      ],
+      "depth_residues": [
+        1348433
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7699,
+          "z": 64,
+          "covered_count": 640
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1291,
+      "g": 2,
+      "irregular": [
+        206,
+        824
+      ],
+      "depth_residues": [
+        959213,
+        1285836
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12911,
+          "z": 1024,
+          "covered_count": 644
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1297,
+      "g": 10,
+      "irregular": [
+        202,
+        220
+      ],
+      "depth_residues": [
+        508424,
+        1076510
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5189,
+          "z": 16,
+          "covered_count": 647
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1301,
+      "g": 2,
+      "irregular": [
+        176
+      ],
+      "depth_residues": [
+        1358244
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26021,
+          "z": 7736,
+          "covered_count": 647
+        },
+        {
+          "ell": 33827,
+          "z": 29923,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1307,
+      "g": 2,
+      "irregular": [
+        382,
+        852
+      ],
+      "depth_residues": [
+        1574935,
+        588150
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10457,
+          "z": 256,
+          "covered_count": 652
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1319,
+      "g": 13,
+      "irregular": [
+        304
+      ],
+      "depth_residues": [
+        875816
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23743,
+          "z": 971,
+          "covered_count": 657
+        },
+        {
+          "ell": 31657,
+          "z": 30663,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1327,
+      "g": 3,
+      "irregular": [
+        466
+      ],
+      "depth_residues": [
+        1109372
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5309,
+          "z": 16,
+          "covered_count": 662
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1367,
+      "g": 5,
+      "irregular": [
+        234
+      ],
+      "depth_residues": [
+        109360
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10937,
+          "z": 256,
+          "covered_count": 682
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1381,
+      "g": 2,
+      "irregular": [
+        266
+      ],
+      "depth_residues": [
+        1831206
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8287,
+          "z": 64,
+          "covered_count": 687
+        },
+        {
+          "ell": 16573,
+          "z": 4096,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1409,
+      "g": 3,
+      "irregular": [
+        358
+      ],
+      "depth_residues": [
+        1424499
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2819,
+          "z": 4,
+          "covered_count": 702
+        },
+        {
+          "ell": 11273,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1429,
+      "g": 6,
+      "irregular": [
+        996
+      ],
+      "depth_residues": [
+        1121765
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5717,
+          "z": 16,
+          "covered_count": 713
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1439,
+      "g": 7,
+      "irregular": [
+        574
+      ],
+      "depth_residues": [
+        677769
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2879,
+          "z": 4,
+          "covered_count": 717
+        },
+        {
+          "ell": 20147,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1483,
+      "g": 2,
+      "irregular": [
+        224
+      ],
+      "depth_residues": [
+        1623885
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14831,
+          "z": 1024,
+          "covered_count": 740
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1499,
+      "g": 2,
+      "irregular": [
+        94
+      ],
+      "depth_residues": [
+        2175049
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 2999,
+          "z": 4,
+          "covered_count": 748
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1523,
+      "g": 2,
+      "irregular": [
+        1310
+      ],
+      "depth_residues": [
+        549803
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21323,
+          "z": 16384,
+          "covered_count": 759
+        },
+        {
+          "ell": 45691,
+          "z": 3324,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1559,
+      "g": 19,
+      "irregular": [
+        862
+      ],
+      "depth_residues": [
+        1622919
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3119,
+          "z": 4,
+          "covered_count": 778
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1597,
+      "g": 11,
+      "irregular": [
+        842
+      ],
+      "depth_residues": [
+        415220
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6389,
+          "z": 16,
+          "covered_count": 796
+        },
+        {
+          "ell": 15971,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1609,
+      "g": 7,
+      "irregular": [
+        1356
+      ],
+      "depth_residues": [
+        1246975
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 16091,
+          "z": 1024,
+          "covered_count": 802
+        },
+        {
+          "ell": 19309,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1613,
+      "g": 3,
+      "irregular": [
+        172
+      ],
+      "depth_residues": [
+        429058
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9679,
+          "z": 64,
+          "covered_count": 802
+        },
+        {
+          "ell": 32261,
+          "z": 16224,
+          "covered_count": 3
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1619,
+      "g": 2,
+      "irregular": [
+        560
+      ],
+      "depth_residues": [
+        144091
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12953,
+          "z": 256,
+          "covered_count": 808
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1621,
+      "g": 2,
+      "irregular": [
+        980
+      ],
+      "depth_residues": [
+        1945200
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 29179,
+          "z": 28712,
+          "covered_count": 809
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1637,
+      "g": 2,
+      "irregular": [
+        718
+      ],
+      "depth_residues": [
+        2365465
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 62207,
+          "z": 41417,
+          "covered_count": 817
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1663,
+      "g": 3,
+      "irregular": [
+        270,
+        1508
+      ],
+      "depth_residues": [
+        873075,
+        1573198
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6653,
+          "z": 16,
+          "covered_count": 830
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1669,
+      "g": 2,
+      "irregular": [
+        388,
+        1086
+      ],
+      "depth_residues": [
+        96802,
+        1126575
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 16691,
+          "z": 1024,
+          "covered_count": 833
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1721,
+      "g": 3,
+      "irregular": [
+        30
+      ],
+      "depth_residues": [
+        1373358
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 34421,
+          "z": 15946,
+          "covered_count": 858
+        },
+        {
+          "ell": 51631,
+          "z": 23548,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1733,
+      "g": 2,
+      "irregular": [
+        810,
+        942
+      ],
+      "depth_residues": [
+        273814,
+        45058
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3467,
+          "z": 4,
+          "covered_count": 865
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1753,
+      "g": 7,
+      "irregular": [
+        712
+      ],
+      "depth_residues": [
+        361118
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7013,
+          "z": 16,
+          "covered_count": 875
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1759,
+      "g": 6,
+      "irregular": [
+        1520
+      ],
+      "depth_residues": [
+        1759000
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 31663,
+          "z": 8840,
+          "covered_count": 876
+        },
+        {
+          "ell": 38699,
+          "z": 14812,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1777,
+      "g": 5,
+      "irregular": [
+        1192
+      ],
+      "depth_residues": [
+        35540
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7109,
+          "z": 16,
+          "covered_count": 887
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1787,
+      "g": 2,
+      "irregular": [
+        1606
+      ],
+      "depth_residues": [
+        285920
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10723,
+          "z": 64,
+          "covered_count": 892
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1789,
+      "g": 6,
+      "irregular": [
+        848,
+        1442
+      ],
+      "depth_residues": [
+        1874872,
+        2849877
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 17891,
+          "z": 1024,
+          "covered_count": 893
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1811,
+      "g": 6,
+      "irregular": [
+        550,
+        698,
+        1520
+      ],
+      "depth_residues": [
+        3149329,
+        1863519,
+        173856
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3623,
+          "z": 4,
+          "covered_count": 904
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1831,
+      "g": 3,
+      "irregular": [
+        1274
+      ],
+      "depth_residues": [
+        1475786
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10987,
+          "z": 64,
+          "covered_count": 914
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1847,
+      "g": 5,
+      "irregular": [
+        954,
+        1016,
+        1558
+      ],
+      "depth_residues": [
+        1499764,
+        489455,
+        1425884
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11083,
+          "z": 64,
+          "covered_count": 922
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1871,
+      "g": 14,
+      "irregular": [
+        1794
+      ],
+      "depth_residues": [
+        2366815
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14969,
+          "z": 256,
+          "covered_count": 933
+        },
+        {
+          "ell": 22453,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1877,
+      "g": 2,
+      "irregular": [
+        1026
+      ],
+      "depth_residues": [
+        1495969
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15017,
+          "z": 256,
+          "covered_count": 937
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1879,
+      "g": 6,
+      "irregular": [
+        1260
+      ],
+      "depth_residues": [
+        2470885
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7517,
+          "z": 16,
+          "covered_count": 936
+        },
+        {
+          "ell": 22549,
+          "z": 4096,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1889,
+      "g": 3,
+      "irregular": [
+        242
+      ],
+      "depth_residues": [
+        2136459
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3779,
+          "z": 4,
+          "covered_count": 942
+        },
+        {
+          "ell": 22669,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1901,
+      "g": 2,
+      "irregular": [
+        1722
+      ],
+      "depth_residues": [
+        503765
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 3803,
+          "z": 4,
+          "covered_count": 948
+        },
+        {
+          "ell": 68437,
+          "z": 37237,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1933,
+      "g": 5,
+      "irregular": [
+        1058,
+        1320
+      ],
+      "depth_residues": [
+        2926562,
+        659153
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23197,
+          "z": 4096,
+          "covered_count": 965
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1951,
+      "g": 3,
+      "irregular": [
+        1656
+      ],
+      "depth_residues": [
+        2036844
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 42923,
+          "z": 30773,
+          "covered_count": 974
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1979,
+      "g": 2,
+      "irregular": [
+        148
+      ],
+      "depth_residues": [
+        1874113
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 39581,
+          "z": 19470,
+          "covered_count": 987
+        },
+        {
+          "ell": 47497,
+          "z": 10775,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1987,
+      "g": 2,
+      "irregular": [
+        510
+      ],
+      "depth_residues": [
+        2614892
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7949,
+          "z": 16,
+          "covered_count": 991
+        },
+        {
+          "ell": 11923,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1993,
+      "g": 5,
+      "irregular": [
+        912
+      ],
+      "depth_residues": [
+        2483278
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11959,
+          "z": 64,
+          "covered_count": 995
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 1997,
+      "g": 2,
+      "irregular": [
+        772,
+        1888
+      ],
+      "depth_residues": [
+        3526702,
+        2230649
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 87869,
+          "z": 71249,
+          "covered_count": 997
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2003,
+      "g": 5,
+      "irregular": [
+        60,
+        600
+      ],
+      "depth_residues": [
+        2744110,
+        3925880
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4007,
+          "z": 4,
+          "covered_count": 1000
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2017,
+      "g": 5,
+      "irregular": [
+        1204
+      ],
+      "depth_residues": [
+        2567641
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8069,
+          "z": 16,
+          "covered_count": 1007
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2039,
+      "g": 7,
+      "irregular": [
+        1300
+      ],
+      "depth_residues": [
+        990954
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4079,
+          "z": 4,
+          "covered_count": 1018
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2053,
+      "g": 2,
+      "irregular": [
+        1932
+      ],
+      "depth_residues": [
+        2607310
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 94439,
+          "z": 84878,
+          "covered_count": 1025
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2087,
+      "g": 5,
+      "irregular": [
+        376,
+        1298
+      ],
+      "depth_residues": [
+        98089,
+        37566
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 37567,
+          "z": 36742,
+          "covered_count": 1042
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2099,
+      "g": 2,
+      "irregular": [
+        1230
+      ],
+      "depth_residues": [
+        3818081
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25189,
+          "z": 4096,
+          "covered_count": 1048
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2111,
+      "g": 7,
+      "irregular": [
+        1038
+      ],
+      "depth_residues": [
+        629078
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 16889,
+          "z": 256,
+          "covered_count": 1052
+        },
+        {
+          "ell": 42221,
+          "z": 35272,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2137,
+      "g": 10,
+      "irregular": [
+        1624
+      ],
+      "depth_residues": [
+        2250261
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12823,
+          "z": 64,
+          "covered_count": 1066
+        },
+        {
+          "ell": 115399,
+          "z": 62535,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2143,
+      "g": 3,
+      "irregular": [
+        1916
+      ],
+      "depth_residues": [
+        827198
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8573,
+          "z": 16,
+          "covered_count": 1070
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2153,
+      "g": 3,
+      "irregular": [
+        1832
+      ],
+      "depth_residues": [
+        508108
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12919,
+          "z": 64,
+          "covered_count": 1075
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2213,
+      "g": 2,
+      "irregular": [
+        154
+      ],
+      "depth_residues": [
+        1071092
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26557,
+          "z": 4096,
+          "covered_count": 1105
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2239,
+      "g": 3,
+      "irregular": [
+        1826
+      ],
+      "depth_residues": [
+        4263056
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22391,
+          "z": 1024,
+          "covered_count": 1118
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2267,
+      "g": 2,
+      "irregular": [
+        2234
+      ],
+      "depth_residues": [
+        22670
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 45341,
+          "z": 5733,
+          "covered_count": 1132
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2273,
+      "g": 3,
+      "irregular": [
+        876,
+        2166
+      ],
+      "depth_residues": [
+        2588947,
+        3889103
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 4547,
+          "z": 4,
+          "covered_count": 1134
+        },
+        {
+          "ell": 27277,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2293,
+      "g": 2,
+      "irregular": [
+        2040
+      ],
+      "depth_residues": [
+        3164340
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9173,
+          "z": 16,
+          "covered_count": 1144
+        },
+        {
+          "ell": 13759,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2309,
+      "g": 2,
+      "irregular": [
+        1660,
+        1772
+      ],
+      "depth_residues": [
+        4694197,
+        3029408
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 32327,
+          "z": 16384,
+          "covered_count": 1153
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2357,
+      "g": 2,
+      "irregular": [
+        2204
+      ],
+      "depth_residues": [
+        2661053
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14143,
+          "z": 64,
+          "covered_count": 1176
+        },
+        {
+          "ell": 32999,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2371,
+      "g": 2,
+      "irregular": [
+        242,
+        2274
+      ],
+      "depth_residues": [
+        4746742,
+        1941849
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 52163,
+          "z": 21264,
+          "covered_count": 1183
+        },
+        {
+          "ell": 94841,
+          "z": 93007,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2377,
+      "g": 5,
+      "irregular": [
+        1226
+      ],
+      "depth_residues": [
+        1067273
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 42787,
+          "z": 5422,
+          "covered_count": 1187
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2381,
+      "g": 3,
+      "irregular": [
+        2060
+      ],
+      "depth_residues": [
+        397627
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28573,
+          "z": 4096,
+          "covered_count": 1189
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2383,
+      "g": 5,
+      "irregular": [
+        842,
+        2278
+      ],
+      "depth_residues": [
+        912689,
+        2795259
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9533,
+          "z": 16,
+          "covered_count": 1189
+        },
+        {
+          "ell": 23831,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2389,
+      "g": 2,
+      "irregular": [
+        776
+      ],
+      "depth_residues": [
+        5394362
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28669,
+          "z": 4096,
+          "covered_count": 1192
+        },
+        {
+          "ell": 43003,
+          "z": 4126,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2411,
+      "g": 6,
+      "irregular": [
+        2126
+      ],
+      "depth_residues": [
+        1015031
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19289,
+          "z": 256,
+          "covered_count": 1204
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2423,
+      "g": 5,
+      "irregular": [
+        290,
+        884
+      ],
+      "depth_residues": [
+        901356,
+        2677415
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 29077,
+          "z": 4096,
+          "covered_count": 1209
+        },
+        {
+          "ell": 33923,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2441,
+      "g": 6,
+      "irregular": [
+        366,
+        1750
+      ],
+      "depth_residues": [
+        4279073,
+        4227812
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 48821,
+          "z": 23335,
+          "covered_count": 1219
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2503,
+      "g": 3,
+      "irregular": [
+        1044
+      ],
+      "depth_residues": [
+        3889662
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25031,
+          "z": 1024,
+          "covered_count": 1250
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2543,
+      "g": 5,
+      "irregular": [
+        2374
+      ],
+      "depth_residues": [
+        5360644
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5087,
+          "z": 4,
+          "covered_count": 1270
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2557,
+      "g": 2,
+      "irregular": [
+        1464
+      ],
+      "depth_residues": [
+        1068826
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 46027,
+          "z": 32009,
+          "covered_count": 1277
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2579,
+      "g": 2,
+      "irregular": [
+        1730
+      ],
+      "depth_residues": [
+        1529347
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 30949,
+          "z": 4096,
+          "covered_count": 1288
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2591,
+      "g": 7,
+      "irregular": [
+        854,
+        2574
+      ],
+      "depth_residues": [
+        6420498,
+        5099088
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 46639,
+          "z": 28949,
+          "covered_count": 1292
+        },
+        {
+          "ell": 77731,
+          "z": 43521,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2621,
+      "g": 2,
+      "irregular": [
+        1772
+      ],
+      "depth_residues": [
+        6057131
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15727,
+          "z": 64,
+          "covered_count": 1309
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2633,
+      "g": 3,
+      "irregular": [
+        1416
+      ],
+      "depth_residues": [
+        6411355
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 94789,
+          "z": 11039,
+          "covered_count": 1314
+        },
+        {
+          "ell": 110587,
+          "z": 83473,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2647,
+      "g": 3,
+      "irregular": [
+        1172
+      ],
+      "depth_residues": [
+        3303456
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10589,
+          "z": 16,
+          "covered_count": 1322
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2657,
+      "g": 3,
+      "irregular": [
+        710
+      ],
+      "depth_residues": [
+        3347820
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 37199,
+          "z": 16384,
+          "covered_count": 1327
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2663,
+      "g": 5,
+      "irregular": [
+        1244
+      ],
+      "depth_residues": [
+        4428569
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 31957,
+          "z": 4096,
+          "covered_count": 1330
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2671,
+      "g": 7,
+      "irregular": [
+        404,
+        2394
+      ],
+      "depth_residues": [
+        5536983,
+        7032743
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26711,
+          "z": 1024,
+          "covered_count": 1334
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2689,
+      "g": 19,
+      "irregular": [
+        926
+      ],
+      "depth_residues": [
+        3697375
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26891,
+          "z": 1024,
+          "covered_count": 1341
+        },
+        {
+          "ell": 59159,
+          "z": 53174,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2753,
+      "g": 3,
+      "irregular": [
+        482
+      ],
+      "depth_residues": [
+        875454
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5507,
+          "z": 4,
+          "covered_count": 1374
+        },
+        {
+          "ell": 16519,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2767,
+      "g": 3,
+      "irregular": [
+        2528
+      ],
+      "depth_residues": [
+        2908117
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11069,
+          "z": 16,
+          "covered_count": 1381
+        },
+        {
+          "ell": 16603,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2777,
+      "g": 3,
+      "irregular": [
+        1600
+      ],
+      "depth_residues": [
+        1968893
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 55541,
+          "z": 48838,
+          "covered_count": 1387
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2789,
+      "g": 2,
+      "irregular": [
+        1984,
+        2154
+      ],
+      "depth_residues": [
+        2158686,
+        3701003
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 33469,
+          "z": 4096,
+          "covered_count": 1392
+        },
+        {
+          "ell": 39047,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2791,
+      "g": 6,
+      "irregular": [
+        2554
+      ],
+      "depth_residues": [
+        3000325
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 16747,
+          "z": 64,
+          "covered_count": 1394
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2833,
+      "g": 5,
+      "irregular": [
+        1832
+      ],
+      "depth_residues": [
+        7991893
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 33997,
+          "z": 4096,
+          "covered_count": 1415
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2857,
+      "g": 11,
+      "irregular": [
+        98
+      ],
+      "depth_residues": [
+        6956795
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28571,
+          "z": 1024,
+          "covered_count": 1427
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2861,
+      "g": 2,
+      "irregular": [
+        352
+      ],
+      "depth_residues": [
+        6408640
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 17167,
+          "z": 64,
+          "covered_count": 1428
+        },
+        {
+          "ell": 57221,
+          "z": 18598,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2909,
+      "g": 2,
+      "irregular": [
+        400,
+        950
+      ],
+      "depth_residues": [
+        5346742,
+        174540
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 52363,
+          "z": 329,
+          "covered_count": 1452
+        },
+        {
+          "ell": 93089,
+          "z": 27014,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2927,
+      "g": 5,
+      "irregular": [
+        242
+      ],
+      "depth_residues": [
+        2540636
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23417,
+          "z": 256,
+          "covered_count": 1462
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2939,
+      "g": 2,
+      "irregular": [
+        332,
+        1102,
+        2748
+      ],
+      "depth_residues": [
+        8361455,
+        5942658,
+        4029369
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 5879,
+          "z": 4,
+          "covered_count": 1468
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2957,
+      "g": 2,
+      "irregular": [
+        138,
+        788
+      ],
+      "depth_residues": [
+        4719372,
+        1898394
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 41399,
+          "z": 16384,
+          "covered_count": 1477
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 2999,
+      "g": 17,
+      "irregular": [
+        776
+      ],
+      "depth_residues": [
+        3031989
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23993,
+          "z": 256,
+          "covered_count": 1498
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3011,
+      "g": 2,
+      "irregular": [
+        1496
+      ],
+      "depth_residues": [
+        15055
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 96353,
+          "z": 32321,
+          "covered_count": 1504
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3023,
+      "g": 5,
+      "irregular": [
+        2020
+      ],
+      "depth_residues": [
+        15115
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6047,
+          "z": 4,
+          "covered_count": 1510
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3049,
+      "g": 11,
+      "irregular": [
+        700
+      ],
+      "depth_residues": [
+        2594699
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12197,
+          "z": 16,
+          "covered_count": 1523
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3061,
+      "g": 6,
+      "irregular": [
+        2522
+      ],
+      "depth_residues": [
+        5127175
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 18367,
+          "z": 64,
+          "covered_count": 1529
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3083,
+      "g": 2,
+      "irregular": [
+        1450
+      ],
+      "depth_residues": [
+        5614143
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 36997,
+          "z": 4096,
+          "covered_count": 1538
+        },
+        {
+          "ell": 110989,
+          "z": 82441,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3089,
+      "g": 3,
+      "irregular": [
+        1706
+      ],
+      "depth_residues": [
+        7348731
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 55603,
+          "z": 39732,
+          "covered_count": 1543
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3119,
+      "g": 7,
+      "irregular": [
+        1704
+      ],
+      "depth_residues": [
+        3571255
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24953,
+          "z": 256,
+          "covered_count": 1558
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3181,
+      "g": 7,
+      "irregular": [
+        3142
+      ],
+      "depth_residues": [
+        5910298
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19087,
+          "z": 64,
+          "covered_count": 1589
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3203,
+      "g": 2,
+      "irregular": [
+        2368
+      ],
+      "depth_residues": [
+        7017773
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19219,
+          "z": 64,
+          "covered_count": 1600
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3221,
+      "g": 10,
+      "irregular": [
+        98
+      ],
+      "depth_residues": [
+        9991542
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 38653,
+          "z": 4096,
+          "covered_count": 1608
+        },
+        {
+          "ell": 122399,
+          "z": 107896,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3229,
+      "g": 6,
+      "irregular": [
+        1634
+      ],
+      "depth_residues": [
+        10339258
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12917,
+          "z": 16,
+          "covered_count": 1613
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3257,
+      "g": 3,
+      "irregular": [
+        922
+      ],
+      "depth_residues": [
+        8155528
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19543,
+          "z": 64,
+          "covered_count": 1626
+        },
+        {
+          "ell": 45599,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3313,
+      "g": 10,
+      "irregular": [
+        2222
+      ],
+      "depth_residues": [
+        6334456
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 99391,
+          "z": 20851,
+          "covered_count": 1655
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3323,
+      "g": 2,
+      "irregular": [
+        3292
+      ],
+      "depth_residues": [
+        2684984
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 39877,
+          "z": 4096,
+          "covered_count": 1657
+        },
+        {
+          "ell": 46523,
+          "z": 16384,
+          "covered_count": 3
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3329,
+      "g": 3,
+      "irregular": [
+        1378
+      ],
+      "depth_residues": [
+        965410
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6659,
+          "z": 4,
+          "covered_count": 1661
+        },
+        {
+          "ell": 26633,
+          "z": 256,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3391,
+      "g": 3,
+      "irregular": [
+        2232,
+        2534
+      ],
+      "depth_residues": [
+        193287,
+        3190931
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 20347,
+          "z": 64,
+          "covered_count": 1693
+        },
+        {
+          "ell": 33911,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3407,
+      "g": 5,
+      "irregular": [
+        2076,
+        2558
+      ],
+      "depth_residues": [
+        2483703,
+        156722
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 20443,
+          "z": 64,
+          "covered_count": 1701
+        },
+        {
+          "ell": 47699,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3433,
+      "g": 5,
+      "irregular": [
+        1300
+      ],
+      "depth_residues": [
+        7597229
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 20599,
+          "z": 64,
+          "covered_count": 1714
+        },
+        {
+          "ell": 75527,
+          "z": 40319,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3469,
+      "g": 2,
+      "irregular": [
+        1174
+      ],
+      "depth_residues": [
+        5276349
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 13877,
+          "z": 16,
+          "covered_count": 1733
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3491,
+      "g": 2,
+      "irregular": [
+        2544
+      ],
+      "depth_residues": [
+        1413855
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 6983,
+          "z": 4,
+          "covered_count": 1744
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3511,
+      "g": 7,
+      "irregular": [
+        1416,
+        1724
+      ],
+      "depth_residues": [
+        2187353,
+        2011803
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21067,
+          "z": 64,
+          "covered_count": 1754
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3517,
+      "g": 2,
+      "irregular": [
+        1836,
+        2586
+      ],
+      "depth_residues": [
+        3826496,
+        854631
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 35171,
+          "z": 1024,
+          "covered_count": 1757
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3529,
+      "g": 17,
+      "irregular": [
+        3490
+      ],
+      "depth_residues": [
+        10894023
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 35291,
+          "z": 1024,
+          "covered_count": 1761
+        },
+        {
+          "ell": 42349,
+          "z": 4096,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3533,
+      "g": 2,
+      "irregular": [
+        2314,
+        3136
+      ],
+      "depth_residues": [
+        11934474,
+        3402279
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 42397,
+          "z": 4096,
+          "covered_count": 1764
+        },
+        {
+          "ell": 49463,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3539,
+      "g": 2,
+      "irregular": [
+        2082,
+        2130
+      ],
+      "depth_residues": [
+        591013,
+        1316508
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7079,
+          "z": 4,
+          "covered_count": 1766
+        },
+        {
+          "ell": 49547,
+          "z": 16384,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3559,
+      "g": 3,
+      "irregular": [
+        344,
+        1592
+      ],
+      "depth_residues": [
+        2569598,
+        12036538
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 35591,
+          "z": 1024,
+          "covered_count": 1778
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3581,
+      "g": 2,
+      "irregular": [
+        1466
+      ],
+      "depth_residues": [
+        1457467
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21487,
+          "z": 64,
+          "covered_count": 1789
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3583,
+      "g": 3,
+      "irregular": [
+        1922
+      ],
+      "depth_residues": [
+        1436783
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21499,
+          "z": 64,
+          "covered_count": 1790
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3593,
+      "g": 3,
+      "irregular": [
+        360,
+        642
+      ],
+      "depth_residues": [
+        8069878,
+        3930742
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7187,
+          "z": 4,
+          "covered_count": 1794
+        },
+        {
+          "ell": 21559,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3607,
+      "g": 5,
+      "irregular": [
+        1976
+      ],
+      "depth_residues": [
+        1612329
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 57713,
+          "z": 7823,
+          "covered_count": 1801
+        },
+        {
+          "ell": 64927,
+          "z": 2436,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3613,
+      "g": 2,
+      "irregular": [
+        2082
+      ],
+      "depth_residues": [
+        697309
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 36131,
+          "z": 1024,
+          "covered_count": 1805
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3617,
+      "g": 3,
+      "irregular": [
+        16,
+        2856
+      ],
+      "depth_residues": [
+        4557420,
+        10876319
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 72341,
+          "z": 35802,
+          "covered_count": 1806
+        },
+        {
+          "ell": 137447,
+          "z": 125690,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3631,
+      "g": 15,
+      "irregular": [
+        1104
+      ],
+      "depth_residues": [
+        294111
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21787,
+          "z": 64,
+          "covered_count": 1814
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3637,
+      "g": 2,
+      "irregular": [
+        2526,
+        3202
+      ],
+      "depth_residues": [
+        5750097,
+        658297
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14549,
+          "z": 16,
+          "covered_count": 1817
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3671,
+      "g": 13,
+      "irregular": [
+        1580
+      ],
+      "depth_residues": [
+        11247944
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22027,
+          "z": 64,
+          "covered_count": 1832
+        },
+        {
+          "ell": 44053,
+          "z": 4096,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3677,
+      "g": 2,
+      "irregular": [
+        2238
+      ],
+      "depth_residues": [
+        1599495
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22063,
+          "z": 64,
+          "covered_count": 1837
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3697,
+      "g": 5,
+      "irregular": [
+        1884
+      ],
+      "depth_residues": [
+        6173990
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 88729,
+          "z": 7435,
+          "covered_count": 1847
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3779,
+      "g": 2,
+      "irregular": [
+        2362
+      ],
+      "depth_residues": [
+        12765462
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7559,
+          "z": 4,
+          "covered_count": 1888
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3797,
+      "g": 2,
+      "irregular": [
+        1256
+      ],
+      "depth_residues": [
+        5763846
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22783,
+          "z": 64,
+          "covered_count": 1897
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3821,
+      "g": 3,
+      "irregular": [
+        3296
+      ],
+      "depth_residues": [
+        5563376
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7643,
+          "z": 4,
+          "covered_count": 1909
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3833,
+      "g": 3,
+      "irregular": [
+        1840,
+        1998,
+        3286
+      ],
+      "depth_residues": [
+        11893799,
+        10027128,
+        14607563
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 229981,
+          "z": 54893,
+          "covered_count": 1915
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3851,
+      "g": 2,
+      "irregular": [
+        216,
+        404
+      ],
+      "depth_residues": [
+        1494188,
+        12481091
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 7703,
+          "z": 4,
+          "covered_count": 1923
+        },
+        {
+          "ell": 30809,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3853,
+      "g": 2,
+      "irregular": [
+        748
+      ],
+      "depth_residues": [
+        235033
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15413,
+          "z": 16,
+          "covered_count": 1925
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3881,
+      "g": 13,
+      "irregular": [
+        1686,
+        2138
+      ],
+      "depth_residues": [
+        11398497,
+        7692142
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 46573,
+          "z": 4096,
+          "covered_count": 1939
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3917,
+      "g": 2,
+      "irregular": [
+        1490
+      ],
+      "depth_residues": [
+        8589981
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 31337,
+          "z": 256,
+          "covered_count": 1957
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3967,
+      "g": 6,
+      "irregular": [
+        106
+      ],
+      "depth_residues": [
+        3816254
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 39671,
+          "z": 1024,
+          "covered_count": 1981
+        },
+        {
+          "ell": 63473,
+          "z": 2063,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 3989,
+      "g": 2,
+      "irregular": [
+        1936
+      ],
+      "depth_residues": [
+        4196428
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47869,
+          "z": 4096,
+          "covered_count": 1993
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4001,
+      "g": 3,
+      "irregular": [
+        534
+      ],
+      "depth_residues": [
+        13875468
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24007,
+          "z": 64,
+          "covered_count": 1997
+        },
+        {
+          "ell": 32009,
+          "z": 256,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4003,
+      "g": 2,
+      "irregular": [
+        82,
+        142,
+        2610
+      ],
+      "depth_residues": [
+        2005503,
+        13926437,
+        4607453
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24019,
+          "z": 64,
+          "covered_count": 1999
+        },
+        {
+          "ell": 40031,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4021,
+      "g": 2,
+      "irregular": [
+        3228
+      ],
+      "depth_residues": [
+        11986601
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 72379,
+          "z": 45007,
+          "covered_count": 2009
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4027,
+      "g": 3,
+      "irregular": [
+        2332
+      ],
+      "depth_residues": [
+        11436680
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 64433,
+          "z": 1103,
+          "covered_count": 2012
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4049,
+      "g": 3,
+      "irregular": [
+        1854
+      ],
+      "depth_residues": [
+        8940192
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 48589,
+          "z": 4096,
+          "covered_count": 2023
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4051,
+      "g": 10,
+      "irregular": [
+        3548
+      ],
+      "depth_residues": [
+        8774466
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 64817,
+          "z": 719,
+          "covered_count": 2023
+        },
+        {
+          "ell": 89123,
+          "z": 5523,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4073,
+      "g": 3,
+      "irregular": [
+        3620
+      ],
+      "depth_residues": [
+        7429152
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8147,
+          "z": 4,
+          "covered_count": 2035
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4129,
+      "g": 13,
+      "irregular": [
+        1784
+      ],
+      "depth_residues": [
+        13704151
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 49549,
+          "z": 4096,
+          "covered_count": 2063
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4157,
+      "g": 2,
+      "irregular": [
+        658,
+        2322
+      ],
+      "depth_residues": [
+        11132446,
+        16070962
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24943,
+          "z": 64,
+          "covered_count": 2077
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4219,
+      "g": 2,
+      "irregular": [
+        4190
+      ],
+      "depth_residues": [
+        295330
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 168761,
+          "z": 129337,
+          "covered_count": 2108
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4243,
+      "g": 2,
+      "irregular": [
+        2712,
+        4146
+      ],
+      "depth_residues": [
+        11918587,
+        17566020
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 101833,
+          "z": 76604,
+          "covered_count": 2120
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4259,
+      "g": 2,
+      "irregular": [
+        3580,
+        3726
+      ],
+      "depth_residues": [
+        3658481,
+        17308576
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 51109,
+          "z": 4096,
+          "covered_count": 2128
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4261,
+      "g": 2,
+      "irregular": [
+        2068
+      ],
+      "depth_residues": [
+        15906313
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 42611,
+          "z": 1024,
+          "covered_count": 2129
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4339,
+      "g": 10,
+      "irregular": [
+        214
+      ],
+      "depth_residues": [
+        12131844
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 43391,
+          "z": 1024,
+          "covered_count": 2168
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4349,
+      "g": 2,
+      "irregular": [
+        2052
+      ],
+      "depth_residues": [
+        14203834
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8699,
+          "z": 4,
+          "covered_count": 2171
+        },
+        {
+          "ell": 52189,
+          "z": 4096,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4409,
+      "g": 3,
+      "irregular": [
+        636,
+        672
+      ],
+      "depth_residues": [
+        6428322,
+        8399145
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 8819,
+          "z": 4,
+          "covered_count": 2203
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4421,
+      "g": 3,
+      "irregular": [
+        3768
+      ],
+      "depth_residues": [
+        18042101
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 79579,
+          "z": 23407,
+          "covered_count": 2209
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4451,
+      "g": 2,
+      "irregular": [
+        2896,
+        2978
+      ],
+      "depth_residues": [
+        10353026,
+        8817431
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 89021,
+          "z": 69345,
+          "covered_count": 2224
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4457,
+      "g": 3,
+      "irregular": [
+        444
+      ],
+      "depth_residues": [
+        11369807
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 115883,
+          "z": 12607,
+          "covered_count": 2227
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4493,
+      "g": 2,
+      "irregular": [
+        746
+      ],
+      "depth_residues": [
+        18264045
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26959,
+          "z": 64,
+          "covered_count": 2245
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4519,
+      "g": 3,
+      "irregular": [
+        848
+      ],
+      "depth_residues": [
+        13209037
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 18077,
+          "z": 16,
+          "covered_count": 2258
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4523,
+      "g": 5,
+      "irregular": [
+        456
+      ],
+      "depth_residues": [
+        16983865
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 54277,
+          "z": 4096,
+          "covered_count": 2259
+        },
+        {
+          "ell": 108553,
+          "z": 60054,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4561,
+      "g": 11,
+      "irregular": [
+        436
+      ],
+      "depth_residues": [
+        19169883
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 27367,
+          "z": 64,
+          "covered_count": 2278
+        },
+        {
+          "ell": 72977,
+          "z": 65536,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4591,
+      "g": 11,
+      "irregular": [
+        2292,
+        3596
+      ],
+      "depth_residues": [
+        17184113,
+        12583931
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 128549,
+          "z": 25144,
+          "covered_count": 2294
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4637,
+      "g": 2,
+      "irregular": [
+        3618
+      ],
+      "depth_residues": [
+        18320787
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 27823,
+          "z": 64,
+          "covered_count": 2317
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4639,
+      "g": 3,
+      "irregular": [
+        3226
+      ],
+      "depth_residues": [
+        14111838
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 102059,
+          "z": 9885,
+          "covered_count": 2318
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4657,
+      "g": 15,
+      "irregular": [
+        1578,
+        2416,
+        4110
+      ],
+      "depth_residues": [
+        10874095,
+        14199193,
+        3273871
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 27943,
+          "z": 64,
+          "covered_count": 2326
+        },
+        {
+          "ell": 279421,
+          "z": 246089,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4663,
+      "g": 3,
+      "irregular": [
+        216,
+        4278
+      ],
+      "depth_residues": [
+        424333,
+        13611297
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 74609,
+          "z": 65536,
+          "covered_count": 2330
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4679,
+      "g": 11,
+      "irregular": [
+        3592
+      ],
+      "depth_residues": [
+        1094886
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56149,
+          "z": 4096,
+          "covered_count": 2337
+        },
+        {
+          "ell": 84223,
+          "z": 9475,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4691,
+      "g": 2,
+      "irregular": [
+        3450
+      ],
+      "depth_residues": [
+        5563526
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 37529,
+          "z": 256,
+          "covered_count": 2343
+        },
+        {
+          "ell": 121967,
+          "z": 27014,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4751,
+      "g": 19,
+      "irregular": [
+        3768
+      ],
+      "depth_residues": [
+        14490550
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 95021,
+          "z": 3345,
+          "covered_count": 2372
+        },
+        {
+          "ell": 123527,
+          "z": 33703,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4783,
+      "g": 6,
+      "irregular": [
+        252
+      ],
+      "depth_residues": [
+        19696394
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 57397,
+          "z": 4096,
+          "covered_count": 2390
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4793,
+      "g": 3,
+      "irregular": [
+        2636
+      ],
+      "depth_residues": [
+        12490558
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9587,
+          "z": 4,
+          "covered_count": 2395
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4813,
+      "g": 2,
+      "irregular": [
+        2620
+      ],
+      "depth_residues": [
+        1386144
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28879,
+          "z": 64,
+          "covered_count": 2404
+        },
+        {
+          "ell": 48131,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4861,
+      "g": 11,
+      "irregular": [
+        4678
+      ],
+      "depth_residues": [
+        10781698
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 29167,
+          "z": 64,
+          "covered_count": 2429
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4889,
+      "g": 3,
+      "irregular": [
+        2924
+      ],
+      "depth_residues": [
+        4404989
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 39113,
+          "z": 256,
+          "covered_count": 2443
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4903,
+      "g": 3,
+      "irregular": [
+        3106
+      ],
+      "depth_residues": [
+        4711783
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 49031,
+          "z": 1024,
+          "covered_count": 2448
+        },
+        {
+          "ell": 107867,
+          "z": 95358,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4909,
+      "g": 6,
+      "irregular": [
+        1462
+      ],
+      "depth_residues": [
+        9258374
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 58909,
+          "z": 4096,
+          "covered_count": 2452
+        },
+        {
+          "ell": 107999,
+          "z": 90342,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4943,
+      "g": 7,
+      "irregular": [
+        492
+      ],
+      "depth_residues": [
+        15516077
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 9887,
+          "z": 4,
+          "covered_count": 2470
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4951,
+      "g": 6,
+      "irregular": [
+        1914,
+        2468,
+        3890
+      ],
+      "depth_residues": [
+        22606266,
+        5663944,
+        14536136
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 89119,
+          "z": 83906,
+          "covered_count": 2473
+        },
+        {
+          "ell": 108923,
+          "z": 55230,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4957,
+      "g": 2,
+      "irregular": [
+        3812
+      ],
+      "depth_residues": [
+        17651877
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 89227,
+          "z": 83690,
+          "covered_count": 2476
+        },
+        {
+          "ell": 138797,
+          "z": 2058,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4969,
+      "g": 11,
+      "irregular": [
+        1940
+      ],
+      "depth_residues": [
+        1619894
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 59629,
+          "z": 4096,
+          "covered_count": 2482
+        },
+        {
+          "ell": 89443,
+          "z": 83258,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 4973,
+      "g": 2,
+      "irregular": [
+        4208
+      ],
+      "depth_residues": [
+        23576993
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 69623,
+          "z": 16384,
+          "covered_count": 2484
+        },
+        {
+          "ell": 179029,
+          "z": 90231,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5009,
+      "g": 3,
+      "irregular": [
+        1544,
+        4956
+      ],
+      "depth_residues": [
+        23802768,
+        21218124
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 90163,
+          "z": 81818,
+          "covered_count": 2502
+        },
+        {
+          "ell": 240433,
+          "z": 136344,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5039,
+      "g": 11,
+      "irregular": [
+        594
+      ],
+      "depth_residues": [
+        13973147
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10079,
+          "z": 4,
+          "covered_count": 2518
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5077,
+      "g": 2,
+      "irregular": [
+        3092
+      ],
+      "depth_residues": [
+        15347771
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 81233,
+          "z": 65536,
+          "covered_count": 2537
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5081,
+      "g": 3,
+      "irregular": [
+        3016
+      ],
+      "depth_residues": [
+        6549409
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10163,
+          "z": 4,
+          "covered_count": 2539
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5099,
+      "g": 2,
+      "irregular": [
+        1378
+      ],
+      "depth_residues": [
+        5058208
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 71387,
+          "z": 16384,
+          "covered_count": 2547
+        },
+        {
+          "ell": 163169,
+          "z": 32878,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5101,
+      "g": 6,
+      "irregular": [
+        190
+      ],
+      "depth_residues": [
+        9227709
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 112223,
+          "z": 42053,
+          "covered_count": 2549
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5107,
+      "g": 2,
+      "irregular": [
+        4872
+      ],
+      "depth_residues": [
+        1746594
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 30643,
+          "z": 64,
+          "covered_count": 2552
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5119,
+      "g": 3,
+      "irregular": [
+        4086
+      ],
+      "depth_residues": [
+        4525196
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 20477,
+          "z": 16,
+          "covered_count": 2558
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5167,
+      "g": 6,
+      "irregular": [
+        4112
+      ],
+      "depth_residues": [
+        20817843
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 186013,
+          "z": 136107,
+          "covered_count": 2581
+        },
+        {
+          "ell": 237683,
+          "z": 30006,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5179,
+      "g": 2,
+      "irregular": [
+        4732
+      ],
+      "depth_residues": [
+        3003820
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 20717,
+          "z": 16,
+          "covered_count": 2588
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5189,
+      "g": 2,
+      "irregular": [
+        1102
+      ],
+      "depth_residues": [
+        4597454
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 41513,
+          "z": 256,
+          "covered_count": 2593
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5209,
+      "g": 17,
+      "irregular": [
+        644,
+        2928
+      ],
+      "depth_residues": [
+        19070149,
+        3698390
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 93763,
+          "z": 74618,
+          "covered_count": 2601
+        },
+        {
+          "ell": 114599,
+          "z": 68740,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5227,
+      "g": 2,
+      "irregular": [
+        308
+      ],
+      "depth_residues": [
+        632467
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 397253,
+          "z": 24598,
+          "covered_count": 2612
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5231,
+      "g": 7,
+      "irregular": [
+        3466
+      ],
+      "depth_residues": [
+        23900439
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10463,
+          "z": 4,
+          "covered_count": 2614
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5297,
+      "g": 3,
+      "irregular": [
+        4810
+      ],
+      "depth_residues": [
+        19360535
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 74159,
+          "z": 16384,
+          "covered_count": 2647
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5303,
+      "g": 5,
+      "irregular": [
+        4156
+      ],
+      "depth_residues": [
+        19748372
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10607,
+          "z": 4,
+          "covered_count": 2649
+        },
+        {
+          "ell": 190909,
+          "z": 64005,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5309,
+      "g": 2,
+      "irregular": [
+        158
+      ],
+      "depth_residues": [
+        4608212
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 42473,
+          "z": 256,
+          "covered_count": 2652
+        },
+        {
+          "ell": 63709,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5351,
+      "g": 11,
+      "irregular": [
+        1948
+      ],
+      "depth_residues": [
+        390623
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 107021,
+          "z": 85387,
+          "covered_count": 2674
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5399,
+      "g": 7,
+      "irregular": [
+        1482
+      ],
+      "depth_residues": [
+        10911379
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10799,
+          "z": 4,
+          "covered_count": 2697
+        },
+        {
+          "ell": 107981,
+          "z": 76747,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5413,
+      "g": 5,
+      "irregular": [
+        1702
+      ],
+      "depth_residues": [
+        11502625
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 32479,
+          "z": 64,
+          "covered_count": 2705
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5441,
+      "g": 3,
+      "irregular": [
+        4726
+      ],
+      "depth_residues": [
+        13221630
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 10883,
+          "z": 4,
+          "covered_count": 2719
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5443,
+      "g": 2,
+      "irregular": [
+        1710
+      ],
+      "depth_residues": [
+        2966435
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 21773,
+          "z": 16,
+          "covered_count": 2719
+        },
+        {
+          "ell": 119747,
+          "z": 3159,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5477,
+      "g": 2,
+      "irregular": [
+        1150
+      ],
+      "depth_residues": [
+        18857311
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 76679,
+          "z": 16384,
+          "covered_count": 2737
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5479,
+      "g": 3,
+      "irregular": [
+        1826,
+        4802
+      ],
+      "depth_residues": [
+        14568661,
+        1687532
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 120539,
+          "z": 95978,
+          "covered_count": 2738
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5501,
+      "g": 2,
+      "irregular": [
+        666
+      ],
+      "depth_residues": [
+        23747817
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11003,
+          "z": 4,
+          "covered_count": 2748
+        },
+        {
+          "ell": 209039,
+          "z": 192543,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5527,
+      "g": 5,
+      "irregular": [
+        5206
+      ],
+      "depth_residues": [
+        1890234
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22109,
+          "z": 16,
+          "covered_count": 2762
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5531,
+      "g": 10,
+      "irregular": [
+        3438
+      ],
+      "depth_residues": [
+        3456875
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 44249,
+          "z": 256,
+          "covered_count": 2763
+        },
+        {
+          "ell": 66373,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5557,
+      "g": 2,
+      "irregular": [
+        3196
+      ],
+      "depth_residues": [
+        10791694
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22229,
+          "z": 16,
+          "covered_count": 2777
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5569,
+      "g": 13,
+      "irregular": [
+        938
+      ],
+      "depth_residues": [
+        6253987
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 22277,
+          "z": 16,
+          "covered_count": 2783
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5573,
+      "g": 2,
+      "irregular": [
+        2032
+      ],
+      "depth_residues": [
+        14991370
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 66877,
+          "z": 4096,
+          "covered_count": 2785
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5639,
+      "g": 7,
+      "irregular": [
+        2672
+      ],
+      "depth_residues": [
+        25510836
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11279,
+          "z": 4,
+          "covered_count": 2818
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5641,
+      "g": 14,
+      "irregular": [
+        4580,
+        5258
+      ],
+      "depth_residues": [
+        31719343,
+        12556866
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 327179,
+          "z": 50228,
+          "covered_count": 2819
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5669,
+      "g": 3,
+      "irregular": [
+        2218,
+        2680
+      ],
+      "depth_residues": [
+        22511599,
+        31230521
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 79367,
+          "z": 16384,
+          "covered_count": 2833
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5689,
+      "g": 11,
+      "irregular": [
+        348
+      ],
+      "depth_residues": [
+        23103029
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56891,
+          "z": 1024,
+          "covered_count": 2842
+        },
+        {
+          "ell": 136537,
+          "z": 119702,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5701,
+      "g": 2,
+      "irregular": [
+        2450
+      ],
+      "depth_residues": [
+        16960475
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 125423,
+          "z": 55345,
+          "covered_count": 2848
+        },
+        {
+          "ell": 159629,
+          "z": 99107,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5783,
+      "g": 7,
+      "irregular": [
+        2200
+      ],
+      "depth_residues": [
+        16788049
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 80963,
+          "z": 16384,
+          "covered_count": 2890
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5791,
+      "g": 6,
+      "irregular": [
+        1258
+      ],
+      "depth_residues": [
+        16759154
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 34747,
+          "z": 64,
+          "covered_count": 2894
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5813,
+      "g": 2,
+      "irregular": [
+        4284
+      ],
+      "depth_residues": [
+        7655721
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 209269,
+          "z": 141054,
+          "covered_count": 2905
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5821,
+      "g": 6,
+      "irregular": [
+        1150
+      ],
+      "depth_residues": [
+        20763507
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 58211,
+          "z": 1024,
+          "covered_count": 2908
+        },
+        {
+          "ell": 104779,
+          "z": 52586,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5839,
+      "g": 6,
+      "irregular": [
+        2308
+      ],
+      "depth_residues": [
+        28097268
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23357,
+          "z": 16,
+          "covered_count": 2918
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5861,
+      "g": 3,
+      "irregular": [
+        3554
+      ],
+      "depth_residues": [
+        23402973
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 46889,
+          "z": 256,
+          "covered_count": 2929
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5897,
+      "g": 3,
+      "irregular": [
+        2996
+      ],
+      "depth_residues": [
+        31914564
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 82559,
+          "z": 16384,
+          "covered_count": 2946
+        },
+        {
+          "ell": 141529,
+          "z": 76794,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5903,
+      "g": 5,
+      "irregular": [
+        3970,
+        5000
+      ],
+      "depth_residues": [
+        26268350,
+        22407788
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 11807,
+          "z": 4,
+          "covered_count": 2948
+        },
+        {
+          "ell": 35419,
+          "z": 64,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5923,
+      "g": 2,
+      "irregular": [
+        4240
+      ],
+      "depth_residues": [
+        8043434
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 130307,
+          "z": 24480,
+          "covered_count": 2959
+        },
+        {
+          "ell": 177691,
+          "z": 132802,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5927,
+      "g": 5,
+      "irregular": [
+        3642
+      ],
+      "depth_residues": [
+        16180710
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47417,
+          "z": 256,
+          "covered_count": 2962
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5939,
+      "g": 2,
+      "irregular": [
+        342,
+        5014
+      ],
+      "depth_residues": [
+        35063856,
+        3403047
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47513,
+          "z": 256,
+          "covered_count": 2968
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 5953,
+      "g": 7,
+      "irregular": [
+        3274
+      ],
+      "depth_residues": [
+        17787564
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 23813,
+          "z": 16,
+          "covered_count": 2974
+        },
+        {
+          "ell": 71437,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6007,
+      "g": 3,
+      "irregular": [
+        912
+      ],
+      "depth_residues": [
+        2414814
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24029,
+          "z": 16,
+          "covered_count": 3001
+        },
+        {
+          "ell": 108127,
+          "z": 45890,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6011,
+      "g": 2,
+      "irregular": [
+        5870
+      ],
+      "depth_residues": [
+        23683340
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 36067,
+          "z": 64,
+          "covered_count": 3004
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6037,
+      "g": 5,
+      "irregular": [
+        3396
+      ],
+      "depth_residues": [
+        11796298
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 144889,
+          "z": 114981,
+          "covered_count": 3017
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6043,
+      "g": 5,
+      "irregular": [
+        1226
+      ],
+      "depth_residues": [
+        18195473
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 132947,
+          "z": 72947,
+          "covered_count": 3020
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6091,
+      "g": 7,
+      "irregular": [
+        702
+      ],
+      "depth_residues": [
+        33774595
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 109639,
+          "z": 42866,
+          "covered_count": 3044
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6101,
+      "g": 2,
+      "irregular": [
+        2008
+      ],
+      "depth_residues": [
+        30138940
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12203,
+          "z": 4,
+          "covered_count": 3049
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6173,
+      "g": 2,
+      "irregular": [
+        5008,
+        5894
+      ],
+      "depth_residues": [
+        10876826,
+        7531060
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12347,
+          "z": 4,
+          "covered_count": 3085
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6217,
+      "g": 5,
+      "irregular": [
+        4186
+      ],
+      "depth_residues": [
+        7180635
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 62171,
+          "z": 1024,
+          "covered_count": 3107
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6247,
+      "g": 5,
+      "irregular": [
+        1492,
+        3474
+      ],
+      "depth_residues": [
+        36213859,
+        7646328
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 24989,
+          "z": 16,
+          "covered_count": 3122
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6257,
+      "g": 3,
+      "irregular": [
+        4272
+      ],
+      "depth_residues": [
+        15461047
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 125141,
+          "z": 47448,
+          "covered_count": 3127
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6263,
+      "g": 5,
+      "irregular": [
+        3286,
+        4226
+      ],
+      "depth_residues": [
+        31659465,
+        10014537
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12527,
+          "z": 4,
+          "covered_count": 3129
+        },
+        {
+          "ell": 37579,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6287,
+      "g": 7,
+      "irregular": [
+        4452,
+        5034
+      ],
+      "depth_residues": [
+        22708644,
+        16710846
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 88019,
+          "z": 16384,
+          "covered_count": 3142
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6317,
+      "g": 2,
+      "irregular": [
+        2354
+      ],
+      "depth_residues": [
+        20340740
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 126341,
+          "z": 37848,
+          "covered_count": 3157
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6329,
+      "g": 3,
+      "irregular": [
+        5102
+      ],
+      "depth_residues": [
+        23069205
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12659,
+          "z": 4,
+          "covered_count": 3163
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6337,
+      "g": 10,
+      "irregular": [
+        1956
+      ],
+      "depth_residues": [
+        12775392
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25349,
+          "z": 16,
+          "covered_count": 3166
+        },
+        {
+          "ell": 114067,
+          "z": 34010,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6343,
+      "g": 3,
+      "irregular": [
+        750,
+        5820
+      ],
+      "depth_residues": [
+        28162920,
+        30909439
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25373,
+          "z": 16,
+          "covered_count": 3170
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6367,
+      "g": 3,
+      "irregular": [
+        1190
+      ],
+      "depth_residues": [
+        10868469
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 25469,
+          "z": 16,
+          "covered_count": 3182
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6373,
+      "g": 2,
+      "irregular": [
+        2838,
+        4226
+      ],
+      "depth_residues": [
+        26110181,
+        7743195
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 38239,
+          "z": 64,
+          "covered_count": 3184
+        },
+        {
+          "ell": 140207,
+          "z": 128301,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6379,
+      "g": 2,
+      "irregular": [
+        218
+      ],
+      "depth_residues": [
+        39989951
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 140339,
+          "z": 124473,
+          "covered_count": 3186
+        },
+        {
+          "ell": 178613,
+          "z": 158730,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6421,
+      "g": 6,
+      "irregular": [
+        438
+      ],
+      "depth_residues": [
+        15384716
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 141263,
+          "z": 97677,
+          "covered_count": 3209
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6449,
+      "g": 3,
+      "irregular": [
+        4884,
+        5830
+      ],
+      "depth_residues": [
+        26389308,
+        6313571
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12899,
+          "z": 4,
+          "covered_count": 3222
+        },
+        {
+          "ell": 51593,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6451,
+      "g": 3,
+      "irregular": [
+        3236
+      ],
+      "depth_residues": [
+        38486666
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 38707,
+          "z": 64,
+          "covered_count": 3224
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6491,
+      "g": 2,
+      "irregular": [
+        346
+      ],
+      "depth_residues": [
+        2758675
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 12983,
+          "z": 4,
+          "covered_count": 3243
+        },
+        {
+          "ell": 51929,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6521,
+      "g": 6,
+      "irregular": [
+        236
+      ],
+      "depth_residues": [
+        22412677
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 13043,
+          "z": 4,
+          "covered_count": 3259
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6529,
+      "g": 7,
+      "irregular": [
+        1564
+      ],
+      "depth_residues": [
+        9499695
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 182813,
+          "z": 65972,
+          "covered_count": 3263
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6547,
+      "g": 2,
+      "irregular": [
+        734
+      ],
+      "depth_residues": [
+        23582294
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26189,
+          "z": 16,
+          "covered_count": 3272
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6569,
+      "g": 3,
+      "irregular": [
+        1692,
+        1776
+      ],
+      "depth_residues": [
+        13315363,
+        29507948
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 52553,
+          "z": 256,
+          "covered_count": 3282
+        },
+        {
+          "ell": 91967,
+          "z": 16384,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6571,
+      "g": 3,
+      "irregular": [
+        1744
+      ],
+      "depth_residues": [
+        21493741
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 78853,
+          "z": 4096,
+          "covered_count": 3284
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6577,
+      "g": 5,
+      "irregular": [
+        1312
+      ],
+      "depth_residues": [
+        34739714
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 26309,
+          "z": 16,
+          "covered_count": 3285
+        },
+        {
+          "ell": 118387,
+          "z": 25370,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6619,
+      "g": 2,
+      "irregular": [
+        1952,
+        3170
+      ],
+      "depth_residues": [
+        32697860,
+        12907050
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 66191,
+          "z": 1024,
+          "covered_count": 3308
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6659,
+      "g": 2,
+      "irregular": [
+        2950,
+        4014
+      ],
+      "depth_residues": [
+        41991654,
+        32629100
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 279679,
+          "z": 263960,
+          "covered_count": 3328
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6689,
+      "g": 3,
+      "irregular": [
+        5252
+      ],
+      "depth_residues": [
+        42067121
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 133781,
+          "z": 112109,
+          "covered_count": 3343
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6701,
+      "g": 2,
+      "irregular": [
+        5484
+      ],
+      "depth_residues": [
+        28157602
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 53609,
+          "z": 256,
+          "covered_count": 3346
+        },
+        {
+          "ell": 120619,
+          "z": 20906,
+          "covered_count": 3
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6733,
+      "g": 2,
+      "irregular": [
+        1690
+      ],
+      "depth_residues": [
+        24036810
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 228923,
+          "z": 113726,
+          "covered_count": 3363
+        },
+        {
+          "ell": 403981,
+          "z": 116300,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6763,
+      "g": 2,
+      "irregular": [
+        4144,
+        6218,
+        6230
+      ],
+      "depth_residues": [
+        32820839,
+        43945974,
+        4429765
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 67631,
+          "z": 1024,
+          "covered_count": 3379
+        },
+        {
+          "ell": 81157,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6779,
+      "g": 2,
+      "irregular": [
+        3994
+      ],
+      "depth_residues": [
+        18181278
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 81349,
+          "z": 4096,
+          "covered_count": 3388
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6793,
+      "g": 10,
+      "irregular": [
+        2686
+      ],
+      "depth_residues": [
+        40506659
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 40759,
+          "z": 64,
+          "covered_count": 3394
+        },
+        {
+          "ell": 67931,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6823,
+      "g": 3,
+      "irregular": [
+        4952
+      ],
+      "depth_residues": [
+        41053991
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 40939,
+          "z": 64,
+          "covered_count": 3410
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6827,
+      "g": 2,
+      "irregular": [
+        4108
+      ],
+      "depth_residues": [
+        12739182
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 54617,
+          "z": 256,
+          "covered_count": 3412
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6833,
+      "g": 3,
+      "irregular": [
+        2254,
+        5144
+      ],
+      "depth_residues": [
+        22091089,
+        24810623
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 163993,
+          "z": 49930,
+          "covered_count": 3415
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6857,
+      "g": 3,
+      "irregular": [
+        6676
+      ],
+      "depth_residues": [
+        28291982
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 41143,
+          "z": 64,
+          "covered_count": 3427
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6863,
+      "g": 5,
+      "irregular": [
+        6406
+      ],
+      "depth_residues": [
+        24967594
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 41179,
+          "z": 64,
+          "covered_count": 3429
+        },
+        {
+          "ell": 178439,
+          "z": 15800,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6949,
+      "g": 2,
+      "irregular": [
+        2432
+      ],
+      "depth_residues": [
+        26948222
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 69491,
+          "z": 1024,
+          "covered_count": 3473
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6971,
+      "g": 2,
+      "irregular": [
+        2010
+      ],
+      "depth_residues": [
+        16653719
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 83653,
+          "z": 4096,
+          "covered_count": 3484
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 6997,
+      "g": 5,
+      "irregular": [
+        1746
+      ],
+      "depth_residues": [
+        43577316
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 41983,
+          "z": 64,
+          "covered_count": 3496
+        },
+        {
+          "ell": 111953,
+          "z": 65536,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7001,
+      "g": 3,
+      "irregular": [
+        4842
+      ],
+      "depth_residues": [
+        29215173
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56009,
+          "z": 256,
+          "covered_count": 3499
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7039,
+      "g": 3,
+      "irregular": [
+        1454
+      ],
+      "depth_residues": [
+        35328741
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 126703,
+          "z": 8738,
+          "covered_count": 3518
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7057,
+      "g": 5,
+      "irregular": [
+        4154,
+        4972
+      ],
+      "depth_residues": [
+        42137347,
+        27748124
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28229,
+          "z": 16,
+          "covered_count": 3527
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7069,
+      "g": 2,
+      "irregular": [
+        1478,
+        2570
+      ],
+      "depth_residues": [
+        24253739,
+        27505479
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 28277,
+          "z": 16,
+          "covered_count": 3533
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7109,
+      "g": 2,
+      "irregular": [
+        290
+      ],
+      "depth_residues": [
+        41253527
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56873,
+          "z": 256,
+          "covered_count": 3553
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7121,
+      "g": 3,
+      "irregular": [
+        1502
+      ],
+      "depth_residues": [
+        29601997
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14243,
+          "z": 4,
+          "covered_count": 3559
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7127,
+      "g": 5,
+      "irregular": [
+        6798
+      ],
+      "depth_residues": [
+        15700781
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 128287,
+          "z": 5570,
+          "covered_count": 3561
+        },
+        {
+          "ell": 171049,
+          "z": 14414,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7177,
+      "g": 10,
+      "irregular": [
+        962
+      ],
+      "depth_residues": [
+        40908900
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 43063,
+          "z": 64,
+          "covered_count": 3587
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7187,
+      "g": 2,
+      "irregular": [
+        3906
+      ],
+      "depth_residues": [
+        28532390
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 172489,
+          "z": 45783,
+          "covered_count": 3592
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7207,
+      "g": 3,
+      "irregular": [
+        1670,
+        5774
+      ],
+      "depth_residues": [
+        14399586,
+        5996224
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 172969,
+          "z": 172192,
+          "covered_count": 3601
+        },
+        {
+          "ell": 201797,
+          "z": 45446,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7211,
+      "g": 2,
+      "irregular": [
+        898
+      ],
+      "depth_residues": [
+        19217315
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 14423,
+          "z": 4,
+          "covered_count": 3603
+        },
+        {
+          "ell": 57689,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7213,
+      "g": 5,
+      "irregular": [
+        1436,
+        6930
+      ],
+      "depth_residues": [
+        2748153,
+        37659073
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 432781,
+          "z": 360248,
+          "covered_count": 3605
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7229,
+      "g": 2,
+      "irregular": [
+        6236
+      ],
+      "depth_residues": [
+        4142217
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 101207,
+          "z": 16384,
+          "covered_count": 3613
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7309,
+      "g": 6,
+      "irregular": [
+        324
+      ],
+      "depth_residues": [
+        7732922
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 73091,
+          "z": 1024,
+          "covered_count": 3653
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7321,
+      "g": 7,
+      "irregular": [
+        348
+      ],
+      "depth_residues": [
+        37388347
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 87853,
+          "z": 4096,
+          "covered_count": 3659
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7351,
+      "g": 6,
+      "irregular": [
+        1466
+      ],
+      "depth_residues": [
+        53147730
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 117617,
+          "z": 65536,
+          "covered_count": 3673
+        },
+        {
+          "ell": 264637,
+          "z": 128398,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7411,
+      "g": 2,
+      "irregular": [
+        4712
+      ],
+      "depth_residues": [
+        17223164
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 207509,
+          "z": 126319,
+          "covered_count": 3703
+        },
+        {
+          "ell": 266797,
+          "z": 39852,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7459,
+      "g": 2,
+      "irregular": [
+        5286
+      ],
+      "depth_residues": [
+        3520648
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 29837,
+          "z": 16,
+          "covered_count": 3727
+        },
+        {
+          "ell": 134263,
+          "z": 127881,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7487,
+      "g": 5,
+      "irregular": [
+        2500
+      ],
+      "depth_residues": [
+        21023496
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 179689,
+          "z": 66139,
+          "covered_count": 3741
+        },
+        {
+          "ell": 224611,
+          "z": 101244,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7489,
+      "g": 7,
+      "irregular": [
+        4250
+      ],
+      "depth_residues": [
+        30772301
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 74891,
+          "z": 1024,
+          "covered_count": 3743
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7499,
+      "g": 2,
+      "irregular": [
+        3642
+      ],
+      "depth_residues": [
+        28383715
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 89989,
+          "z": 4096,
+          "covered_count": 3748
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7507,
+      "g": 2,
+      "irregular": [
+        6924
+      ],
+      "depth_residues": [
+        43202785
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 30029,
+          "z": 16,
+          "covered_count": 3752
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7537,
+      "g": 7,
+      "irregular": [
+        2264
+      ],
+      "depth_residues": [
+        42764938
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 271333,
+          "z": 53158,
+          "covered_count": 3763
+        },
+        {
+          "ell": 527591,
+          "z": 239838,
+          "covered_count": 4
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7547,
+      "g": 2,
+      "irregular": [
+        5644
+      ],
+      "depth_residues": [
+        14739291
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 271693,
+          "z": 166246,
+          "covered_count": 3772
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7559,
+      "g": 13,
+      "irregular": [
+        116
+      ],
+      "depth_residues": [
+        32617085
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 90709,
+          "z": 4096,
+          "covered_count": 3776
+        },
+        {
+          "ell": 514013,
+          "z": 23156,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7591,
+      "g": 6,
+      "irregular": [
+        2620
+      ],
+      "depth_residues": [
+        7780775
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 318823,
+          "z": 234145,
+          "covered_count": 3794
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7607,
+      "g": 5,
+      "irregular": [
+        3594
+      ],
+      "depth_residues": [
+        52100343
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 228211,
+          "z": 9069,
+          "covered_count": 3801
+        },
+        {
+          "ell": 289067,
+          "z": 49706,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7643,
+      "g": 2,
+      "irregular": [
+        5026
+      ],
+      "depth_residues": [
+        2682693
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15287,
+          "z": 4,
+          "covered_count": 3819
+        },
+        {
+          "ell": 198719,
+          "z": 140561,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7681,
+      "g": 17,
+      "irregular": [
+        368
+      ],
+      "depth_residues": [
+        7780853
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 92173,
+          "z": 4096,
+          "covered_count": 3839
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7687,
+      "g": 6,
+      "irregular": [
+        1246,
+        3216,
+        6516
+      ],
+      "depth_residues": [
+        31362960,
+        14397751,
+        20093818
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 76871,
+          "z": 1024,
+          "covered_count": 3842
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7691,
+      "g": 2,
+      "irregular": [
+        2218
+      ],
+      "depth_residues": [
+        50906729
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15383,
+          "z": 4,
+          "covered_count": 3844
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7727,
+      "g": 5,
+      "irregular": [
+        950,
+        3756
+      ],
+      "depth_residues": [
+        13483615,
+        32607940
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 108179,
+          "z": 16384,
+          "covered_count": 3862
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7817,
+      "g": 3,
+      "irregular": [
+        7346
+      ],
+      "depth_residues": [
+        23114869
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 234511,
+          "z": 150466,
+          "covered_count": 3907
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7823,
+      "g": 5,
+      "irregular": [
+        3298
+      ],
+      "depth_residues": [
+        16889857
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15647,
+          "z": 4,
+          "covered_count": 3909
+        },
+        {
+          "ell": 344213,
+          "z": 28826,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7829,
+      "g": 2,
+      "irregular": [
+        1392
+      ],
+      "depth_residues": [
+        44077270
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 62633,
+          "z": 256,
+          "covered_count": 3912
+        },
+        {
+          "ell": 93949,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7853,
+      "g": 2,
+      "irregular": [
+        3494
+      ],
+      "depth_residues": [
+        11111995
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47119,
+          "z": 64,
+          "covered_count": 3925
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7901,
+      "g": 2,
+      "irregular": [
+        2472,
+        4286
+      ],
+      "depth_residues": [
+        916516,
+        58743935
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 15803,
+          "z": 4,
+          "covered_count": 3949
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7907,
+      "g": 2,
+      "irregular": [
+        584
+      ],
+      "depth_residues": [
+        30022879
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 142327,
+          "z": 119817,
+          "covered_count": 3952
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7919,
+      "g": 7,
+      "irregular": [
+        3888
+      ],
+      "depth_residues": [
+        44591889
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 63353,
+          "z": 256,
+          "covered_count": 3958
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7927,
+      "g": 3,
+      "irregular": [
+        6448
+      ],
+      "depth_residues": [
+        44200952
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47563,
+          "z": 64,
+          "covered_count": 3961
+        },
+        {
+          "ell": 190249,
+          "z": 35304,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7937,
+      "g": 3,
+      "irregular": [
+        3980
+      ],
+      "depth_residues": [
+        34041793
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47623,
+          "z": 64,
+          "covered_count": 3967
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7949,
+      "g": 2,
+      "irregular": [
+        2506,
+        3436
+      ],
+      "depth_residues": [
+        39204468,
+        930033
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 158981,
+          "z": 94690,
+          "covered_count": 3972
+        },
+        {
+          "ell": 238471,
+          "z": 145382,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7951,
+      "g": 6,
+      "irregular": [
+        4328
+      ],
+      "depth_residues": [
+        34920792
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 95413,
+          "z": 4096,
+          "covered_count": 3974
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 7963,
+      "g": 5,
+      "irregular": [
+        4748
+      ],
+      "depth_residues": [
+        21125839
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 47779,
+          "z": 64,
+          "covered_count": 3980
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8011,
+      "g": 14,
+      "irregular": [
+        622
+      ],
+      "depth_residues": [
+        17944640
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 80111,
+          "z": 1024,
+          "covered_count": 4004
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8039,
+      "g": 11,
+      "irregular": [
+        6636
+      ],
+      "depth_residues": [
+        15089203
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 96469,
+          "z": 4096,
+          "covered_count": 4018
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8059,
+      "g": 3,
+      "irregular": [
+        874
+      ],
+      "depth_residues": [
+        4593630
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 32237,
+          "z": 16,
+          "covered_count": 4028
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8069,
+      "g": 2,
+      "irregular": [
+        5354
+      ],
+      "depth_residues": [
+        3050082
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 16139,
+          "z": 4,
+          "covered_count": 4033
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8087,
+      "g": 5,
+      "irregular": [
+        5558
+      ],
+      "depth_residues": [
+        32897916
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 48523,
+          "z": 64,
+          "covered_count": 4042
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8089,
+      "g": 17,
+      "irregular": [
+        44,
+        3906
+      ],
+      "depth_residues": [
+        19753338,
+        41528926
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 145603,
+          "z": 116541,
+          "covered_count": 4043
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8101,
+      "g": 6,
+      "irregular": [
+        5968,
+        7898
+      ],
+      "depth_residues": [
+        49318888,
+        26247240
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 97213,
+          "z": 4096,
+          "covered_count": 4048
+        },
+        {
+          "ell": 145819,
+          "z": 116325,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8123,
+      "g": 2,
+      "irregular": [
+        5906
+      ],
+      "depth_residues": [
+        32248310
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 113723,
+          "z": 16384,
+          "covered_count": 4060
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8161,
+      "g": 7,
+      "irregular": [
+        2424,
+        2758
+      ],
+      "depth_residues": [
+        40307179,
+        21022736
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 81611,
+          "z": 1024,
+          "covered_count": 4079
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8179,
+      "g": 2,
+      "irregular": [
+        5354
+      ],
+      "depth_residues": [
+        66503449
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 32717,
+          "z": 16,
+          "covered_count": 4088
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8191,
+      "g": 17,
+      "irregular": [
+        7680
+      ],
+      "depth_residues": [
+        49752134
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 376787,
+          "z": 289794,
+          "covered_count": 4093
+        },
+        {
+          "ell": 491461,
+          "z": 260886,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8209,
+      "g": 7,
+      "irregular": [
+        8056
+      ],
+      "depth_residues": [
+        35150938
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 246271,
+          "z": 264,
+          "covered_count": 4103
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8219,
+      "g": 2,
+      "irregular": [
+        5014
+      ],
+      "depth_residues": [
+        44588075
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 115067,
+          "z": 16384,
+          "covered_count": 4108
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8221,
+      "g": 2,
+      "irregular": [
+        4900
+      ],
+      "depth_residues": [
+        48257270
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 230189,
+          "z": 35082,
+          "covered_count": 4109
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8231,
+      "g": 11,
+      "irregular": [
+        4806
+      ],
+      "depth_residues": [
+        29038968
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 98773,
+          "z": 4096,
+          "covered_count": 4113
+        },
+        {
+          "ell": 164621,
+          "z": 60850,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8293,
+      "g": 2,
+      "irregular": [
+        5784
+      ],
+      "depth_residues": [
+        3250856
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 132689,
+          "z": 65536,
+          "covered_count": 4145
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8317,
+      "g": 6,
+      "irregular": [
+        7172
+      ],
+      "depth_residues": [
+        44537535
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 133073,
+          "z": 65536,
+          "covered_count": 4157
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8369,
+      "g": 3,
+      "irregular": [
+        7398,
+        8348
+      ],
+      "depth_residues": [
+        3791157,
+        14988879
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 117167,
+          "z": 16384,
+          "covered_count": 4182
+        },
+        {
+          "ell": 167381,
+          "z": 44290,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8419,
+      "g": 3,
+      "irregular": [
+        174,
+        2658
+      ],
+      "depth_residues": [
+        61568147,
+        59640196
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 84191,
+          "z": 1024,
+          "covered_count": 4208
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8429,
+      "g": 2,
+      "irregular": [
+        2478
+      ],
+      "depth_residues": [
+        67086411
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 67433,
+          "z": 256,
+          "covered_count": 4213
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8443,
+      "g": 2,
+      "irregular": [
+        1894
+      ],
+      "depth_residues": [
+        50294951
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 33773,
+          "z": 16,
+          "covered_count": 4219
+        },
+        {
+          "ell": 84431,
+          "z": 1024,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8447,
+      "g": 5,
+      "irregular": [
+        1300
+      ],
+      "depth_residues": [
+        29083021
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 50683,
+          "z": 64,
+          "covered_count": 4221
+        },
+        {
+          "ell": 67577,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8467,
+      "g": 2,
+      "irregular": [
+        2368
+      ],
+      "depth_residues": [
+        5368078
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 152407,
+          "z": 109737,
+          "covered_count": 4232
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8527,
+      "g": 5,
+      "irregular": [
+        2442
+      ],
+      "depth_residues": [
+        17591201
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 153487,
+          "z": 108657,
+          "covered_count": 4262
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8537,
+      "g": 3,
+      "irregular": [
+        6806,
+        7190
+      ],
+      "depth_residues": [
+        53800174,
+        2663544
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 170741,
+          "z": 24130,
+          "covered_count": 4267
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8573,
+      "g": 2,
+      "irregular": [
+        3562
+      ],
+      "depth_residues": [
+        9155964
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 51439,
+          "z": 64,
+          "covered_count": 4285
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8597,
+      "g": 2,
+      "irregular": [
+        2846
+      ],
+      "depth_residues": [
+        10092878
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 68777,
+          "z": 256,
+          "covered_count": 4297
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8599,
+      "g": 3,
+      "irregular": [
+        482
+      ],
+      "depth_residues": [
+        26871875
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 85991,
+          "z": 1024,
+          "covered_count": 4298
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8609,
+      "g": 3,
+      "irregular": [
+        6070,
+        6778
+      ],
+      "depth_residues": [
+        47444199,
+        52377156
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 172181,
+          "z": 15490,
+          "covered_count": 4302
+        },
+        {
+          "ell": 275489,
+          "z": 93786,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8623,
+      "g": 3,
+      "irregular": [
+        4592
+      ],
+      "depth_residues": [
+        63103114
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 206953,
+          "z": 14023,
+          "covered_count": 4309
+        },
+        {
+          "ell": 258691,
+          "z": 174174,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8627,
+      "g": 2,
+      "irregular": [
+        1206
+      ],
+      "depth_residues": [
+        53970512
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 120779,
+          "z": 16384,
+          "covered_count": 4312
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8629,
+      "g": 6,
+      "irregular": [
+        3170
+      ],
+      "depth_residues": [
+        37285909
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 86291,
+          "z": 1024,
+          "covered_count": 4313
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8641,
+      "g": 17,
+      "irregular": [
+        3944
+      ],
+      "depth_residues": [
+        2721915
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 155539,
+          "z": 106605,
+          "covered_count": 4319
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8647,
+      "g": 3,
+      "irregular": [
+        5700
+      ],
+      "depth_residues": [
+        15201426
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 34589,
+          "z": 16,
+          "covered_count": 4322
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8663,
+      "g": 5,
+      "irregular": [
+        1698
+      ],
+      "depth_residues": [
+        33309235
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 17327,
+          "z": 4,
+          "covered_count": 4330
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8669,
+      "g": 2,
+      "irregular": [
+        2904
+      ],
+      "depth_residues": [
+        69984837
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 121367,
+          "z": 16384,
+          "covered_count": 4332
+        },
+        {
+          "ell": 208057,
+          "z": 132656,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8677,
+      "g": 2,
+      "irregular": [
+        2658,
+        6794
+      ],
+      "depth_residues": [
+        12434141,
+        22733740
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 86771,
+          "z": 1024,
+          "covered_count": 4337
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8689,
+      "g": 13,
+      "irregular": [
+        5744
+      ],
+      "depth_residues": [
+        68981971
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 34757,
+          "z": 16,
+          "covered_count": 4343
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8719,
+      "g": 3,
+      "irregular": [
+        6432
+      ],
+      "depth_residues": [
+        75192656
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 34877,
+          "z": 16,
+          "covered_count": 4357
+        },
+        {
+          "ell": 156943,
+          "z": 105201,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8731,
+      "g": 2,
+      "irregular": [
+        6654,
+        7274
+      ],
+      "depth_residues": [
+        55773628,
+        14266454
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 52387,
+          "z": 64,
+          "covered_count": 4364
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8747,
+      "g": 2,
+      "irregular": [
+        2688
+      ],
+      "depth_residues": [
+        61141530
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 209929,
+          "z": 192825,
+          "covered_count": 4372
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8753,
+      "g": 3,
+      "irregular": [
+        1050,
+        4784
+      ],
+      "depth_residues": [
+        13050723,
+        31029385
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 105037,
+          "z": 4096,
+          "covered_count": 4375
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8779,
+      "g": 11,
+      "irregular": [
+        1072
+      ],
+      "depth_residues": [
+        76368521
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 35117,
+          "z": 16,
+          "covered_count": 4386
+        },
+        {
+          "ell": 193139,
+          "z": 138385,
+          "covered_count": 2
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8821,
+      "g": 2,
+      "irregular": [
+        2358
+      ],
+      "depth_residues": [
+        62152766
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 88211,
+          "z": 1024,
+          "covered_count": 4409
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8831,
+      "g": 7,
+      "irregular": [
+        1552,
+        2620,
+        3830
+      ],
+      "depth_residues": [
+        68254799,
+        35315169,
+        44525902
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 158959,
+          "z": 103185,
+          "covered_count": 4413
+        },
+        {
+          "ell": 264931,
+          "z": 241412,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8837,
+      "g": 2,
+      "irregular": [
+        4212,
+        4374
+      ],
+      "depth_residues": [
+        14041993,
+        11214153
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 123719,
+          "z": 16384,
+          "covered_count": 4417
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8839,
+      "g": 3,
+      "irregular": [
+        5584
+      ],
+      "depth_residues": [
+        26490483
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 424273,
+          "z": 232588,
+          "covered_count": 4417
+        },
+        {
+          "ell": 512663,
+          "z": 283590,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8849,
+      "g": 3,
+      "irregular": [
+        6638
+      ],
+      "depth_residues": [
+        54748763
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 70793,
+          "z": 256,
+          "covered_count": 4422
+        },
+        {
+          "ell": 106189,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8893,
+      "g": 5,
+      "irregular": [
+        5336
+      ],
+      "depth_residues": [
+        42668614
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 35573,
+          "z": 16,
+          "covered_count": 4445
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8923,
+      "g": 2,
+      "irregular": [
+        2382,
+        5614
+      ],
+      "depth_residues": [
+        22441345,
+        71928303
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 89231,
+          "z": 1024,
+          "covered_count": 4459
+        },
+        {
+          "ell": 107077,
+          "z": 4096,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8929,
+      "g": 11,
+      "irregular": [
+        4126
+      ],
+      "depth_residues": [
+        2357256
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 160723,
+          "z": 101421,
+          "covered_count": 4462
+        },
+        {
+          "ell": 196439,
+          "z": 69085,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8933,
+      "g": 2,
+      "irregular": [
+        4442
+      ],
+      "depth_residues": [
+        65541421
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 107197,
+          "z": 4096,
+          "covered_count": 4465
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8951,
+      "g": 13,
+      "irregular": [
+        7404
+      ],
+      "depth_residues": [
+        73747289
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 17903,
+          "z": 4,
+          "covered_count": 4474
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 8999,
+      "g": 7,
+      "irregular": [
+        572
+      ],
+      "depth_residues": [
+        54218975
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 71993,
+          "z": 256,
+          "covered_count": 4497
+        },
+        {
+          "ell": 161983,
+          "z": 100161,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9011,
+      "g": 2,
+      "irregular": [
+        4052,
+        4294,
+        5444
+      ],
+      "depth_residues": [
+        31655643,
+        32214325,
+        42162469
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 72089,
+          "z": 256,
+          "covered_count": 4503
+        },
+        {
+          "ell": 180221,
+          "z": 147471,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9013,
+      "g": 5,
+      "irregular": [
+        8214
+      ],
+      "depth_residues": [
+        72437481
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 324469,
+          "z": 187226,
+          "covered_count": 4505
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9041,
+      "g": 3,
+      "irregular": [
+        4972
+      ],
+      "depth_residues": [
+        42456536
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 162739,
+          "z": 99405,
+          "covered_count": 4519
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9043,
+      "g": 3,
+      "irregular": [
+        6204
+      ],
+      "depth_residues": [
+        6845551
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 108517,
+          "z": 4096,
+          "covered_count": 4519
+        },
+        {
+          "ell": 217033,
+          "z": 65675,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9059,
+      "g": 2,
+      "irregular": [
+        8100
+      ],
+      "depth_residues": [
+        79320604
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 18119,
+          "z": 4,
+          "covered_count": 4528
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9103,
+      "g": 6,
+      "irregular": [
+        8996
+      ],
+      "depth_residues": [
+        15019950
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 309503,
+          "z": 286163,
+          "covered_count": 4549
+        },
+        {
+          "ell": 418739,
+          "z": 268600,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9133,
+      "g": 6,
+      "irregular": [
+        3498,
+        9104
+      ],
+      "depth_residues": [
+        77000323,
+        14603667
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 54799,
+          "z": 64,
+          "covered_count": 4565
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9137,
+      "g": 3,
+      "irregular": [
+        5160,
+        5396
+      ],
+      "depth_residues": [
+        63483876,
+        39298237
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 237563,
+          "z": 116098,
+          "covered_count": 4566
+        },
+        {
+          "ell": 402029,
+          "z": 47916,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9199,
+      "g": 3,
+      "irregular": [
+        1964
+      ],
+      "depth_residues": [
+        5427410
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 496747,
+          "z": 195895,
+          "covered_count": 4597
+        },
+        {
+          "ell": 533543,
+          "z": 265421,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9221,
+      "g": 2,
+      "irregular": [
+        4802,
+        8470
+      ],
+      "depth_residues": [
+        23319909,
+        67248753
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 18443,
+          "z": 4,
+          "covered_count": 4608
+        },
+        {
+          "ell": 295073,
+          "z": 179781,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9277,
+      "g": 5,
+      "irregular": [
+        2422
+      ],
+      "depth_residues": [
+        8599779
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 55663,
+          "z": 64,
+          "covered_count": 4637
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9311,
+      "g": 7,
+      "irregular": [
+        9300
+      ],
+      "depth_residues": [
+        25325920
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 74489,
+          "z": 256,
+          "covered_count": 4654
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9323,
+      "g": 2,
+      "irregular": [
+        1512,
+        7226
+      ],
+      "depth_residues": [
+        8614452,
+        63629475
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 130523,
+          "z": 16384,
+          "covered_count": 4660
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9337,
+      "g": 5,
+      "irregular": [
+        5726
+      ],
+      "depth_residues": [
+        72380424
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 93371,
+          "z": 1024,
+          "covered_count": 4667
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9349,
+      "g": 2,
+      "irregular": [
+        28
+      ],
+      "depth_residues": [
+        24101722
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 37397,
+          "z": 16,
+          "covered_count": 4673
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9377,
+      "g": 3,
+      "irregular": [
+        1596,
+        2118
+      ],
+      "depth_residues": [
+        29434403,
+        4257158
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56263,
+          "z": 64,
+          "covered_count": 4687
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9413,
+      "g": 3,
+      "irregular": [
+        6674
+      ],
+      "depth_residues": [
+        27382417
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56479,
+          "z": 64,
+          "covered_count": 4705
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9431,
+      "g": 7,
+      "irregular": [
+        2766,
+        3920
+      ],
+      "depth_residues": [
+        18409312,
+        39864837
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 113173,
+          "z": 4096,
+          "covered_count": 4714
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9433,
+      "g": 5,
+      "irregular": [
+        178,
+        9026
+      ],
+      "depth_residues": [
+        26987813,
+        56390474
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 56599,
+          "z": 64,
+          "covered_count": 4715
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9463,
+      "g": 3,
+      "irregular": [
+        3760
+      ],
+      "depth_residues": [
+        35656584
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 37853,
+          "z": 16,
+          "covered_count": 4729
+        },
+        {
+          "ell": 56779,
+          "z": 64,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9467,
+      "g": 2,
+      "irregular": [
+        1598
+      ],
+      "depth_residues": [
+        76294553
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 359747,
+          "z": 260702,
+          "covered_count": 4731
+        },
+        {
+          "ell": 454417,
+          "z": 388324,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9473,
+      "g": 3,
+      "irregular": [
+        6156
+      ],
+      "depth_residues": [
+        79033239
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 18947,
+          "z": 4,
+          "covered_count": 4735
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9511,
+      "g": 3,
+      "irregular": [
+        1132
+      ],
+      "depth_residues": [
+        38424440
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 95111,
+          "z": 1024,
+          "covered_count": 4753
+        },
+        {
+          "ell": 380441,
+          "z": 234999,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9533,
+      "g": 2,
+      "irregular": [
+        3122
+      ],
+      "depth_residues": [
+        47769863
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 228793,
+          "z": 75327,
+          "covered_count": 4765
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9539,
+      "g": 2,
+      "irregular": [
+        1060,
+        9172
+      ],
+      "depth_residues": [
+        58693467,
+        64283321
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19079,
+          "z": 4,
+          "covered_count": 4768
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9613,
+      "g": 2,
+      "irregular": [
+        4830
+      ],
+      "depth_residues": [
+        49670371
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 38453,
+          "z": 16,
+          "covered_count": 4805
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9631,
+      "g": 3,
+      "irregular": [
+        860
+      ],
+      "depth_residues": [
+        84059368
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 57787,
+          "z": 64,
+          "covered_count": 4813
+        },
+        {
+          "ell": 154097,
+          "z": 65536,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9677,
+      "g": 2,
+      "irregular": [
+        7094
+      ],
+      "depth_residues": [
+        2535374
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 77417,
+          "z": 256,
+          "covered_count": 4837
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9689,
+      "g": 3,
+      "irregular": [
+        3068,
+        5280
+      ],
+      "depth_residues": [
+        80748126,
+        10938881
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19379,
+          "z": 4,
+          "covered_count": 4843
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9733,
+      "g": 2,
+      "irregular": [
+        138
+      ],
+      "depth_residues": [
+        223859
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 38933,
+          "z": 16,
+          "covered_count": 4865
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9739,
+      "g": 3,
+      "irregular": [
+        3374
+      ],
+      "depth_residues": [
+        36550467
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 175303,
+          "z": 86841,
+          "covered_count": 4867
+        },
+        {
+          "ell": 214259,
+          "z": 123383,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9743,
+      "g": 5,
+      "irregular": [
+        152
+      ],
+      "depth_residues": [
+        60416343
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 136403,
+          "z": 16384,
+          "covered_count": 4870
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9767,
+      "g": 5,
+      "irregular": [
+        2410,
+        4586
+      ],
+      "depth_residues": [
+        66776979,
+        40904196
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 58603,
+          "z": 64,
+          "covered_count": 4881
+        },
+        {
+          "ell": 78137,
+          "z": 256,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9791,
+      "g": 11,
+      "irregular": [
+        7318
+      ],
+      "depth_residues": [
+        89147055
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 19583,
+          "z": 4,
+          "covered_count": 4894
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9803,
+      "g": 2,
+      "irregular": [
+        3562
+      ],
+      "depth_residues": [
+        30085407
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 235273,
+          "z": 72833,
+          "covered_count": 4900
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9811,
+      "g": 3,
+      "irregular": [
+        1366
+      ],
+      "depth_residues": [
+        75731109
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 176599,
+          "z": 85545,
+          "covered_count": 4903
+        },
+        {
+          "ell": 215843,
+          "z": 93287,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9829,
+      "g": 10,
+      "irregular": [
+        4562,
+        7548
+      ],
+      "depth_residues": [
+        79575584,
+        56467605
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 39317,
+          "z": 16,
+          "covered_count": 4913
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9833,
+      "g": 3,
+      "irregular": [
+        4234
+      ],
+      "depth_residues": [
+        16116287
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 196661,
+          "z": 65271,
+          "covered_count": 4915
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9839,
+      "g": 7,
+      "irregular": [
+        4844
+      ],
+      "depth_residues": [
+        54744196
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 78713,
+          "z": 256,
+          "covered_count": 4918
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9859,
+      "g": 2,
+      "irregular": [
+        1514,
+        3812
+      ],
+      "depth_residues": [
+        95918211,
+        34526218
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 216899,
+          "z": 73223,
+          "covered_count": 4927
+        },
+        {
+          "ell": 335207,
+          "z": 175227,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9871,
+      "g": 3,
+      "irregular": [
+        2980
+      ],
+      "depth_residues": [
+        39562968
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 98711,
+          "z": 1024,
+          "covered_count": 4934
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9883,
+      "g": 2,
+      "irregular": [
+        9622
+      ],
+      "depth_residues": [
+        66087621
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 158129,
+          "z": 65536,
+          "covered_count": 4940
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9901,
+      "g": 2,
+      "irregular": [
+        8550
+      ],
+      "depth_residues": [
+        32950528
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 59407,
+          "z": 64,
+          "covered_count": 4948
+        },
+        {
+          "ell": 217823,
+          "z": 55667,
+          "covered_count": 1
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9907,
+      "g": 2,
+      "irregular": [
+        5968
+      ],
+      "depth_residues": [
+        78978604
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 59443,
+          "z": 64,
+          "covered_count": 4952
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9923,
+      "g": 2,
+      "irregular": [
+        938
+      ],
+      "depth_residues": [
+        15261574
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 59539,
+          "z": 64,
+          "covered_count": 4960
+        }
+      ],
+      "plus_missing": []
+    },
+    {
+      "p": 9949,
+      "g": 2,
+      "irregular": [
+        4810,
+        9112
+      ],
+      "depth_residues": [
+        10138031,
+        12167627
+      ],
+      "deep": [],
+      "plus_probes": [
+        {
+          "ell": 119389,
+          "z": 4096,
+          "covered_count": 4973
+        }
+      ],
+      "plus_missing": []
+    }
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276",
+    "BERNOULLI_DEPTH_BRIDGE.md": "767f7bd583b150a5549c4956d0aad20010863e712c6e4e6b11ac3b96ace96f7b",
+    "FERMAT157_RECONSTRUCTION.md": "cc035f0f9d9ded910fad4893bc06b4ce5e05e70a1450c3319e44353f439fde05"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "Three exact identities supporting the written conditional descent; no collision-existence theorem is certified",
+  "symbolic_identities_checked": 3,
+  "old_pair_specialisation_matches": true,
+  "sha256": {
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "pair_collision_checks.py": "de49a6f2ec5b08cf3a9a66c3707f849232d2488a69fe20f7a53803040834596a",
+    "HISTORICAL_DESCENT_CONDITIONAL.md": "332970e6f43d6e5fee5dfa9683d9476588baef3e879fbeb6cc9017eb00349a87",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2"
+  }
+}

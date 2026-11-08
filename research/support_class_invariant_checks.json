@@ -1,0 +1,209 @@
+{
+  "scope": "Local field and synthetic module checks of written support invariant; no universal contradiction",
+  "finite_fields": [
+    {
+      "p": 7,
+      "N": 43,
+      "z": 41,
+      "e": 6,
+      "e_divisible_by_p": false,
+      "circular_symbols": [
+        16,
+        4
+      ],
+      "all_circular_trivial": false,
+      "accepted_root_exponents": [
+        0
+      ],
+      "scope": "Local reflection congruences only; no historical state asserted"
+    },
+    {
+      "p": 7,
+      "N": 197,
+      "z": 104,
+      "e": 28,
+      "e_divisible_by_p": true,
+      "circular_symbols": [
+        191,
+        178
+      ],
+      "all_circular_trivial": false,
+      "accepted_root_exponents": [
+        0
+      ],
+      "scope": "Local reflection congruences only; no historical state asserted"
+    },
+    {
+      "p": 7,
+      "N": 14197,
+      "z": 1054,
+      "e": 2028,
+      "e_divisible_by_p": false,
+      "circular_symbols": [
+        1,
+        1
+      ],
+      "all_circular_trivial": true,
+      "accepted_root_exponents": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scope": "Local reflection congruences only; no historical state asserted"
+    },
+    {
+      "p": 37,
+      "N": 1481,
+      "z": 1217,
+      "e": 40,
+      "e_divisible_by_p": false,
+      "circular_symbols": [
+        1148,
+        784,
+        28,
+        200,
+        1217,
+        795,
+        364,
+        1295,
+        1306,
+        784,
+        585,
+        516,
+        89,
+        1148,
+        231,
+        585,
+        585
+      ],
+      "all_circular_trivial": false,
+      "accepted_root_exponents": [
+        0
+      ],
+      "scope": "Local reflection congruences only; no historical state asserted"
+    },
+    {
+      "p": 7,
+      "N": 8,
+      "z": 2,
+      "e": 1,
+      "e_divisible_by_p": false,
+      "circular_symbols": [
+        5,
+        6
+      ],
+      "all_circular_trivial": false,
+      "accepted_root_exponents": [
+        0
+      ],
+      "scope": "Local reflection congruences only; no historical state asserted"
+    }
+  ],
+  "synthetic": {
+    "pairing_checks": 882,
+    "support_span_before": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "support_span_after": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "surviving_annihilator": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "actual_number_field": false
+  },
+  "sha256": {
+    "SUPPORT_CLASS_INVARIANT.md": "d15de16d8163cb4c46d61a3470655710b4d5a9893349affb91c9e0e513372cc6",
+    "support_class_invariant_checks.py": "1fc783fbb89d670025d020d3ec06992686822fbe4b36eead4a1c457bb191e5a1",
+    "SECOND_CASE_CIRCULAR_RESIDUE_CRITERION.md": "f15e44ac93b89dd6e4902baaa0fa613f0b0bbac0572ab7a1185617d6d16dcc30",
+    "HISTORICAL_DESCENT_CONDITIONAL.md": "332970e6f43d6e5fee5dfa9683d9476588baef3e879fbeb6cc9017eb00349a87",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "MIXED_DEPTH_RESIDUE_CRITERION.md": "0a286da682114af7a8d64edec2f5d7c38a5e219ac77a4d5f333e385dc05e13f2",
+    "BERNOULLI_DEPTH_BRIDGE.md": "767f7bd583b150a5549c4956d0aad20010863e712c6e4e6b11ac3b96ace96f7b"
+  }
+}

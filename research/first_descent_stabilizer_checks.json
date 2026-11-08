@@ -1,0 +1,147 @@
+{
+  "scope": "Exact checks of general ideal-label argument; examples are not Fermat states",
+  "cases": [
+    {
+      "p": 7,
+      "field_degree": 3,
+      "ordinary_U": [
+        2,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "norm_U": 13,
+      "pairwise_conjugate_coprimality_proved_by_norms": true,
+      "swap_pairs": [],
+      "scope": "Ordinary U=5-kappa; no Fermat factor p-th root is claimed"
+    },
+    {
+      "p": 13,
+      "field_degree": 6,
+      "ordinary_U": [
+        2,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "norm_U": 233,
+      "pairwise_conjugate_coprimality_proved_by_norms": true,
+      "swap_pairs": [
+        {
+          "collision_label": 5,
+          "galois_label": 5,
+          "common_scalar": -1
+        }
+      ],
+      "scope": "Ordinary U=5-kappa; no Fermat factor p-th root is claimed"
+    },
+    {
+      "p": 17,
+      "field_degree": 8,
+      "ordinary_U": [
+        2,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "norm_U": 1597,
+      "pairwise_conjugate_coprimality_proved_by_norms": true,
+      "swap_pairs": [
+        {
+          "collision_label": 4,
+          "galois_label": 4,
+          "common_scalar": -1
+        }
+      ],
+      "scope": "Ordinary U=5-kappa; no Fermat factor p-th root is claimed"
+    },
+    {
+      "p": 37,
+      "field_degree": 18,
+      "ordinary_U": [
+        2,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "norm_U": 24157817,
+      "pairwise_conjugate_coprimality_proved_by_norms": true,
+      "swap_pairs": [
+        {
+          "collision_label": 6,
+          "galois_label": 6,
+          "common_scalar": -1
+        }
+      ],
+      "scope": "Ordinary U=5-kappa; no Fermat factor p-th root is claimed"
+    }
+  ],
+  "conjugate_difference_norm_checks": 199,
+  "fixed_ratio_checks": 398,
+  "inverse_ratio_checks": 398,
+  "cyclic_multiset_checks": 5200,
+  "alternative_odd_order_descent_constructed": false,
+  "sha256": {
+    "FIRST_DESCENT_PROJECTIVE_STABILIZER.md": "000c3d40ab5c23978c34ef4fadb1fd7cb1b28804a1becc816b09e43187a17cc3",
+    "first_descent_stabilizer_checks.py": "1dcfebf58b344cf85c307087565a06a073e83285a456089bae787be60329bf7e",
+    "REAL_REFLECTION_PRINCIPALIZATION.md": "c209bee2948495aa33f6b8979a7c971fa7da2cf7732dbd5ff92c542a50c3745f",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "STABILIZER_SUBFIELD_NORMAL_FORM.md": "71853afd97d90353ce82ba59e375e24bf86673cef7ebb08aa7b078b923eb68e0",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2",
+    "SIGN_SWAP_INVOLUTION_DESCENT.md": "63cd3c523fbfb78e6e6e3718d2dc691f1bdec274994128513d2bce013fb684ce"
+  }
+}

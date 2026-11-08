@@ -1,0 +1,27 @@
+{
+  "scope": "Exact rational-function and exponent identities only; not a full number-field or FLT formalization.",
+  "sympy_version": "1.14.0",
+  "identities": {
+    "normalized_factor_difference": "0",
+    "pair_linear_elimination": "0",
+    "post_pair_quotient_is_real": "0",
+    "post_pair_quotient_minus_root": "0",
+    "two_linear_factors_close": "0",
+    "three_quadratic_elimination": "0",
+    "trace_difference_unit": "0",
+    "trace_two_unit": "0",
+    "first_trace_unit": "0",
+    "second_trace_unit": "0",
+    "high_even_exponent": "0",
+    "pair_difference_exponent": "0",
+    "high_factor_after_preparation": "0",
+    "lifting_depth_difference": "0",
+    "two_lifts_depth": "0",
+    "square_high_factor_exponent": "0"
+  },
+  "sha256": {
+    "REAL_REFLECTION_PRINCIPALIZATION.md": "c209bee2948495aa33f6b8979a7c971fa7da2cf7732dbd5ff92c542a50c3745f",
+    "HISTORICAL_DESCENT_CONDITIONAL.md": "332970e6f43d6e5fee5dfa9683d9476588baef3e879fbeb6cc9017eb00349a87",
+    "historical_descent_checks.py": "fbe49559f7b48d3eb172cec9e387ea28367d03eeec5a80fcdf3acae71340bbf4"
+  }
+}

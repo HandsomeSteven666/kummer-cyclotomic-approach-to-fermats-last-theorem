@@ -1,0 +1,362 @@
+{
+  "scope": "Exact finite arithmetic supporting the paper filtration and local model proofs; not integer Fermat counterexamples or full Lean verification.",
+  "trace_checks": [
+    {
+      "p": 5,
+      "traces_kappa_powers_0_through_h_minus_1": [
+        2,
+        5
+      ],
+      "formula_verified_by_newton_sums": true
+    },
+    {
+      "p": 7,
+      "traces_kappa_powers_0_through_h_minus_1": [
+        3,
+        7,
+        21
+      ],
+      "formula_verified_by_newton_sums": true
+    },
+    {
+      "p": 11,
+      "traces_kappa_powers_0_through_h_minus_1": [
+        5,
+        11,
+        33,
+        110,
+        385
+      ],
+      "formula_verified_by_newton_sums": true
+    },
+    {
+      "p": 37,
+      "traces_kappa_powers_0_through_h_minus_1": [
+        18,
+        37,
+        111,
+        370,
+        1295,
+        4662,
+        17094,
+        63492,
+        238095,
+        899470,
+        3417986,
+        13050492,
+        50026886,
+        192411100,
+        742157100,
+        2869674120,
+        11119987215,
+        43171715070
+      ],
+      "formula_verified_by_newton_sums": true
+    },
+    {
+      "p": 157,
+      "traces_kappa_powers_0_through_h_minus_1": [
+        78,
+        157,
+        471,
+        1570,
+        5495,
+        19782,
+        72534,
+        269412,
+        1010295,
+        3816670,
+        14503346,
+        55376412,
+        212276246,
+        816447100,
+        3149153100,
+        12176725320,
+        47184810615,
+        183188088270,
+        712398121050,
+        2774603208300,
+        10820952512370,
+        42253243143540,
+        165171768652020,
+        646324312116600,
+        2531436889123350,
+        9923232605363532,
+        38929604836426164,
+        152834744913376792,
+        600422212159694540,
+        2360280420213971640,
+        9283769652841621784,
+        36536125730537995408,
+        143860995063993356919,
+        566725132070276860590,
+        2233563755806385274090,
+        8806622808608033366412,
+        34737234411731687167514,
+        137071249300346657471812,
+        541070720922421016336100,
+        2136535667232124013224600,
+        8439315885566889852237170,
+        33345589596630150147863940,
+        131794473167633450584414620,
+        521047917174364804636057800,
+        2060507672462260818333501300,
+        8150452571072942792519182920,
+        32247442781201643222575897640,
+        127617539517095864668066318320,
+        505152760588504464311095843350,
+        1999992562329997266864338645100,
+        7919970546826789176782781034596,
+        31369295107039439484512191548792,
+        124270669077887010265567528058676,
+        492393217101061738788097752685320,
+        1951336082585689112975054056938120,
+        7734386654612367756882941534772912,
+        30661318523641886464785946798564044,
+        121569438356895900720028490815359192,
+        482085703829069951131147463578148520,
+        1912000927050887602791330618259097520,
+        7584270343968520824405611452427753496,
+        30088416774432492450920622483401907312,
+        119383073008232147466556018240594664496,
+        473742353207270426454587373970613748000,
+        1880164964291354504991643640445873312375,
+        7462808627494914804428370142077466378350,
+        29625088793994964829700499654913578653450,
+        117616024167203890219407953853835998833100,
+        467004801840368387635884522654937054190250,
+        1854482836293636785684526945035547142726500,
+        7364946121280443234575692724569744366828100,
+        29252321214099788621835849976460111428810200,
+        116196720378229715914514626295383220397773850,
+        461603409721734487879578652406316902950060500,
+        1833937871056620803197244916316988776585375500,
+        7286846474331639991370386467499502072299225320,
+        28955626779580990492024430436642758234662711140,
+        115070412916256923254019165111853039218269994920
+      ],
+      "formula_verified_by_newton_sums": true
+    }
+  ],
+  "local_models": [
+    {
+      "p": 5,
+      "r": 1,
+      "modulus_power": 15,
+      "y_integer_representative": 1465625624,
+      "v_p_y_plus_one": 4,
+      "equation_mod_p_to_target": true,
+      "local_pth_power_unit_tests": {
+        "x": true,
+        "y": true,
+        "x_minus_z": false,
+        "y_minus_z": false,
+        "normalized_sum": true,
+        "F_div_p": true
+      },
+      "scope": "Finite precision of the proven Q_p family; y is not asserted to solve the integer equation."
+    },
+    {
+      "p": 5,
+      "r": 2,
+      "modulus_power": 20,
+      "y_integer_representative": 7629396484374,
+      "v_p_y_plus_one": 9,
+      "equation_mod_p_to_target": true,
+      "local_pth_power_unit_tests": {
+        "x": true,
+        "y": true,
+        "x_minus_z": true,
+        "y_minus_z": true,
+        "normalized_sum": true,
+        "F_div_p": true
+      },
+      "scope": "Finite precision of the proven Q_p family; y is not asserted to solve the integer equation."
+    },
+    {
+      "p": 7,
+      "r": 2,
+      "modulus_power": 24,
+      "y_integer_representative": 96889010406,
+      "v_p_y_plus_one": 13,
+      "equation_mod_p_to_target": true,
+      "local_pth_power_unit_tests": {
+        "x": true,
+        "y": true,
+        "x_minus_z": true,
+        "y_minus_z": true,
+        "normalized_sum": true,
+        "F_div_p": true
+      },
+      "scope": "Finite precision of the proven Q_p family; y is not asserted to solve the integer equation."
+    },
+    {
+      "p": 7,
+      "r": 3,
+      "modulus_power": 31,
+      "y_integer_representative": 79792266297612000,
+      "v_p_y_plus_one": 20,
+      "equation_mod_p_to_target": true,
+      "local_pth_power_unit_tests": {
+        "x": true,
+        "y": true,
+        "x_minus_z": true,
+        "y_minus_z": true,
+        "normalized_sum": true,
+        "F_div_p": true
+      },
+      "scope": "Finite precision of the proven Q_p family; y is not asserted to solve the integer equation."
+    },
+    {
+      "p": 11,
+      "r": 2,
+      "modulus_power": 32,
+      "y_integer_representative": 7400249944258160101210,
+      "v_p_y_plus_one": 21,
+      "equation_mod_p_to_target": true,
+      "local_pth_power_unit_tests": {
+        "x": true,
+        "y": true,
+        "x_minus_z": true,
+        "y_minus_z": true,
+        "normalized_sum": true,
+        "F_div_p": true
+      },
+      "scope": "Finite precision of the proven Q_p family; y is not asserted to solve the integer equation."
+    }
+  ],
+  "unit37_root_depth_example": {
+    "p": 37,
+    "unit_u_definition": "Previously certified u=u0^36, not a global 37th power",
+    "v_definition": "v=u^37",
+    "v_zeta_basis_mod_37_cubed": [
+      30119,
+      0,
+      26011,
+      26011,
+      20535,
+      30118,
+      32856,
+      42439,
+      42439,
+      19166,
+      45177,
+      24642,
+      39701,
+      24642,
+      9583,
+      2738,
+      35594,
+      2738,
+      16428,
+      16428,
+      2738,
+      35594,
+      2738,
+      9583,
+      24642,
+      39701,
+      24642,
+      45177,
+      19166,
+      42439,
+      42439,
+      32856,
+      30118,
+      20535,
+      26011,
+      26011
+    ],
+    "v_lambda_v_minus_one": 74,
+    "v_lambda_log_u": 38,
+    "v_lambda_log_v": 74,
+    "local_power_depth_u": 1,
+    "local_power_depth_v": 2,
+    "global_37th_root_of_v_is_u_and_is_not_a_global_37th_power": true,
+    "independent_base_lift_check": true
+  },
+  "eta2_power_towers": [
+    {
+      "p": 37,
+      "v_lambda_log_eta2": 2,
+      "deduced_v_lambda_log_eta2_to_p_power": 38,
+      "deduced_v_lambda_log_eta2_to_p_squared_power": 74
+    },
+    {
+      "p": 157,
+      "v_lambda_log_eta2": 2,
+      "deduced_v_lambda_log_eta2_to_p_power": 158,
+      "deduced_v_lambda_log_eta2_to_p_squared_power": 314
+    }
+  ],
+  "prepared_norm_bound_examples": [
+    {
+      "p": 5,
+      "m": 2,
+      "norm_bound_exponent": 2,
+      "lambda_error_depth": 16,
+      "scope": "Sharpness for the norm-and-approximation assumptions only, not a historical state."
+    },
+    {
+      "p": 7,
+      "m": 2,
+      "norm_bound_exponent": 2,
+      "lambda_error_depth": 24,
+      "scope": "Sharpness for the norm-and-approximation assumptions only, not a historical state."
+    },
+    {
+      "p": 5,
+      "m": 4,
+      "norm_bound_exponent": 7,
+      "lambda_error_depth": 36,
+      "scope": "Sharpness for the norm-and-approximation assumptions only, not a historical state."
+    },
+    {
+      "p": 7,
+      "m": 6,
+      "norm_bound_exponent": 11,
+      "lambda_error_depth": 78,
+      "scope": "Sharpness for the norm-and-approximation assumptions only, not a historical state."
+    },
+    {
+      "p": 37,
+      "m": 36,
+      "norm_bound_exponent": 71,
+      "lambda_error_depth": 2628,
+      "scope": "Sharpness for the norm-and-approximation assumptions only, not a historical state."
+    }
+  ],
+  "norm_one_nonlocal_power_examples": [
+    {
+      "p": 5,
+      "log_S2_eta2_over_sigma2_eta2": 1,
+      "absolute_norm_by_galois_permutation": 1,
+      "local_pth_power": false
+    },
+    {
+      "p": 7,
+      "log_S2_eta2_over_sigma2_eta2": 3,
+      "absolute_norm_by_galois_permutation": 1,
+      "local_pth_power": false
+    },
+    {
+      "p": 13,
+      "log_S2_eta2_over_sigma2_eta2": 2,
+      "absolute_norm_by_galois_permutation": 1,
+      "local_pth_power": false
+    },
+    {
+      "p": 37,
+      "log_S2_eta2_over_sigma2_eta2": 5,
+      "absolute_norm_by_galois_permutation": 1,
+      "local_pth_power": false
+    },
+    {
+      "p": 157,
+      "log_S2_eta2_over_sigma2_eta2": 20,
+      "absolute_norm_by_galois_permutation": 1,
+      "local_pth_power": false
+    }
+  ],
+  "sha256": "064591a8a58af2c485b63dc8d5348baab04a929a6de9ed91c3d98c5e71da640c"
+}

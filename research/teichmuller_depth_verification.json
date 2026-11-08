@@ -1,0 +1,54 @@
+{
+  "prime_bound": 10000,
+  "independent_shallow_profiles": 1227,
+  "direct_irregular_depth_checks": 631,
+  "independent_plus_certificates": 497,
+  "first_case": {
+    "scope": "Exhaustive bounded prime/parameter search, not a theorem for all primes",
+    "prime_bound_inclusive": 10000,
+    "Li2_orbits": [
+      {
+        "p": 1093,
+        "orbit": [
+          2,
+          547,
+          1092
+        ],
+        "Li4_values": [
+          141,
+          617,
+          0
+        ],
+        "passes_Li2_Li4": false
+      },
+      {
+        "p": 3511,
+        "orbit": [
+          2,
+          1756,
+          3510
+        ],
+        "Li4_values": [
+          2971,
+          3241,
+          0
+        ],
+        "passes_Li2_Li4": false
+      }
+    ],
+    "prime_count": 1226,
+    "parameter_count": 5733934,
+    "Li2_orbit_count": 2,
+    "Li2_Li4_orbit_count": 0
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276",
+    "teichmuller_depth_scan.json": "b8ad4c620c26b711f63401ecd717f9bd486a6397cf9a9b1edb45ac9c7761b96a",
+    "verify_teichmuller_depth_scan.py": "488a76a26ee80a450e330e08e4c7f9fff3f5b313bf5f2e65e0e3a54980ee1be1",
+    "polylog_orbit_search.cpp": "81d7a4e5011b281bf489a31566aa14f890efe9b28401575ce55cb90e09f6a237",
+    "POLYLOG_FUNCTIONAL_REDUCTION.md": "2c58445310ca479038fb5a183e42b97f445703d2043a53d46fae41bfef2cfc17",
+    "BERNOULLI_DEPTH_BRIDGE.md": "767f7bd583b150a5549c4956d0aad20010863e712c6e4e6b11ac3b96ace96f7b",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd"
+  }
+}

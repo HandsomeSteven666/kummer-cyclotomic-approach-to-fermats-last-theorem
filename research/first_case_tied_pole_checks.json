@@ -1,0 +1,32 @@
+{
+  "six_point_orbits": 1225,
+  "nonempty_series_checks": 1225,
+  "retained_distinct_index_ties": 1805,
+  "proportional_pairs": 39,
+  "scope": "Synthetic finite-field parameters, not actual Fermat states.",
+  "dependent_three_column_example": {
+    "p": 19,
+    "terms": [
+      [
+        4,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "rank": 2
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_TIED_POLE_RESIDUES.md": "8180b23c80436b252e7793ab20c712f09e500867cded9219176cc846652e8ce0",
+    "first_case_tied_pole_checks.py": "189f72e95e5f032c2381c2b7a75081871a35555b13c6643f2fa084f101297bee",
+    "FIRST_CASE_MIXED_ORBIT_POLES.md": "cd8fa3da7d43635dd6bee4579644ca41034707d6f8cb7816e3182e3af4513a13",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b"
+  }
+}

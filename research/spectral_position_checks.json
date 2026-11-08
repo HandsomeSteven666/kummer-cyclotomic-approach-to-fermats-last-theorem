@@ -1,0 +1,1575 @@
+{
+  "scope": "Finite identities supporting the written general lemmas; synthetic spectra are not actual class groups or Fermat solutions",
+  "spectral_cases": [
+    {
+      "p": 5,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 4,
+      "bernoulli_residues": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 7,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 12,
+      "bernoulli_residues": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "p": 11,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 40,
+      "bernoulli_residues": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    {
+      "p": 13,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 60,
+      "bernoulli_residues": [
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [
+        9
+      ],
+      "voronoi_congruences_checked": 112,
+      "bernoulli_residues": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          14,
+          4
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 144,
+      "bernoulli_residues": [
+        [
+          2,
+          16
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          16,
+          15
+        ]
+      ]
+    },
+    {
+      "p": 23,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 220,
+      "bernoulli_residues": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          20,
+          15
+        ]
+      ]
+    },
+    {
+      "p": 29,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 364,
+      "bernoulli_residues": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          28
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          10,
+          26
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          26,
+          27
+        ]
+      ]
+    },
+    {
+      "p": 31,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [
+        11,
+        21
+      ],
+      "voronoi_congruences_checked": 420,
+      "bernoulli_residues": [
+        [
+          2,
+          26
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          28,
+          14
+        ]
+      ]
+    },
+    {
+      "p": 37,
+      "irregular_indices_from_exact_recurrence": [
+        32
+      ],
+      "common_zero_odd_characters": [
+        5
+      ],
+      "theta2_only_zero_odd_characters": [
+        5
+      ],
+      "voronoi_congruences_checked": 612,
+      "bernoulli_residues": [
+        [
+          2,
+          31
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          32
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          34,
+          2
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [
+        21
+      ],
+      "voronoi_congruences_checked": 760,
+      "bernoulli_residues": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          10,
+          33
+        ],
+        [
+          12,
+          31
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          26,
+          36
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          34,
+          20
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          38,
+          31
+        ]
+      ]
+    },
+    {
+      "p": 43,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [
+        15,
+        29
+      ],
+      "voronoi_congruences_checked": 840,
+      "bernoulli_residues": [
+        [
+          2,
+          36
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          6,
+          42
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          32
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          14,
+          37
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          32,
+          9
+        ],
+        [
+          34,
+          24
+        ],
+        [
+          36,
+          12
+        ],
+        [
+          38,
+          11
+        ],
+        [
+          40,
+          15
+        ]
+      ]
+    },
+    {
+      "p": 47,
+      "irregular_indices_from_exact_recurrence": [],
+      "common_zero_odd_characters": [],
+      "theta2_only_zero_odd_characters": [],
+      "voronoi_congruences_checked": 1012,
+      "bernoulli_residues": [
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          36
+        ],
+        [
+          6,
+          28
+        ],
+        [
+          8,
+          36
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          12,
+          27
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          16,
+          40
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          20,
+          41
+        ],
+        [
+          22,
+          45
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          26,
+          15
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          30,
+          4
+        ],
+        [
+          32,
+          13
+        ],
+        [
+          34,
+          27
+        ],
+        [
+          36,
+          3
+        ],
+        [
+          38,
+          40
+        ],
+        [
+          40,
+          39
+        ],
+        [
+          42,
+          24
+        ],
+        [
+          44,
+          24
+        ]
+      ]
+    },
+    {
+      "p": 59,
+      "irregular_indices_from_exact_recurrence": [
+        44
+      ],
+      "common_zero_odd_characters": [
+        15
+      ],
+      "theta2_only_zero_odd_characters": [
+        15
+      ],
+      "voronoi_congruences_checked": 1624,
+      "bernoulli_residues": [
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          57
+        ],
+        [
+          6,
+          52
+        ],
+        [
+          8,
+          57
+        ],
+        [
+          10,
+          26
+        ],
+        [
+          12,
+          49
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          16,
+          43
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          22,
+          48
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          30,
+          28
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          36,
+          45
+        ],
+        [
+          38,
+          17
+        ],
+        [
+          40,
+          6
+        ],
+        [
+          42,
+          57
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          46,
+          1
+        ],
+        [
+          48,
+          30
+        ],
+        [
+          50,
+          26
+        ],
+        [
+          52,
+          44
+        ],
+        [
+          54,
+          12
+        ],
+        [
+          56,
+          31
+        ]
+      ]
+    },
+    {
+      "p": 67,
+      "irregular_indices_from_exact_recurrence": [
+        58
+      ],
+      "common_zero_odd_characters": [
+        9
+      ],
+      "theta2_only_zero_odd_characters": [
+        9
+      ],
+      "voronoi_congruences_checked": 2112,
+      "bernoulli_residues": [
+        [
+          2,
+          56
+        ],
+        [
+          4,
+          29
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          10,
+          62
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          57
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          20,
+          42
+        ],
+        [
+          22,
+          49
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          28,
+          40
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          32,
+          9
+        ],
+        [
+          34,
+          33
+        ],
+        [
+          36,
+          49
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          42,
+          36
+        ],
+        [
+          44,
+          15
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          48,
+          63
+        ],
+        [
+          50,
+          16
+        ],
+        [
+          52,
+          63
+        ],
+        [
+          54,
+          31
+        ],
+        [
+          56,
+          32
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          60,
+          65
+        ],
+        [
+          62,
+          56
+        ],
+        [
+          64,
+          31
+        ]
+      ]
+    },
+    {
+      "p": 157,
+      "irregular_indices_from_exact_recurrence": [
+        62,
+        110
+      ],
+      "common_zero_odd_characters": [
+        47,
+        95
+      ],
+      "theta2_only_zero_odd_characters": [
+        47,
+        53,
+        95,
+        105
+      ],
+      "voronoi_congruences_checked": 12012,
+      "bernoulli_residues": [
+        [
+          2,
+          131
+        ],
+        [
+          4,
+          68
+        ],
+        [
+          6,
+          86
+        ],
+        [
+          8,
+          68
+        ],
+        [
+          10,
+          31
+        ],
+        [
+          12,
+          35
+        ],
+        [
+          14,
+          132
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          20,
+          67
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          24,
+          119
+        ],
+        [
+          26,
+          88
+        ],
+        [
+          28,
+          147
+        ],
+        [
+          30,
+          116
+        ],
+        [
+          32,
+          26
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          38,
+          58
+        ],
+        [
+          40,
+          23
+        ],
+        [
+          42,
+          33
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          46,
+          45
+        ],
+        [
+          48,
+          104
+        ],
+        [
+          50,
+          136
+        ],
+        [
+          52,
+          54
+        ],
+        [
+          54,
+          74
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          58,
+          76
+        ],
+        [
+          60,
+          50
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          64,
+          79
+        ],
+        [
+          66,
+          98
+        ],
+        [
+          68,
+          154
+        ],
+        [
+          70,
+          86
+        ],
+        [
+          72,
+          143
+        ],
+        [
+          74,
+          23
+        ],
+        [
+          76,
+          27
+        ],
+        [
+          78,
+          76
+        ],
+        [
+          80,
+          129
+        ],
+        [
+          82,
+          112
+        ],
+        [
+          84,
+          131
+        ],
+        [
+          86,
+          72
+        ],
+        [
+          88,
+          30
+        ],
+        [
+          90,
+          154
+        ],
+        [
+          92,
+          23
+        ],
+        [
+          94,
+          27
+        ],
+        [
+          96,
+          153
+        ],
+        [
+          98,
+          140
+        ],
+        [
+          100,
+          88
+        ],
+        [
+          102,
+          85
+        ],
+        [
+          104,
+          128
+        ],
+        [
+          106,
+          37
+        ],
+        [
+          108,
+          120
+        ],
+        [
+          110,
+          0
+        ],
+        [
+          112,
+          20
+        ],
+        [
+          114,
+          55
+        ],
+        [
+          116,
+          65
+        ],
+        [
+          118,
+          18
+        ],
+        [
+          120,
+          68
+        ],
+        [
+          122,
+          152
+        ],
+        [
+          124,
+          24
+        ],
+        [
+          126,
+          88
+        ],
+        [
+          128,
+          126
+        ],
+        [
+          130,
+          114
+        ],
+        [
+          132,
+          138
+        ],
+        [
+          134,
+          142
+        ],
+        [
+          136,
+          17
+        ],
+        [
+          138,
+          105
+        ],
+        [
+          140,
+          17
+        ],
+        [
+          142,
+          148
+        ],
+        [
+          144,
+          147
+        ],
+        [
+          146,
+          108
+        ],
+        [
+          148,
+          110
+        ],
+        [
+          150,
+          112
+        ],
+        [
+          152,
+          24
+        ],
+        [
+          154,
+          118
+        ]
+      ]
+    }
+  ],
+  "diagonal_stabilizer_subset_checks": 510,
+  "synthetic_cases": [
+    {
+      "p": 101,
+      "synthetic_only": true,
+      "allowed_indices": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98
+      ],
+      "spectral_gcd": 4,
+      "dependent_columns": [
+        1,
+        10
+      ],
+      "rank": 1
+    },
+    {
+      "p": 223,
+      "synthetic_only": true,
+      "allowed_odd_characters": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        25,
+        29,
+        31,
+        35,
+        37,
+        41,
+        43,
+        47,
+        49,
+        53,
+        55,
+        59,
+        61,
+        65,
+        67,
+        71,
+        73,
+        77,
+        79,
+        83,
+        85,
+        89,
+        91,
+        95,
+        97,
+        101,
+        103,
+        107,
+        109,
+        113,
+        115,
+        119,
+        121,
+        125,
+        127,
+        131,
+        133,
+        137,
+        139,
+        143,
+        145,
+        149,
+        151,
+        155,
+        157,
+        161,
+        163,
+        167,
+        169,
+        173,
+        175,
+        179,
+        181,
+        185,
+        187,
+        191,
+        193,
+        197,
+        199,
+        203,
+        205,
+        209,
+        211,
+        215,
+        217,
+        221
+      ],
+      "spectral_gcd": 2,
+      "dependent_columns": [
+        1,
+        39,
+        183
+      ],
+      "rank": 2,
+      "multiplier": 6,
+      "small_signed_columns": [
+        6,
+        11,
+        -17
+      ]
+    }
+  ],
+  "pigeonhole_examples": [
+    {
+      "p": 223,
+      "indices": [
+        1,
+        39,
+        183
+      ],
+      "multiplier": 6,
+      "small_signed_indices": [
+        6,
+        11,
+        -17
+      ]
+    },
+    {
+      "p": 257,
+      "indices": [
+        1,
+        17,
+        91
+      ],
+      "multiplier": 17,
+      "small_signed_indices": [
+        17,
+        32,
+        5
+      ]
+    },
+    {
+      "p": 421,
+      "indices": [
+        2,
+        73,
+        150
+      ],
+      "multiplier": 6,
+      "small_signed_indices": [
+        12,
+        17,
+        58
+      ]
+    },
+    {
+      "p": 4099,
+      "indices": [
+        1,
+        31,
+        209,
+        1800
+      ],
+      "multiplier": 2,
+      "small_signed_indices": [
+        2,
+        62,
+        418,
+        -499
+      ]
+    }
+  ],
+  "prefix_vandermonde_examples": [
+    {
+      "p": 37,
+      "excluded_low_even_weights": 2,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "surviving_allowed_characters": 15,
+      "minor_determinant": 10,
+      "scope": "abstract allowed spectrum; not an actual class group"
+    },
+    {
+      "p": 157,
+      "excluded_low_even_weights": 3,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "surviving_allowed_characters": 74,
+      "minor_determinant": 96,
+      "scope": "abstract allowed spectrum; not an actual class group"
+    },
+    {
+      "p": 223,
+      "excluded_low_even_weights": 5,
+      "indices": [
+        6,
+        11,
+        17
+      ],
+      "surviving_allowed_characters": 105,
+      "minor_determinant": 189,
+      "scope": "abstract allowed spectrum; not an actual class group"
+    },
+    {
+      "p": 47,
+      "excluded_low_even_weights": 1,
+      "indices": [
+        1,
+        3,
+        4
+      ],
+      "surviving_allowed_characters": 21,
+      "minor_determinant": 27,
+      "scope": "abstract allowed spectrum; not an actual class group"
+    },
+    {
+      "p": 101,
+      "excluded_low_even_weights": 4,
+      "indices": [
+        1,
+        10,
+        17,
+        21
+      ],
+      "surviving_allowed_characters": 45,
+      "minor_determinant": 99,
+      "scope": "abstract allowed spectrum; not an actual class group"
+    }
+  ],
+  "sha256": {
+    "SPECTRAL_POSITION_OBSTRUCTION.md": "56cdd2ffb3fc7478184ae318eaaabda2d6da1d3e6b82308cc4cb4d7909dc7268",
+    "spectral_position_checks.py": "eb5150b490e7c0380ea776eab62fa9a2782a7b9c192e62a6fed314572b7c0b0a",
+    "FIRST_CASE_ORBIT_RANK.md": "56bff17d360de6402968fa9e78554ab4c087b82fabc8304ad59e7d67481ff2c1"
+  }
+}

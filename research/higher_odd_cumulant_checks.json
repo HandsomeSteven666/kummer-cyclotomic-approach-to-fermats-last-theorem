@@ -1,0 +1,95 @@
+{
+  "scope": "Exact finite algebra plus explicit exceptional-prime sums; not a complete FLT proof",
+  "cases": [
+    {
+      "n": 7,
+      "F_n": "-720*t**5 + 1800*t**4 - 1560*t**3 + 540*t**2 - 62*t + 1",
+      "resultant": 435371499700322207780163,
+      "prime_factorization": {
+        "3": 1,
+        "7": 5,
+        "43": 2,
+        "223": 3,
+        "20521": 2
+      },
+      "exceptions": [
+        {
+          "p": 43,
+          "three_transform_gcd": "t**2 - t + 1",
+          "Fp_root_polynomial": "t**2 - t + 1",
+          "theta2_chi3_if_needed": 30
+        },
+        {
+          "p": 223,
+          "three_transform_gcd": "t**3 + 110*t**2 + 110*t + 1",
+          "Fp_root_polynomial": "t**3 + 110*t**2 + 110*t + 1",
+          "theta2_chi3_if_needed": 137
+        },
+        {
+          "p": 20521,
+          "three_transform_gcd": "1",
+          "Fp_root_polynomial": "1",
+          "theta2_chi3_if_needed": null
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "F_n": "-40320*t**7 + 141120*t**6 - 191520*t**5 + 126000*t**4 - 40824*t**3 + 5796*t**2 - 254*t + 1",
+      "resultant": 776661750443533092024269253282780518615101054061935875,
+      "prime_factorization": {
+        "3": 1,
+        "5": 3,
+        "19": 2,
+        "613": 2,
+        "809": 2,
+        "36389": 3,
+        "37199": 2,
+        "18704723": 2
+      },
+      "exceptions": [
+        {
+          "p": 19,
+          "three_transform_gcd": "t**2 - t + 1",
+          "Fp_root_polynomial": "t**2 - t + 1",
+          "theta2_chi3_if_needed": 11
+        },
+        {
+          "p": 613,
+          "three_transform_gcd": "1",
+          "Fp_root_polynomial": "1",
+          "theta2_chi3_if_needed": null
+        },
+        {
+          "p": 809,
+          "three_transform_gcd": "t**2 - t + 1",
+          "Fp_root_polynomial": "1",
+          "theta2_chi3_if_needed": null
+        },
+        {
+          "p": 36389,
+          "three_transform_gcd": "t**3 + 18193*t**2 + 18193*t + 1",
+          "Fp_root_polynomial": "t**3 + 18193*t**2 + 18193*t + 1",
+          "theta2_chi3_if_needed": 30546
+        },
+        {
+          "p": 37199,
+          "three_transform_gcd": "1",
+          "Fp_root_polynomial": "1",
+          "theta2_chi3_if_needed": null
+        },
+        {
+          "p": 18704723,
+          "three_transform_gcd": "1",
+          "Fp_root_polynomial": "1",
+          "theta2_chi3_if_needed": null
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "HIGHER_ODD_CUMULANT_CRITERIA.md": "2360b560180a55292d0a8096fbb9ba3978bd600e7a1c9e7f8117f3bfdfe710d2",
+    "higher_odd_cumulant_checks.py": "bfc24751af2f5dddc58d1b654480c61228f293b27a09e006b894d403e4a1b3c5",
+    "exact_cyclotomic_checks.py": "c0e0ed88a91ead038d82a6c57d8e91b31f06702fd1706acb9384b10b3824f5ed"
+  }
+}

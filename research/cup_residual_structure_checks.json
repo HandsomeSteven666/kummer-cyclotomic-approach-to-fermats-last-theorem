@@ -1,0 +1,57 @@
+{
+  "scope": "Synthetic graphs and rows only. No actual cup values computed.",
+  "residuals_checked": 896,
+  "petal_profiles": [
+    {
+      "p": 37,
+      "center": 10,
+      "leaves": [
+        [
+          4,
+          24
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          12,
+          16
+        ]
+      ],
+      "zero_ratios": []
+    },
+    {
+      "p": 37,
+      "center": 6,
+      "leaves": [
+        [
+          8,
+          24
+        ],
+        [
+          12,
+          20
+        ]
+      ],
+      "zero_ratios": [
+        7,
+        16
+      ]
+    }
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "CUP_RESIDUAL_STRUCTURE_AND_PETALS.md": "e153b89e22407bd26df6912cc178fc7bfe2a8613db4444411920f1e4ca3faf8f",
+    "cup_residual_structure_checks.py": "10a9fa4f7dc457d4344ded169954ac4e5a28fe1cbbae310b10467208c4c998c0",
+    "PURE_TRIANGLE_CUP_INCIDENCE.md": "6bb8e2dc373e9e988ab657f21f0962f19151d48109003ac1571995b778820e53",
+    "QUADRATIC_CUP_ROW_PEELING.md": "6648b67828e5c29a16573a937096427545eaacefbb4d905f8eaeb875016b741c",
+    "MIXED_DEPTH_RESIDUE_CRITERION.md": "0a286da682114af7a8d64edec2f5d7c38a5e219ac77a4d5f333e385dc05e13f2",
+    "quadratic_cup_row_checks.py": "1e3d943e23f0c285173fd8e11e7d4e4705f85ea9184d9d08a81bb469c3afe19e",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

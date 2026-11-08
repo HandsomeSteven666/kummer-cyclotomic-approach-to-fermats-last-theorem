@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-05",
+  "lean_version": "Lean (version 4.34.0, x86_64-w64-windows-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)",
+  "command": [
+    "lean",
+    "research/lean/Global37Arithmetic.lean"
+  ],
+  "exit_code": 0,
+  "stdout": "'Global37Arithmetic.inverse_product' depends on axioms: [propext]\n'Global37Arithmetic.residue_entries' depends on axioms: [propext]\n'Global37Arithmetic.high_power_sum' does not depend on any axioms\n",
+  "stderr": "",
+  "scope": "Only the three explicitly named finite arithmetic theorems; no formal proof here of class-number formula, Bernoulli deduction, or FLT. External repository not rebuilt.",
+  "sha256": {
+    "research/global37_certificates.py": "2c826ab2096edd2c9919f50a39eb78cd6349e4fe90c59e541318af1a20d5ad1e",
+    "research/global37_certificates.json": "5484b7527b1fe9117b5366aa0ded530b4928350fcf9b7a95d46443ed7d9e57b0",
+    "research/lean/Global37Arithmetic.lean": "e81dd2d3a6c650a6e14cb7cd5c9def4c3ab20101459d6d549c96200910ceeb1d"
+  }
+}

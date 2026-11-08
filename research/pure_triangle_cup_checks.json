@@ -1,0 +1,340 @@
+{
+  "scope": "Scalar and synthetic checks. No global cup value is asserted.",
+  "small_primes": [
+    {
+      "p": 5,
+      "witnesses": []
+    },
+    {
+      "p": 7,
+      "witnesses": []
+    },
+    {
+      "p": 11,
+      "witnesses": [
+        {
+          "triple": [
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "minor": [
+            0,
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "witnesses": [
+        {
+          "triple": [
+            1,
+            2,
+            4
+          ],
+          "pair": [
+            1,
+            4
+          ],
+          "minor": [
+            0,
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "witnesses": [
+        {
+          "triple": [
+            1,
+            2,
+            6
+          ],
+          "pair": [
+            1,
+            6
+          ],
+          "minor": [
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "triple": [
+            1,
+            3,
+            5
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "minor": [
+            0,
+            1,
+            6
+          ]
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "minor": [
+            0,
+            1,
+            12
+          ]
+        },
+        {
+          "triple": [
+            4,
+            6,
+            7
+          ],
+          "pair": [
+            4,
+            6
+          ],
+          "minor": [
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "p": 19,
+      "witnesses": [
+        {
+          "triple": [
+            1,
+            2,
+            7
+          ],
+          "pair": [
+            1,
+            7
+          ],
+          "minor": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "triple": [
+            1,
+            3,
+            6
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "minor": [
+            0,
+            1,
+            10
+          ]
+        },
+        {
+          "triple": [
+            1,
+            4,
+            5
+          ],
+          "pair": [
+            1,
+            4
+          ],
+          "minor": [
+            0,
+            1,
+            18
+          ]
+        },
+        {
+          "triple": [
+            2,
+            3,
+            5
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "minor": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "triple": [
+            4,
+            7,
+            8
+          ],
+          "pair": [
+            4,
+            7
+          ],
+          "minor": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "triple": [
+            5,
+            6,
+            8
+          ],
+          "pair": [
+            5,
+            6
+          ],
+          "minor": [
+            0,
+            2,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "uniform_witnesses": 7740,
+  "incidence_profiles": [
+    {
+      "p": 5,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "p": 7,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "p": 11,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 1
+      }
+    },
+    {
+      "p": 13,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 1
+      }
+    },
+    {
+      "p": 17,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 4
+      }
+    },
+    {
+      "p": 19,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 6
+      }
+    },
+    {
+      "p": 23,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 11
+      }
+    },
+    {
+      "p": 29,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 20
+      }
+    },
+    {
+      "p": 31,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 24
+      }
+    },
+    {
+      "p": 37,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 37
+      }
+    },
+    {
+      "p": 41,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 48
+      }
+    },
+    {
+      "p": 43,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 54
+      }
+    },
+    {
+      "p": 47,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 67
+      }
+    },
+    {
+      "p": 53,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 88
+      }
+    },
+    {
+      "p": 59,
+      "augmented_ranks": {
+        "3": 0,
+        "4": 113
+      }
+    }
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "PURE_TRIANGLE_CUP_INCIDENCE.md": "6bb8e2dc373e9e988ab657f21f0962f19151d48109003ac1571995b778820e53",
+    "pure_triangle_cup_checks.py": "218f6d3e728d5a84cb14c71f9ba754f70f43dd14b66b927a1ef860de65dc72c1",
+    "QUADRATIC_CUP_ROW_PEELING.md": "6648b67828e5c29a16573a937096427545eaacefbb4d905f8eaeb875016b741c",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

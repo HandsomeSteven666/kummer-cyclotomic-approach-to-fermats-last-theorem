@@ -1,0 +1,149 @@
+{
+  "scope": "Exact actual-unit normalization and radicand identities only; no actual U or Fermat state",
+  "cases": [
+    {
+      "p": 7,
+      "subgroup_generator": 2,
+      "subgroup_order": 3,
+      "fixed_field_degree": 1,
+      "subfield_unit": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm_exponent": 5,
+      "quotient_exponent": 2,
+      "exact_unit_p_power_identity": true,
+      "affine_checks": [
+        {
+          "x": 1,
+          "y": 2,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": 2,
+          "y": -1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": -3,
+          "y": 1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        }
+      ],
+      "relative_trace_telescope": true,
+      "scope": "Actual units, synthetic invariant class chosen as subfield_unit * eta^p"
+    },
+    {
+      "p": 13,
+      "subgroup_generator": 3,
+      "subgroup_order": 3,
+      "fixed_field_degree": 2,
+      "subfield_unit": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "norm_exponent": 9,
+      "quotient_exponent": 2,
+      "exact_unit_p_power_identity": true,
+      "affine_checks": [
+        {
+          "x": 1,
+          "y": 2,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": 2,
+          "y": -1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": -3,
+          "y": 1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        }
+      ],
+      "relative_trace_telescope": true,
+      "scope": "Actual units, synthetic invariant class chosen as subfield_unit * eta^p"
+    },
+    {
+      "p": 17,
+      "subgroup_generator": 4,
+      "subgroup_order": 2,
+      "fixed_field_degree": 4,
+      "subfield_unit": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "norm_exponent": 9,
+      "quotient_exponent": 1,
+      "exact_unit_p_power_identity": true,
+      "affine_checks": [
+        {
+          "x": 1,
+          "y": 2,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": 2,
+          "y": -1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        },
+        {
+          "x": -3,
+          "y": 1,
+          "affine_cross_identity": true,
+          "scope": "Radicand identity only; no p-th root U asserted"
+        }
+      ],
+      "relative_trace_telescope": true,
+      "scope": "Actual units, synthetic invariant class chosen as subfield_unit * eta^p"
+    }
+  ],
+  "collision_existence_proved": false,
+  "relative_p_power_exclusion_proved": false,
+  "sha256": {
+    "STABILIZER_SUBFIELD_NORMAL_FORM.md": "71853afd97d90353ce82ba59e375e24bf86673cef7ebb08aa7b078b923eb68e0",
+    "stabilizer_subfield_checks.py": "375e989cc59d469faeef1b4771e6775007396a219d367e28dc7fa444db74dfc1",
+    "INTEGER_START_THIRD_LAYER.md": "28abfcb964477940096471c542bdb12a3dd9aac5b9b44e11c82c6fd52341c641",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "NORM_DEPTH_TRANSFER.md": "5c03e066c823b5f64547cd84de53a6983dd1a3688255e8c852e6cd2576f3b9c9",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a"
+  }
+}

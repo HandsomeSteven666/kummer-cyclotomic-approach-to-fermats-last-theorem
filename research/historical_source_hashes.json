@@ -1,0 +1,68 @@
+{
+  "ref": "07b35d10984632caa14b1af26ec5dec2363ee920",
+  "files": [
+    {
+      "path": "Fermat/Irregular/VandiverHistoricalStatePrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalStatePrime.lean",
+      "blobSha": "071430e245746d5e8b39ec5fbd324f43a7b01ecb",
+      "sha256": "a6b848f5ddc29c2a7977d84d78942a36ab2a548240cd2fd9df2478e87497465d",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverHistoricalEquationEightAPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalEquationEightAPrime.lean",
+      "blobSha": "616cac5816f892c4dd73bdf524400dc4ac78dc03",
+      "sha256": "17016886952265063a7425c2eb039daacb0b43404a692bfd4d29adda140117bc",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/TakagiHistoricalPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/TakagiHistoricalPrime.lean",
+      "blobSha": "bf5f752f41b770545dad02b5aebeee3722917dc1",
+      "sha256": "c416de8fb5e26e43e7e8a0acea2c981b0132ddeedf314b3770ad311c98900dd1",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverPreparedPairPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverPreparedPairPrime.lean",
+      "blobSha": "8f9cb9a6e0587a9f8cdfe5284094e7c342d7e7ff",
+      "sha256": "8ad470c48df09846123253eaf420ef3c683f66e1a069754f1d4e218f15aade2c",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/TakagiReflectionPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/TakagiReflectionPrime.lean",
+      "blobSha": "94adefc54a33c22eda0b59509f290d55d63fa638",
+      "sha256": "d9cabf95d01012162b005620d82adc9c762c08e1d2870f5b4d99d33f24ab8987",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverEquationNinePrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverEquationNinePrime.lean",
+      "blobSha": "c9304f63dcd63f7e9661032106f9efc83afe6de9",
+      "sha256": "934a190d3598eeb2aa7f6d563f9f1cd238d8cbbeef2fad3e0be12c97ad03110b",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverEquationTenPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverEquationTenPrime.lean",
+      "blobSha": "d0b7083524a8f798f3dac4fe8031760ffd285ff3",
+      "sha256": "d48db22a97dd473fc0996d2eebb1896b98a3a38313e13edecd0289f91211be33",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverGeneratorSupportPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverGeneratorSupportPrime.lean",
+      "blobSha": "ebcd54762926061f68f15d97f4fad71c13af63e7",
+      "sha256": "1768faa61939f5772c76bdb36f5975d22d6ee5deb323e35d52dd6d4ef3ed70b2",
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverCongruenceSupportPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverCongruenceSupportPrime.lean",
+      "blobSha": "9112e7caca3f166b76840fe7dec5cdf480f01c78",
+      "sha256": "bc59b927098760c37acae896ddae2018023fadb5bbd63ea1216d4ae111b5d02f",
+      "matched_variant": "without_terminal_newline"
+    }
+  ]
+}

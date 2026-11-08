@@ -1,0 +1,37 @@
+{
+  "scope": "Synthetic finite-field poles and rational ranks.",
+  "counts": {
+    "average_bounds": 36,
+    "six_point_parameters": 2688,
+    "lcm_cross_checks": 448,
+    "high_index_checks": 49,
+    "single_family_cross_checks": 1344,
+    "intersection_cross_checks": 2112,
+    "larger_initial_segments": 60,
+    "cubic_budget_cross_checks": 11
+  },
+  "first_larger_initial_segment": {
+    "p": 17,
+    "parameters": [
+      3,
+      12,
+      8
+    ],
+    "old_n": 1,
+    "new_n": 2,
+    "degree": 16
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_DISTINCT_POLE_BUDGET.md": "06faee9b7e72198d9e22739d3ba6b8370de6558fc603a4964963876782cd77e2",
+    "FIRST_CASE_FULL_THREE_ORBIT_RANK.md": "30fa7d20b6818c832192c71a85aa47ecf8039c06eae480403876cd282fb574f3",
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7",
+    "FIRST_CASE_DYADIC_ORBITS.md": "cf5ac1653aa5f80982e21a2109f81c8810b0e6796e8e590025f5de3261555f8e",
+    "first_case_distinct_pole_checks.py": "11061d3b62cd9ce36b771a819dc5c00a04f975c19025c77692e4de11f1aa3332",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b",
+    "first_case_paired_spectrum_checks.py": "0db99c289f4e0d2904d0ab7036735d23325fc8552914cc65db47698d9b670375",
+    "first_case_tied_pole_checks.py": "189f72e95e5f032c2381c2b7a75081871a35555b13c6643f2fa084f101297bee",
+    "first_case_full_three_orbit_checks.py": "02b97113e0fb4e23440a161967c2594a143dbd997d4b4f57cd29f47ef60252f5",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

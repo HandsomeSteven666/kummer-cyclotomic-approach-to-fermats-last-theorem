@@ -1,0 +1,54 @@
+{
+  "scope": "Synthetic labels and coefficients only.",
+  "p": 37,
+  "labels": [
+    10,
+    4,
+    24,
+    6,
+    22
+  ],
+  "coefficient_tuples": 46656,
+  "ratio_2": {
+    "excluded": 46655,
+    "leaf_rank_drop": 1296,
+    "full_rank_drop": 1
+  },
+  "ratio_3_final": {
+    "coefficients": [
+      1,
+      36,
+      1,
+      36
+    ],
+    "certificate": {
+      "rows": [
+        0,
+        1
+      ],
+      "minor": 16
+    }
+  },
+  "previous_cancellation": {
+    "coefficients": [
+      3,
+      5,
+      7,
+      18
+    ],
+    "certificate": {
+      "rows": [
+        0,
+        1
+      ],
+      "minor": 5
+    }
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "CUP_RANK_ONE_AVERAGED_OBSTRUCTION.md": "65c2134a3b3b0e28f25d782e41b0ae17c39df7b4e3f8e4d334952cd28cbee2ca",
+    "cup_rank_one_average_checks.py": "63007e1b2524ae11e75b9d1c503888b2234e8294541b582a60bb7d2b59c36d95",
+    "CUP_PURE_ROW_AND_UNIQUE_MATCHING.md": "8bd8523081ca3b4e9750607be2d1a9da444556c07b5e6989c717239dae58ef75",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

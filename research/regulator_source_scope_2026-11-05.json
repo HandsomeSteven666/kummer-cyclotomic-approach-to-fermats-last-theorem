@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Primary arXiv records and selected introduction/abstract content; not full proof audits or raw-byte archives.",
+  "records": [
+    {
+      "arxiv": "2601.05406v2",
+      "title": "New perspectives on p-adic regulator formulae",
+      "url": "https://arxiv.org/html/2601.05406v2",
+      "submitted": "2026-01-08",
+      "revised": "2026-06-16",
+      "inspected": "Abstract and introduction, including main-results setup",
+      "application_limit": "Diagonal classes and triple-product regulator formula; no established bridge here to the integral cyclotomic unit saturation condition."
+    },
+    {
+      "arxiv": "2412.08214v5",
+      "title": "Initial layer of the anti-cyclotomic Z_3-extension of Q(sqrt(-m)) and capitulation phenomenon",
+      "url": "https://arxiv.org/abs/2412.08214v5",
+      "revised": "2025-09-08",
+      "journal": "Journal of Number Theory 280 (2026), 634-701",
+      "inspected": "Abstract, version history and journal metadata",
+      "application_limit": "Imaginary quadratic fields and specific p=3 results; no universal real cyclotomic class-number conclusion."
+    }
+  ]
+}

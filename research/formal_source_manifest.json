@@ -1,0 +1,62 @@
+{
+  "repository": "isomorphic-ai/fermat",
+  "ref": "07b35d10984632caa14b1af26ec5dec2363ee920",
+  "commitAuthorDate": "2026-07-25T10:56:03Z",
+  "scope": "Selected full file bodies fetched through GitHub connector; external Lean project not built locally.",
+  "files": [
+    {
+      "path": "docs/irregular-n37.md",
+      "local": "research/sources/isomorphic_fermat/docs/irregular-n37.md",
+      "blobSha": "0bc61ffa80f2ddaea82da428c9e872825f826233",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/docs/irregular-n37.md"
+    },
+    {
+      "path": "Fermat/ThirtySeven/VandiverHistoricalAssembly37.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/VandiverHistoricalAssembly37.lean",
+      "blobSha": "00b97cfad5d863de88d2ed720b75cacd962cb448",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/ThirtySeven/VandiverHistoricalAssembly37.lean"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverHistoricalAssemblyPrime.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalAssemblyPrime.lean",
+      "blobSha": "d58d72db38d65ed4d1951958248d9b6b786dc9fc",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/Irregular/VandiverHistoricalAssemblyPrime.lean"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverCriterion.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverCriterion.lean",
+      "blobSha": "6701d54d8b48e85ae35d11798c54ed5967d53655",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/Irregular/VandiverCriterion.lean"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverData.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverData.lean",
+      "blobSha": "e46600154ebc6b4f18db338cd09c9af71868adfc",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/Irregular/VandiverData.lean"
+    },
+    {
+      "path": "Fermat/ThirtySeven/HighBernoulli.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/HighBernoulli.lean",
+      "blobSha": "65c8ed070be36fcbf27954ff33a535296a53e89e",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/ThirtySeven/HighBernoulli.lean"
+    },
+    {
+      "path": "Fermat/ThirtySeven/CircularUnitCertificate.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/CircularUnitCertificate.lean",
+      "blobSha": "d6677951cc33653af085ce2c0d40754605d40886",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/ThirtySeven/CircularUnitCertificate.lean"
+    },
+    {
+      "path": "Fermat/ThirtySeven/VandiverData.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/VandiverData.lean",
+      "blobSha": "5431a25b5ebc711c82982015b59b5a3ac252150e",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/ThirtySeven/VandiverData.lean"
+    },
+    {
+      "path": "Fermat/Irregular/VandiverUnitLemma.lean",
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverUnitLemma.lean",
+      "blobSha": "be4ea90911fcf39750513bbcb40b81f42df7231f",
+      "url": "https://github.com/isomorphic-ai/fermat/blob/07b35d10984632caa14b1af26ec5dec2363ee920/Fermat/Irregular/VandiverUnitLemma.lean"
+    }
+  ]
+}

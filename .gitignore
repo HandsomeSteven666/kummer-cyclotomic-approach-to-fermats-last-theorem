@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.obj
+*.olean
+*.ilean
+.lake/
+.venv/
+.env
+research/sources/
+*.first-attempt.lean.txt

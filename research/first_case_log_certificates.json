@@ -1,0 +1,94 @@
+{
+  "scope": "Finite checks supporting, not replacing, the general proof.",
+  "eigenvalues": [
+    {
+      "p": 37,
+      "prime_verified_by_trial_division": true,
+      "b": 2,
+      "chi3": 4,
+      "chi5": 0
+    },
+    {
+      "p": 59,
+      "prime_verified_by_trial_division": true,
+      "b": 2,
+      "chi3": 3,
+      "chi5": 13
+    },
+    {
+      "p": 67,
+      "prime_verified_by_trial_division": true,
+      "b": 2,
+      "chi3": 62,
+      "chi5": 1
+    },
+    {
+      "p": 16843,
+      "prime_verified_by_trial_division": true,
+      "b": 2,
+      "chi3": 0,
+      "chi5": 3529
+    }
+  ],
+  "truncated_log_checks": [
+    {
+      "p": 5,
+      "direct_log_expansions_checked": 3,
+      "degree": 3,
+      "kappa3_roots_excluding_0_1": [
+        3
+      ],
+      "kappa3_common_roots_with_inversion": []
+    },
+    {
+      "p": 7,
+      "direct_log_expansions_checked": 5,
+      "degree": 5,
+      "kappa3_roots_excluding_0_1": [
+        4
+      ],
+      "kappa3_common_roots_with_inversion": [],
+      "kappa5_common_roots_with_inversion": []
+    },
+    {
+      "p": 11,
+      "direct_log_expansions_checked": 9,
+      "degree": 5,
+      "kappa3_roots_excluding_0_1": [
+        6
+      ],
+      "kappa3_common_roots_with_inversion": [],
+      "kappa5_common_roots_with_inversion": []
+    },
+    {
+      "p": 37,
+      "direct_log_expansions_checked": 35,
+      "degree": 5,
+      "kappa3_roots_excluding_0_1": [
+        19
+      ],
+      "kappa3_common_roots_with_inversion": [],
+      "kappa5_common_roots_with_inversion": []
+    },
+    {
+      "p": 59,
+      "direct_log_expansions_checked": 57,
+      "degree": 5,
+      "kappa3_roots_excluding_0_1": [
+        30
+      ],
+      "kappa3_common_roots_with_inversion": [],
+      "kappa5_common_roots_with_inversion": []
+    },
+    {
+      "p": 67,
+      "direct_log_expansions_checked": 65,
+      "degree": 5,
+      "kappa3_roots_excluding_0_1": [
+        34
+      ],
+      "kappa3_common_roots_with_inversion": [],
+      "kappa5_common_roots_with_inversion": []
+    }
+  ]
+}

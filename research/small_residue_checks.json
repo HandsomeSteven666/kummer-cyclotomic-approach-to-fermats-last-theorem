@@ -1,0 +1,19 @@
+{
+  "scope": "Finite residue condition only, not a class-group generator or complete FLT certificate",
+  "p": 37,
+  "residue_field_size": 149,
+  "exponent": 4,
+  "affine_ratios_checked": 149,
+  "survivors": [
+    1,
+    148
+  ],
+  "projective_infinity_survives": false,
+  "two_power_symbol": 16,
+  "sha256": {
+    "SECOND_CASE_SMALL_RESIDUE.md": "bbb8e5e2d5f9ec8abdd6edcfbc3fdef03869dcb10f2aaa4cb7013df0a47a6915",
+    "small_residue_checks.py": "b3ca5937cd74a181f8671c61b92679e5709f45eaab824e7a82b2eb8eb5aef4a4",
+    "SECOND_CASE_ARTIN_COLLISION.md": "b3668b232d1dab528df5ff48d36befd1a8ae150d5a007c5d8a1ddfb30e5657cb",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2"
+  }
+}

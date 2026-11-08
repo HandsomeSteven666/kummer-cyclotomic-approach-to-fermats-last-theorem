@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-05",
+  "gras": {
+    "source": "https://www.numdam.org/article/PMB_2010____85_0.pdf",
+    "title": "Analysis of the classical cyclotomic approach to Fermat's last Theorem",
+    "start": 56000,
+    "returned_chars": 14000,
+    "total_chars": 85094,
+    "truncated": true,
+    "pages": 35,
+    "read_scope": "Section 3.2 around printed page 108, plus adjoining excerpt; not full paper",
+    "raw_text_archived": false
+  },
+  "eichler": {
+    "landing": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/11/1/95824/eine-bemerkung-zur-fermatschen-vermutung",
+    "doi": "10.4064/aa-11-1-129-131",
+    "download_status": "403 Forbidden; original paper not read"
+  },
+  "recent": {
+    "source": "https://arxiv.org/abs/2602.05090",
+    "observed_version": "v1, 2026-02-04",
+    "read_scope": "Abstract and submission history rechecked; local full Lean rebuild not performed"
+  }
+}

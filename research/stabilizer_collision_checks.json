@@ -1,0 +1,14 @@
+{
+  "scope": "Abstract representation model only, not actual deep units or a Fermat state",
+  "p": 59,
+  "distinct_values": 29,
+  "mean_mod_p": 0,
+  "covariance_checks": 841,
+  "B44_numerator_divisible_by_59": true,
+  "sha256": {
+    "SECOND_CASE_STABILIZER_CRITERION.md": "32109c97465cf9b006154ad4f13f0957e8fc0f7f3e0f91fb5db78c25f86ac88f",
+    "stabilizer_collision_checks.py": "e405b5a9beaf1b997dd8547b975cc8aadc655dc4443cd41f96a8393eb98358b4",
+    "SECOND_CASE_PAIR_COLLISION.md": "fb8f9aef4706c9aeee3d15b688ab44255a19c2387b61bfb8b81d33866a6472fd",
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2"
+  }
+}

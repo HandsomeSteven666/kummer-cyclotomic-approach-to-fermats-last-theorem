@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Exponent 37 reconstruction relative to explicitly listed foundations. Not all-prime FLT; not fully formalized or externally peer reviewed.",
+  "case_one": {
+    "chi3_theta2": 4,
+    "paper": "FIRST_CASE_LOCAL_LOG.md",
+    "foundation": "Stickelberger annihilation theorem; cyclotomic ideal theory; Kronecker"
+  },
+  "case_two": {
+    "plus_class": "GLOBAL37_INPUTS.md, with circular-unit class-number formula",
+    "reflection": "REAL_REFLECTION_PRINCIPALIZATION.md, with explicit Hilbert-94 foundation H",
+    "deep_unit": "UNIT37_DEEP_LEMMA.md, with local logarithm homomorphism and proved tail bound",
+    "descent": "HISTORICAL_DESCENT_CONDITIONAL.md, strict distinct-prime-ideal support descent"
+  },
+  "finite_checks": {
+    "independent_logarithms": 17,
+    "symbolic_identities": 16,
+    "log_determinant_mod_1369": 1036,
+    "scaled_inverse": "W*M=37I mod1369, kernel checked"
+  },
+  "unproved_foundations_in_project": [
+    "full analytic circular-unit class-number formula",
+    "full Hilbert 94 theorem",
+    "full Stickelberger theorem"
+  ],
+  "full_goal_achieved": false,
+  "remaining_scope": "Arbitrary irregular primes in both cases; uniform substitutes for class and unit-depth conditions.",
+  "sha256": {
+    "FERMAT37_RECONSTRUCTION.md": "68c0afdcac70389216986c3456c71620e2f2d18011518bf7bc5b736f60343996",
+    "REAL_REFLECTION_PRINCIPALIZATION.md": "c209bee2948495aa33f6b8979a7c971fa7da2cf7732dbd5ff92c542a50c3745f",
+    "HISTORICAL_DESCENT_CONDITIONAL.md": "332970e6f43d6e5fee5dfa9683d9476588baef3e879fbeb6cc9017eb00349a87",
+    "UNIT37_DEEP_LEMMA.md": "0facb9ed0e328ccb9b200d15d5ad1d73995b99caa1572be6f69fb80f7acfab65",
+    "FIRST_CASE_LOCAL_LOG.md": "04cf5cc574af73e83169024e03fd2af69c1a79e5bf83d0a7b08261330a13145d",
+    "GLOBAL37_INPUTS.md": "9e5a2b04ca00fcbc261e9614793468487a44a629e9931604900aa70524c40c9a",
+    "unit37_logarithm_certificate.py": "de83362ea4efdf94003d42c4c4ec6fa0eb6454ac7ebd630708675d794a992cd2",
+    "unit37_logarithm_certificate.json": "c2d1c92db920c0aacd161a5b01b343a5669fa26f5d7ebdceb798cd40857bdd54",
+    "verify_unit37_logarithm.py": "ab4063b8d54890876def9dd6c210646acb6b777a7f1e590f16aea5fb44006104",
+    "unit37_logarithm_verification.json": "0e827c293d90c02ec68a4368b42efa94c6e64868c6900ef7211870ca03d1dd3c",
+    "historical_descent_checks.py": "fbe49559f7b48d3eb172cec9e387ea28367d03eeec5a80fcdf3acae71340bbf4",
+    "historical_descent_checks.json": "df4a831e890e1ea416f1f3386be63d2a9258076dd7cde1669827b6dd6e92dce2",
+    "lean/Unit37LogMatrix.lean": "ea220fcd035f386652be061ced13fa7b8692b507de6c7d3105365d8dbcbe6601",
+    "unit37_log_matrix_lean_verification.json": "2abd7e5c6b01a0ba6c30e88134d9e57641c77caed318839e60185bbf08cd1ddc"
+  }
+}

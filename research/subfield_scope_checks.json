@@ -1,0 +1,277 @@
+{
+  "scope": "Exact arithmetic and degree-hypothesis audit; no full FLT proof",
+  "absolute_norm_cases": [
+    {
+      "p": 7,
+      "x": 1,
+      "y": 2,
+      "norm_Q": 43,
+      "norm_kappa": 7
+    },
+    {
+      "p": 7,
+      "x": 2,
+      "y": -1,
+      "norm_Q": 127,
+      "norm_kappa": 7
+    },
+    {
+      "p": 7,
+      "x": -3,
+      "y": 1,
+      "norm_Q": 1093,
+      "norm_kappa": 7
+    },
+    {
+      "p": 13,
+      "x": 1,
+      "y": 2,
+      "norm_Q": 2731,
+      "norm_kappa": 13
+    },
+    {
+      "p": 13,
+      "x": 2,
+      "y": -1,
+      "norm_Q": 8191,
+      "norm_kappa": 13
+    },
+    {
+      "p": 13,
+      "x": -3,
+      "y": 1,
+      "norm_Q": 797161,
+      "norm_kappa": 13
+    },
+    {
+      "p": 17,
+      "x": 1,
+      "y": 2,
+      "norm_Q": 43691,
+      "norm_kappa": 17
+    },
+    {
+      "p": 17,
+      "x": 2,
+      "y": -1,
+      "norm_Q": 131071,
+      "norm_kappa": 17
+    },
+    {
+      "p": 17,
+      "x": -3,
+      "y": 1,
+      "norm_Q": 64570081,
+      "norm_kappa": 17
+    }
+  ],
+  "quadratic_counterexample": {
+    "p": 17,
+    "subgroup_generator": 4,
+    "relative_degree": 2,
+    "U": [
+      2,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "norm_U": 1597,
+    "alpha": [
+      31132005718,
+      0,
+      -3956622313,
+      -18047501716,
+      0,
+      -18047501716,
+      -14793523845,
+      -14793523845,
+      -3956622313,
+      -3956622313,
+      -14793523845,
+      -14793523845,
+      -18047501716,
+      0,
+      -18047501716,
+      -3956622313
+    ],
+    "beta": [
+      -10838950775,
+      0,
+      4623857625,
+      6752211351,
+      0,
+      6752211351,
+      9409203452,
+      9409203452,
+      4623857625,
+      4623857625,
+      9409203452,
+      9409203452,
+      6752211351,
+      0,
+      6752211351,
+      4623857625
+    ],
+    "coefficient_independence_minor": {
+      "i": 0,
+      "j": 2,
+      "value": 101064327534844257175
+    },
+    "alpha_over_beta_rational": false,
+    "scope": "Actual totally positive integer; not a Fermat-source U"
+  },
+  "degree_cases": [
+    {
+      "p": 7,
+      "stabilizer_order": 3,
+      "fixed_field_degree": 1,
+      "gcd_degree_with_half_conductor": 1,
+      "theorem_2_1_degree_hypothesis": true,
+      "relative_two_dimensional_codimension": 1
+    },
+    {
+      "p": 13,
+      "stabilizer_order": 2,
+      "fixed_field_degree": 3,
+      "gcd_degree_with_half_conductor": 3,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 0
+    },
+    {
+      "p": 13,
+      "stabilizer_order": 3,
+      "fixed_field_degree": 2,
+      "gcd_degree_with_half_conductor": 2,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 1
+    },
+    {
+      "p": 13,
+      "stabilizer_order": 6,
+      "fixed_field_degree": 1,
+      "gcd_degree_with_half_conductor": 1,
+      "theorem_2_1_degree_hypothesis": true,
+      "relative_two_dimensional_codimension": 4
+    },
+    {
+      "p": 17,
+      "stabilizer_order": 2,
+      "fixed_field_degree": 4,
+      "gcd_degree_with_half_conductor": 4,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 0
+    },
+    {
+      "p": 17,
+      "stabilizer_order": 4,
+      "fixed_field_degree": 2,
+      "gcd_degree_with_half_conductor": 2,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 2
+    },
+    {
+      "p": 17,
+      "stabilizer_order": 8,
+      "fixed_field_degree": 1,
+      "gcd_degree_with_half_conductor": 1,
+      "theorem_2_1_degree_hypothesis": true,
+      "relative_two_dimensional_codimension": 6
+    },
+    {
+      "p": 37,
+      "stabilizer_order": 2,
+      "fixed_field_degree": 9,
+      "gcd_degree_with_half_conductor": 9,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 0
+    },
+    {
+      "p": 37,
+      "stabilizer_order": 3,
+      "fixed_field_degree": 6,
+      "gcd_degree_with_half_conductor": 6,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 1
+    },
+    {
+      "p": 37,
+      "stabilizer_order": 6,
+      "fixed_field_degree": 3,
+      "gcd_degree_with_half_conductor": 3,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 4
+    },
+    {
+      "p": 37,
+      "stabilizer_order": 9,
+      "fixed_field_degree": 2,
+      "gcd_degree_with_half_conductor": 2,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 7
+    },
+    {
+      "p": 37,
+      "stabilizer_order": 18,
+      "fixed_field_degree": 1,
+      "gcd_degree_with_half_conductor": 1,
+      "theorem_2_1_degree_hypothesis": true,
+      "relative_two_dimensional_codimension": 16
+    },
+    {
+      "p": 103,
+      "stabilizer_order": 3,
+      "fixed_field_degree": 17,
+      "gcd_degree_with_half_conductor": 17,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 1
+    },
+    {
+      "p": 103,
+      "stabilizer_order": 17,
+      "fixed_field_degree": 3,
+      "gcd_degree_with_half_conductor": 3,
+      "theorem_2_1_degree_hypothesis": false,
+      "relative_two_dimensional_codimension": 15
+    },
+    {
+      "p": 103,
+      "stabilizer_order": 51,
+      "fixed_field_degree": 1,
+      "gcd_degree_with_half_conductor": 1,
+      "theorem_2_1_degree_hypothesis": true,
+      "relative_two_dimensional_codimension": 49
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2605.20860v2",
+      "version": "2026-05-31",
+      "read_scope": "Definition 1.3, Theorems 1.1/1.4/2.1, section 3 opening; not whole proof",
+      "body_date": "August 24, 2026",
+      "imported_as_proof_dependency": false
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.27774",
+      "read_scope": "Search candidate only; original abs/HTML fetch failed",
+      "imported_as_proof_dependency": false
+    }
+  ],
+  "sha256": {
+    "SUBFIELD_CONSTRAINT_SCOPE_AUDIT.md": "982e7700bb8b4f628dfcc408a2a40f9f16664457ecf399f63d149781413f5bcc",
+    "subfield_scope_checks.py": "0cc2509985add9ab2f56b57a0e0c20af1b99c1023d6f7ef984ec96c966d72b4e",
+    "STABILIZER_SUBFIELD_NORMAL_FORM.md": "71853afd97d90353ce82ba59e375e24bf86673cef7ebb08aa7b078b923eb68e0",
+    "stabilizer_subfield_checks.json": "974527920f5a2d0c736aa8e85dc96b56e40bd8f6653223d9af82cbcff30bc418"
+  }
+}

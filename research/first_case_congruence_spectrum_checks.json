@@ -1,0 +1,53 @@
+{
+  "scope": "Finite coset and signed projection checks, not actual Fermat states.",
+  "counts": {
+    "quota_checks": 1440,
+    "prime_subgroup_pairs": 480,
+    "positive_quotas": 614,
+    "signed_projection_ranks": 1510
+  },
+  "compression": {
+    "2": [
+      2,
+      2
+    ],
+    "3": [
+      2,
+      4
+    ],
+    "4": [
+      4,
+      4
+    ],
+    "5": [
+      4,
+      8
+    ],
+    "6": [
+      4,
+      8
+    ],
+    "8": [
+      8,
+      8
+    ],
+    "9": [
+      6,
+      12
+    ]
+  },
+  "synthetic_example": {
+    "p": 1009,
+    "size": 252,
+    "mod_4_class_2_size": 1
+  },
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_CONGRUENCE_SPECTRUM.md": "7e6cba1640e0b51b13466ab59dee840bbc2f18d1da5b884efaae806aaa8580d7",
+    "FIRST_CASE_FULL_THREE_ORBIT_RANK.md": "30fa7d20b6818c832192c71a85aa47ecf8039c06eae480403876cd282fb574f3",
+    "FIRST_CASE_TIED_POLE_RESIDUES.md": "8180b23c80436b252e7793ab20c712f09e500867cded9219176cc846652e8ce0",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "first_case_congruence_spectrum_checks.py": "eaf568dec5a06080bcab80c4e4f99f8d6d93d01121678c553871b054d325e5c7",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

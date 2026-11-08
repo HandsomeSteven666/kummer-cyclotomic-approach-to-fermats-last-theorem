@@ -1,0 +1,507 @@
+{
+  "scope": "Exact symmetry identities and nonzero ambiguity witnesses, not a complete Fermat proof",
+  "cases": [
+    {
+      "p": 7,
+      "invariant_remainder_formal_degree": 4,
+      "ambiguity_space_dimension": 1,
+      "H_coordinates_in_f2_g3_basis": [
+        0
+      ],
+      "invariant_basis_orders_at_zero": [
+        0
+      ],
+      "H_coefficients": [
+        0
+      ],
+      "H_zero_polynomial": true,
+      "quadratic_exception_roots": [],
+      "unique_exceptional_orbit": [],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 11,
+      "invariant_remainder_formal_degree": 8,
+      "ambiguity_space_dimension": 2,
+      "H_coordinates_in_f2_g3_basis": [
+        7,
+        3
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2
+      ],
+      "H_coefficients": [
+        7,
+        5,
+        7,
+        0,
+        2,
+        0,
+        7,
+        5,
+        7
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        3,
+        4
+      ],
+      "unique_exceptional_orbit": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": {
+        "v": 2,
+        "A4_div_24": 6,
+        "minus_trace_div_2": 3,
+        "difference": 3,
+        "scope": "failure of a proposed universal identity, not a Fermat parameter"
+      }
+    },
+    {
+      "p": 13,
+      "invariant_remainder_formal_degree": 10,
+      "ambiguity_space_dimension": 2,
+      "H_coordinates_in_f2_g3_basis": [
+        8,
+        9
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2
+      ],
+      "H_coefficients": [
+        8,
+        12,
+        12,
+        10,
+        3,
+        9,
+        3,
+        10,
+        12,
+        12,
+        8
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        2,
+        7
+      ],
+      "unique_exceptional_orbit": [
+        2,
+        7,
+        12
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 17,
+      "invariant_remainder_formal_degree": 14,
+      "ambiguity_space_dimension": 3,
+      "H_coordinates_in_f2_g3_basis": [
+        11,
+        15,
+        5
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4
+      ],
+      "H_coefficients": [
+        11,
+        8,
+        0,
+        15,
+        4,
+        2,
+        1,
+        14,
+        1,
+        2,
+        4,
+        15,
+        0,
+        8,
+        11
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [],
+      "unique_exceptional_orbit": [],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 19,
+      "invariant_remainder_formal_degree": 16,
+      "ambiguity_space_dimension": 3,
+      "H_coordinates_in_f2_g3_basis": [
+        15,
+        1,
+        0
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4
+      ],
+      "H_coefficients": [
+        15,
+        13,
+        9,
+        4,
+        7,
+        13,
+        5,
+        17,
+        1,
+        17,
+        5,
+        13,
+        7,
+        4,
+        9,
+        13,
+        15
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [],
+      "unique_exceptional_orbit": [],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 23,
+      "invariant_remainder_formal_degree": 20,
+      "ambiguity_space_dimension": 4,
+      "H_coordinates_in_f2_g3_basis": [
+        19,
+        22,
+        13,
+        9
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "H_coefficients": [
+        19,
+        17,
+        9,
+        21,
+        17,
+        2,
+        21,
+        1,
+        20,
+        16,
+        9,
+        16,
+        20,
+        1,
+        21,
+        2,
+        17,
+        21,
+        9,
+        17,
+        19
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        5,
+        14
+      ],
+      "unique_exceptional_orbit": [
+        5,
+        7,
+        10,
+        14,
+        17,
+        19
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 37,
+      "invariant_remainder_formal_degree": 34,
+      "ambiguity_space_dimension": 6,
+      "H_coordinates_in_f2_g3_basis": [
+        25,
+        15,
+        25,
+        14,
+        30,
+        36
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "H_coefficients": [
+        25,
+        19,
+        29,
+        10,
+        14,
+        30,
+        4,
+        27,
+        15,
+        30,
+        24,
+        16,
+        26,
+        20,
+        11,
+        18,
+        6,
+        6,
+        6,
+        18,
+        11,
+        20,
+        26,
+        16,
+        24,
+        30,
+        15,
+        27,
+        4,
+        30,
+        14,
+        10,
+        29,
+        19,
+        25
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        13,
+        20
+      ],
+      "unique_exceptional_orbit": [
+        3,
+        13,
+        18,
+        20,
+        25,
+        35
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 47,
+      "invariant_remainder_formal_degree": 44,
+      "ambiguity_space_dimension": 8,
+      "H_coordinates_in_f2_g3_basis": [
+        40,
+        4,
+        11,
+        24,
+        24,
+        7,
+        17,
+        43
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "H_coefficients": [
+        40,
+        13,
+        19,
+        18,
+        36,
+        39,
+        33,
+        44,
+        6,
+        34,
+        34,
+        39,
+        40,
+        36,
+        22,
+        1,
+        31,
+        22,
+        12,
+        17,
+        26,
+        28,
+        35,
+        28,
+        26,
+        17,
+        12,
+        22,
+        31,
+        1,
+        22,
+        36,
+        40,
+        39,
+        34,
+        34,
+        6,
+        44,
+        33,
+        39,
+        36,
+        18,
+        19,
+        13,
+        40
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        10,
+        33
+      ],
+      "unique_exceptional_orbit": [
+        10,
+        15,
+        22,
+        26,
+        33,
+        38
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    },
+    {
+      "p": 59,
+      "invariant_remainder_formal_degree": 56,
+      "ambiguity_space_dimension": 10,
+      "H_coordinates_in_f2_g3_basis": [
+        30,
+        4,
+        13,
+        36,
+        58,
+        27,
+        6,
+        20,
+        53,
+        44
+      ],
+      "invariant_basis_orders_at_zero": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "H_coefficients": [
+        30,
+        45,
+        30,
+        0,
+        13,
+        39,
+        4,
+        48,
+        27,
+        31,
+        57,
+        56,
+        49,
+        12,
+        16,
+        26,
+        40,
+        18,
+        54,
+        8,
+        23,
+        0,
+        41,
+        41,
+        28,
+        11,
+        45,
+        57,
+        43,
+        57,
+        45,
+        11,
+        28,
+        41,
+        41,
+        0,
+        23,
+        8,
+        54,
+        18,
+        40,
+        26,
+        16,
+        12,
+        49,
+        56,
+        57,
+        31,
+        27,
+        48,
+        4,
+        39,
+        13,
+        0,
+        30,
+        45,
+        30
+      ],
+      "H_zero_polynomial": false,
+      "quadratic_exception_roots": [
+        9,
+        46
+      ],
+      "unique_exceptional_orbit": [
+        9,
+        14,
+        22,
+        38,
+        46,
+        51
+      ],
+      "nonzero_ambiguity_low_jet_vanishes": true,
+      "universal_identity_failure_witness": null
+    }
+  ],
+  "sha256": {
+    "QUARTIC_RECONSTRUCTION_OBSTRUCTION.md": "4d46b58500edb7d25768121a2c14f21731714aa5785db7d5097a8ffbe860c6bd",
+    "quartic_symmetry_checks.py": "befa7a837457ee3828a90adae41399a85bba6db42167c7082a28a25554d2ab88",
+    "TRILOG_DEPENDENCY_AUDIT.md": "db3ba16a7f524ce1a7d8d33bcac092fb1f899060e20fe24b9bd1d1083a331122",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808"
+  }
+}

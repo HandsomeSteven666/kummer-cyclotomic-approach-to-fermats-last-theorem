@@ -1,0 +1,14 @@
+{
+  "scope": "Synthetic arithmetic checks, not actual Fermat states.",
+  "abstract_order_triples": 634,
+  "six_point_orbits": 1225,
+  "nonempty_rank_checks": 1218,
+  "least_abstract_density": "13/6",
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_WEIGHTED_POLE_BUDGET.md": "3b83e9e1d74af1cdc8c0ba3851ff4d806cc22b174f9616a7e43140eb4e83e0df",
+    "first_case_weighted_pole_checks.py": "f6b0ca8f4709bd472566edfd499f0c2532655f34a2bd5a7768ece62d616c1abe",
+    "FIRST_CASE_MIXED_ORBIT_POLES.md": "cd8fa3da7d43635dd6bee4579644ca41034707d6f8cb7816e3182e3af4513a13",
+    "first_case_mixed_orbit_checks.py": "3c97fced1ff86dfa6c75968bd0e94b53a2c243b261a704af926bf93d0d1ce50b"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Boundary algebra and finite checks, not global collision or FLT",
+  "symbolic_coefficient_identity_verified": true,
+  "cases": [
+    {
+      "p": 7,
+      "N": 43,
+      "survivors": [
+        1,
+        42
+      ],
+      "infinity_survives": false,
+      "scope": "boundary test"
+    },
+    {
+      "p": 13,
+      "N": 157,
+      "survivors": [
+        1,
+        156
+      ],
+      "infinity_survives": false,
+      "scope": "boundary test"
+    },
+    {
+      "p": 3,
+      "N": 7,
+      "survivors": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "infinity_survives": false,
+      "scope": "p=3 is a negative control, not a covered theorem case"
+    }
+  ],
+  "sha256": {
+    "SMALL_RESIDUE_BOUNDARY.md": "cbb386facbec85348feb913a6280a63be8e6edc789b08c731f8971aac93f5cb4",
+    "residue_boundary_checks.py": "cebff44e9401a4ff5349759419f2b4369e2712f288459f80f67893604539abb8",
+    "SECOND_CASE_SMALL_RESIDUE.md": "bbb8e5e2d5f9ec8abdd6edcfbc3fdef03869dcb10f2aaa4cb7013df0a47a6915"
+  }
+}

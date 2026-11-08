@@ -1,0 +1,115 @@
+{
+  "ref": "07b35d10984632caa14b1af26ec5dec2363ee920",
+  "files": [
+    {
+      "local": "research/sources/isomorphic_fermat/docs/irregular-n37.md",
+      "bytes": 7146,
+      "sha256": "68bdeafc0f6dc995ec72e2695c9c4836c3b005f614b655ed88e0e360042a28bf",
+      "expected_git_blob": "0bc61ffa80f2ddaea82da428c9e872825f826233",
+      "git_blob_variants": {
+        "saved": "4f5578a0c6ad8b79646ed471000c25da49839bcf",
+        "without_terminal_newline": "0bc61ffa80f2ddaea82da428c9e872825f826233"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/VandiverHistoricalAssembly37.lean",
+      "bytes": 12789,
+      "sha256": "edab21c46749427301d3ac3fa99c9491e0ff59ebf2d4b9ba8755c4ab8d1b2f42",
+      "expected_git_blob": "00b97cfad5d863de88d2ed720b75cacd962cb448",
+      "git_blob_variants": {
+        "saved": "cddf7d3f3010c0d2fc9abeccc012fdecfa466ec8",
+        "without_terminal_newline": "00b97cfad5d863de88d2ed720b75cacd962cb448"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverHistoricalAssemblyPrime.lean",
+      "bytes": 11730,
+      "sha256": "f6693b1f02c9e4dab1bf89ee2b8cc017041ca0e92fbe76611b79f60fe11ffdca",
+      "expected_git_blob": "d58d72db38d65ed4d1951958248d9b6b786dc9fc",
+      "git_blob_variants": {
+        "saved": "cdeae730e8d7bde3735fb79733accc9281814093",
+        "without_terminal_newline": "d58d72db38d65ed4d1951958248d9b6b786dc9fc"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverCriterion.lean",
+      "bytes": 36766,
+      "sha256": "669bd7935a502b094d103a6bf31825b981781d7bcdfa735dc32ec2932b9f0e77",
+      "expected_git_blob": "6701d54d8b48e85ae35d11798c54ed5967d53655",
+      "git_blob_variants": {
+        "saved": "f23c12f42af74092fef13ce1534a318432a3eada",
+        "without_terminal_newline": "6701d54d8b48e85ae35d11798c54ed5967d53655"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverData.lean",
+      "bytes": 3101,
+      "sha256": "4774814f129e3d7f2b2c301b80cbfc1dc759486f1ad83a2570cc3606df43c69e",
+      "expected_git_blob": "e46600154ebc6b4f18db338cd09c9af71868adfc",
+      "git_blob_variants": {
+        "saved": "41d0537df4febf2fe78bb756dfdbe4b25f78631c",
+        "without_terminal_newline": "e46600154ebc6b4f18db338cd09c9af71868adfc"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/HighBernoulli.lean",
+      "bytes": 15781,
+      "sha256": "17b7606995a22e83b32cb0c30c28476422ea4694f49ecd036e55b0f856f967bd",
+      "expected_git_blob": "65c8ed070be36fcbf27954ff33a535296a53e89e",
+      "git_blob_variants": {
+        "saved": "51eff56057132883fb27a2fabb304aeb86379205",
+        "without_terminal_newline": "65c8ed070be36fcbf27954ff33a535296a53e89e"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/CircularUnitCertificate.lean",
+      "bytes": 4381,
+      "sha256": "f7c05dcce8a995c60a714e4b152fc1c75752e786e5a24d819559c7d1f46a7daa",
+      "expected_git_blob": "d6677951cc33653af085ce2c0d40754605d40886",
+      "git_blob_variants": {
+        "saved": "f5403c2f93e5f1eae1c3ec4024a001f009da5459",
+        "without_terminal_newline": "d6677951cc33653af085ce2c0d40754605d40886"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/ThirtySeven/VandiverData.lean",
+      "bytes": 2358,
+      "sha256": "b255ed9b113ab7efeb51976489677725bb31f391206e196a0004fc2c1c9a5e31",
+      "expected_git_blob": "5431a25b5ebc711c82982015b59b5a3ac252150e",
+      "git_blob_variants": {
+        "saved": "8e6432b6a54fd1b653111c887dca33f6152b47cd",
+        "without_terminal_newline": "5431a25b5ebc711c82982015b59b5a3ac252150e"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat/Fermat/Irregular/VandiverUnitLemma.lean",
+      "bytes": 9083,
+      "sha256": "12dd0fc9aab88cc1e280c0a4fd277230fc402690c894aa2000303d2987f22213",
+      "expected_git_blob": "be4ea90911fcf39750513bbcb40b81f42df7231f",
+      "git_blob_variants": {
+        "saved": "e09bd993842664dc619c89fb48d67545f7b0e178",
+        "without_terminal_newline": "be4ea90911fcf39750513bbcb40b81f42df7231f"
+      },
+      "matched_variant": "without_terminal_newline"
+    },
+    {
+      "local": "research/sources/isomorphic_fermat_README_07b35d1.md",
+      "bytes": 14070,
+      "sha256": "b4b29b73b775387db747af2f861ab8c956a33833c000b824aea74bd4a63a8ced",
+      "expected_git_blob": null,
+      "git_blob_variants": {
+        "saved": "6491434623b683e02ce6528f542d2de13285a306",
+        "without_terminal_newline": "47f0b226de04b88f63c77a89a2304804db3a4c9c"
+      },
+      "matched_variant": null
+    }
+  ]
+}

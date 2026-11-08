@@ -1,0 +1,281 @@
+{
+  "scope": "Finite group checks of written class-field proof plus actual norm identities; no unknown class-number computation",
+  "semidirect_models": [
+    {
+      "p": 3,
+      "module_modulus": 3,
+      "action": [
+        [
+          1
+        ]
+      ],
+      "inertia_order": 3,
+      "semidirect_order": 9,
+      "normal_inertia_closure_order": 3,
+      "coinvariant_order": 3,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 3,
+      "module_modulus": 3,
+      "action": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "inertia_order": 3,
+      "semidirect_order": 27,
+      "normal_inertia_closure_order": 9,
+      "coinvariant_order": 3,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 3,
+      "module_modulus": 9,
+      "action": [
+        [
+          4
+        ]
+      ],
+      "inertia_order": 3,
+      "semidirect_order": 27,
+      "normal_inertia_closure_order": 9,
+      "coinvariant_order": 3,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 5,
+      "module_modulus": 5,
+      "action": [
+        [
+          1
+        ]
+      ],
+      "inertia_order": 5,
+      "semidirect_order": 25,
+      "normal_inertia_closure_order": 5,
+      "coinvariant_order": 5,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 5,
+      "module_modulus": 5,
+      "action": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "inertia_order": 5,
+      "semidirect_order": 125,
+      "normal_inertia_closure_order": 25,
+      "coinvariant_order": 5,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 5,
+      "module_modulus": 25,
+      "action": [
+        [
+          6
+        ]
+      ],
+      "inertia_order": 5,
+      "semidirect_order": 125,
+      "normal_inertia_closure_order": 25,
+      "coinvariant_order": 5,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 7,
+      "module_modulus": 7,
+      "action": [
+        [
+          1
+        ]
+      ],
+      "inertia_order": 7,
+      "semidirect_order": 49,
+      "normal_inertia_closure_order": 7,
+      "coinvariant_order": 7,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 7,
+      "module_modulus": 7,
+      "action": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "inertia_order": 7,
+      "semidirect_order": 343,
+      "normal_inertia_closure_order": 49,
+      "coinvariant_order": 7,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 7,
+      "module_modulus": 49,
+      "action": [
+        [
+          8
+        ]
+      ],
+      "inertia_order": 7,
+      "semidirect_order": 343,
+      "normal_inertia_closure_order": 49,
+      "coinvariant_order": 7,
+      "p_extension_model": true,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 5,
+      "module_modulus": 5,
+      "action": [
+        [
+          4
+        ]
+      ],
+      "inertia_order": 2,
+      "semidirect_order": 10,
+      "normal_inertia_closure_order": 10,
+      "coinvariant_order": 1,
+      "p_extension_model": false,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 7,
+      "module_modulus": 7,
+      "action": [
+        [
+          2
+        ]
+      ],
+      "inertia_order": 3,
+      "semidirect_order": 21,
+      "normal_inertia_closure_order": 21,
+      "coinvariant_order": 1,
+      "p_extension_model": false,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    },
+    {
+      "p": 37,
+      "module_modulus": 37,
+      "action": [
+        [
+          3
+        ]
+      ],
+      "inertia_order": 18,
+      "semidirect_order": 666,
+      "normal_inertia_closure_order": 666,
+      "coinvariant_order": 1,
+      "p_extension_model": false,
+      "scope": "Abstract finite group; no arithmetic realization claimed"
+    }
+  ],
+  "circular_norms": [
+    {
+      "p": 3,
+      "a": 2,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 5,
+      "a": 2,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 5,
+      "a": 3,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 5,
+      "a": 4,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 7,
+      "a": 2,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 7,
+      "a": 3,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 7,
+      "a": 4,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 7,
+      "a": 5,
+      "norm_to_base_unit": true,
+      "precision": 3
+    },
+    {
+      "p": 7,
+      "a": 6,
+      "norm_to_base_unit": true,
+      "precision": 3
+    }
+  ],
+  "index_checks": 92,
+  "conditional_full_unit_image_ranks": [
+    {
+      "p": 37,
+      "rank": 17,
+      "base_input": "GLOBAL37_INPUTS.md section 2"
+    },
+    {
+      "p": 103,
+      "rank": 50,
+      "base_input": "AUXILIARY_CHARACTER_COVERAGE.md p=103 certificate"
+    }
+  ],
+  "p157_upgraded_to_full_unit_image": false,
+  "vandiver_for_all_primes_proved": false,
+  "sha256": {
+    "ONE_PRIME_CLASS_PROPAGATION.md": "9ba0be3338bccb16ec51ac90b0780d2beb89827fd18500c228af60707ff65011",
+    "one_prime_class_propagation_checks.py": "717243aedf51a4e9efd4f6f80c792efc36de139b54e8d0a46030a203380f43b7",
+    "IRREGULARITY_IN_WILD_UNIT_COCYCLES.md": "a98c31f054deb76572e62c12fe54971ebb0d8a7b095165b0570fb1693dcdeacd",
+    "irregular_wild_cocycle_checks.json": "3d6acd8570fbe4a0efc913d1e97ed37edc9276f37742f811ffa43d857b433897",
+    "GLOBAL_UNIT_DEEP_COCYCLE.md": "b76b443d37683ffb239a10849e551b4f4694ba740cad0c62485d5f73e36b9b27",
+    "global_unit_deep_cocycle_checks.py": "bd11d8ca577e9a5bb5a73e035861bd9eb5f437ad2c62c01c0160df78b3129304",
+    "GLOBAL37_INPUTS.md": "9e5a2b04ca00fcbc261e9614793468487a44a629e9931604900aa70524c40c9a",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0"
+  }
+}

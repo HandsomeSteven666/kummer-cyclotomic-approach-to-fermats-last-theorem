@@ -1,0 +1,225 @@
+{
+  "scope": "Abstract unit-exponent and local-power quotient arithmetic only; no actual Fermat class",
+  "exponent_checks": 420,
+  "averaging_checks": 336,
+  "state_checks": 57,
+  "profiles": [
+    {
+      "p": 5,
+      "subgroup_order": 2,
+      "root_layer": 1,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 3,
+      "square_exponent": 2,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 5,
+      "subgroup_order": 2,
+      "root_layer": 2,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 13,
+      "square_exponent": 12,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 5,
+      "subgroup_order": 2,
+      "root_layer": 3,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 63,
+      "square_exponent": 62,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 5,
+      "subgroup_order": 2,
+      "root_layer": 4,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 313,
+      "square_exponent": 312,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 7,
+      "subgroup_order": 3,
+      "root_layer": 1,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 5,
+      "square_exponent": 3,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 7,
+      "subgroup_order": 3,
+      "root_layer": 2,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 33,
+      "square_exponent": 24,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 7,
+      "subgroup_order": 3,
+      "root_layer": 3,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 229,
+      "square_exponent": 171,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 7,
+      "subgroup_order": 3,
+      "root_layer": 4,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 1601,
+      "square_exponent": 1200,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 13,
+      "subgroup_order": 3,
+      "root_layer": 1,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 9,
+      "square_exponent": 6,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 13,
+      "subgroup_order": 3,
+      "root_layer": 2,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 113,
+      "square_exponent": 84,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 13,
+      "subgroup_order": 3,
+      "root_layer": 3,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 1465,
+      "square_exponent": 1098,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 13,
+      "subgroup_order": 3,
+      "root_layer": 4,
+      "norm_weights": [
+        3,
+        0,
+        0
+      ],
+      "averaging_exponent": 19041,
+      "square_exponent": 14280,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 17,
+      "subgroup_order": 2,
+      "root_layer": 1,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 9,
+      "square_exponent": 8,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 17,
+      "subgroup_order": 2,
+      "root_layer": 2,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 145,
+      "square_exponent": 144,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 17,
+      "subgroup_order": 2,
+      "root_layer": 3,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 2457,
+      "square_exponent": 2456,
+      "scope": "Synthetic character module, not actual global unit image"
+    },
+    {
+      "p": 17,
+      "subgroup_order": 2,
+      "root_layer": 4,
+      "norm_weights": [
+        2,
+        0,
+        0
+      ],
+      "averaging_exponent": 41761,
+      "square_exponent": 41760,
+      "scope": "Synthetic character module, not actual global unit image"
+    }
+  ],
+  "next_collision_proved": false,
+  "sha256": {
+    "SUBFIELD_EQUIVALENCE_AND_RESTORATION.md": "19bd8aff059228fda84b3ae3761cd2b1581383d45b93f58d549358519cc7b1f9",
+    "subfield_equivalence_checks.py": "b0e833f5744e2f2e4ba7da117c9b6c26871df88d1564def4f6e27aa6b3e56478",
+    "STABILIZER_SUBFIELD_NORMAL_FORM.md": "71853afd97d90353ce82ba59e375e24bf86673cef7ebb08aa7b078b923eb68e0",
+    "INTEGER_START_ALL_LAYER_RESTORATION.md": "62bf45ce1f1a5337e418ccf82d4dbe5bbd7d29ec3d1da44f30c72db9d0beead8",
+    "SUBFIELD_CONSTRAINT_SCOPE_AUDIT.md": "982e7700bb8b4f628dfcc408a2a40f9f16664457ecf399f63d149781413f5bcc",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a"
+  }
+}

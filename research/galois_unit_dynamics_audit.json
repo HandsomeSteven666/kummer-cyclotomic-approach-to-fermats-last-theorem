@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "Galois covariance, primitive-field rational map and unit-class transport; not a full FLT proof or full Lean formalization.",
+  "paper_results": [
+    "Under plus-class premise, integer-origin normalized unit classes lie in V",
+    "Correct state action includes ramified-unit coefficient compensation",
+    "For all p>=5 and nonzero rational x,y with x+y nonzero, the first-step rational map generates the real cyclotomic field",
+    "Successful-step unit coefficient classes obey y_next=2*y+omega modulo V",
+    "For all p>=7, omega is nonzero, witnessed by quartic log coefficient 1/60"
+  ],
+  "finite_checks": {
+    "rational_function_identities": 5,
+    "irreducible_full_degree_examples": 12,
+    "relative_norm_examples": 4,
+    "quartic_log_examples": 4,
+    "complete_log_crosschecks": 2
+  },
+  "limitations": [
+    "No actual Fermat solutions are asserted by rational-map examples",
+    "No exclusion of all nonzero special V classes",
+    "No uniform resolution when plus class group has p torsion"
+  ],
+  "full_goal_achieved": false,
+  "sha256": {
+    "GALOIS_STATE_AND_RATIONALITY.md": "d861e291c4b7a7defee7666c4431ef5dc1aa21ec48d24ed4040bc3b10c35d5d2",
+    "HISTORICAL_UNIT_CLASS_DYNAMICS.md": "d587af404987aa83bb11c2d19f535c891af00701a3595814fe442d4e9e9f6baa",
+    "galois_state_checks.py": "214e01f1b5b1d29ed6abd1c88408917fb918178ebe67f8e86e488fc584cb1483",
+    "galois_state_checks.json": "aef979a767e8862a04b9e3e62ea5f8538143aca5a163200a73efcee7b3ea3a16",
+    "unit_class_dynamics_checks.py": "8afda6ca8138612f0075f8c5b87c97015b066f1a9c8c041049157f04c5749a50",
+    "unit_class_dynamics_checks.json": "c5c648883820de1bef66cfa4e3ad9bde1e24063dcd1ad241d5d93ec3aa9a1c72",
+    "galois_source_access_2026-11-05.json": "3b7ce00be2e026b9de46d00ed40880abc49865e84e01b2eac14f3c72f7ae6bdb"
+  }
+}

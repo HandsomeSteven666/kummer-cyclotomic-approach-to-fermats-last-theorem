@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2108.08572_abs",
+    "url": "https://arxiv.org/abs/2108.08572",
+    "status": "reader_text_saved",
+    "path": "research/sources/2108.08572_abs.reader.md",
+    "retrieved_at": "2026-11-04T15:25:02.909Z",
+    "characters": 1763,
+    "format": "Provider-extracted reader text; not raw HTML",
+    "truncated": false,
+    "completeness": "reader_extract_without_truncation_marker"
+  },
+  {
+    "id": "2108.08572v4",
+    "url": "https://arxiv.org/html/2108.08572v4",
+    "status": "reader_text_saved",
+    "path": "research/sources/2108.08572v4.reader.md",
+    "retrieved_at": "2026-11-04T15:25:02.922Z",
+    "characters": 50114,
+    "format": "Provider-extracted reader text; not raw HTML",
+    "truncated": true,
+    "completeness": "partial_reader_extract"
+  },
+  {
+    "id": "2602.05090v1",
+    "url": "https://arxiv.org/html/2602.05090v1",
+    "status": "reader_text_saved",
+    "path": "research/sources/2602.05090v1.reader.md",
+    "retrieved_at": "2026-11-04T15:25:02.915Z",
+    "characters": 35233,
+    "format": "Provider-extracted reader text; not raw HTML",
+    "truncated": false,
+    "completeness": "reader_extract_without_truncation_marker"
+  },
+  {
+    "id": "2410.01466v3",
+    "url": "https://arxiv.org/html/2410.01466v3",
+    "status": "reader_text_saved",
+    "path": "research/sources/2410.01466v3.reader.md",
+    "retrieved_at": "2026-11-04T15:25:02.928Z",
+    "characters": 50311,
+    "format": "Provider-extracted reader text; not raw HTML",
+    "truncated": true,
+    "completeness": "partial_reader_extract"
+  },
+  {
+    "id": "sharifi_ch04_2026-11-05",
+    "url": "https://math.ucla.edu/~sharifi/notes/iwasawa-ch04.html",
+    "status": "reader_text_saved",
+    "path": "research/sources/sharifi_ch04_2026-11-05.reader.md",
+    "retrieved_at": "2026-11-04T23:40:06.730Z",
+    "characters": 50187,
+    "format": "Provider-extracted reader text; not raw HTML",
+    "truncated": true,
+    "completeness": "partial_reader_extract",
+    "math_fidelity": "MathJax expressions partly absent in reader extraction; consult primary URL or web reader"
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "scope": "Finite-field checks only; no arithmetic cup values asserted.",
+  "profiles": [
+    {
+      "p": 5,
+      "good_pair_ranks": 0,
+      "zero_sets": 1,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 7,
+      "good_pair_ranks": 2,
+      "zero_sets": 2,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 11,
+      "good_pair_ranks": 12,
+      "zero_sets": 4,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 13,
+      "good_pair_ranks": 20,
+      "zero_sets": 5,
+      "exceptional_rows": 4
+    },
+    {
+      "p": 17,
+      "good_pair_ranks": 42,
+      "zero_sets": 7,
+      "exceptional_rows": 8
+    },
+    {
+      "p": 19,
+      "good_pair_ranks": 56,
+      "zero_sets": 8,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 23,
+      "good_pair_ranks": 90,
+      "zero_sets": 10,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 29,
+      "good_pair_ranks": 156,
+      "zero_sets": 13,
+      "exceptional_rows": 60
+    },
+    {
+      "p": 31,
+      "good_pair_ranks": 182,
+      "zero_sets": 14,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 37,
+      "good_pair_ranks": 272,
+      "zero_sets": 17,
+      "exceptional_rows": 84
+    },
+    {
+      "p": 41,
+      "good_pair_ranks": 342,
+      "zero_sets": 19,
+      "exceptional_rows": 64
+    },
+    {
+      "p": 43,
+      "good_pair_ranks": 380,
+      "zero_sets": 20,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 47,
+      "good_pair_ranks": 462,
+      "zero_sets": 22,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 53,
+      "good_pair_ranks": 600,
+      "zero_sets": 25,
+      "exceptional_rows": 264
+    },
+    {
+      "p": 59,
+      "good_pair_ranks": 756,
+      "zero_sets": 28,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 61,
+      "good_pair_ranks": 812,
+      "zero_sets": 29,
+      "exceptional_rows": 208
+    },
+    {
+      "p": 67,
+      "good_pair_ranks": 992,
+      "zero_sets": 32,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 71,
+      "good_pair_ranks": 1122,
+      "zero_sets": 34,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 73,
+      "good_pair_ranks": 1190,
+      "zero_sets": 35,
+      "exceptional_rows": 192
+    },
+    {
+      "p": 79,
+      "good_pair_ranks": 1406,
+      "zero_sets": 38,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 83,
+      "good_pair_ranks": 1560,
+      "zero_sets": 40,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 89,
+      "good_pair_ranks": 1806,
+      "zero_sets": 43,
+      "exceptional_rows": 400
+    },
+    {
+      "p": 97,
+      "good_pair_ranks": 2162,
+      "zero_sets": 47,
+      "exceptional_rows": 352
+    },
+    {
+      "p": 101,
+      "good_pair_ranks": 2352,
+      "zero_sets": 49,
+      "exceptional_rows": 920
+    },
+    {
+      "p": 103,
+      "good_pair_ranks": 2450,
+      "zero_sets": 50,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 107,
+      "good_pair_ranks": 2652,
+      "zero_sets": 52,
+      "exceptional_rows": 0
+    },
+    {
+      "p": 109,
+      "good_pair_ranks": 2756,
+      "zero_sets": 53,
+      "exceptional_rows": 900
+    },
+    {
+      "p": 113,
+      "good_pair_ranks": 2970,
+      "zero_sets": 55,
+      "exceptional_rows": 624
+    }
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "CUP_CENTER_ZERO_RATIOS.md": "e9e1490a278f85abff689d226b471c979d9a5bb88bca9e74009fe23eb78b7583",
+    "cup_center_zero_checks.py": "0c10f2735c32964918a8900a9daf0ac981bd184feb0f830926f96dbc0b3a5734",
+    "CUP_RESIDUAL_STRUCTURE_AND_PETALS.md": "e153b89e22407bd26df6912cc178fc7bfe2a8613db4444411920f1e4ca3faf8f",
+    "PURE_TRIANGLE_CUP_INCIDENCE.md": "6bb8e2dc373e9e988ab657f21f0962f19151d48109003ac1571995b778820e53",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286"
+  }
+}

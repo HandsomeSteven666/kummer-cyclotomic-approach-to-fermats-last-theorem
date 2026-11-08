@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2108.08572_abs",
+    "path": "research/sources/2108.08572_abs.reader.md",
+    "bytes": 1769,
+    "sha256": "8184b81acb90161d6a46ae9a1b7edfd6d566697e88a08407cb211af8e5f27f39",
+    "truncated": false,
+    "format": "Provider-extracted reader text; not raw HTML"
+  },
+  {
+    "id": "2108.08572v4",
+    "path": "research/sources/2108.08572v4.reader.md",
+    "bytes": 50302,
+    "sha256": "90aa73591b3aff1bf2728ed79c51930b6986c0d0ba09caf5f6a0a11c54b8b446",
+    "truncated": true,
+    "format": "Provider-extracted reader text; not raw HTML"
+  },
+  {
+    "id": "2602.05090v1",
+    "path": "research/sources/2602.05090v1.reader.md",
+    "bytes": 35452,
+    "sha256": "d0040ae89957926c2eb86f036866d78c732d027d272c01ffaade0c666bdc90f1",
+    "truncated": false,
+    "format": "Provider-extracted reader text; not raw HTML"
+  },
+  {
+    "id": "2410.01466v3",
+    "path": "research/sources/2410.01466v3.reader.md",
+    "bytes": 50575,
+    "sha256": "afb876c79441e6c74a3ffaa5ef36ff945feddfd53faaeb6a792d429dd0202fca",
+    "truncated": true,
+    "format": "Provider-extracted reader text; not raw HTML"
+  },
+  {
+    "id": "sharifi_ch04_2026-11-05",
+    "path": "research/sources/sharifi_ch04_2026-11-05.reader.md",
+    "bytes": 50347,
+    "sha256": "2fa26203eb3f758855f7338b0774495f8473c65f8c522997132915ffd6ee897c",
+    "truncated": true,
+    "format": "Provider-extracted reader text; not raw HTML"
+  }
+]

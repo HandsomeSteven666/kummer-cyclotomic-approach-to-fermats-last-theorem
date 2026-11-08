@@ -1,0 +1,194 @@
+{
+  "scope": "Finite verification of identities; no unbounded FLT claim.",
+  "prime_profiles": [
+    {
+      "p": 5,
+      "values_checked": 3,
+      "single_point_solutions": [
+        4
+      ]
+    },
+    {
+      "p": 7,
+      "values_checked": 5,
+      "single_point_solutions": [
+        6
+      ]
+    },
+    {
+      "p": 11,
+      "values_checked": 9,
+      "single_point_solutions": [
+        10
+      ]
+    },
+    {
+      "p": 13,
+      "values_checked": 11,
+      "single_point_solutions": [
+        12
+      ]
+    },
+    {
+      "p": 17,
+      "values_checked": 15,
+      "single_point_solutions": [
+        16
+      ]
+    },
+    {
+      "p": 19,
+      "values_checked": 17,
+      "single_point_solutions": [
+        18
+      ]
+    },
+    {
+      "p": 23,
+      "values_checked": 21,
+      "single_point_solutions": [
+        22
+      ]
+    },
+    {
+      "p": 29,
+      "values_checked": 27,
+      "single_point_solutions": [
+        28
+      ]
+    },
+    {
+      "p": 31,
+      "values_checked": 29,
+      "single_point_solutions": [
+        30
+      ]
+    },
+    {
+      "p": 37,
+      "values_checked": 35,
+      "single_point_solutions": [
+        36
+      ]
+    },
+    {
+      "p": 41,
+      "values_checked": 39,
+      "single_point_solutions": [
+        40
+      ]
+    },
+    {
+      "p": 43,
+      "values_checked": 41,
+      "single_point_solutions": [
+        42
+      ]
+    },
+    {
+      "p": 47,
+      "values_checked": 45,
+      "single_point_solutions": [
+        46
+      ]
+    },
+    {
+      "p": 53,
+      "values_checked": 51,
+      "single_point_solutions": [
+        52
+      ]
+    },
+    {
+      "p": 59,
+      "values_checked": 57,
+      "single_point_solutions": [
+        58
+      ]
+    },
+    {
+      "p": 61,
+      "values_checked": 59,
+      "single_point_solutions": [
+        60
+      ]
+    },
+    {
+      "p": 67,
+      "values_checked": 65,
+      "single_point_solutions": [
+        66
+      ]
+    },
+    {
+      "p": 71,
+      "values_checked": 69,
+      "single_point_solutions": [
+        70
+      ]
+    },
+    {
+      "p": 73,
+      "values_checked": 71,
+      "single_point_solutions": [
+        72
+      ]
+    },
+    {
+      "p": 79,
+      "values_checked": 77,
+      "single_point_solutions": [
+        78
+      ]
+    },
+    {
+      "p": 83,
+      "values_checked": 81,
+      "single_point_solutions": [
+        82
+      ]
+    },
+    {
+      "p": 89,
+      "values_checked": 87,
+      "single_point_solutions": [
+        88
+      ]
+    },
+    {
+      "p": 97,
+      "values_checked": 95,
+      "single_point_solutions": [
+        96
+      ]
+    },
+    {
+      "p": 101,
+      "values_checked": 99,
+      "single_point_solutions": [
+        100
+      ]
+    }
+  ],
+  "two_previous_L2_orbits": [
+    {
+      "p": 1093,
+      "q2": 0,
+      "q3": 312,
+      "L1_minus_two": 157
+    },
+    {
+      "p": 3511,
+      "q2": 0,
+      "q3": 7,
+      "L1_minus_two": 3490
+    }
+  ],
+  "full_FLT_proved": false,
+  "input_sha256": {
+    "FIRST_CASE_CARRY_EQUIVALENCE.md": "c753d88ae78a7723092195d541fa8ae46a4588baa8484f23b79aceb81870faf4",
+    "first_case_carry_checks.py": "af30e964a7671a97d783af4ff94588c05687fc2cf4e3cff5dea712e54f67589d",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "TRILOG_DEPENDENCY_AUDIT.md": "db3ba16a7f524ce1a7d8d33bcac092fb1f899060e20fe24b9bd1d1083a331122"
+  }
+}

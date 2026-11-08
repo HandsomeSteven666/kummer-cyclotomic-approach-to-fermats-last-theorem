@@ -1,0 +1,164 @@
+{
+  "scope": "Exact finite formula checks; no class number, actual Hilbert symbol, global reciprocity theorem or complete FLT is machine-verified here",
+  "small_prime_cases": [
+    {
+      "p": 5,
+      "parameters_checked": 3,
+      "all_parity_bridge_checks": 6,
+      "pointwise_pairing_parameter_roots": [
+        4
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        1
+      ],
+      "B_p_minus_3_mod_p": 1,
+      "L3_minus_one": 2
+    },
+    {
+      "p": 7,
+      "parameters_checked": 5,
+      "all_parity_bridge_checks": 20,
+      "pointwise_pairing_parameter_roots": [
+        6
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        2
+      ],
+      "B_p_minus_3_mod_p": 3,
+      "L3_minus_one": 2
+    },
+    {
+      "p": 11,
+      "parameters_checked": 9,
+      "all_parity_bridge_checks": 72,
+      "pointwise_pairing_parameter_roots": [
+        10
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        4
+      ],
+      "B_p_minus_3_mod_p": 4,
+      "L3_minus_one": 9
+    },
+    {
+      "p": 13,
+      "parameters_checked": 11,
+      "all_parity_bridge_checks": 110,
+      "pointwise_pairing_parameter_roots": [
+        12
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        5
+      ],
+      "B_p_minus_3_mod_p": 5,
+      "L3_minus_one": 4
+    },
+    {
+      "p": 19,
+      "parameters_checked": 17,
+      "all_parity_bridge_checks": 272,
+      "pointwise_pairing_parameter_roots": [
+        18
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        8
+      ],
+      "B_p_minus_3_mod_p": 15,
+      "L3_minus_one": 2
+    },
+    {
+      "p": 37,
+      "parameters_checked": 35,
+      "all_parity_bridge_checks": 1190,
+      "pointwise_pairing_parameter_roots": [
+        36
+      ],
+      "complete_orbit_pairing_roots": [],
+      "odd_detector_rank_range": [
+        0,
+        17
+      ],
+      "B_p_minus_3_mod_p": 2,
+      "L3_minus_one": 36
+    }
+  ],
+  "abstract_pairing_normal_forms": [
+    {
+      "p": 5,
+      "dimension": 2,
+      "nondegenerate": true,
+      "twist_character": 1,
+      "scope": "abstract normal form; not actual symbol values"
+    },
+    {
+      "p": 7,
+      "dimension": 4,
+      "nondegenerate": true,
+      "twist_character": 1,
+      "scope": "abstract normal form; not actual symbol values"
+    },
+    {
+      "p": 11,
+      "dimension": 8,
+      "nondegenerate": true,
+      "twist_character": 1,
+      "scope": "abstract normal form; not actual symbol values"
+    },
+    {
+      "p": 13,
+      "dimension": 10,
+      "nondegenerate": true,
+      "twist_character": 1,
+      "scope": "abstract normal form; not actual symbol values"
+    }
+  ],
+  "selected_1093": {
+    "p": 1093,
+    "scope": "existing finite L2 candidate orbit, not a Fermat solution",
+    "rows": [
+      {
+        "v": 2,
+        "L2": 0,
+        "L3": 440,
+        "L4": 141,
+        "L1090": 6,
+        "L3_L1090": 454,
+        "violating_ordered_weight_pairs": 1084
+      },
+      {
+        "v": 547,
+        "L2": 0,
+        "L3": 873,
+        "L4": 617,
+        "L1090": 3,
+        "L3_L1090": 433,
+        "violating_ordered_weight_pairs": 1084
+      },
+      {
+        "v": 1092,
+        "L2": 0,
+        "L3": 442,
+        "L4": 0,
+        "L1090": 0,
+        "L3_L1090": 0,
+        "violating_ordered_weight_pairs": 0
+      }
+    ]
+  },
+  "sha256": {
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "local_global_pairing_checks.py": "a5a3c01a0f5edf242faa7c1cc83d68b210362c4e894a92f3aed4cbe7188f230b",
+    "first_case_log_checks.py": "8a9d76512c3e50b3ee38eb20c502b210236575138412b4fdc8c6c96bbf5f2767",
+    "FIRST_CASE_ORBIT_RANK.md": "56bff17d360de6402968fa9e78554ab4c087b82fabc8304ad59e7d67481ff2c1"
+  }
+}

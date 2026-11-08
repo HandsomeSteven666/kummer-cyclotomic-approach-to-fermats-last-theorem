@@ -1,0 +1,221 @@
+{
+  "scope": "Finite polynomial identities and dependency checks; not an all-prime zero-exclusion theorem or complete FLT",
+  "coefficient_cases": [
+    {
+      "p": 5,
+      "polynomial_coefficients_checked": 16,
+      "cubic_correction_coefficient": 3,
+      "L3_minus_one": 2,
+      "exact_harmonic_coefficient": "7/24",
+      "orbit_equivalence_parameters_checked": 3,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 0,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "p": 7,
+      "polynomial_coefficients_checked": 22,
+      "cubic_correction_coefficient": 6,
+      "L3_minus_one": 2,
+      "exact_harmonic_coefficient": "29/90",
+      "orbit_equivalence_parameters_checked": 5,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 0,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 11,
+      "polynomial_coefficients_checked": 34,
+      "cubic_correction_coefficient": 6,
+      "L3_minus_one": 9,
+      "exact_harmonic_coefficient": "16103/50400",
+      "orbit_equivalence_parameters_checked": 9,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 6,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 13,
+      "polynomial_coefficients_checked": 40,
+      "cubic_correction_coefficient": 7,
+      "L3_minus_one": 4,
+      "exact_harmonic_coefficient": "128977/415800",
+      "orbit_equivalence_parameters_checked": 11,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 6,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 19,
+      "polynomial_coefficients_checked": 58,
+      "cubic_correction_coefficient": 14,
+      "L3_minus_one": 2,
+      "exact_harmonic_coefficient": "784809203/2806876800",
+      "orbit_equivalence_parameters_checked": 17,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 12,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 37,
+      "polynomial_coefficients_checked": 112,
+      "cubic_correction_coefficient": 24,
+      "L3_minus_one": 36,
+      "exact_harmonic_coefficient": "377987298124687856809/1769266986905081664000",
+      "orbit_equivalence_parameters_checked": 35,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 30,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "p": 59,
+      "polynomial_coefficients_checked": 178,
+      "cubic_correction_coefficient": 29,
+      "L3_minus_one": 14,
+      "exact_harmonic_coefficient": "32354519348757763961409899769758921/191275733551539357132824522990880000",
+      "orbit_equivalence_parameters_checked": 57,
+      "orbit_equivalence_positive_cases": 0,
+      "six_point_rank_one_checks": 54,
+      "boundary_multiplicity_weights": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "selected_special_orbits": [
+    {
+      "p": 7,
+      "q_p_2": 2,
+      "L3_minus_one": 2,
+      "L3_2": 2,
+      "L3_half": 6,
+      "special_orbit_passes_L2": false,
+      "special_orbit_passes_L2_L3": false,
+      "scope": "existing selected parameters; no new FLT coverage"
+    },
+    {
+      "p": 1093,
+      "q_p_2": 0,
+      "L3_minus_one": 442,
+      "L3_2": 440,
+      "L3_half": 873,
+      "special_orbit_passes_L2": true,
+      "special_orbit_passes_L2_L3": false,
+      "scope": "existing selected parameters; no new FLT coverage"
+    },
+    {
+      "p": 3511,
+      "q_p_2": 0,
+      "L3_minus_one": 3226,
+      "L3_2": 2467,
+      "L3_half": 522,
+      "special_orbit_passes_L2": true,
+      "special_orbit_passes_L2_L3": false,
+      "scope": "existing selected parameters; no new FLT coverage"
+    }
+  ],
+  "actual_L2_triple_roots": [
+    {
+      "p": 1093,
+      "v": 2,
+      "L2_derivatives_0_through_3": [
+        0,
+        0,
+        0,
+        273
+      ]
+    },
+    {
+      "p": 1093,
+      "v": 547,
+      "L2_derivatives_0_through_3": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "p": 1093,
+      "v": 1092,
+      "L2_derivatives_0_through_3": [
+        0,
+        0,
+        0,
+        547
+      ]
+    }
+  ],
+  "compressed_core_equivalence_checks": [
+    {
+      "p": 7,
+      "parameters_checked": 5,
+      "positive_cases": 0,
+      "scope": "finite equivalence checks, not evidence that either system has a solution"
+    },
+    {
+      "p": 11,
+      "parameters_checked": 9,
+      "positive_cases": 0,
+      "scope": "finite equivalence checks, not evidence that either system has a solution"
+    },
+    {
+      "p": 13,
+      "parameters_checked": 11,
+      "positive_cases": 0,
+      "scope": "finite equivalence checks, not evidence that either system has a solution"
+    },
+    {
+      "p": 19,
+      "parameters_checked": 17,
+      "positive_cases": 0,
+      "scope": "finite equivalence checks, not evidence that either system has a solution"
+    },
+    {
+      "p": 37,
+      "parameters_checked": 35,
+      "positive_cases": 0,
+      "scope": "finite equivalence checks, not evidence that either system has a solution"
+    }
+  ],
+  "higher_interior_multiplicities_scope": "proved conditionally in the text; no actual L1..L4 common zero is claimed",
+  "sha256": {
+    "TRILOG_DEPENDENCY_AUDIT.md": "db3ba16a7f524ce1a7d8d33bcac092fb1f899060e20fe24b9bd1d1083a331122",
+    "trilog_dependency_checks.py": "c4a9dfbe1c6eaeb3b910dca38edfeb3a45c1b8e450a45be5cccb8eeba8fa4246",
+    "exact_cyclotomic_checks.py": "c0e0ed88a91ead038d82a6c57d8e91b31f06702fd1706acb9384b10b3824f5ed",
+    "POLYLOG_FUNCTIONAL_REDUCTION.md": "2c58445310ca479038fb5a183e42b97f445703d2043a53d46fae41bfef2cfc17",
+    "SPECTRAL_POSITION_OBSTRUCTION.md": "56cdd2ffb3fc7478184ae318eaaabda2d6da1d3e6b82308cc4cb4d7909dc7268",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808"
+  }
+}
