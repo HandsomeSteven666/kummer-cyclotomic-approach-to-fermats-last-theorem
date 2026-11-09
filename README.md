@@ -50,6 +50,8 @@
 | [对合下降的圆分符号矩](research/SECOND_CASE_PROJECTED_MOMENTS.md) | 奇次非完全分裂时由一个非零圆分符号保证支撑保持，并给出辅助素数 3 的实例 |
 | [小辅助素数的奇谱与偶范数](research/SECOND_CASE_SMALL_PRIME_EVEN_SEED.md) | 用权重一消失和正则圆分符号强制 \(5,7,11,13\) 进入整数起点支撑 |
 | [完全分裂辅助素数的约化 Wendt 结式](research/SECOND_CASE_REDUCED_WENDT_SEED.md) | 用字符谱排除恒定零因子对应的配置，给出两个无需实类数检验的第二情形下降 |
+| [约化 Wendt 判据的三组字符方程](research/SECOND_CASE_WENDT_TRANSLATION.md) | 建立共用的平移判据，证明不规则指标至多十个时无需检查互补指标 |
+| [平方和表示给出的起点与支撑保持界](research/SECOND_CASE_GAUSSIAN_SEED.md) | 同时控制整数起点和高因子保持，并复算两个不依赖实类数检验的第二情形实例 |
 | [奇剩余次数的检测范围](research/SECOND_CASE_ODD_DEGREE_COVERAGE.md) | 精确刻画只可由完全分裂素数检测的权重，并证明三次线性种子窗口相对密度为零 |
 
 第一情形指素数指数不整除假想原始解的任何变量。第二情形指它整除其中一个变量。一般第一情形尚无统一矛盾。第二情形已有全指数的条件下降，前提是实子域类数条件及指定 Dedekind ζ 函数的广义黎曼假设。

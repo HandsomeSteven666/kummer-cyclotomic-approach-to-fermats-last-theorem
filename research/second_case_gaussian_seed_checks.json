@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "p": 484417,
+      "k": 171374,
+      "m": 696,
+      "n": 1,
+      "e": 1098,
+      "ell": 531889867,
+      "xi": 380857244,
+      "first_bound_cubed": 111467299683596544,
+      "second_bound_numerator": 17769376643328,
+      "primitive_roots": [
+        7,
+        138405
+      ],
+      "symbol": 149035714,
+      "symbol_digit": 431504,
+      "relative_sum_mod_p_cubed": 67863857463728689
+    },
+    {
+      "p": 163616861,
+      "k": 87147274,
+      "m": 12790,
+      "n": 181,
+      "e": 12,
+      "ell": 1963402333,
+      "xi": 244140625,
+      "first_bound_cubed": 25469219013003948792960,
+      "second_bound_numerator": 218172324698720640,
+      "primitive_roots": [
+        2,
+        81808431
+      ],
+      "symbol": 267441804,
+      "symbol_digit": 62083750,
+      "relative_sum_mod_p_cubed": 3972159610953634054906844
+    }
+  ],
+  "sha256": {
+    "verify_second_case_gaussian_seed.py": "6b775cfd8ea4d00550946e0596b45e8e827b39dd4ba73429319bb442b91a257f",
+    "second_case_depth_sparse_checks.json": "2ac68096b8adcc85bcbd6e510027a76f7cc2e46e30dc3af24169c8db2d0688c7",
+    "second_case_reduced_wendt_band_checks.json": "637ff559c1300757594737466e9b845ea1375cf0006ca4017d05b7579001dbf5",
+    "second_case_projected_boundary.cpp": "0cf537798eb6166711a3f35691829bfda984591f2d451e6bdd353d0c81d78689",
+    "verify_second_case_projected_boundary.py": "fa1815b897b98e8a99ea2c1d5e4cff71182398544844e432c1d45aef1a0a9124"
+  }
+}
