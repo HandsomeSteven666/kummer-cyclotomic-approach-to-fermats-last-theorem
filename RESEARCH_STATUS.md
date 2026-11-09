@@ -4,7 +4,9 @@
 
 ## 目标回合分类
 
-本轮进展见 [奇剩余次数的检测范围](research/SECOND_CASE_ODD_DEGREE_COVERAGE.md)。用 \(\gcd(k-1,p-1)\) 给出变号根式的可见剩余次数，合并保持与检测的 Frobenius 条件并得到正密度及条件小素数界。用二次同余根等分布证明任意固定线性窗口中的三次种子只覆盖相对密度零的指数，因而整个原奇次范数纤维族也是密度零。对 \(500000\) 以内的 5038 个变号不规则对，复算有 3824 项只可由完全分裂素数检测。连续范围不变。
+本轮进展见 [完全分裂辅助素数的约化 Wendt 结式](research/SECOND_CASE_REDUCED_WENDT_SEED.md)。用符号多项式的平移排除经典 Wendt 结式恒零时的六次单位根配置，建立无需实类数条件的整数起点判据；再以圆分符号矩和相对类数复算排除 \(163605373\) 与 \(163606141\) 的第二情形。独立枚举新增的 1,059 个素数，并用两种公式复算全部 550 个深度数字，均非零。采用发表的实类数有限检验，两种情形的连续文献辅助界延至 \(p<163625003\)。
+
+前轮进展见 [奇剩余次数的检测范围](research/SECOND_CASE_ODD_DEGREE_COVERAGE.md)。用 \(\gcd(k-1,p-1)\) 给出变号根式的可见剩余次数，合并保持与检测的 Frobenius 条件并得到正密度及条件小素数界。用二次同余根等分布证明任意固定线性窗口中的三次种子只覆盖相对密度零的指数，因而整个原奇次范数纤维族也是密度零。对 \(500000\) 以内的 5038 个变号不规则对，复算有 3824 项只可由完全分裂素数检测。连续范围不变。
 
 前轮进展见 [小辅助素数的奇谱与偶范数](research/SECOND_CASE_SMALL_PRIME_EVEN_SEED.md)。用奇根式的权重一消失排除零坐标和倒数比，再把三组偶范数的乘积化为圆分多项式。对 \(5,7,11,13\) 给出无需实类数输入的整数起点判据，复算四条正则字符证书。另对作者表切片末段的 260 个素数独立枚举，两种公式复算全部 100 个不规则对，深度数字一致且非零。两种情形的连续范围延至 \(p<163605023\)。
 
@@ -94,7 +96,7 @@
 
 ## 当前证明覆盖
 
-文献辅助的两种情形均闭合至 \(p<163{,}605{,}023\)。第二情形先用[最小分裂素数与圆分单位字符](research/SECOND_CASE_SMALL_PRIME_DETECTION.md)覆盖至 \(p<163{,}577{,}356\)，再用[两段半和](research/SECOND_CASE_HALF_SUM_BOUND_EXTENSION.md)、[费马商差分](research/SECOND_CASE_QUOTIENT_BAND_EXTENSION.md)、[正则素数](research/SECOND_CASE_INVOLUTION_DESCENT.md#4-可复算的指数)、[对合辅助素数](research/SECOND_CASE_PROJECTED_POLYNOMIAL_TEST.md)和[切片末段的深度复算](research/SECOND_CASE_SMALL_PRIME_EVEN_SEED.md#5-连续区间的双公式复算)延长。第一情形使用底数 2、3 的必要同余及已发表的有限算术筛。指数 3 和 4 使用主稿的下降。
+文献辅助的两种情形均闭合至 \(p<163{,}625{,}003\)。第二情形先用[最小分裂素数与圆分单位字符](research/SECOND_CASE_SMALL_PRIME_DETECTION.md)覆盖至 \(p<163{,}577{,}356\)，再用[两段半和](research/SECOND_CASE_HALF_SUM_BOUND_EXTENSION.md)、[费马商差分](research/SECOND_CASE_QUOTIENT_BAND_EXTENSION.md)、[正则素数](research/SECOND_CASE_INVOLUTION_DESCENT.md#4-可复算的指数)、[对合辅助素数](research/SECOND_CASE_PROJECTED_POLYNOMIAL_TEST.md)及相邻两段的深度复算（[前段](research/SECOND_CASE_SMALL_PRIME_EVEN_SEED.md#5-连续区间的双公式复算)、[后段](research/SECOND_CASE_REDUCED_WENDT_SEED.md#5-连续区间的双公式复算)）延长。第一情形使用底数 2、3 的必要同余及已发表的有限算术筛。指数 3 和 4 使用主稿的下降。
 
 第二情形至 500,000 另有深度复算路径。Hart–Harvey–Ong 提供完整不规则对表及 (P+)，本地独立素数筛核对了 41,537 个奇素数行，重新计算全部 20,599 个深度残值，均非零。由 (D) 与历史下降排除第二情形。深度证书见 [复算记录](research/second_case_depth_sparse_checks.json)，批量公式的交叉核验见 [计算程序](research/verify_second_case_depth_transform.py)。不使用外部有限算术表的两种情形覆盖仍至 10,000。
 

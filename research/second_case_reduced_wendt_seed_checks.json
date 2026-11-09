@@ -1,0 +1,200 @@
+{
+  "published_band_rows_sha256": "a4b9f3f00b1af2a876a3e930e58bcedddf186fc0e84d281c2e09be867cdcd9f9",
+  "complementary_pair_scan": {
+    "bound": 500000,
+    "irregular_primes": 16194,
+    "irregular_pairs": 20599,
+    "matches": []
+  },
+  "resultants": {
+    "6": {
+      "absolute_resultant": 28,
+      "prime_factors": {
+        "2": 2,
+        "7": 1
+      },
+      "exceptional_exponents_at_least_5": []
+    },
+    "12": {
+      "absolute_resultant": 2248906849280,
+      "prime_factors": {
+        "2": 10,
+        "5": 1,
+        "7": 1,
+        "13": 7
+      },
+      "exceptional_exponents_at_least_5": []
+    },
+    "18": {
+      "absolute_resultant": 4340895596926694391602107736890812,
+      "prime_factors": {
+        "2": 2,
+        "3": 9,
+        "7": 1,
+        "19": 13,
+        "37": 6,
+        "73": 1
+      },
+      "exceptional_exponents_at_least_5": []
+    },
+    "24": {
+      "absolute_resultant": 135101591427077193255060020160308727163429416960000000000000000000,
+      "prime_factors": {
+        "2": 30,
+        "3": 30,
+        "5": 19,
+        "7": 7,
+        "13": 7,
+        "17": 1,
+        "73": 6,
+        "241": 1
+      },
+      "exceptional_exponents_at_least_5": []
+    },
+    "30": {
+      "absolute_resultant": 60635603764437592863037180609540367866280351150216940804279204552501642278779732026878608974597324800000000,
+      "prime_factors": {
+        "2": 50,
+        "5": 8,
+        "7": 1,
+        "11": 7,
+        "31": 25,
+        "61": 12,
+        "151": 1,
+        "271": 6,
+        "331": 1
+      },
+      "exceptional_exponents_at_least_5": [
+        5,
+        11
+      ]
+    },
+    "36": {
+      "absolute_resultant": 373797110337089123867748680329570228180609179941654568030581812886225630461315235947457948465407726866192042542275007093747508827529333448989087974448866933760,
+      "prime_factors": {
+        "2": 10,
+        "3": 9,
+        "5": 1,
+        "7": 1,
+        "13": 7,
+        "17": 6,
+        "19": 13,
+        "37": 31,
+        "73": 13,
+        "109": 7,
+        "181": 6,
+        "757": 6
+      },
+      "exceptional_exponents_at_least_5": [
+        5
+      ]
+    }
+  },
+  "examples": [
+    {
+      "p": 163605373,
+      "k": 153457802,
+      "ell": 1963264477,
+      "e": 12,
+      "xi": 4096,
+      "primitive_roots": [
+        6,
+        136337811
+      ],
+      "unreduced_pairs": [
+        [
+          510230861,
+          1453033617
+        ],
+        [
+          1453033617,
+          510230861
+        ]
+      ],
+      "symbol": 371780379,
+      "symbol_digit": 19744994,
+      "relative_sum_mod_p_cubed": 2000351868815840747138587,
+      "moments": {
+        "2": 37521838,
+        "4": 116633761,
+        "6": 18286114
+      },
+      "fixed_discriminant": 128361038,
+      "retention": {
+        "fixed": [],
+        "reciprocal": [
+          {
+            "x": 95919975,
+            "euler_value": 163605372,
+            "nonzero_moment": null
+          }
+        ]
+      }
+    },
+    {
+      "p": 163606141,
+      "k": 57097694,
+      "ell": 981636847,
+      "e": 6,
+      "xi": 729,
+      "primitive_roots": [
+        11,
+        133859570
+      ],
+      "unreduced_pairs": [
+        [
+          406586814,
+          575050034
+        ],
+        [
+          575050034,
+          406586814
+        ]
+      ],
+      "symbol": 210039223,
+      "symbol_digit": 23857077,
+      "relative_sum_mod_p_cubed": 301174551700457561332844,
+      "moments": {
+        "2": 159365164,
+        "4": 30893838,
+        "6": 20287520,
+        "8": 91166210,
+        "10": 86050383
+      },
+      "fixed_discriminant": 95942147,
+      "retention": {
+        "fixed": [
+          {
+            "x": 25468549,
+            "euler_value": 163606140,
+            "nonzero_moment": null
+          },
+          {
+            "x": 83328493,
+            "euler_value": 1,
+            "nonzero_moment": [
+              11,
+              7745913
+            ]
+          }
+        ],
+        "reciprocal": [
+          {
+            "x": 130814528,
+            "euler_value": 1,
+            "nonzero_moment": [
+              9,
+              96851304
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sha256": {
+    "verify_second_case_reduced_wendt_seed.py": "af7a49c3b7f26c39302542b76a3ce7f70876bdc1d3510947123ab48641bf4110",
+    "second_case_projected_boundary.cpp": "0cf537798eb6166711a3f35691829bfda984591f2d451e6bdd353d0c81d78689",
+    "verify_second_case_projected_boundary.py": "fa1815b897b98e8a99ea2c1d5e4cff71182398544844e432c1d45aef1a0a9124",
+    "second_case_depth_sparse_checks.json": "2ac68096b8adcc85bcbd6e510027a76f7cc2e46e30dc3af24169c8db2d0688c7"
+  }
+}
