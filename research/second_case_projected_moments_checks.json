@@ -1,0 +1,107 @@
+{
+  "synthetic_rows": [
+    {
+      "p": 13,
+      "f": 3,
+      "rows_checked": 168
+    },
+    {
+      "p": 29,
+      "f": 7,
+      "rows_checked": 840
+    },
+    {
+      "p": 41,
+      "f": 5,
+      "rows_checked": 80
+    },
+    {
+      "p": 13,
+      "unrestricted_rows_checked": 64,
+      "constructed_nonhigh_rows_checked": 12
+    },
+    {
+      "p": 17,
+      "unrestricted_rows_checked": 64,
+      "constructed_nonhigh_rows_checked": 16
+    },
+    {
+      "p": 29,
+      "unrestricted_rows_checked": 64,
+      "constructed_nonhigh_rows_checked": 28
+    }
+  ],
+  "moment_counts_checked_at": [
+    13,
+    17,
+    29
+  ],
+  "degree_nine_seed": {
+    "p": 757,
+    "ell": 3,
+    "degree": 9,
+    "e": 26,
+    "polynomial": [
+      1,
+      1,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "root": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2
+    ],
+    "lowest_nonzero_moment": [
+      8,
+      31
+    ],
+    "index": 514,
+    "detection": 86,
+    "relative_class_number": {
+      "valuation": 1,
+      "odd_sums_checked": 378,
+      "direct_checks": 378,
+      "exceptional_sums": {
+        "243": 18910617
+      },
+      "sums_sha256": "8e788f0efd3ab76b691f54a7db260bbdd3a153cbb64885cccfa9c88e4aadaba9"
+    }
+  },
+  "large_split_seed": {
+    "p": 163600181,
+    "ell": 981601087,
+    "moments": [
+      128394744,
+      114682040,
+      124973175,
+      81185345
+    ],
+    "fixed_roots": [
+      60135865,
+      64358693
+    ],
+    "reciprocal_candidate": 46035759,
+    "ninth_moment_divided_by_2r": 122791760
+  },
+  "sha256": {
+    "verify_second_case_projected_moments.py": "4dbbc412f9132d1ea55d9e9d4c978f1bef3636d0b6220d3470142482f0cf248a",
+    "SECOND_CASE_PROJECTED_MOMENTS.md": "cd53f608f0df06b68036fdcf583f9162f45a87323b7915e2ce40d1b642dae5f9",
+    "SECOND_CASE_PROJECTED_PRIME_DESCENT.md": "d27eaf4e498ec918ea666d5ceb37d296c99407c1ec7c292715e2f49562e6b898",
+    "verify_second_case_projected_prime_descent.py": "092a8cafff926f63475e252294bae87d764adcac44649bdd1632b631ad7a8713",
+    "verify_second_case_projected_boundary.py": "fa1815b897b98e8a99ea2c1d5e4cff71182398544844e432c1d45aef1a0a9124",
+    "second_case_projected_boundary.cpp": "0cf537798eb6166711a3f35691829bfda984591f2d451e6bdd353d0c81d78689"
+  }
+}

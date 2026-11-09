@@ -1,0 +1,15 @@
+{
+  "kernel_checks": {
+    "modulus_checks": 180,
+    "phase_checks": 108,
+    "tail_checks": 108,
+    "unavoidable_sign_checks": 360
+  },
+  "curved_cutoff_checks": 12,
+  "sha256": {
+    "second_case_zero_phase_window_checks.py": "1a7da0ecb39dbedbbadeaa270a97dcbb488650a582b27d2ee96c07a7be188ae3",
+    "SECOND_CASE_ZERO_PHASE_WINDOW.md": "2371d28ecf55bf3069d7214abe8c9c23b92b15a89303ec57c4177d0f7d6bced0",
+    "SECOND_CASE_TWIST_ZERO_DENSITY.md": "6f1285ff0d36212cf6ba58d0f1d2624e2a44f1c863675c035d71b7e8a2bfd41e",
+    "SECOND_CASE_BOUNDED_ZERO_WINDOW.md": "4e4f6f711103567a94b99b530e8befc23a5c79e8e7eb3a041ea3bf967dbb5f13"
+  }
+}

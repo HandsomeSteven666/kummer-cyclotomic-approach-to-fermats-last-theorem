@@ -1,0 +1,37 @@
+{
+  "exponents": {
+    "relative_mean_exponents": [
+      "-1",
+      "-1/16",
+      "-5/24",
+      "-17/48"
+    ],
+    "exceptional_set_exponent": "61/64",
+    "low_zero_exponent": "-1/56"
+  },
+  "interpolation_models": {
+    "repeated": {
+      "input_terms": 16,
+      "different_nodes": 1,
+      "sampling_points": 2
+    },
+    "conjugates": {
+      "input_terms": 3,
+      "different_nodes": 3,
+      "sampling_points": 4
+    },
+    "alias": {
+      "input_terms": 2,
+      "different_nodes": 1,
+      "sampling_points": 2
+    },
+    "alias_distinct_zero_positions": 2,
+    "left_half_plane_pair_norm": 1
+  },
+  "sha256": {
+    "second_case_distinct_zero_obstruction_checks.py": "5f8999120b8f7fb7005f7c17ff95d8bf9908d504c4c08d9545b68293e567f74a",
+    "SECOND_CASE_DISTINCT_ZERO_OBSTRUCTION.md": "2bfa93a373b59d96492bdb1a0f953aa907f4341902f64345a6025b1579eeecad",
+    "SECOND_CASE_TWO_SCALE_ZERO_BALANCE.md": "194ddd4ca21afd0d7d621745b102206d29acf09ad7dbd565f7adae6f82cfbcb0",
+    "SECOND_CASE_ZERO_PHASE_WINDOW.md": "2371d28ecf55bf3069d7214abe8c9c23b92b15a89303ec57c4177d0f7d6bced0"
+  }
+}

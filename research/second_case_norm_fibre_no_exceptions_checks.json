@@ -1,0 +1,108 @@
+{
+  "seed_examples": [
+    {
+      "p": 79,
+      "ell": 23,
+      "residue_degree": 3,
+      "modulus": [
+        18,
+        2,
+        0,
+        1
+      ],
+      "root": [
+        17,
+        20,
+        4
+      ],
+      "ratios": [],
+      "d": 7,
+      "new_threshold": 73,
+      "old_threshold": 84,
+      "old_resultant_mod_ell": 18
+    },
+    {
+      "p": 3221,
+      "ell": 11,
+      "residue_degree": 5,
+      "modulus": [
+        9,
+        0,
+        10,
+        0,
+        0,
+        1
+      ],
+      "root": [
+        3,
+        9,
+        3,
+        8,
+        4
+      ],
+      "ratios": [],
+      "d": 5,
+      "new_threshold": 321,
+      "old_threshold": 400,
+      "old_resultant_mod_ell": 0
+    }
+  ],
+  "fibre_models": [
+    {
+      "ell": 7,
+      "f": 3,
+      "points_checked": 114,
+      "exceptional_ratios": [
+        {
+          "t": 3,
+          "maximum_fibre": 3,
+          "eliminant_degree_at_c_one": 11,
+          "eliminant_order_at_zero": 1
+        },
+        {
+          "t": 5,
+          "maximum_fibre": 3,
+          "eliminant_degree_at_c_one": 11,
+          "eliminant_order_at_zero": 1
+        }
+      ]
+    },
+    {
+      "ell": 11,
+      "f": 5,
+      "points_checked": 64420,
+      "exceptional_ratios": [
+        {
+          "t": 2,
+          "maximum_fibre": 6,
+          "eliminant_degree_at_c_one": 79,
+          "eliminant_order_at_zero": 1
+        },
+        {
+          "t": 6,
+          "maximum_fibre": 6,
+          "eliminant_degree_at_c_one": 79,
+          "eliminant_order_at_zero": 1
+        },
+        {
+          "t": 7,
+          "maximum_fibre": 6,
+          "eliminant_degree_at_c_one": 79,
+          "eliminant_order_at_zero": 1
+        },
+        {
+          "t": 8,
+          "maximum_fibre": 7,
+          "eliminant_degree_at_c_one": 79,
+          "eliminant_order_at_zero": 1
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "second_case_norm_fibre_no_exceptions_checks.py": "b7fae9afab2273486499d201f56b58614e0d1b9480e019eb29fd7af25b1fd5bf",
+    "SECOND_CASE_NORM_FIBRE_NO_EXCEPTIONS.md": "a4ed9d85876c7a9a650d8d16947ef448140255126aaef545942595decbd00bb2",
+    "SECOND_CASE_NONSPLIT_NORM_FIBRES.md": "d6b818616d1a9c4c99592ad95b90b7b64eccbc05781889eb01069f44f2855861",
+    "second_case_cusp_two_ratio_checks.py": "d125bb04a72b2582ba3ac5fb701c565c42dee33e5f78008c37cb5efb2ee3f50b"
+  }
+}

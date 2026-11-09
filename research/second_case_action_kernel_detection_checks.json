@@ -1,0 +1,247 @@
+{
+  "group_models": [
+    {
+      "p": 7,
+      "a": 2,
+      "d": 3,
+      "affine_checks": 42,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 147,
+      "target_class_size": 2
+    },
+    {
+      "p": 7,
+      "a": 6,
+      "d": 1,
+      "affine_checks": 42,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 49,
+      "target_class_size": 6
+    },
+    {
+      "p": 13,
+      "a": 4,
+      "d": 3,
+      "affine_checks": 156,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 507,
+      "target_class_size": 4
+    },
+    {
+      "p": 13,
+      "a": 12,
+      "d": 1,
+      "affine_checks": 156,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 169,
+      "target_class_size": 12
+    },
+    {
+      "p": 17,
+      "a": 16,
+      "d": 1,
+      "affine_checks": 272,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 289,
+      "target_class_size": 16
+    },
+    {
+      "p": 19,
+      "a": 2,
+      "d": 9,
+      "affine_checks": 342,
+      "inertia_orbits": 10,
+      "abelian_subgroup_size": 3249,
+      "target_class_size": 2
+    },
+    {
+      "p": 19,
+      "a": 6,
+      "d": 3,
+      "affine_checks": 342,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 1083,
+      "target_class_size": 6
+    },
+    {
+      "p": 19,
+      "a": 18,
+      "d": 1,
+      "affine_checks": 342,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 361,
+      "target_class_size": 18
+    },
+    {
+      "p": 31,
+      "a": 2,
+      "d": 15,
+      "affine_checks": 930,
+      "inertia_orbits": 16,
+      "abelian_subgroup_size": 14415,
+      "target_class_size": 2
+    },
+    {
+      "p": 31,
+      "a": 6,
+      "d": 5,
+      "affine_checks": 930,
+      "inertia_orbits": 6,
+      "abelian_subgroup_size": 4805,
+      "target_class_size": 6
+    },
+    {
+      "p": 31,
+      "a": 10,
+      "d": 3,
+      "affine_checks": 930,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 2883,
+      "target_class_size": 10
+    },
+    {
+      "p": 31,
+      "a": 30,
+      "d": 1,
+      "affine_checks": 930,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 961,
+      "target_class_size": 30
+    },
+    {
+      "p": 37,
+      "a": 4,
+      "d": 9,
+      "affine_checks": 1332,
+      "inertia_orbits": 10,
+      "abelian_subgroup_size": 12321,
+      "target_class_size": 4
+    },
+    {
+      "p": 37,
+      "a": 12,
+      "d": 3,
+      "affine_checks": 1332,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 4107,
+      "target_class_size": 12
+    },
+    {
+      "p": 37,
+      "a": 36,
+      "d": 1,
+      "affine_checks": 1332,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 1369,
+      "target_class_size": 36
+    },
+    {
+      "p": 43,
+      "a": 2,
+      "d": 21,
+      "affine_checks": 1806,
+      "inertia_orbits": 22,
+      "abelian_subgroup_size": 38829,
+      "target_class_size": 2
+    },
+    {
+      "p": 43,
+      "a": 6,
+      "d": 7,
+      "affine_checks": 1806,
+      "inertia_orbits": 8,
+      "abelian_subgroup_size": 12943,
+      "target_class_size": 6
+    },
+    {
+      "p": 43,
+      "a": 14,
+      "d": 3,
+      "affine_checks": 1806,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 5547,
+      "target_class_size": 14
+    },
+    {
+      "p": 43,
+      "a": 42,
+      "d": 1,
+      "affine_checks": 1806,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 1849,
+      "target_class_size": 42
+    },
+    {
+      "p": 67,
+      "a": 2,
+      "d": 33,
+      "affine_checks": 4422,
+      "inertia_orbits": 34,
+      "abelian_subgroup_size": 148137,
+      "target_class_size": 2
+    },
+    {
+      "p": 67,
+      "a": 6,
+      "d": 11,
+      "affine_checks": 4422,
+      "inertia_orbits": 12,
+      "abelian_subgroup_size": 49379,
+      "target_class_size": 6
+    },
+    {
+      "p": 67,
+      "a": 22,
+      "d": 3,
+      "affine_checks": 4422,
+      "inertia_orbits": 4,
+      "abelian_subgroup_size": 13467,
+      "target_class_size": 22
+    },
+    {
+      "p": 67,
+      "a": 66,
+      "d": 1,
+      "affine_checks": 4422,
+      "inertia_orbits": 2,
+      "abelian_subgroup_size": 4489,
+      "target_class_size": 66
+    }
+  ],
+  "actual_shallow_characters": [
+    {
+      "p": 67,
+      "k": 58,
+      "ell": 269,
+      "f": 1,
+      "modulus": null,
+      "root": [
+        16
+      ],
+      "character_symbol": 40
+    },
+    {
+      "p": 67,
+      "k": 58,
+      "ell": 29,
+      "f": 3,
+      "modulus": [
+        27,
+        2,
+        0,
+        1
+      ],
+      "root": [
+        27,
+        26,
+        11
+      ],
+      "character_symbol": 42
+    }
+  ],
+  "sha256": {
+    "second_case_action_kernel_detection_checks.py": "6a4fbef39338cd8b16cafdb0d5ef6eb4f757dd2adfb49a9687a4389e81d65dd9",
+    "SECOND_CASE_ACTION_KERNEL_DETECTION.md": "2268d233f5e54cff501f3593bc910071e35d5077eb6fa70e4aea0c536eeecd61",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}

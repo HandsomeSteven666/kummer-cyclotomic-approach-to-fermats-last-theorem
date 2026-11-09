@@ -1,0 +1,16 @@
+{
+  "exact_bounds": {
+    "global_exponent": "1595/7168",
+    "tail_exponent": "-5573/7168",
+    "amplified_measure_before_error": "7/275000",
+    "minimum_squared_root_ratio": "33/29"
+  },
+  "harmonic_tail_measure": "0.000030315227232685107633714893332213489072553051625298025007710712044",
+  "blaschke_boundary_checks": 12,
+  "sha256": {
+    "second_case_filter_amplification_limit_checks.py": "0b01246acfe3606ef2ddc0fb65180e7a365f2781014d06bcac547f00c0ab6203",
+    "SECOND_CASE_FILTER_AMPLIFICATION_LIMIT.md": "e6d028a98c5cf7cfcf62d234ca7530222f1a6e9c96434c1aa0abf30de12f8c9a",
+    "SECOND_CASE_SIGNED_ZERO_FILTER.md": "68c3b2fc2d9fa8242746d99a657ded1ab3b9726aa760ae1d9925a25c68ad35d7",
+    "SECOND_CASE_ZERO_PHASE_WINDOW.md": "2371d28ecf55bf3069d7214abe8c9c23b92b15a89303ec57c4177d0f7d6bced0"
+  }
+}

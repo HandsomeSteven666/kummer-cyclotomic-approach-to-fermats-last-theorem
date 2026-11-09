@@ -1,0 +1,96 @@
+{
+  "p": 163600181,
+  "ell": 981601087,
+  "xi": 46656,
+  "irregular_index": 12059742,
+  "next_prime": 163600183,
+  "primitive_roots": [
+    2,
+    81800091
+  ],
+  "square_decomposition": [
+    7255,
+    10534
+  ],
+  "symbol": 563553974,
+  "symbol_digit": 3878252,
+  "relative_sum_mod_p_cubed": 2593798789109044342260069,
+  "gcd_degrees": {
+    "initial": [
+      106734,
+      2,
+      0
+    ],
+    "fixed": [
+      106738,
+      4,
+      0
+    ],
+    "reciprocal": [
+      106737,
+      4,
+      0
+    ]
+  },
+  "first_constraint_roots": {
+    "initial": [
+      402164318,
+      826586024
+    ],
+    "fixed": [
+      191111231,
+      653033182,
+      920999791,
+      981554431
+    ],
+    "reciprocal": [
+      191111231,
+      653033182,
+      920999791,
+      981554431
+    ]
+  },
+  "small_gcd_checks": {
+    "149": {
+      "initial": [
+        136,
+        5,
+        0
+      ],
+      "fixed": [
+        140,
+        4,
+        0
+      ],
+      "reciprocal": [
+        139,
+        6,
+        0
+      ]
+    },
+    "593": {
+      "initial": [
+        62,
+        0
+      ],
+      "fixed": [
+        66,
+        8,
+        0
+      ],
+      "reciprocal": [
+        65,
+        6,
+        2,
+        0
+      ]
+    }
+  },
+  "previous_archive_rows_sha256": "754dfcaeccc6823bf0881979ad97b2110a0c1fb15fa0cd86bf32abf755cfb276",
+  "sha256": {
+    "verify_second_case_projected_boundary.py": "fa1815b897b98e8a99ea2c1d5e4cff71182398544844e432c1d45aef1a0a9124",
+    "second_case_projected_boundary.cpp": "0cf537798eb6166711a3f35691829bfda984591f2d451e6bdd353d0c81d78689",
+    "SECOND_CASE_PROJECTED_POLYNOMIAL_TEST.md": "881dadb382e7d4190060972b8e1df0abeed40ccda77f93724e2237416e96bc0c",
+    "second_case_involution_descent_checks.json": "1d997d6a184e4f8031103d2f450b8d1033fecb6971c609ceaaf03cfb12cd554a"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "norm_models": [
+    {
+      "ell": 2,
+      "f": 3,
+      "checked_points": 6,
+      "maximum_nonunit_fibre": 2,
+      "bound": 2
+    },
+    {
+      "ell": 7,
+      "f": 3,
+      "checked_points": 56,
+      "maximum_nonunit_fibre": 2,
+      "bound": 2
+    },
+    {
+      "ell": 11,
+      "f": 5,
+      "checked_points": 16104,
+      "maximum_nonunit_fibre": 8,
+      "bound": 14
+    }
+  ],
+  "actual_symbols": [
+    {
+      "p": 7,
+      "ell": 2,
+      "f": 3,
+      "distinct_symbols": 3
+    },
+    {
+      "p": 79,
+      "ell": 23,
+      "f": 3,
+      "distinct_symbols": 37
+    },
+    {
+      "p": 3221,
+      "ell": 11,
+      "f": 5,
+      "distinct_symbols": 1350
+    },
+    {
+      "p": 2003,
+      "ell": 73261729,
+      "f": 1,
+      "distinct_symbols": 778
+    },
+    {
+      "p": 4001,
+      "ell": 256128017,
+      "f": 1,
+      "distinct_symbols": 1557
+    }
+  ],
+  "sha256": {
+    "second_case_automatic_circular_symbol_checks.py": "e98f912e6c4e23d5e36aee43105b2f88dcc8a09d55b2aabcb3cec7a98996496d",
+    "SECOND_CASE_AUTOMATIC_CIRCULAR_SYMBOL.md": "725459f06ee8e5d4217a0281bebc19fbdc6310931c6d3fa95db0770361d54d7b",
+    "SECOND_CASE_NORM_FIBRE_NO_EXCEPTIONS.md": "a4ed9d85876c7a9a650d8d16947ef448140255126aaef545942595decbd00bb2",
+    "SECOND_CASE_EVEN_RADICAL_DESCENT.md": "c15cfcc77c928e531ad5f23feac406161380451ae8e20af8130cf2539cadfc18"
+  }
+}

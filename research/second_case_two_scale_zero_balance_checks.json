@@ -1,0 +1,22 @@
+{
+  "kernel_checks": {
+    "scale_identities": 54,
+    "band_cancellations": 54
+  },
+  "balance_models": {
+    "band_only_obstruction": {
+      "top_negative": "1",
+      "bottom_negative": "4",
+      "outside_top_negative": "0",
+      "outside_bottom_positive": "0"
+    },
+    "exact_balance_models": 8
+  },
+  "sha256": {
+    "second_case_two_scale_zero_balance_checks.py": "c292bd591253521fc066d8af120808a54bcbbf1a2fc6f972f6f8fc3e1975870b",
+    "SECOND_CASE_TWO_SCALE_ZERO_BALANCE.md": "194ddd4ca21afd0d7d621745b102206d29acf09ad7dbd565f7adae6f82cfbcb0",
+    "SECOND_CASE_ZERO_PHASE_WINDOW.md": "2371d28ecf55bf3069d7214abe8c9c23b92b15a89303ec57c4177d0f7d6bced0",
+    "SECOND_CASE_TWIST_ZERO_DENSITY.md": "6f1285ff0d36212cf6ba58d0f1d2624e2a44f1c863675c035d71b7e8a2bfd41e",
+    "second_case_zero_phase_window_checks.py": "1a7da0ecb39dbedbbadeaa270a97dcbb488650a582b27d2ee96c07a7be188ae3"
+  }
+}

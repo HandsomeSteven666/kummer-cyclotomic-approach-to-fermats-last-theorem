@@ -1,0 +1,55 @@
+{
+  "kernel_checks": {
+    "mellin_integrals": 4,
+    "convolution_integrals": 60,
+    "tilted_moment_bounds": 60,
+    "tail_bounds": 180
+  },
+  "parameter_checks": {
+    "fixed_boundary": [
+      {
+        "beta": "0.55",
+        "height_cap": 25.714285714285715,
+        "low_zero_error_exponent": -0.175,
+        "high_zero_error_exponent": -1.3836998333508923,
+        "prime_power_error_exponent": -0.3055555555555556
+      },
+      {
+        "beta": "0.6",
+        "height_cap": 40.0,
+        "low_zero_error_exponent": -0.1,
+        "high_zero_error_exponent": -1.5225887222397811,
+        "prime_power_error_exponent": -0.375
+      },
+      {
+        "beta": "0.66",
+        "height_cap": 340.0,
+        "low_zero_error_exponent": -0.01,
+        "high_zero_error_exponent": -1.743176957533899,
+        "prime_power_error_exponent": -0.4852941176470588
+      }
+    ],
+    "varying_boundary": [
+      {
+        "c": "0.34",
+        "kappa": 0.02,
+        "low_zero_log_error_exponent": -0.016666666666666666
+      },
+      {
+        "c": "0.5",
+        "kappa": 0.5,
+        "low_zero_log_error_exponent": -0.4166666666666667
+      },
+      {
+        "c": "1.0",
+        "kappa": 2.0,
+        "low_zero_log_error_exponent": -1.6666666666666667
+      }
+    ]
+  },
+  "sha256": {
+    "second_case_bounded_zero_window_checks.py": "8dfc5cfbf90d3773c9adaa4f499d0735cf71a8e02a9ee1197dd940c2c435ea99",
+    "SECOND_CASE_BOUNDED_ZERO_WINDOW.md": "4e4f6f711103567a94b99b530e8befc23a5c79e8e7eb3a041ea3bf967dbb5f13",
+    "SECOND_CASE_FINITE_ZERO_WINDOW.md": "d561079f364d1d3f988fe327c945e15e88459d88995076a8f302183e46155955"
+  }
+}

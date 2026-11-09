@@ -1,0 +1,156 @@
+{
+  "filtration_control_primes": [
+    3,
+    5,
+    7,
+    11
+  ],
+  "local_tests": [
+    {
+      "p": 37,
+      "k": 32,
+      "local_p_squared_power": false,
+      "obstruction_depth": 2696,
+      "cancellations": [
+        [
+          32,
+          9
+        ],
+        [
+          33,
+          4
+        ],
+        [
+          34,
+          28
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          36,
+          5
+        ]
+      ]
+    },
+    {
+      "p": 59,
+      "k": 44,
+      "local_p_squared_power": false,
+      "obstruction_depth": 6888,
+      "cancellations": [
+        [
+          44,
+          50
+        ],
+        [
+          45,
+          21
+        ],
+        [
+          46,
+          11
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          48,
+          21
+        ],
+        [
+          49,
+          5
+        ],
+        [
+          50,
+          37
+        ],
+        [
+          51,
+          39
+        ],
+        [
+          52,
+          29
+        ],
+        [
+          53,
+          33
+        ],
+        [
+          54,
+          36
+        ],
+        [
+          55,
+          40
+        ],
+        [
+          56,
+          16
+        ],
+        [
+          57,
+          31
+        ],
+        [
+          58,
+          17
+        ]
+      ]
+    },
+    {
+      "p": 67,
+      "k": 58,
+      "local_p_squared_power": false,
+      "obstruction_depth": 8902,
+      "cancellations": [
+        [
+          58,
+          19
+        ],
+        [
+          59,
+          52
+        ],
+        [
+          60,
+          6
+        ],
+        [
+          61,
+          24
+        ],
+        [
+          62,
+          56
+        ],
+        [
+          63,
+          45
+        ],
+        [
+          64,
+          59
+        ],
+        [
+          65,
+          32
+        ],
+        [
+          66,
+          13
+        ]
+      ]
+    }
+  ],
+  "sha256": {
+    "first_case_explicit_artin_lift_checks.py": "bd68942beb844b721bd3811cdadbe8bc8498f5f23dd162c9dca10e512b86805d",
+    "FIRST_CASE_EXPLICIT_ARTIN_LIFT.md": "e2cc0cd837b1002564e1cb8f94bff1e9a91efe18ba07b93dd87c0a5d651fb344",
+    "FIRST_CASE_HIGHER_ARTIN_CORRECTION.md": "cbe2ac266d77e4892d7253716f544a4f23e340cd9f69a70e31641785057ddeb1",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276"
+  }
+}

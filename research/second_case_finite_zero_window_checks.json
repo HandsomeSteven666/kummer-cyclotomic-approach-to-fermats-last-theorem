@@ -1,0 +1,71 @@
+{
+  "finite_group_models": [
+    {
+      "p": 5,
+      "subgroup_character_pairs": 6,
+      "trace_checks": 120
+    },
+    {
+      "p": 7,
+      "subgroup_character_pairs": 10,
+      "trace_checks": 420
+    },
+    {
+      "p": 11,
+      "subgroup_character_pairs": 18,
+      "trace_checks": 1980
+    },
+    {
+      "p": 13,
+      "subgroup_character_pairs": 30,
+      "trace_checks": 4680
+    },
+    {
+      "p": 17,
+      "subgroup_character_pairs": 40,
+      "trace_checks": 10880
+    },
+    {
+      "p": 19,
+      "subgroup_character_pairs": 42,
+      "trace_checks": 14364
+    },
+    {
+      "p": 23,
+      "subgroup_character_pairs": 42,
+      "trace_checks": 21252
+    },
+    {
+      "p": 29,
+      "subgroup_character_pairs": 78,
+      "trace_checks": 63336
+    },
+    {
+      "p": 31,
+      "subgroup_character_pairs": 90,
+      "trace_checks": 83700
+    },
+    {
+      "p": 37,
+      "subgroup_character_pairs": 126,
+      "trace_checks": 167832
+    },
+    {
+      "p": 41,
+      "subgroup_character_pairs": 144,
+      "trace_checks": 236160
+    },
+    {
+      "p": 43,
+      "subgroup_character_pairs": 130,
+      "trace_checks": 234780
+    }
+  ],
+  "mellin_checks": 44,
+  "sha256": {
+    "second_case_finite_zero_window_checks.py": "30842d3d1c5445609f2f8238ea60945c7a2fa9db8cf4803265d86b645e1401cb",
+    "SECOND_CASE_FINITE_ZERO_WINDOW.md": "d561079f364d1d3f988fe327c945e15e88459d88995076a8f302183e46155955",
+    "SECOND_CASE_SMALL_PRIME_DETECTION.md": "257e551ae19173634cda40c35ed57445181b13dbad0e17be16121b976c9d6cc2",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276"
+  }
+}

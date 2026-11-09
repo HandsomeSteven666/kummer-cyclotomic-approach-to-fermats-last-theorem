@@ -1,0 +1,17 @@
+{
+  "norm_checks": {
+    "norm_eliminations": 93,
+    "local_unit_expansions": 6
+  },
+  "relative_ideal_model": {
+    "support_before": 5,
+    "support_after": 2
+  },
+  "class_lift_checks": 1948,
+  "sha256": {
+    "second_case_norm_ideal_descent_checks.py": "ad5b2c9d686060f20c6489557f4582a2e04e6f9081d51995b8199d3a163b9fb8",
+    "SECOND_CASE_NORM_IDEAL_DESCENT.md": "4ca1cbf3c024c5f44521e8fafc32fe3c1ed325398a7202b8ca887095397f6fee",
+    "REAL_REFLECTION_PRINCIPALIZATION.md": "c209bee2948495aa33f6b8979a7c971fa7da2cf7732dbd5ff92c542a50c3745f",
+    "SUPPORT_CLASS_INVARIANT.md": "d15de16d8163cb4c46d61a3470655710b4d5a9893349affb91c9e0e513372cc6"
+  }
+}

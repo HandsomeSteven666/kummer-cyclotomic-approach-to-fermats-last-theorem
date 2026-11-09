@@ -1,0 +1,152 @@
+{
+  "resultants": {
+    "3": -28,
+    "5": -3751,
+    "7": -6835648
+  },
+  "seed_examples": [
+    {
+      "p": 13,
+      "ell": 3,
+      "residue_degree": 3,
+      "modulus": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "root": [
+        0,
+        0,
+        1
+      ],
+      "ratios": []
+    },
+    {
+      "p": 61,
+      "ell": 13,
+      "residue_degree": 3,
+      "modulus": [
+        11,
+        2,
+        0,
+        1
+      ],
+      "root": [
+        11,
+        9,
+        4
+      ],
+      "ratios": []
+    },
+    {
+      "p": 631,
+      "ell": 43,
+      "residue_degree": 3,
+      "modulus": [
+        40,
+        1,
+        0,
+        1
+      ],
+      "root": [
+        13,
+        3,
+        42
+      ],
+      "ratios": []
+    },
+    {
+      "p": 1327,
+      "ell": 347,
+      "residue_degree": 3,
+      "modulus": [
+        345,
+        9,
+        0,
+        1
+      ],
+      "root": [
+        323,
+        100,
+        111
+      ],
+      "ratios": [],
+      "irregular_character_symbols": {
+        "466": 1132
+      }
+    },
+    {
+      "p": 2801,
+      "ell": 7,
+      "residue_degree": 5,
+      "modulus": [
+        4,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "root": [
+        0,
+        3,
+        6,
+        0,
+        0
+      ],
+      "ratios": []
+    },
+    {
+      "p": 1093,
+      "ell": 3,
+      "residue_degree": 7,
+      "modulus": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "root": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ratios": []
+    }
+  ],
+  "fibre_models": [
+    {
+      "ell": 3,
+      "f": 3,
+      "points_checked": 0,
+      "maximum_fibre": 0
+    },
+    {
+      "ell": 13,
+      "f": 3,
+      "points_checked": 1464,
+      "maximum_fibre": 4
+    },
+    {
+      "ell": 7,
+      "f": 5,
+      "points_checked": 11204,
+      "maximum_fibre": 5
+    }
+  ],
+  "sha256": {
+    "second_case_nonsplit_norm_fibre_checks.py": "0760310c41acdc360d82b0fb5899867ca540ceb855b47811b58b6f5ac30d200c",
+    "SECOND_CASE_NONSPLIT_NORM_FIBRES.md": "d6b818616d1a9c4c99592ad95b90b7b64eccbc05781889eb01069f44f2855861",
+    "second_case_cusp_two_ratio_checks.py": "d125bb04a72b2582ba3ac5fb701c565c42dee33e5f78008c37cb5efb2ee3f50b",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}

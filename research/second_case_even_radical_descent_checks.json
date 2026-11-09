@@ -1,0 +1,45 @@
+{
+  "finite_group_models": [
+    {
+      "p": 5,
+      "plus_rank": 0,
+      "powers_checked": 375,
+      "target_density": "64/125"
+    },
+    {
+      "p": 5,
+      "plus_rank": 1,
+      "powers_checked": 1875,
+      "target_density": "64/625"
+    },
+    {
+      "p": 5,
+      "plus_rank": 2,
+      "powers_checked": 9375,
+      "target_density": "64/3125"
+    },
+    {
+      "p": 7,
+      "plus_rank": 1,
+      "powers_checked": 7203,
+      "target_density": "216/2401"
+    }
+  ],
+  "class_difference_checks": 73362,
+  "actual_seed": {
+    "p": 37,
+    "ell": 149,
+    "xi": 16,
+    "v_symbol": 11,
+    "fourier_32": 13,
+    "ratios": []
+  },
+  "sha256": {
+    "second_case_even_radical_descent_checks.py": "b8edac4c59d045cb5d600d43fa6a237b12692fa9c3861948275691c75e7deed7",
+    "SECOND_CASE_EVEN_RADICAL_DESCENT.md": "c15cfcc77c928e531ad5f23feac406161380451ae8e20af8130cf2539cadfc18",
+    "SECOND_CASE_NORM_IDEAL_DESCENT.md": "4ca1cbf3c024c5f44521e8fafc32fe3c1ed325398a7202b8ca887095397f6fee",
+    "SECOND_CASE_SMALL_PRIME_DETECTION.md": "257e551ae19173634cda40c35ed57445181b13dbad0e17be16121b976c9d6cc2",
+    "second_case_cusp_two_ratio_checks.py": "d125bb04a72b2582ba3ac5fb701c565c42dee33e5f78008c37cb5efb2ee3f50b",
+    "second_case_spectral_auxiliary_checks.py": "c933754f0df14b10d2a654722417d2eed6a0654d7df69f92969804d5c8e91ec9"
+  }
+}

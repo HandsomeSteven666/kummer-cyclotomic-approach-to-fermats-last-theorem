@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "p": 149,
+      "ell": 1193,
+      "a": 44,
+      "xi": 596,
+      "e": 8,
+      "polynomial": null,
+      "candidates": [],
+      "witness_count": 296,
+      "witnesses_sha256": "bb29cfd06ebd23e455dc94f444b818bcca37805c1b7c1e385c892051ed2caeb9",
+      "detection": {
+        "130": 133
+      },
+      "relative_class_number": {
+        "valuation": 1,
+        "odd_sums_checked": 74,
+        "direct_checks": 74,
+        "exceptional_sums": {
+          "19": 532824
+        },
+        "sums_sha256": "337403e420f91c2d2e435d459b669697da0616d3e9822688abb886ac943b3995"
+      }
+    },
+    {
+      "p": 157,
+      "ell": 1571,
+      "a": 28,
+      "xi": 1024,
+      "e": 10,
+      "polynomial": null,
+      "candidates": [],
+      "witness_count": 312,
+      "witnesses_sha256": "6bc5ae3ebf51bd71bd019d5a6fe3c788000f9f4c0b6d170c04089e4a73fbc22d",
+      "detection": {
+        "62": 4,
+        "110": 99
+      },
+      "relative_class_number": {
+        "valuation": 2,
+        "odd_sums_checked": 78,
+        "direct_checks": 78,
+        "exceptional_sums": {
+          "47": 2686741,
+          "95": 1626834
+        },
+        "sums_sha256": "f284c303ebba13fb3e2c5291f82c3dc310c0182a7819f2984f60fbaf09f4e100"
+      }
+    },
+    {
+      "p": 593,
+      "ell": 1187,
+      "a": 77,
+      "xi": 4,
+      "e": 2,
+      "polynomial": null,
+      "candidates": [],
+      "witness_count": 1184,
+      "witnesses_sha256": "765fcf8f926864863b6aa764c53a6f6961e188883948f6c82c1e98e1698f68aa",
+      "detection": {
+        "22": 319
+      },
+      "relative_class_number": {
+        "valuation": 1,
+        "odd_sums_checked": 296,
+        "direct_checks": 296,
+        "exceptional_sums": {
+          "571": 163516785
+        },
+        "sums_sha256": "ac0df91c5a4d6c3d929166c635c96c24ae40816033300edb9812b124fd9916ca"
+      }
+    },
+    {
+      "p": 16069,
+      "ell": 1951,
+      "a": 1022,
+      "xi": [
+        348,
+        774,
+        1365
+      ],
+      "e": 462150,
+      "polynomial": [
+        1948,
+        9,
+        0,
+        1
+      ],
+      "candidates": [],
+      "witness_count": 32136,
+      "witnesses_sha256": "aa7deeb0cdeb8ebef1050300ff073a4b96b2229c55da7edeac048a98047dac11",
+      "detection": {
+        "1460": 0,
+        "5470": 14403
+      },
+      "relative_class_number": {
+        "valuation": 2,
+        "odd_sums_checked": 8034,
+        "direct_checks": 5,
+        "exceptional_sums": {
+          "10599": 1526553843032,
+          "14609": 785741431723
+        },
+        "sums_sha256": "26a0206855bb5137ac0632eedbce67acd946e4f59b4006504fb88fb557209a8e"
+      }
+    }
+  ],
+  "missed_direction": {
+    "p": 16069,
+    "ell": 289243,
+    "xi": 262144,
+    "k": 1460,
+    "symbol": 6482
+  },
+  "sha256": {
+    "verify_second_case_projected_prime_descent.py": "092a8cafff926f63475e252294bae87d764adcac44649bdd1632b631ad7a8713",
+    "SECOND_CASE_PROJECTED_PRIME_DESCENT.md": "d27eaf4e498ec918ea666d5ceb37d296c99407c1ec7c292715e2f49562e6b898",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

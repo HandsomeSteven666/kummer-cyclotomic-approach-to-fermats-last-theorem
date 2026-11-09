@@ -1,0 +1,19 @@
+{
+  "constants": {
+    "beta_center": "2047/3071",
+    "beta_ceiling": "1051135/1572352",
+    "beta_ceiling_decimal": 0.6685112493894497,
+    "margin_above_two_thirds": "8701/4717056",
+    "low_rectangle_saving": "513/524288"
+  },
+  "filter_checks": {
+    "weight_identities": 12,
+    "region_samples": 12
+  },
+  "sha256": {
+    "second_case_signed_zero_filter_checks.py": "9623c97571508b0da57d5e247eae9af93cc00e59c310450c5ba1c7ecd49cb523",
+    "SECOND_CASE_SIGNED_ZERO_FILTER.md": "68c3b2fc2d9fa8242746d99a657ded1ab3b9726aa760ae1d9925a25c68ad35d7",
+    "SECOND_CASE_DISTINCT_ZERO_OBSTRUCTION.md": "2bfa93a373b59d96492bdb1a0f953aa907f4341902f64345a6025b1579eeecad",
+    "SECOND_CASE_ZERO_PHASE_WINDOW.md": "2371d28ecf55bf3069d7214abe8c9c23b92b15a89303ec57c4177d0f7d6bced0"
+  }
+}

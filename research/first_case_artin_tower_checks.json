@@ -1,0 +1,51 @@
+{
+  "twisted_weight_checks": 3700,
+  "local_models": [
+    {
+      "p": 5,
+      "n": 2,
+      "k": 2,
+      "tested_generator_depths": 3,
+      "obstruction_depth": 42,
+      "power_control_reached_depth": 46
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "k": 2,
+      "tested_generator_depths": 22,
+      "obstruction_depth": 322,
+      "power_control_reached_depth": 326
+    },
+    {
+      "p": 5,
+      "n": 4,
+      "k": 2,
+      "tested_generator_depths": 121,
+      "obstruction_depth": 2122,
+      "power_control_reached_depth": 2126
+    },
+    {
+      "p": 7,
+      "n": 3,
+      "k": 2,
+      "tested_generator_depths": 46,
+      "obstruction_depth": 926,
+      "power_control_reached_depth": 932
+    },
+    {
+      "p": 7,
+      "n": 3,
+      "k": 4,
+      "tested_generator_depths": 46,
+      "obstruction_depth": 928,
+      "power_control_reached_depth": 932
+    }
+  ],
+  "sha256": {
+    "first_case_artin_tower_checks.py": "f0b30d1a70f287f6e453aba4ef03aa585acb5697ac1b771aa495bba1893a688c",
+    "FIRST_CASE_ARTIN_TOWER.md": "53d8e8c212d5eef3020a146789ebe955a31e15dc746e4178302c70e56c4c757c",
+    "first_case_explicit_artin_lift_checks.py": "bd68942beb844b721bd3811cdadbe8bc8498f5f23dd162c9dca10e512b86805d",
+    "FIRST_CASE_EXPLICIT_ARTIN_LIFT.md": "e2cc0cd837b1002564e1cb8f94bff1e9a91efe18ba07b93dd87c0a5d651fb344"
+  }
+}

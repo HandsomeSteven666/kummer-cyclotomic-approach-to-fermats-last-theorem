@@ -1,0 +1,304 @@
+{
+  "group_models": [
+    {
+      "p": 7,
+      "a": 2,
+      "d": 3,
+      "translation_traces": 7,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 3,
+      "other_twist_conductor_exponent": 6
+    },
+    {
+      "p": 7,
+      "a": 6,
+      "d": 1,
+      "translation_traces": 7,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 5,
+      "other_twist_conductor_exponent": 6
+    },
+    {
+      "p": 13,
+      "a": 4,
+      "d": 3,
+      "translation_traces": 13,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 9,
+      "other_twist_conductor_exponent": 12
+    },
+    {
+      "p": 13,
+      "a": 12,
+      "d": 1,
+      "translation_traces": 13,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 11,
+      "other_twist_conductor_exponent": 12
+    },
+    {
+      "p": 19,
+      "a": 2,
+      "d": 9,
+      "translation_traces": 19,
+      "kernel_projection_checks": 9,
+      "inertia_checks": 9,
+      "trivial_twist_conductor_exponent": 9,
+      "other_twist_conductor_exponent": 18
+    },
+    {
+      "p": 19,
+      "a": 6,
+      "d": 3,
+      "translation_traces": 19,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 15,
+      "other_twist_conductor_exponent": 18
+    },
+    {
+      "p": 19,
+      "a": 18,
+      "d": 1,
+      "translation_traces": 19,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 17,
+      "other_twist_conductor_exponent": 18
+    },
+    {
+      "p": 31,
+      "a": 2,
+      "d": 15,
+      "translation_traces": 31,
+      "kernel_projection_checks": 15,
+      "inertia_checks": 15,
+      "trivial_twist_conductor_exponent": 15,
+      "other_twist_conductor_exponent": 30
+    },
+    {
+      "p": 31,
+      "a": 6,
+      "d": 5,
+      "translation_traces": 31,
+      "kernel_projection_checks": 5,
+      "inertia_checks": 5,
+      "trivial_twist_conductor_exponent": 25,
+      "other_twist_conductor_exponent": 30
+    },
+    {
+      "p": 31,
+      "a": 10,
+      "d": 3,
+      "translation_traces": 31,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 27,
+      "other_twist_conductor_exponent": 30
+    },
+    {
+      "p": 31,
+      "a": 30,
+      "d": 1,
+      "translation_traces": 31,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 29,
+      "other_twist_conductor_exponent": 30
+    },
+    {
+      "p": 37,
+      "a": 4,
+      "d": 9,
+      "translation_traces": 37,
+      "kernel_projection_checks": 9,
+      "inertia_checks": 9,
+      "trivial_twist_conductor_exponent": 27,
+      "other_twist_conductor_exponent": 36
+    },
+    {
+      "p": 37,
+      "a": 12,
+      "d": 3,
+      "translation_traces": 37,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 33,
+      "other_twist_conductor_exponent": 36
+    },
+    {
+      "p": 37,
+      "a": 36,
+      "d": 1,
+      "translation_traces": 37,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 35,
+      "other_twist_conductor_exponent": 36
+    },
+    {
+      "p": 61,
+      "a": 4,
+      "d": 15,
+      "translation_traces": 61,
+      "kernel_projection_checks": 15,
+      "inertia_checks": 15,
+      "trivial_twist_conductor_exponent": 45,
+      "other_twist_conductor_exponent": 60
+    },
+    {
+      "p": 61,
+      "a": 12,
+      "d": 5,
+      "translation_traces": 61,
+      "kernel_projection_checks": 5,
+      "inertia_checks": 5,
+      "trivial_twist_conductor_exponent": 55,
+      "other_twist_conductor_exponent": 60
+    },
+    {
+      "p": 61,
+      "a": 20,
+      "d": 3,
+      "translation_traces": 61,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 57,
+      "other_twist_conductor_exponent": 60
+    },
+    {
+      "p": 61,
+      "a": 60,
+      "d": 1,
+      "translation_traces": 61,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 59,
+      "other_twist_conductor_exponent": 60
+    },
+    {
+      "p": 67,
+      "a": 2,
+      "d": 33,
+      "translation_traces": 67,
+      "kernel_projection_checks": 33,
+      "inertia_checks": 33,
+      "trivial_twist_conductor_exponent": 33,
+      "other_twist_conductor_exponent": 66
+    },
+    {
+      "p": 67,
+      "a": 6,
+      "d": 11,
+      "translation_traces": 67,
+      "kernel_projection_checks": 11,
+      "inertia_checks": 11,
+      "trivial_twist_conductor_exponent": 55,
+      "other_twist_conductor_exponent": 66
+    },
+    {
+      "p": 67,
+      "a": 22,
+      "d": 3,
+      "translation_traces": 67,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 63,
+      "other_twist_conductor_exponent": 66
+    },
+    {
+      "p": 67,
+      "a": 66,
+      "d": 1,
+      "translation_traces": 67,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 65,
+      "other_twist_conductor_exponent": 66
+    },
+    {
+      "p": 109,
+      "a": 4,
+      "d": 27,
+      "translation_traces": 109,
+      "kernel_projection_checks": 27,
+      "inertia_checks": 27,
+      "trivial_twist_conductor_exponent": 81,
+      "other_twist_conductor_exponent": 108
+    },
+    {
+      "p": 109,
+      "a": 12,
+      "d": 9,
+      "translation_traces": 109,
+      "kernel_projection_checks": 9,
+      "inertia_checks": 9,
+      "trivial_twist_conductor_exponent": 99,
+      "other_twist_conductor_exponent": 108
+    },
+    {
+      "p": 109,
+      "a": 36,
+      "d": 3,
+      "translation_traces": 109,
+      "kernel_projection_checks": 3,
+      "inertia_checks": 3,
+      "trivial_twist_conductor_exponent": 105,
+      "other_twist_conductor_exponent": 108
+    },
+    {
+      "p": 109,
+      "a": 108,
+      "d": 1,
+      "translation_traces": 109,
+      "kernel_projection_checks": 1,
+      "inertia_checks": 1,
+      "trivial_twist_conductor_exponent": 107,
+      "other_twist_conductor_exponent": 108
+    }
+  ],
+  "density_parameter_models": [
+    {
+      "p": 101,
+      "a": 4,
+      "d": 25,
+      "log_family_bound": 42.57212829748452,
+      "log_coarse_bound": 110.76289240419024,
+      "sample_delta": 0.007265239637120627
+    },
+    {
+      "p": 109,
+      "a": 4,
+      "d": 27,
+      "log_family_bound": 43.17198134825781,
+      "log_coarse_bound": 112.59234917349944,
+      "sample_delta": 0.007318074652047631
+    },
+    {
+      "p": 1327,
+      "a": 442,
+      "d": 3,
+      "log_family_bound": 6758.088794079781,
+      "log_coarse_bound": 19069.672843049015,
+      "sample_delta": 1.4402610596811563e-05
+    },
+    {
+      "p": 1000000009,
+      "a": 8,
+      "d": 125000001,
+      "log_family_bound": 266.7620712803171,
+      "log_coarse_bound": 994.7167606054277,
+      "sample_delta": 0.00468571181305901
+    }
+  ],
+  "sha256": {
+    "second_case_twist_zero_density_checks.py": "82b0fe1d4d83111d3ba9bcb345f58879710847b68b2ae2516ea17d1d7c52908c",
+    "SECOND_CASE_TWIST_ZERO_DENSITY.md": "6f1285ff0d36212cf6ba58d0f1d2624e2a44f1c863675c035d71b7e8a2bfd41e",
+    "SECOND_CASE_BOUNDED_ZERO_WINDOW.md": "4e4f6f711103567a94b99b530e8befc23a5c79e8e7eb3a041ea3bf967dbb5f13",
+    "SECOND_CASE_ACTION_KERNEL_DETECTION.md": "2268d233f5e54cff501f3593bc910071e35d5077eb6fa70e4aea0c536eeecd61"
+  }
+}

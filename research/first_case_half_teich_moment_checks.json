@@ -1,0 +1,49 @@
+{
+  "tested_primes": [
+    5,
+    7,
+    11,
+    13,
+    17,
+    23,
+    31,
+    37,
+    59,
+    67,
+    101,
+    157,
+    199
+  ],
+  "carry_moments_checked": 1460,
+  "wieferich_examples": [
+    {
+      "p": 1093,
+      "higher_base_2_quotient": 487,
+      "half_first_moment_mod_p2": 130067,
+      "invisible_weights": [
+        {
+          "m": 365,
+          "half_moment": 0,
+          "bernoulli_mod_p2": 676574
+        },
+        {
+          "m": 729,
+          "half_moment": 0,
+          "bernoulli_mod_p2": 484673
+        }
+      ]
+    },
+    {
+      "p": 3511,
+      "higher_base_2_quotient": 51,
+      "half_first_moment_mod_p2": 11968999,
+      "invisible_weights": []
+    }
+  ],
+  "sha256": {
+    "first_case_half_teich_moment_checks.py": "90502d7fabfffe9f361603ee97fa33acf9ac7eff0b0e86aa94805818ee796d85",
+    "FIRST_CASE_HALF_TEICH_MOMENTS.md": "a3bba7de1fbf659ef03dc4b804ff99753898dd5d333af8f231b9e22289a2be97",
+    "FIRST_CASE_CLASS_SQUARE_BLOCK.md": "ba04cab1c37f74b357a8236d8a46738a63040bb38abf5775ef6bbfaa3c605469",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276"
+  }
+}
