@@ -1,0 +1,98 @@
+{
+  "mobius_check": {
+    "p": 79,
+    "ell": 23,
+    "nonbase_eliminants": 468,
+    "norm_points": 24
+  },
+  "proper_subfield_check": {
+    "p": 757,
+    "ell": 3,
+    "f": 9,
+    "d": 13,
+    "subfield_intersections": {
+      "1": 1,
+      "3": 13,
+      "9": 13
+    },
+    "full_degree_values": 0,
+    "seed_point_bound": 58,
+    "retention_point_bound": 28
+  },
+  "cases": [
+    {
+      "p": 175963,
+      "ell": 48679,
+      "irregular_indices": [
+        158722
+      ],
+      "visible_odd_indices": [],
+      "relation": [
+        [
+          1,
+          1
+        ]
+      ],
+      "n": 47,
+      "m": 394,
+      "d": 13467,
+      "g": 3,
+      "B": 1,
+      "M": 2,
+      "W": 441,
+      "delta": 1041,
+      "seed_point_bound": 163934,
+      "retention_point_bound": 41715,
+      "previous_retention_degree_bound": 5938947,
+      "previous_weight_budget": 0,
+      "detection": {
+        "index": 158722,
+        "modulus_ascending": [
+          4,
+          1,
+          0,
+          1
+        ],
+        "root_ascending": [
+          32711,
+          48361,
+          42894
+        ],
+        "symbol_digit": 94891,
+        "relative_sum_mod_p_cubed": 4415413461751507
+      }
+    },
+    {
+      "p": 356263,
+      "ell": 3727,
+      "irregular_indices": [
+        266622
+      ],
+      "visible_odd_indices": [
+        266622
+      ],
+      "relation": [
+        [
+          1,
+          21
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "n": 478,
+      "m": 191,
+      "d": 39,
+      "g": 3,
+      "B": 23,
+      "M": 46,
+      "W": 669,
+      "delta": -19803,
+      "seed_point_bound": 294582,
+      "retention_point_bound": 103337,
+      "previous_retention_degree_bound": 600093,
+      "previous_weight_budget": 13
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "p": 3664249,
+  "ell": 102598973,
+  "e": 28,
+  "xi": 63237510,
+  "relation_size_bound": 66,
+  "relation_weight_bound": 2211,
+  "indices": [
+    {
+      "index": 39940,
+      "action_order": 1221416,
+      "symbol": 10241240,
+      "symbol_digit": 731460,
+      "relative_sum_mod_p_cubed": 30301114537916574777
+    },
+    {
+      "index": 1374094,
+      "action_order": 8,
+      "symbol": 33684474,
+      "symbol_digit": 2124531,
+      "relative_sum_mod_p_cubed": 41062067283947548235
+    },
+    {
+      "index": 3441970,
+      "action_order": 1221416,
+      "symbol": 28388579,
+      "symbol_digit": 1371246,
+      "relative_sum_mod_p_cubed": 26180789612670017902
+    }
+  ],
+  "octic_subfield": {
+    "generator": 11,
+    "kernel_order": 458031,
+    "coset_sums": [
+      838376506951,
+      840956138247,
+      839519752639,
+      839867856294,
+      839963126768,
+      837383495472,
+      838819881080,
+      838471777425
+    ],
+    "bernoulli_coefficients": [
+      -433,
+      975,
+      191,
+      381
+    ],
+    "relative_class_number": 217718682833
+  }
+}

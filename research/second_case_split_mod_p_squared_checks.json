@@ -1,0 +1,106 @@
+{
+  "p": 1951237,
+  "ell": 15229303320677,
+  "e": 7804948,
+  "xi": 4312118246908,
+  "irregular_indices": [
+    254574
+  ],
+  "odd_relation": [
+    [
+      1,
+      -1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      -1
+    ],
+    [
+      8,
+      -1
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      11,
+      1
+    ]
+  ],
+  "even_relation": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      -1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      -1
+    ],
+    [
+      14,
+      -1
+    ],
+    [
+      15,
+      -1
+    ],
+    [
+      16,
+      1
+    ]
+  ],
+  "odd_weight": 50,
+  "even_weight": 89,
+  "odd_common_points": 1951221,
+  "even_common_points": 1951236,
+  "odd_first_bound_cubed": 4111911896582520000,
+  "odd_second_bound_numerator": 9137581992405600,
+  "even_first_bound_cubed": 6514090826566028184,
+  "even_second_bound_numerator": 16264895946481968,
+  "even_rational_functions": {
+    "minus": {
+      "finite_support_size": 51,
+      "degree": 34
+    },
+    "plus": {
+      "finite_support_size": 75,
+      "degree": 47
+    }
+  },
+  "symbol": 14785539889728,
+  "symbol_digit": 1265510,
+  "relative_sum_mod_p_cubed": 193758618823130579
+}

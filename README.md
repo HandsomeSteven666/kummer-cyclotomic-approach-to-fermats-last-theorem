@@ -28,9 +28,11 @@
 | [第二情形的辅助素数界](research/SECOND_CASE_SHIFT_DETERMINANT_BOUND.md) | 证明平方量级的两比值筛，并给出密度一素数上的条件支撑下界 |
 | [第二情形的有限零点窗口](research/SECOND_CASE_FINITE_ZERO_WINDOW.md) | 压缩检测所用的 ζ 函数差，并在密度一集合上减弱全高 GRH 条件 |
 | [第二情形的有界高度零点窗口](research/SECOND_CASE_BOUNDED_ZERO_WINDOW.md) | 用正权尺度平均将所需零点窗口降到有界高度，或在原实部边界下压到对数高度 |
+| [逐素数指数的完全分裂主项](research/SECOND_CASE_UNIFORM_SPLIT_WINDOW.md) | 在实类群特征分量稀疏时给出反例高因子的强制素数乘积，并量化检测失败所需的窗口零点数 |
 | [第二情形的非完全分裂辅助素数](research/SECOND_CASE_NONSPLIT_NORM_FIBRES.md) | 用范数为 1 的纤维界，得到三次及其他奇剩余次数的代数种子判据 |
 | [范数纤维的无例外种子界](research/SECOND_CASE_NORM_FIBRE_NO_EXCEPTIONS.md) | 去掉例外比值与结式条件，收紧种子界，并证明这一族种子的密度上限 |
 | [作用核商域与小素数检测](research/SECOND_CASE_ACTION_KERNEL_DETECTION.md) | 将检测约化到忠实作用与次数 \(p\) 的子域，分别给出允许不完全分裂的 GRH 界与指定剩余类的无条件界 |
+| [偶根式的精确剩余次数检测](research/SECOND_CASE_EXACT_ORDER_DETECTION.md) | 用作用核与筛法同时指定剩余次数、根式检测和支撑保持条件，并复算一个作用阶为八的完整下降 |
 | [完全分裂投影与零点密度](research/SECOND_CASE_TWIST_ZERO_DENSITY.md) | 用作用核扭曲精确恢复完全分裂，排除近 1 零点对主项的阻碍，并给出内部窗口的必要零点数 |
 | [零点相位与弯曲窗口](research/SECOND_CASE_ZERO_PHASE_WINDOW.md) | 用随高度衰减的零点权重和显式相位筛加强检测，并证明正权平均的低高度限制 |
 | [两尺度零点平衡](research/SECOND_CASE_TWO_SCALE_ZERO_BALANCE.md) | 联立两次显式公式，消去一段共同负号带并量化带外补偿 |
@@ -52,9 +54,15 @@
 | [完全分裂辅助素数的约化 Wendt 结式](research/SECOND_CASE_REDUCED_WENDT_SEED.md) | 用字符谱排除恒定零因子对应的配置，给出两个无需实类数检验的第二情形下降 |
 | [约化 Wendt 判据的三组字符方程](research/SECOND_CASE_WENDT_TRANSLATION.md) | 建立共用的平移判据，证明不规则指标至多十个时无需检查互补指标 |
 | [平方和表示给出的起点与支撑保持界](research/SECOND_CASE_GAUSSIAN_SEED.md) | 同时控制整数起点和高因子保持，并复算两个不依赖实类数检验的第二情形实例 |
+| [稀疏奇字符的整数高因子判据](research/SECOND_CASE_SPARSE_DILATION_SEED.md) | 直接强制一批完全分裂素数整除 \(x+y\)，并闭合两个约化 Wendt 筛失效的辅助素数实例 |
+| [共轭素理想下降](research/SECOND_CASE_CONJUGATE_PRIME_DESCENT.md) | 用共轭素理想上的字符关系保留整个辅助素数支撑，在稀疏条件下从 GRH 推出第二情形 |
+| [奇次剩余域的 Frobenius 压缩](research/SECOND_CASE_FROBENIUS_COMPRESSED_DESCENT.md) | 将起点与保持判据推广至奇次不完全分裂的辅助素数，并核验三次和九次实例 |
+| [模 \(p^2\) 的完全分裂分支](research/SECOND_CASE_SPLIT_WITHOUT_MOD_P_SQUARED.md) | 用偶字符关系允许 \(\ell\equiv1\bmod p^2\) 的辅助素数参与下降 |
+| [低次 Artin 表示与根式检测](research/SECOND_CASE_LOW_DEGREE_ARTIN_PAIR.md) | 对固定作用阶给出无条件多项式小素数界，并说明剩余次数与导子的限制 |
+| [奇剩余次数的范数纤维判据](research/SECOND_CASE_LINEAR_NORM_FIBRES.md) | 对三次剩余域得到 \(p/B\) 量级的起点与保持窗口，并处理更高的奇次剩余域 |
 | [奇剩余次数的检测范围](research/SECOND_CASE_ODD_DEGREE_COVERAGE.md) | 精确刻画只可由完全分裂素数检测的权重，并证明三次线性种子窗口相对密度为零 |
 
-第一情形指素数指数不整除假想原始解的任何变量。第二情形指它整除其中一个变量。一般第一情形尚无统一矛盾。第二情形已有全指数的条件下降，前提是实子域类数条件及指定 Dedekind ζ 函数的广义黎曼假设。
+第一情形指素数指数不整除假想原始解的任何变量。第二情形指它整除其中一个变量。一般第一情形尚无统一矛盾。第二情形已有全指数的条件下降，前提是实子域类数条件及指定 Dedekind ζ 函数的广义黎曼假设。对实类群特征分量足够稀疏的充分大指数，共轭素理想下降允许实类数被 \(p\) 整除。
 
 `research/` 中的 Markdown 是各专题的推导和文献核对；Python、C++ 源文件用于复算，JSON 保存数值证书与核验记录。`research/lean/` 中的 Lean 源文件与检查记录覆盖选定的有限算术引理。它们仅对应手稿的局部步骤。可在仓库根目录运行以下两条命令，复算高指标结式并查看生成的证书；第一条命令会在本地重写相应 JSON：
 
