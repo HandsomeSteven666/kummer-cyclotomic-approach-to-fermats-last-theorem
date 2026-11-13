@@ -1,0 +1,93 @@
+{
+  "source_sha256": {
+    "verify_second_case_support_matrix.py": "f8a3192315dcbd98be641efc796a057631b76d774bbfac26e910e9e61438633f",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  },
+  "interpolation_checks": 250,
+  "single_character_pattern_checks": 1036,
+  "synthetic_surviving_patterns": [
+    [
+      11,
+      8,
+      false
+    ],
+    [
+      11,
+      8,
+      true
+    ]
+  ],
+  "descent": {
+    "p": 157,
+    "ell": 419191,
+    "e": 2670,
+    "xi": 278049,
+    "irregular_indices": [
+      62,
+      110
+    ],
+    "spectrum_sumsets": {
+      "shifted_even": [
+        60,
+        108
+      ],
+      "even_plus_even": [
+        16,
+        64,
+        124
+      ],
+      "odd_plus_odd": [
+        34,
+        94,
+        142
+      ],
+      "disjoint": true
+    },
+    "raw_wendt_pairs": [
+      [
+        159306,
+        259886
+      ],
+      [
+        259886,
+        159306
+      ]
+    ],
+    "wendt_gcd_coefficients": [
+      1,
+      419190,
+      1
+    ],
+    "symbols": [
+      [
+        122249,
+        147
+      ],
+      [
+        155437,
+        35
+      ],
+      [
+        273317,
+        131
+      ]
+    ],
+    "individual_symbol_checks": {
+      "top_even_coefficient": 52,
+      "conjugate_detection_rank": 2
+    },
+    "relative_sums_mod_p_cubed": [
+      1626834,
+      2686741
+    ],
+    "all_relative_character_checks": {
+      "odd_character_count": 78,
+      "relative_class_number_valuation": 2,
+      "irregular_sums": {
+        "62": 1626834,
+        "110": 2686741
+      }
+    }
+  }
+}

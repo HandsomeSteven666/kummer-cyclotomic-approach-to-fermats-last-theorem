@@ -1,0 +1,96 @@
+{
+  "spectral_intervals": {
+    "high_band_intervals": 3602,
+    "lower_leading_intervals": 88711,
+    "nonzero_correction_monomials_excluded": 36648
+  },
+  "ordinary_polynomial_dichotomy_checks": 30337,
+  "complete_zero_correction_degree_blocks": 22608,
+  "relative_Bernoulli_congruences": 541,
+  "full_even_and_odd_three_profile_dimension_checks": 1272,
+  "actual_three_index_descent": {
+    "p": 34759,
+    "ell": 347591,
+    "e": 10,
+    "primitive_root_ell": 19,
+    "xi": 25234,
+    "irregular_indices": [
+      28454,
+      31758,
+      34022
+    ],
+    "band_width": 3152,
+    "n": 34758,
+    "required_strict_bound": 25220,
+    "symbols": {
+      "34756": [
+        152307,
+        31917
+      ],
+      "28454": [
+        6278,
+        28662
+      ],
+      "31758": [
+        94825,
+        2841
+      ],
+      "34022": [
+        109715,
+        1648
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums_mod_p_cubed": {
+      "28454": 37229107527934,
+      "31758": 12620732694126,
+      "34022": 13833753527450
+    },
+    "nonzero_relative_valuation_two_digits": {
+      "28454": 30814,
+      "31758": 10446,
+      "34022": 11450
+    },
+    "relative_class_number_valuation": 3,
+    "class_valuation_scope": "Regular characters use the proved mod-p Bernoulli congruence; only the three irregular sums require mod-p^3 evaluation.",
+    "three_by_three_detection_matrix": [
+      [
+        28662,
+        2841,
+        1648
+      ],
+      [
+        31064,
+        7851,
+        33109
+      ],
+      [
+        22275,
+        13621,
+        20297
+      ]
+    ],
+    "conjugate_detection_rank": 3,
+    "full_even_and_odd_three_profile_dimension": 18,
+    "geometric_sieve_codimension": 104250
+  },
+  "outside_band_boundary": {
+    "p": 59,
+    "formal_even_spectrum": [
+      32,
+      56
+    ],
+    "band_width": 13,
+    "nonhigh_coordinate_exponent": 29,
+    "scope": "Formal profile, not an actual Fermat state."
+  },
+  "source_sha256": {
+    "verify_second_case_high_band_retention.py": "cf5d90bffdb7d85f3a4b118f3f6f58db53e842fc1eb8f2f16cf12e094c705f2f",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_quadratic_character.py": "92510b989e6f2b347e74259fc2492ac898fe7dc49d3d6e1a1f5df7ce5cbede3d",
+    "verify_second_case_two_weight_zero_correction.py": "18aa043713ca31846689b6cca6bb075e928ea71621e16eeb75ad61eef5b2fe2a"
+  }
+}

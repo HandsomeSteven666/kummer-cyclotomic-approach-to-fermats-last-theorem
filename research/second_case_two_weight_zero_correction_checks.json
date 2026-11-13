@@ -1,0 +1,1794 @@
+{
+  "source_sha256": {
+    "verify_second_case_two_weight_zero_correction.py": "18aa043713ca31846689b6cca6bb075e928ea71621e16eeb75ad61eef5b2fe2a",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  },
+  "two_weight_monomial_systems": 49090,
+  "dense_and_block_system_comparisons": 32,
+  "antipodal_spectra": 213,
+  "nonhigh_top_coefficient_models": [
+    {
+      "p": 59,
+      "even_spectrum": [
+        32,
+        56
+      ],
+      "t_exponent": 29,
+      "allowed_V_coefficients": [
+        32,
+        56
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 67,
+      "even_spectrum": [
+        36,
+        64
+      ],
+      "t_exponent": 33,
+      "allowed_V_coefficients": [
+        36,
+        64
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 71,
+      "even_spectrum": [
+        38,
+        68
+      ],
+      "t_exponent": 35,
+      "allowed_V_coefficients": [
+        38,
+        68
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 79,
+      "even_spectrum": [
+        42,
+        76
+      ],
+      "t_exponent": 39,
+      "allowed_V_coefficients": [
+        42,
+        76
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 83,
+      "even_spectrum": [
+        44,
+        80
+      ],
+      "t_exponent": 41,
+      "allowed_V_coefficients": [
+        44,
+        80
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 103,
+      "even_spectrum": [
+        54,
+        100
+      ],
+      "t_exponent": 51,
+      "allowed_V_coefficients": [
+        54,
+        100
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 107,
+      "even_spectrum": [
+        56,
+        104
+      ],
+      "t_exponent": 53,
+      "allowed_V_coefficients": [
+        56,
+        104
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 127,
+      "even_spectrum": [
+        66,
+        124
+      ],
+      "t_exponent": 63,
+      "allowed_V_coefficients": [
+        66,
+        124
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 131,
+      "even_spectrum": [
+        68,
+        128
+      ],
+      "t_exponent": 65,
+      "allowed_V_coefficients": [
+        68,
+        128
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 139,
+      "even_spectrum": [
+        72,
+        136
+      ],
+      "t_exponent": 69,
+      "allowed_V_coefficients": [
+        72,
+        136
+      ],
+      "kernel_dimension": 2
+    },
+    {
+      "p": 151,
+      "even_spectrum": [
+        78,
+        148
+      ],
+      "t_exponent": 75,
+      "allowed_V_coefficients": [
+        78,
+        148
+      ],
+      "kernel_dimension": 2
+    }
+  ],
+  "small_dilation_order_checks": [
+    {
+      "p": 53,
+      "t_exponent": 25,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        30,
+        31,
+        48,
+        49
+      ]
+    },
+    {
+      "p": 61,
+      "t_exponent": 29,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        34,
+        35,
+        56,
+        57
+      ]
+    },
+    {
+      "p": 73,
+      "t_exponent": 17,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        58,
+        59,
+        68,
+        69
+      ]
+    },
+    {
+      "p": 73,
+      "t_exponent": 35,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        40,
+        41,
+        68,
+        69
+      ]
+    },
+    {
+      "p": 73,
+      "t_exponent": 53,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        22,
+        23,
+        68,
+        69
+      ]
+    },
+    {
+      "p": 89,
+      "t_exponent": 21,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        70,
+        71,
+        84,
+        85
+      ]
+    },
+    {
+      "p": 89,
+      "t_exponent": 43,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        48,
+        49,
+        84,
+        85
+      ]
+    },
+    {
+      "p": 89,
+      "t_exponent": 65,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        26,
+        27,
+        84,
+        85
+      ]
+    },
+    {
+      "p": 97,
+      "t_exponent": 23,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        28,
+        29,
+        92,
+        93
+      ]
+    },
+    {
+      "p": 97,
+      "t_exponent": 47,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        52,
+        53,
+        92,
+        93
+      ]
+    },
+    {
+      "p": 97,
+      "t_exponent": 71,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        76,
+        77,
+        92,
+        93
+      ]
+    },
+    {
+      "p": 101,
+      "t_exponent": 49,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        54,
+        55,
+        96,
+        97
+      ]
+    },
+    {
+      "p": 109,
+      "t_exponent": 53,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        58,
+        59,
+        104,
+        105
+      ]
+    },
+    {
+      "p": 113,
+      "t_exponent": 27,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        32,
+        33,
+        108,
+        109
+      ]
+    },
+    {
+      "p": 113,
+      "t_exponent": 55,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        60,
+        61,
+        108,
+        109
+      ]
+    },
+    {
+      "p": 113,
+      "t_exponent": 83,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        88,
+        89,
+        108,
+        109
+      ]
+    },
+    {
+      "p": 137,
+      "t_exponent": 33,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        106,
+        107,
+        132,
+        133
+      ]
+    },
+    {
+      "p": 137,
+      "t_exponent": 67,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        72,
+        73,
+        132,
+        133
+      ]
+    },
+    {
+      "p": 137,
+      "t_exponent": 101,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        38,
+        39,
+        132,
+        133
+      ]
+    },
+    {
+      "p": 149,
+      "t_exponent": 73,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        78,
+        79,
+        144,
+        145
+      ]
+    },
+    {
+      "p": 157,
+      "t_exponent": 77,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        82,
+        83,
+        152,
+        153
+      ]
+    },
+    {
+      "p": 173,
+      "t_exponent": 85,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        90,
+        91,
+        168,
+        169
+      ]
+    },
+    {
+      "p": 181,
+      "t_exponent": 89,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        94,
+        95,
+        176,
+        177
+      ]
+    },
+    {
+      "p": 193,
+      "t_exponent": 47,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        52,
+        53,
+        188,
+        189
+      ]
+    },
+    {
+      "p": 193,
+      "t_exponent": 95,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        100,
+        101,
+        188,
+        189
+      ]
+    },
+    {
+      "p": 193,
+      "t_exponent": 143,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        148,
+        149,
+        188,
+        189
+      ]
+    },
+    {
+      "p": 197,
+      "t_exponent": 97,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        102,
+        103,
+        192,
+        193
+      ]
+    },
+    {
+      "p": 229,
+      "t_exponent": 113,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        118,
+        119,
+        224,
+        225
+      ]
+    },
+    {
+      "p": 233,
+      "t_exponent": 57,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        178,
+        179,
+        228,
+        229
+      ]
+    },
+    {
+      "p": 233,
+      "t_exponent": 115,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        120,
+        121,
+        228,
+        229
+      ]
+    },
+    {
+      "p": 233,
+      "t_exponent": 173,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        62,
+        63,
+        228,
+        229
+      ]
+    },
+    {
+      "p": 241,
+      "t_exponent": 59,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        64,
+        65,
+        236,
+        237
+      ]
+    },
+    {
+      "p": 241,
+      "t_exponent": 119,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        124,
+        125,
+        236,
+        237
+      ]
+    },
+    {
+      "p": 241,
+      "t_exponent": 179,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        184,
+        185,
+        236,
+        237
+      ]
+    },
+    {
+      "p": 257,
+      "t_exponent": 63,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        68,
+        69,
+        252,
+        253
+      ]
+    },
+    {
+      "p": 257,
+      "t_exponent": 127,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        132,
+        133,
+        252,
+        253
+      ]
+    },
+    {
+      "p": 257,
+      "t_exponent": 191,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        196,
+        197,
+        252,
+        253
+      ]
+    },
+    {
+      "p": 269,
+      "t_exponent": 133,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        138,
+        139,
+        264,
+        265
+      ]
+    },
+    {
+      "p": 277,
+      "t_exponent": 137,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        142,
+        143,
+        272,
+        273
+      ]
+    },
+    {
+      "p": 281,
+      "t_exponent": 69,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        214,
+        215,
+        276,
+        277
+      ]
+    },
+    {
+      "p": 281,
+      "t_exponent": 139,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        144,
+        145,
+        276,
+        277
+      ]
+    },
+    {
+      "p": 281,
+      "t_exponent": 209,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        74,
+        75,
+        276,
+        277
+      ]
+    },
+    {
+      "p": 293,
+      "t_exponent": 145,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        150,
+        151,
+        288,
+        289
+      ]
+    },
+    {
+      "p": 313,
+      "t_exponent": 77,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        238,
+        239,
+        308,
+        309
+      ]
+    },
+    {
+      "p": 313,
+      "t_exponent": 155,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        160,
+        161,
+        308,
+        309
+      ]
+    },
+    {
+      "p": 313,
+      "t_exponent": 233,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        82,
+        83,
+        308,
+        309
+      ]
+    },
+    {
+      "p": 317,
+      "t_exponent": 157,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        162,
+        163,
+        312,
+        313
+      ]
+    },
+    {
+      "p": 337,
+      "t_exponent": 83,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        88,
+        89,
+        332,
+        333
+      ]
+    },
+    {
+      "p": 337,
+      "t_exponent": 167,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        172,
+        173,
+        332,
+        333
+      ]
+    },
+    {
+      "p": 337,
+      "t_exponent": 251,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        256,
+        257,
+        332,
+        333
+      ]
+    },
+    {
+      "p": 349,
+      "t_exponent": 173,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        178,
+        179,
+        344,
+        345
+      ]
+    },
+    {
+      "p": 353,
+      "t_exponent": 87,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        92,
+        93,
+        348,
+        349
+      ]
+    },
+    {
+      "p": 353,
+      "t_exponent": 175,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        180,
+        181,
+        348,
+        349
+      ]
+    },
+    {
+      "p": 353,
+      "t_exponent": 263,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        268,
+        269,
+        348,
+        349
+      ]
+    },
+    {
+      "p": 373,
+      "t_exponent": 185,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        190,
+        191,
+        368,
+        369
+      ]
+    },
+    {
+      "p": 389,
+      "t_exponent": 193,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        198,
+        199,
+        384,
+        385
+      ]
+    },
+    {
+      "p": 397,
+      "t_exponent": 197,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        202,
+        203,
+        392,
+        393
+      ]
+    },
+    {
+      "p": 401,
+      "t_exponent": 99,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        104,
+        105,
+        396,
+        397
+      ]
+    },
+    {
+      "p": 401,
+      "t_exponent": 199,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        204,
+        205,
+        396,
+        397
+      ]
+    },
+    {
+      "p": 401,
+      "t_exponent": 299,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        304,
+        305,
+        396,
+        397
+      ]
+    },
+    {
+      "p": 409,
+      "t_exponent": 101,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        310,
+        311,
+        404,
+        405
+      ]
+    },
+    {
+      "p": 409,
+      "t_exponent": 203,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        208,
+        209,
+        404,
+        405
+      ]
+    },
+    {
+      "p": 409,
+      "t_exponent": 305,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        106,
+        107,
+        404,
+        405
+      ]
+    },
+    {
+      "p": 421,
+      "t_exponent": 209,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        214,
+        215,
+        416,
+        417
+      ]
+    },
+    {
+      "p": 433,
+      "t_exponent": 107,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        112,
+        113,
+        428,
+        429
+      ]
+    },
+    {
+      "p": 433,
+      "t_exponent": 215,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        220,
+        221,
+        428,
+        429
+      ]
+    },
+    {
+      "p": 433,
+      "t_exponent": 323,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        328,
+        329,
+        428,
+        429
+      ]
+    },
+    {
+      "p": 449,
+      "t_exponent": 111,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        116,
+        117,
+        444,
+        445
+      ]
+    },
+    {
+      "p": 449,
+      "t_exponent": 223,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        228,
+        229,
+        444,
+        445
+      ]
+    },
+    {
+      "p": 449,
+      "t_exponent": 335,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        340,
+        341,
+        444,
+        445
+      ]
+    },
+    {
+      "p": 457,
+      "t_exponent": 113,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        346,
+        347,
+        452,
+        453
+      ]
+    },
+    {
+      "p": 457,
+      "t_exponent": 227,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        232,
+        233,
+        452,
+        453
+      ]
+    },
+    {
+      "p": 457,
+      "t_exponent": 341,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        118,
+        119,
+        452,
+        453
+      ]
+    },
+    {
+      "p": 461,
+      "t_exponent": 229,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        234,
+        235,
+        456,
+        457
+      ]
+    },
+    {
+      "p": 509,
+      "t_exponent": 253,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        258,
+        259,
+        504,
+        505
+      ]
+    },
+    {
+      "p": 521,
+      "t_exponent": 129,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        394,
+        395,
+        516,
+        517
+      ]
+    },
+    {
+      "p": 521,
+      "t_exponent": 259,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        264,
+        265,
+        516,
+        517
+      ]
+    },
+    {
+      "p": 521,
+      "t_exponent": 389,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        134,
+        135,
+        516,
+        517
+      ]
+    },
+    {
+      "p": 541,
+      "t_exponent": 269,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        274,
+        275,
+        536,
+        537
+      ]
+    },
+    {
+      "p": 557,
+      "t_exponent": 277,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        282,
+        283,
+        552,
+        553
+      ]
+    },
+    {
+      "p": 569,
+      "t_exponent": 141,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        430,
+        431,
+        564,
+        565
+      ]
+    },
+    {
+      "p": 569,
+      "t_exponent": 283,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        288,
+        289,
+        564,
+        565
+      ]
+    },
+    {
+      "p": 569,
+      "t_exponent": 425,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        146,
+        147,
+        564,
+        565
+      ]
+    },
+    {
+      "p": 577,
+      "t_exponent": 143,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        148,
+        149,
+        572,
+        573
+      ]
+    },
+    {
+      "p": 577,
+      "t_exponent": 287,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        292,
+        293,
+        572,
+        573
+      ]
+    },
+    {
+      "p": 577,
+      "t_exponent": 431,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        436,
+        437,
+        572,
+        573
+      ]
+    },
+    {
+      "p": 593,
+      "t_exponent": 147,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        152,
+        153,
+        588,
+        589
+      ]
+    },
+    {
+      "p": 593,
+      "t_exponent": 295,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        300,
+        301,
+        588,
+        589
+      ]
+    },
+    {
+      "p": 593,
+      "t_exponent": 443,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        448,
+        449,
+        588,
+        589
+      ]
+    },
+    {
+      "p": 601,
+      "t_exponent": 149,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        454,
+        455,
+        596,
+        597
+      ]
+    },
+    {
+      "p": 601,
+      "t_exponent": 299,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        304,
+        305,
+        596,
+        597
+      ]
+    },
+    {
+      "p": 601,
+      "t_exponent": 449,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        154,
+        155,
+        596,
+        597
+      ]
+    },
+    {
+      "p": 613,
+      "t_exponent": 305,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        310,
+        311,
+        608,
+        609
+      ]
+    },
+    {
+      "p": 617,
+      "t_exponent": 153,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        466,
+        467,
+        612,
+        613
+      ]
+    },
+    {
+      "p": 617,
+      "t_exponent": 307,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        312,
+        313,
+        612,
+        613
+      ]
+    },
+    {
+      "p": 617,
+      "t_exponent": 461,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        158,
+        159,
+        612,
+        613
+      ]
+    },
+    {
+      "p": 641,
+      "t_exponent": 159,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        164,
+        165,
+        636,
+        637
+      ]
+    },
+    {
+      "p": 641,
+      "t_exponent": 319,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        324,
+        325,
+        636,
+        637
+      ]
+    },
+    {
+      "p": 641,
+      "t_exponent": 479,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        484,
+        485,
+        636,
+        637
+      ]
+    },
+    {
+      "p": 653,
+      "t_exponent": 325,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        330,
+        331,
+        648,
+        649
+      ]
+    },
+    {
+      "p": 661,
+      "t_exponent": 329,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        334,
+        335,
+        656,
+        657
+      ]
+    },
+    {
+      "p": 673,
+      "t_exponent": 167,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        172,
+        173,
+        668,
+        669
+      ]
+    },
+    {
+      "p": 673,
+      "t_exponent": 335,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        340,
+        341,
+        668,
+        669
+      ]
+    },
+    {
+      "p": 673,
+      "t_exponent": 503,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        508,
+        509,
+        668,
+        669
+      ]
+    },
+    {
+      "p": 677,
+      "t_exponent": 337,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        342,
+        343,
+        672,
+        673
+      ]
+    },
+    {
+      "p": 701,
+      "t_exponent": 349,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        354,
+        355,
+        696,
+        697
+      ]
+    },
+    {
+      "p": 709,
+      "t_exponent": 353,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        358,
+        359,
+        704,
+        705
+      ]
+    },
+    {
+      "p": 733,
+      "t_exponent": 365,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        370,
+        371,
+        728,
+        729
+      ]
+    },
+    {
+      "p": 757,
+      "t_exponent": 377,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        382,
+        383,
+        752,
+        753
+      ]
+    },
+    {
+      "p": 761,
+      "t_exponent": 189,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        574,
+        575,
+        756,
+        757
+      ]
+    },
+    {
+      "p": 761,
+      "t_exponent": 379,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        384,
+        385,
+        756,
+        757
+      ]
+    },
+    {
+      "p": 761,
+      "t_exponent": 569,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        194,
+        195,
+        756,
+        757
+      ]
+    },
+    {
+      "p": 769,
+      "t_exponent": 191,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        196,
+        197,
+        764,
+        765
+      ]
+    },
+    {
+      "p": 769,
+      "t_exponent": 383,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        388,
+        389,
+        764,
+        765
+      ]
+    },
+    {
+      "p": 769,
+      "t_exponent": 575,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        580,
+        581,
+        764,
+        765
+      ]
+    },
+    {
+      "p": 773,
+      "t_exponent": 385,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        390,
+        391,
+        768,
+        769
+      ]
+    },
+    {
+      "p": 797,
+      "t_exponent": 397,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        402,
+        403,
+        792,
+        793
+      ]
+    },
+    {
+      "p": 809,
+      "t_exponent": 201,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        610,
+        611,
+        804,
+        805
+      ]
+    },
+    {
+      "p": 809,
+      "t_exponent": 403,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        408,
+        409,
+        804,
+        805
+      ]
+    },
+    {
+      "p": 809,
+      "t_exponent": 605,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        206,
+        207,
+        804,
+        805
+      ]
+    },
+    {
+      "p": 821,
+      "t_exponent": 409,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        414,
+        415,
+        816,
+        817
+      ]
+    },
+    {
+      "p": 829,
+      "t_exponent": 413,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        418,
+        419,
+        824,
+        825
+      ]
+    },
+    {
+      "p": 853,
+      "t_exponent": 425,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        430,
+        431,
+        848,
+        849
+      ]
+    },
+    {
+      "p": 857,
+      "t_exponent": 213,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        646,
+        647,
+        852,
+        853
+      ]
+    },
+    {
+      "p": 857,
+      "t_exponent": 427,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        432,
+        433,
+        852,
+        853
+      ]
+    },
+    {
+      "p": 857,
+      "t_exponent": 641,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        218,
+        219,
+        852,
+        853
+      ]
+    },
+    {
+      "p": 877,
+      "t_exponent": 437,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        442,
+        443,
+        872,
+        873
+      ]
+    },
+    {
+      "p": 881,
+      "t_exponent": 219,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        224,
+        225,
+        876,
+        877
+      ]
+    },
+    {
+      "p": 881,
+      "t_exponent": 439,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        444,
+        445,
+        876,
+        877
+      ]
+    },
+    {
+      "p": 881,
+      "t_exponent": 659,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        664,
+        665,
+        876,
+        877
+      ]
+    },
+    {
+      "p": 929,
+      "t_exponent": 231,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        236,
+        237,
+        924,
+        925
+      ]
+    },
+    {
+      "p": 929,
+      "t_exponent": 463,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        468,
+        469,
+        924,
+        925
+      ]
+    },
+    {
+      "p": 929,
+      "t_exponent": 695,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        700,
+        701,
+        924,
+        925
+      ]
+    },
+    {
+      "p": 937,
+      "t_exponent": 233,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        706,
+        707,
+        932,
+        933
+      ]
+    },
+    {
+      "p": 937,
+      "t_exponent": 467,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        472,
+        473,
+        932,
+        933
+      ]
+    },
+    {
+      "p": 937,
+      "t_exponent": 701,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        238,
+        239,
+        932,
+        933
+      ]
+    },
+    {
+      "p": 941,
+      "t_exponent": 469,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        474,
+        475,
+        936,
+        937
+      ]
+    },
+    {
+      "p": 953,
+      "t_exponent": 237,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        718,
+        719,
+        948,
+        949
+      ]
+    },
+    {
+      "p": 953,
+      "t_exponent": 475,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        480,
+        481,
+        948,
+        949
+      ]
+    },
+    {
+      "p": 953,
+      "t_exponent": 713,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        242,
+        243,
+        948,
+        949
+      ]
+    },
+    {
+      "p": 977,
+      "t_exponent": 243,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        248,
+        249,
+        972,
+        973
+      ]
+    },
+    {
+      "p": 977,
+      "t_exponent": 487,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        492,
+        493,
+        972,
+        973
+      ]
+    },
+    {
+      "p": 977,
+      "t_exponent": 731,
+      "dilation_order": 4,
+      "allowed_positive_shift_coefficients": [
+        736,
+        737,
+        972,
+        973
+      ]
+    },
+    {
+      "p": 997,
+      "t_exponent": 497,
+      "dilation_order": 2,
+      "allowed_positive_shift_coefficients": [
+        502,
+        503,
+        992,
+        993
+      ]
+    }
+  ],
+  "reflection_coefficient_checks": 31,
+  "actual_small_prime_spectra": [
+    {
+      "p": 7,
+      "indices": []
+    },
+    {
+      "p": 11,
+      "indices": []
+    },
+    {
+      "p": 13,
+      "indices": []
+    },
+    {
+      "p": 17,
+      "indices": []
+    },
+    {
+      "p": 19,
+      "indices": []
+    },
+    {
+      "p": 23,
+      "indices": []
+    },
+    {
+      "p": 29,
+      "indices": []
+    },
+    {
+      "p": 31,
+      "indices": []
+    },
+    {
+      "p": 37,
+      "indices": [
+        32
+      ]
+    },
+    {
+      "p": 41,
+      "indices": []
+    },
+    {
+      "p": 43,
+      "indices": []
+    },
+    {
+      "p": 47,
+      "indices": []
+    }
+  ],
+  "scope": "Classification conditional on vanishing zero-numerator correction; the correction branch and integer seed remain separate."
+}

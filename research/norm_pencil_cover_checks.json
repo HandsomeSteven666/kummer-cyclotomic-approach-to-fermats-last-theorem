@@ -1,0 +1,289 @@
+{
+  "exact_pencil_checks": [
+    {
+      "p": 5,
+      "exact_circle_difference_pairs": 1,
+      "actual_norm_checks": 6,
+      "exact_additive_triangle_checks": 0
+    },
+    {
+      "p": 7,
+      "exact_circle_difference_pairs": 3,
+      "actual_norm_checks": 9,
+      "exact_additive_triangle_checks": 3
+    },
+    {
+      "p": 11,
+      "exact_circle_difference_pairs": 10,
+      "actual_norm_checks": 15,
+      "exact_additive_triangle_checks": 30
+    },
+    {
+      "p": 13,
+      "exact_circle_difference_pairs": 15,
+      "actual_norm_checks": 18,
+      "exact_additive_triangle_checks": 60
+    },
+    {
+      "p": 17,
+      "exact_circle_difference_pairs": 28,
+      "actual_norm_checks": 24,
+      "exact_additive_triangle_checks": 168
+    },
+    {
+      "p": 19,
+      "exact_circle_difference_pairs": 36,
+      "actual_norm_checks": 27,
+      "exact_additive_triangle_checks": 252
+    }
+  ],
+  "rational_map_identities": {
+    "square_discriminant_criterion": true,
+    "hyperelliptic_quotient_and_inverse": true,
+    "all_norms_realizable_from_one_ratio_alone": false
+  },
+  "geometric_invariants": [
+    {
+      "p": 7,
+      "geometric_Kummer_degree": 49,
+      "norm_parameter_branch_points": 3,
+      "ratio_parameter_branch_points": 6,
+      "inertia_order": 7,
+      "g_C": 15,
+      "g_D": 78,
+      "single_pair_hyperelliptic_genus": 6
+    },
+    {
+      "p": 11,
+      "geometric_Kummer_degree": 14641,
+      "norm_parameter_branch_points": 5,
+      "ratio_parameter_branch_points": 10,
+      "inertia_order": 11,
+      "g_C": 18635,
+      "g_D": 51910,
+      "single_pair_hyperelliptic_genus": 10
+    },
+    {
+      "p": 13,
+      "geometric_Kummer_degree": 371293,
+      "norm_parameter_branch_points": 6,
+      "ratio_parameter_branch_points": 12,
+      "inertia_order": 13,
+      "g_C": 656904,
+      "g_D": 1685100,
+      "single_pair_hyperelliptic_genus": 12
+    },
+    {
+      "p": 17,
+      "geometric_Kummer_degree": 410338673,
+      "norm_parameter_branch_points": 8,
+      "ratio_parameter_branch_points": 16,
+      "inertia_order": 17,
+      "g_C": 1134465744,
+      "g_D": 2679270160,
+      "single_pair_hyperelliptic_genus": 16
+    },
+    {
+      "p": 19,
+      "geometric_Kummer_degree": 16983563041,
+      "norm_parameter_branch_points": 9,
+      "ratio_parameter_branch_points": 18,
+      "inertia_order": 19,
+      "g_C": 55420047819,
+      "g_D": 127823658678,
+      "single_pair_hyperelliptic_genus": 18
+    },
+    {
+      "p": 37,
+      "geometric_Kummer_degree": 456487940826035155404146917,
+      "norm_parameter_branch_points": 18,
+      "ratio_parameter_branch_points": 36,
+      "inertia_order": 37,
+      "g_C": 3540865919380326745972707168,
+      "g_D": 7538219779586688647349561252,
+      "single_pair_hyperelliptic_genus": 36
+    },
+    {
+      "p": 59,
+      "geometric_Kummer_degree": 38358032782038398419973086399760468678777161743121,
+      "norm_parameter_branch_points": 29,
+      "ratio_parameter_branch_points": 58,
+      "inertia_order": 59,
+      "g_C": 508406468399220806176592433298520110284809160730859,
+      "g_D": 1055170969580480010773157952996800689248395483204838,
+      "single_pair_hyperelliptic_genus": 58
+    }
+  ],
+  "p_adic_source_roots": [
+    {
+      "p": 7,
+      "v_p_z": 1,
+      "root_modulus_exponent": 12,
+      "Fermat_equation_verified_mod_p_exponent": 13,
+      "r_residue": "117648",
+      "v_p_r_plus_one": 6,
+      "norm_ratio_minus_one_lambda_valuation": 70,
+      "strict_Hensel_threshold": 12
+    },
+    {
+      "p": 7,
+      "v_p_z": 2,
+      "root_modulus_exponent": 19,
+      "Fermat_equation_verified_mod_p_exponent": 20,
+      "r_residue": "96889010406",
+      "v_p_r_plus_one": 13,
+      "norm_ratio_minus_one_lambda_valuation": 154,
+      "strict_Hensel_threshold": 12
+    },
+    {
+      "p": 7,
+      "v_p_z": 3,
+      "root_modulus_exponent": 26,
+      "Fermat_equation_verified_mod_p_exponent": 27,
+      "r_residue": "79792266297612000",
+      "v_p_r_plus_one": 20,
+      "norm_ratio_minus_one_lambda_valuation": 238,
+      "strict_Hensel_threshold": 12
+    },
+    {
+      "p": 11,
+      "v_p_z": 1,
+      "root_modulus_exponent": 16,
+      "Fermat_equation_verified_mod_p_exponent": 17,
+      "r_residue": "25937424600",
+      "v_p_r_plus_one": 10,
+      "norm_ratio_minus_one_lambda_valuation": 198,
+      "strict_Hensel_threshold": 20
+    },
+    {
+      "p": 11,
+      "v_p_z": 2,
+      "root_modulus_exponent": 27,
+      "Fermat_equation_verified_mod_p_exponent": 28,
+      "r_residue": "7400249944258160101210",
+      "v_p_r_plus_one": 21,
+      "norm_ratio_minus_one_lambda_valuation": 418,
+      "strict_Hensel_threshold": 20
+    },
+    {
+      "p": 11,
+      "v_p_z": 3,
+      "root_modulus_exponent": 38,
+      "Fermat_equation_verified_mod_p_exponent": 39,
+      "r_residue": "2111377674535255285545615254209920",
+      "v_p_r_plus_one": 32,
+      "norm_ratio_minus_one_lambda_valuation": 638,
+      "strict_Hensel_threshold": 20
+    },
+    {
+      "p": 13,
+      "v_p_z": 1,
+      "root_modulus_exponent": 18,
+      "Fermat_equation_verified_mod_p_exponent": 19,
+      "r_residue": "23298085122480",
+      "v_p_r_plus_one": 12,
+      "norm_ratio_minus_one_lambda_valuation": 286,
+      "strict_Hensel_threshold": 24
+    },
+    {
+      "p": 13,
+      "v_p_z": 2,
+      "root_modulus_exponent": 31,
+      "Fermat_equation_verified_mod_p_exponent": 32,
+      "r_residue": "7056410014866816666030739692",
+      "v_p_r_plus_one": 25,
+      "norm_ratio_minus_one_lambda_valuation": 598,
+      "strict_Hensel_threshold": 24
+    },
+    {
+      "p": 13,
+      "v_p_z": 3,
+      "root_modulus_exponent": 44,
+      "Fermat_equation_verified_mod_p_exponent": 45,
+      "r_residue": "2137210935411428674141543654682486133398328",
+      "v_p_r_plus_one": 38,
+      "norm_ratio_minus_one_lambda_valuation": 910,
+      "strict_Hensel_threshold": 24
+    },
+    {
+      "p": 37,
+      "v_p_z": 1,
+      "root_modulus_exponent": 42,
+      "Fermat_equation_verified_mod_p_exponent": 43,
+      "r_residue": "285273917723723876056171083405292782327767461712708093040",
+      "v_p_r_plus_one": 36,
+      "norm_ratio_minus_one_lambda_valuation": 2590,
+      "strict_Hensel_threshold": 72
+    },
+    {
+      "p": 37,
+      "v_p_z": 2,
+      "root_modulus_exponent": 79,
+      "Fermat_equation_verified_mod_p_exponent": 80,
+      "r_residue": "3011104700937353238603237541531375343444201655270788531783697471044984243073342239158015955057079636461132367224196",
+      "v_p_r_plus_one": 73,
+      "norm_ratio_minus_one_lambda_valuation": 5254,
+      "strict_Hensel_threshold": 72
+    },
+    {
+      "p": 37,
+      "v_p_z": 3,
+      "root_modulus_exponent": 116,
+      "Fermat_equation_verified_mod_p_exponent": 117,
+      "r_residue": "31782616484370665728405851642997746527605576146818274843756817072785158036742025091789884323528426932360459575738676902408918422529201005953705394655226509705293252152983848",
+      "v_p_r_plus_one": 110,
+      "norm_ratio_minus_one_lambda_valuation": 7918,
+      "strict_Hensel_threshold": 72
+    },
+    {
+      "p": 59,
+      "v_p_z": 1,
+      "root_modulus_exponent": 64,
+      "Fermat_equation_verified_mod_p_exponent": 65,
+      "r_residue": "5121729941278512807029401717515246177106490009021741095849803062098908784137906101639906158615246651320",
+      "v_p_r_plus_one": 58,
+      "norm_ratio_minus_one_lambda_valuation": 6726,
+      "strict_Hensel_threshold": 116
+    },
+    {
+      "p": 59,
+      "v_p_z": 2,
+      "root_modulus_exponent": 123,
+      "Fermat_equation_verified_mod_p_exponent": 124,
+      "r_residue": "1547694937891939096543880754819014344140502129717881114681762171746227366420238157859808122975295745765965149408735325522574626583906302452357612620397453753379574732559616381305853072575212772464544911657418",
+      "v_p_r_plus_one": 117,
+      "norm_ratio_minus_one_lambda_valuation": 13570,
+      "strict_Hensel_threshold": 116
+    },
+    {
+      "p": 59,
+      "v_p_z": 3,
+      "root_modulus_exponent": 182,
+      "Fermat_equation_verified_mod_p_exponent": 183,
+      "r_residue": "467685654698613632538791028334217496709706508726256326567500395363191543160372627866802568028396146716009198358979254478110613719477586811082263788315246070269636188400529992920034583851415576560332236168218273366620689098535876138883759761535889778773065873272878352619981771406806401282471677434690126052229440",
+      "v_p_r_plus_one": 176,
+      "norm_ratio_minus_one_lambda_valuation": 20414,
+      "strict_Hensel_threshold": 116
+    }
+  ],
+  "model_59": {
+    "p": 59,
+    "twist_classes": 59,
+    "single_pair_genus": 58,
+    "all_frobenius_digits_distinct": true,
+    "character_delta": 35,
+    "all_28_q_differences_have_lambda_valuation_minus_two": true
+  },
+  "scope": "Norm-profile realization, geometry, finite twist classes, and p-adic local points.",
+  "original_ideal_state_conditions_automatically_satisfied": false,
+  "global_cover_points_determined": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md": "4bb0ccbbd45b7fc9925f36f1f65feac6a59558269cb5253a1f1a965781b8425d",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
+    "STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md": "018cc6b7e65c4a976e0338e2bc6cb47c02317dc35b8e712fbf9761c4ff52ba52",
+    "state_product_and_cup_radical_limit_checks.json": "29dfe40a814994f7d01de524bf97a8764f181d2eab8552c099cc0fd34c4d70a6",
+    "norm_pencil_models_59.json": "62d37f38ea0357dbcaf194e62ca162291a5b09dcf88c9817dc9696aaa6af9fd5"
+  }
+}

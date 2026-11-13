@@ -1,0 +1,240 @@
+{
+  "moduli": {
+    "admissible_moduli": 987,
+    "excluded_moduli_in_range": [
+      15
+    ]
+  },
+  "ordinary_polynomial_lemma": {
+    "linear_pairs": 17280,
+    "proportional_solutions": 1584
+  },
+  "circle_coefficient_blocks": {
+    "triangular_blocks": 13590,
+    "forced_zero_coefficients": 25346
+  },
+  "zero_restoration": {
+    "reconstructed_positions": 120,
+    "restored_zero_positions": 14
+  },
+  "small_order_exception": {
+    "p": 31,
+    "N": 15,
+    "order_of_Y": 3,
+    "nonconstant_coordinate_values": [
+      1,
+      5,
+      25
+    ],
+    "scope": "Highest-four-coefficient fibre model only; not a full symbol matrix or Fermat state."
+  },
+  "formal_families": [
+    {
+      "p": 101,
+      "N": 25,
+      "allowed_even_weights": [
+        28,
+        48,
+        78,
+        98
+      ],
+      "allowed_weight_count": 4,
+      "quotient_order": 4,
+      "high_positions": 50,
+      "coordinate_square_values": [
+        0,
+        4
+      ],
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V2": 27,
+      "forbidden_coefficient": 99,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    },
+    {
+      "p": 101,
+      "N": 25,
+      "allowed_even_weights": [
+        28,
+        48,
+        78,
+        98
+      ],
+      "allowed_weight_count": 4,
+      "quotient_order": 4,
+      "high_positions": 50,
+      "coordinate_square_values": [
+        0,
+        4
+      ],
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V2": 27,
+      "forbidden_coefficient": 99,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    },
+    {
+      "p": 137,
+      "N": 17,
+      "allowed_even_weights": [
+        20,
+        32,
+        54,
+        66,
+        88,
+        100,
+        122,
+        134
+      ],
+      "allowed_weight_count": 8,
+      "quotient_order": 8,
+      "high_positions": 34,
+      "coordinate_square_values": [
+        0,
+        4,
+        135
+      ],
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V2": 19,
+      "forbidden_coefficient": 135,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    },
+    {
+      "p": 137,
+      "N": 17,
+      "allowed_even_weights": [
+        20,
+        32,
+        54,
+        66,
+        88,
+        100,
+        122,
+        134
+      ],
+      "allowed_weight_count": 8,
+      "quotient_order": 8,
+      "high_positions": 34,
+      "coordinate_square_values": [
+        0,
+        4,
+        135
+      ],
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V2": 19,
+      "forbidden_coefficient": 135,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    },
+    {
+      "p": 211,
+      "N": 35,
+      "allowed_even_weights": [
+        38,
+        68,
+        108,
+        138,
+        178,
+        208
+      ],
+      "allowed_weight_count": 6,
+      "quotient_order": 6,
+      "high_positions": 0,
+      "coordinate_square_values": [
+        4,
+        14,
+        196
+      ],
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V2": 37,
+      "forbidden_coefficient": 209,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    },
+    {
+      "p": 211,
+      "N": 35,
+      "allowed_even_weights": [
+        38,
+        68,
+        108,
+        138,
+        178,
+        208
+      ],
+      "allowed_weight_count": 6,
+      "quotient_order": 6,
+      "high_positions": 0,
+      "coordinate_square_values": [
+        4,
+        14,
+        196
+      ],
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V2": 37,
+      "forbidden_coefficient": 209,
+      "scope": "Formal model; allowed weights are not asserted to be the actual irregular set."
+    }
+  ],
+  "actual_descent": {
+    "p": 53279,
+    "N": 17,
+    "ell": 426233,
+    "e": 8,
+    "xi": 6561,
+    "irregular_indices": [
+      1630,
+      49762
+    ],
+    "full_enclosing_weight_count": 3134,
+    "symbols": {
+      "53276": [
+        308486,
+        11437
+      ],
+      "2": [
+        96458,
+        20791
+      ],
+      "1630": [
+        26836,
+        45586
+      ],
+      "49762": [
+        326941,
+        30839
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums_mod_p_cubed": {
+      "1630": 38057805232287,
+      "49762": 149804173605093
+    },
+    "relative_valuation_two_digits": {
+      "1630": 13407,
+      "49762": 52773
+    },
+    "relative_class_number_valuation": 2,
+    "detection_matrix": [
+      [
+        45586,
+        30839
+      ],
+      [
+        13223,
+        26757
+      ]
+    ],
+    "arithmetic_scope": "The complete Bernoulli spectrum and standard mod-p congruence handle regular character sums; only the two irregular sums are evaluated mod p^3.",
+    "candidate_provenance": {
+      "paper": "https://arxiv.org/abs/1605.02398",
+      "archive": "https://web.maths.unsw.edu.au/~davidharvey/research/twobillion.tar.bz2",
+      "use": "Candidate discovery from the initial archive segment; the full spectrum at this exponent is independently recomputed."
+    },
+    "coverage_scope": "Alternative descent within existing continuous coverage."
+  },
+  "source_sha256": {
+    "verify_second_case_paired_residue_fibres.py": "313ba68f09bb99fd670e4e05fc5332da6da3a990a3952e866fd62100e0b10a93",
+    "verify_second_case_three_weight_square.py": "1bce18e4b3ee7eb9833b5de1cbeb0b00a97c8c21c02a01736b1c3d9a22bac62e",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "independent_interpolation_identity_checks": 160,
+  "nonzero_correction_fibres": 12244,
+  "two_term_cyclic_arcs": 11319,
+  "monomial_correction_systems": 93436,
+  "zero_correction": {
+    "complete_degree_block_systems": 46718,
+    "small_dilation_orders": 1782
+  },
+  "antipodal_fibre_systems": 8798,
+  "top_pair_disjointness_checks": 590,
+  "actual_certificates": [
+    {
+      "p": 37,
+      "ell": 2591,
+      "e": 70,
+      "primitive_root": 7,
+      "xi": 2404,
+      "irregular_indices": [
+        32
+      ],
+      "symbols": {
+        "2": [
+          1191,
+          9
+        ],
+        "34": [
+          1,
+          0
+        ],
+        "32": [
+          345,
+          11
+        ]
+      },
+      "wendt_gcd_coefficients": [
+        1
+      ],
+      "wendt_pairs": [],
+      "relative_class_number": {
+        "odd_character_count": 18,
+        "relative_class_number_valuation": 1,
+        "irregular_sums": {
+          "32": 31487
+        }
+      },
+      "conjugate_detection_rank": 1,
+      "retention_branch": "top_pair"
+    },
+    {
+      "p": 157,
+      "ell": 128113,
+      "e": 816,
+      "primitive_root": 10,
+      "xi": 121451,
+      "irregular_indices": [
+        62,
+        110
+      ],
+      "symbols": {
+        "2": [
+          109700,
+          45
+        ],
+        "154": [
+          1,
+          0
+        ],
+        "152": [
+          58295,
+          101
+        ],
+        "62": [
+          13382,
+          14
+        ],
+        "110": [
+          40210,
+          83
+        ]
+      },
+      "wendt_gcd_coefficients": [
+        1,
+        128112,
+        1
+      ],
+      "wendt_pairs": [
+        [
+          43540,
+          84574
+        ],
+        [
+          84574,
+          43540
+        ]
+      ],
+      "relative_class_number": {
+        "odd_character_count": 78,
+        "relative_class_number_valuation": 2,
+        "irregular_sums": {
+          "62": 1626834,
+          "110": 2686741
+        }
+      },
+      "conjugate_detection_rank": 2,
+      "retention_branch": "regular_weight_p_minus_5"
+    }
+  ],
+  "scope": "No general integer-seed existence theorem; no new exponent coverage.",
+  "source_sha256": {
+    "verify_second_case_top_three_separation.py": "8bf554082b4047cc728e20e059c728ea7d339dc2b1e985ccd8365aaac0bd32d7",
+    "verify_second_case_support_matrix.py": "f8a3192315dcbd98be641efc796a057631b76d774bbfac26e910e9e61438633f",
+    "verify_second_case_two_weight_zero_correction.py": "18aa043713ca31846689b6cca6bb075e928ea71621e16eeb75ad61eef5b2fe2a",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

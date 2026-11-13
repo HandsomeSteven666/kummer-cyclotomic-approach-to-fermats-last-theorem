@@ -1,0 +1,3712 @@
+{
+  "norm_ideal_correction": {
+    "exact_norms": [
+      {
+        "p": 3,
+        "norm": "1 - A"
+      },
+      {
+        "p": 5,
+        "norm": "1 - A"
+      },
+      {
+        "p": 7,
+        "norm": "1 - A"
+      },
+      {
+        "p": 11,
+        "norm": "1 - A"
+      }
+    ],
+    "split_positive_divisor_patterns": 3477,
+    "common_ideal_exponents_tested_per_pattern": [
+      -4,
+      0,
+      3
+    ],
+    "scope": "Ideal valuation patterns, not actual Fermat states or explicit class groups."
+  },
+  "centered_classes": {
+    "class_normalization_identities": 5,
+    "individual_beta_classes_required_in_H1": false
+  },
+  "parity": {
+    "exact_even_projection_identity": true,
+    "synthetic_boundary": {
+      "field": 37,
+      "synthetic_J": [
+        6,
+        10,
+        16
+      ],
+      "output_weight": 22,
+      "two_original_relations": [
+        0,
+        0
+      ],
+      "omitted_correction_value": 2,
+      "scope": "Synthetic alternating pairing; actual J_37 is [32]."
+    }
+  },
+  "real_circle_factor": {
+    "exact_cyclotomic_pairs": 232
+  },
+  "actual_spectra": {
+    "all_primes_7_through_10000": 1226,
+    "irregular_primes": 497,
+    "sumfree_failures": 0,
+    "rows": [
+      {
+        "p": 37,
+        "indices": [
+          32
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 59,
+        "indices": [
+          44
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 67,
+        "indices": [
+          58
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 101,
+        "indices": [
+          68
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 103,
+        "indices": [
+          24
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 131,
+        "indices": [
+          22
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 149,
+        "indices": [
+          130
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 157,
+        "indices": [
+          62,
+          110
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 233,
+        "indices": [
+          84
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 257,
+        "indices": [
+          164
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 263,
+        "indices": [
+          100
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 271,
+        "indices": [
+          84
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 283,
+        "indices": [
+          20
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 293,
+        "indices": [
+          156
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 307,
+        "indices": [
+          88
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 311,
+        "indices": [
+          292
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 347,
+        "indices": [
+          280
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 353,
+        "indices": [
+          186,
+          300
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 379,
+        "indices": [
+          100,
+          174
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 389,
+        "indices": [
+          200
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 401,
+        "indices": [
+          382
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 409,
+        "indices": [
+          126
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 421,
+        "indices": [
+          240
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 433,
+        "indices": [
+          366
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 461,
+        "indices": [
+          196
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 463,
+        "indices": [
+          130
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 467,
+        "indices": [
+          94,
+          194
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 491,
+        "indices": [
+          292,
+          336,
+          338
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 523,
+        "indices": [
+          400
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 541,
+        "indices": [
+          86
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 547,
+        "indices": [
+          270,
+          486
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 557,
+        "indices": [
+          222
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 577,
+        "indices": [
+          52
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 587,
+        "indices": [
+          90,
+          92
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 593,
+        "indices": [
+          22
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 607,
+        "indices": [
+          592
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 613,
+        "indices": [
+          522
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 617,
+        "indices": [
+          20,
+          174,
+          338
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 619,
+        "indices": [
+          428
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 631,
+        "indices": [
+          80,
+          226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 647,
+        "indices": [
+          236,
+          242,
+          554
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 653,
+        "indices": [
+          48
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 659,
+        "indices": [
+          224
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 673,
+        "indices": [
+          408,
+          502
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 677,
+        "indices": [
+          628
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 683,
+        "indices": [
+          32
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 691,
+        "indices": [
+          12,
+          200
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 727,
+        "indices": [
+          378
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 751,
+        "indices": [
+          290
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 757,
+        "indices": [
+          514
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 761,
+        "indices": [
+          260
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 773,
+        "indices": [
+          732
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 797,
+        "indices": [
+          220
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 809,
+        "indices": [
+          330,
+          628
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 811,
+        "indices": [
+          544
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 821,
+        "indices": [
+          744
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 827,
+        "indices": [
+          102
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 839,
+        "indices": [
+          66
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 877,
+        "indices": [
+          868
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 881,
+        "indices": [
+          162
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 887,
+        "indices": [
+          418
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 929,
+        "indices": [
+          520,
+          820
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 953,
+        "indices": [
+          156
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 971,
+        "indices": [
+          166
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1061,
+        "indices": [
+          474
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1091,
+        "indices": [
+          888
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1117,
+        "indices": [
+          794
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1129,
+        "indices": [
+          348
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1151,
+        "indices": [
+          534,
+          784,
+          968
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1153,
+        "indices": [
+          802
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1193,
+        "indices": [
+          262
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1201,
+        "indices": [
+          676
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1217,
+        "indices": [
+          784,
+          866,
+          1118
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1229,
+        "indices": [
+          784
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1237,
+        "indices": [
+          874
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1279,
+        "indices": [
+          518
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1283,
+        "indices": [
+          510
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1291,
+        "indices": [
+          206,
+          824
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1297,
+        "indices": [
+          202,
+          220
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1301,
+        "indices": [
+          176
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1307,
+        "indices": [
+          382,
+          852
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1319,
+        "indices": [
+          304
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1327,
+        "indices": [
+          466
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1367,
+        "indices": [
+          234
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1381,
+        "indices": [
+          266
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1409,
+        "indices": [
+          358
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1429,
+        "indices": [
+          996
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1439,
+        "indices": [
+          574
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1483,
+        "indices": [
+          224
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1499,
+        "indices": [
+          94
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1523,
+        "indices": [
+          1310
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1559,
+        "indices": [
+          862
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1597,
+        "indices": [
+          842
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1609,
+        "indices": [
+          1356
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1613,
+        "indices": [
+          172
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1619,
+        "indices": [
+          560
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1621,
+        "indices": [
+          980
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1637,
+        "indices": [
+          718
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1663,
+        "indices": [
+          270,
+          1508
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1669,
+        "indices": [
+          388,
+          1086
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1721,
+        "indices": [
+          30
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1733,
+        "indices": [
+          810,
+          942
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1753,
+        "indices": [
+          712
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1759,
+        "indices": [
+          1520
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1777,
+        "indices": [
+          1192
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1787,
+        "indices": [
+          1606
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1789,
+        "indices": [
+          848,
+          1442
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1811,
+        "indices": [
+          550,
+          698,
+          1520
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1831,
+        "indices": [
+          1274
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1847,
+        "indices": [
+          954,
+          1016,
+          1558
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1871,
+        "indices": [
+          1794
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1877,
+        "indices": [
+          1026
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1879,
+        "indices": [
+          1260
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1889,
+        "indices": [
+          242
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1901,
+        "indices": [
+          1722
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1933,
+        "indices": [
+          1058,
+          1320
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1951,
+        "indices": [
+          1656
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1979,
+        "indices": [
+          148
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1987,
+        "indices": [
+          510
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1993,
+        "indices": [
+          912
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 1997,
+        "indices": [
+          772,
+          1888
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2003,
+        "indices": [
+          60,
+          600
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2017,
+        "indices": [
+          1204
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2039,
+        "indices": [
+          1300
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2053,
+        "indices": [
+          1932
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2087,
+        "indices": [
+          376,
+          1298
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2099,
+        "indices": [
+          1230
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2111,
+        "indices": [
+          1038
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2137,
+        "indices": [
+          1624
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2143,
+        "indices": [
+          1916
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2153,
+        "indices": [
+          1832
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2213,
+        "indices": [
+          154
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2239,
+        "indices": [
+          1826
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2267,
+        "indices": [
+          2234
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2273,
+        "indices": [
+          876,
+          2166
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2293,
+        "indices": [
+          2040
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2309,
+        "indices": [
+          1660,
+          1772
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2357,
+        "indices": [
+          2204
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2371,
+        "indices": [
+          242,
+          2274
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2377,
+        "indices": [
+          1226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2381,
+        "indices": [
+          2060
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2383,
+        "indices": [
+          842,
+          2278
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2389,
+        "indices": [
+          776
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2411,
+        "indices": [
+          2126
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2423,
+        "indices": [
+          290,
+          884
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2441,
+        "indices": [
+          366,
+          1750
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2503,
+        "indices": [
+          1044
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2543,
+        "indices": [
+          2374
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2557,
+        "indices": [
+          1464
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2579,
+        "indices": [
+          1730
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2591,
+        "indices": [
+          854,
+          2574
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2621,
+        "indices": [
+          1772
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2633,
+        "indices": [
+          1416
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2647,
+        "indices": [
+          1172
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2657,
+        "indices": [
+          710
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2663,
+        "indices": [
+          1244
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2671,
+        "indices": [
+          404,
+          2394
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2689,
+        "indices": [
+          926
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2753,
+        "indices": [
+          482
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2767,
+        "indices": [
+          2528
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2777,
+        "indices": [
+          1600
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2789,
+        "indices": [
+          1984,
+          2154
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2791,
+        "indices": [
+          2554
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2833,
+        "indices": [
+          1832
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2857,
+        "indices": [
+          98
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2861,
+        "indices": [
+          352
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2909,
+        "indices": [
+          400,
+          950
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2927,
+        "indices": [
+          242
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2939,
+        "indices": [
+          332,
+          1102,
+          2748
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2957,
+        "indices": [
+          138,
+          788
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 2999,
+        "indices": [
+          776
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3011,
+        "indices": [
+          1496
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3023,
+        "indices": [
+          2020
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3049,
+        "indices": [
+          700
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3061,
+        "indices": [
+          2522
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3083,
+        "indices": [
+          1450
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3089,
+        "indices": [
+          1706
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3119,
+        "indices": [
+          1704
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3181,
+        "indices": [
+          3142
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3203,
+        "indices": [
+          2368
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3221,
+        "indices": [
+          98
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3229,
+        "indices": [
+          1634
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3257,
+        "indices": [
+          922
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3313,
+        "indices": [
+          2222
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3323,
+        "indices": [
+          3292
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3329,
+        "indices": [
+          1378
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3391,
+        "indices": [
+          2232,
+          2534
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3407,
+        "indices": [
+          2076,
+          2558
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3433,
+        "indices": [
+          1300
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3469,
+        "indices": [
+          1174
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3491,
+        "indices": [
+          2544
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3511,
+        "indices": [
+          1416,
+          1724
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3517,
+        "indices": [
+          1836,
+          2586
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3529,
+        "indices": [
+          3490
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3533,
+        "indices": [
+          2314,
+          3136
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3539,
+        "indices": [
+          2082,
+          2130
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3559,
+        "indices": [
+          344,
+          1592
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3581,
+        "indices": [
+          1466
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3583,
+        "indices": [
+          1922
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3593,
+        "indices": [
+          360,
+          642
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3607,
+        "indices": [
+          1976
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3613,
+        "indices": [
+          2082
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3617,
+        "indices": [
+          16,
+          2856
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3631,
+        "indices": [
+          1104
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3637,
+        "indices": [
+          2526,
+          3202
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3671,
+        "indices": [
+          1580
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3677,
+        "indices": [
+          2238
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3697,
+        "indices": [
+          1884
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3779,
+        "indices": [
+          2362
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3797,
+        "indices": [
+          1256
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3821,
+        "indices": [
+          3296
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3833,
+        "indices": [
+          1840,
+          1998,
+          3286
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3851,
+        "indices": [
+          216,
+          404
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3853,
+        "indices": [
+          748
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3881,
+        "indices": [
+          1686,
+          2138
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3917,
+        "indices": [
+          1490
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3967,
+        "indices": [
+          106
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 3989,
+        "indices": [
+          1936
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4001,
+        "indices": [
+          534
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4003,
+        "indices": [
+          82,
+          142,
+          2610
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4021,
+        "indices": [
+          3228
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4027,
+        "indices": [
+          2332
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4049,
+        "indices": [
+          1854
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4051,
+        "indices": [
+          3548
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4073,
+        "indices": [
+          3620
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4129,
+        "indices": [
+          1784
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4157,
+        "indices": [
+          658,
+          2322
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4219,
+        "indices": [
+          4190
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4243,
+        "indices": [
+          2712,
+          4146
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4259,
+        "indices": [
+          3580,
+          3726
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4261,
+        "indices": [
+          2068
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4339,
+        "indices": [
+          214
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4349,
+        "indices": [
+          2052
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4409,
+        "indices": [
+          636,
+          672
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4421,
+        "indices": [
+          3768
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4451,
+        "indices": [
+          2896,
+          2978
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4457,
+        "indices": [
+          444
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4493,
+        "indices": [
+          746
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4519,
+        "indices": [
+          848
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4523,
+        "indices": [
+          456
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4561,
+        "indices": [
+          436
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4591,
+        "indices": [
+          2292,
+          3596
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4637,
+        "indices": [
+          3618
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4639,
+        "indices": [
+          3226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4657,
+        "indices": [
+          1578,
+          2416,
+          4110
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4663,
+        "indices": [
+          216,
+          4278
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4679,
+        "indices": [
+          3592
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4691,
+        "indices": [
+          3450
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4751,
+        "indices": [
+          3768
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4783,
+        "indices": [
+          252
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4793,
+        "indices": [
+          2636
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4813,
+        "indices": [
+          2620
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4861,
+        "indices": [
+          4678
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4889,
+        "indices": [
+          2924
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4903,
+        "indices": [
+          3106
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4909,
+        "indices": [
+          1462
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4943,
+        "indices": [
+          492
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4951,
+        "indices": [
+          1914,
+          2468,
+          3890
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4957,
+        "indices": [
+          3812
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4969,
+        "indices": [
+          1940
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 4973,
+        "indices": [
+          4208
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5009,
+        "indices": [
+          1544,
+          4956
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5039,
+        "indices": [
+          594
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5077,
+        "indices": [
+          3092
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5081,
+        "indices": [
+          3016
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5099,
+        "indices": [
+          1378
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5101,
+        "indices": [
+          190
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5107,
+        "indices": [
+          4872
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5119,
+        "indices": [
+          4086
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5167,
+        "indices": [
+          4112
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5179,
+        "indices": [
+          4732
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5189,
+        "indices": [
+          1102
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5209,
+        "indices": [
+          644,
+          2928
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5227,
+        "indices": [
+          308
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5231,
+        "indices": [
+          3466
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5297,
+        "indices": [
+          4810
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5303,
+        "indices": [
+          4156
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5309,
+        "indices": [
+          158
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5351,
+        "indices": [
+          1948
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5399,
+        "indices": [
+          1482
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5413,
+        "indices": [
+          1702
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5441,
+        "indices": [
+          4726
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5443,
+        "indices": [
+          1710
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5477,
+        "indices": [
+          1150
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5479,
+        "indices": [
+          1826,
+          4802
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5501,
+        "indices": [
+          666
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5527,
+        "indices": [
+          5206
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5531,
+        "indices": [
+          3438
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5557,
+        "indices": [
+          3196
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5569,
+        "indices": [
+          938
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5573,
+        "indices": [
+          2032
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5639,
+        "indices": [
+          2672
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5641,
+        "indices": [
+          4580,
+          5258
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5669,
+        "indices": [
+          2218,
+          2680
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5689,
+        "indices": [
+          348
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5701,
+        "indices": [
+          2450
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5783,
+        "indices": [
+          2200
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5791,
+        "indices": [
+          1258
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5813,
+        "indices": [
+          4284
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5821,
+        "indices": [
+          1150
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5839,
+        "indices": [
+          2308
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5861,
+        "indices": [
+          3554
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5897,
+        "indices": [
+          2996
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5903,
+        "indices": [
+          3970,
+          5000
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5923,
+        "indices": [
+          4240
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5927,
+        "indices": [
+          3642
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5939,
+        "indices": [
+          342,
+          5014
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 5953,
+        "indices": [
+          3274
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6007,
+        "indices": [
+          912
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6011,
+        "indices": [
+          5870
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6037,
+        "indices": [
+          3396
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6043,
+        "indices": [
+          1226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6091,
+        "indices": [
+          702
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6101,
+        "indices": [
+          2008
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6173,
+        "indices": [
+          5008,
+          5894
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6217,
+        "indices": [
+          4186
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6247,
+        "indices": [
+          1492,
+          3474
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6257,
+        "indices": [
+          4272
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6263,
+        "indices": [
+          3286,
+          4226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6287,
+        "indices": [
+          4452,
+          5034
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6317,
+        "indices": [
+          2354
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6329,
+        "indices": [
+          5102
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6337,
+        "indices": [
+          1956
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6343,
+        "indices": [
+          750,
+          5820
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6367,
+        "indices": [
+          1190
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6373,
+        "indices": [
+          2838,
+          4226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6379,
+        "indices": [
+          218
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6421,
+        "indices": [
+          438
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6449,
+        "indices": [
+          4884,
+          5830
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6451,
+        "indices": [
+          3236
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6491,
+        "indices": [
+          346
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6521,
+        "indices": [
+          236
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6529,
+        "indices": [
+          1564
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6547,
+        "indices": [
+          734
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6569,
+        "indices": [
+          1692,
+          1776
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6571,
+        "indices": [
+          1744
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6577,
+        "indices": [
+          1312
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6619,
+        "indices": [
+          1952,
+          3170
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6659,
+        "indices": [
+          2950,
+          4014
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6689,
+        "indices": [
+          5252
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6701,
+        "indices": [
+          5484
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6733,
+        "indices": [
+          1690
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6763,
+        "indices": [
+          4144,
+          6218,
+          6230
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6779,
+        "indices": [
+          3994
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6793,
+        "indices": [
+          2686
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6823,
+        "indices": [
+          4952
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6827,
+        "indices": [
+          4108
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6833,
+        "indices": [
+          2254,
+          5144
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6857,
+        "indices": [
+          6676
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6863,
+        "indices": [
+          6406
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6949,
+        "indices": [
+          2432
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6971,
+        "indices": [
+          2010
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 6997,
+        "indices": [
+          1746
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7001,
+        "indices": [
+          4842
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7039,
+        "indices": [
+          1454
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7057,
+        "indices": [
+          4154,
+          4972
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7069,
+        "indices": [
+          1478,
+          2570
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7109,
+        "indices": [
+          290
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7121,
+        "indices": [
+          1502
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7127,
+        "indices": [
+          6798
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7177,
+        "indices": [
+          962
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7187,
+        "indices": [
+          3906
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7207,
+        "indices": [
+          1670,
+          5774
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7211,
+        "indices": [
+          898
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7213,
+        "indices": [
+          1436,
+          6930
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7229,
+        "indices": [
+          6236
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7309,
+        "indices": [
+          324
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7321,
+        "indices": [
+          348
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7351,
+        "indices": [
+          1466
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7411,
+        "indices": [
+          4712
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7459,
+        "indices": [
+          5286
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7487,
+        "indices": [
+          2500
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7489,
+        "indices": [
+          4250
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7499,
+        "indices": [
+          3642
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7507,
+        "indices": [
+          6924
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7537,
+        "indices": [
+          2264
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7547,
+        "indices": [
+          5644
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7559,
+        "indices": [
+          116
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7591,
+        "indices": [
+          2620
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7607,
+        "indices": [
+          3594
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7643,
+        "indices": [
+          5026
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7681,
+        "indices": [
+          368
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7687,
+        "indices": [
+          1246,
+          3216,
+          6516
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7691,
+        "indices": [
+          2218
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7727,
+        "indices": [
+          950,
+          3756
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7817,
+        "indices": [
+          7346
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7823,
+        "indices": [
+          3298
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7829,
+        "indices": [
+          1392
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7853,
+        "indices": [
+          3494
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7901,
+        "indices": [
+          2472,
+          4286
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7907,
+        "indices": [
+          584
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7919,
+        "indices": [
+          3888
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7927,
+        "indices": [
+          6448
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7937,
+        "indices": [
+          3980
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7949,
+        "indices": [
+          2506,
+          3436
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7951,
+        "indices": [
+          4328
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 7963,
+        "indices": [
+          4748
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8011,
+        "indices": [
+          622
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8039,
+        "indices": [
+          6636
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8059,
+        "indices": [
+          874
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8069,
+        "indices": [
+          5354
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8087,
+        "indices": [
+          5558
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8089,
+        "indices": [
+          44,
+          3906
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8101,
+        "indices": [
+          5968,
+          7898
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8123,
+        "indices": [
+          5906
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8161,
+        "indices": [
+          2424,
+          2758
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8179,
+        "indices": [
+          5354
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8191,
+        "indices": [
+          7680
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8209,
+        "indices": [
+          8056
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8219,
+        "indices": [
+          5014
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8221,
+        "indices": [
+          4900
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8231,
+        "indices": [
+          4806
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8293,
+        "indices": [
+          5784
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8317,
+        "indices": [
+          7172
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8369,
+        "indices": [
+          7398,
+          8348
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8419,
+        "indices": [
+          174,
+          2658
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8429,
+        "indices": [
+          2478
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8443,
+        "indices": [
+          1894
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8447,
+        "indices": [
+          1300
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8467,
+        "indices": [
+          2368
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8527,
+        "indices": [
+          2442
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8537,
+        "indices": [
+          6806,
+          7190
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8573,
+        "indices": [
+          3562
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8597,
+        "indices": [
+          2846
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8599,
+        "indices": [
+          482
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8609,
+        "indices": [
+          6070,
+          6778
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8623,
+        "indices": [
+          4592
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8627,
+        "indices": [
+          1206
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8629,
+        "indices": [
+          3170
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8641,
+        "indices": [
+          3944
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8647,
+        "indices": [
+          5700
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8663,
+        "indices": [
+          1698
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8669,
+        "indices": [
+          2904
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8677,
+        "indices": [
+          2658,
+          6794
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8689,
+        "indices": [
+          5744
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8719,
+        "indices": [
+          6432
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8731,
+        "indices": [
+          6654,
+          7274
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8747,
+        "indices": [
+          2688
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8753,
+        "indices": [
+          1050,
+          4784
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8779,
+        "indices": [
+          1072
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8821,
+        "indices": [
+          2358
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8831,
+        "indices": [
+          1552,
+          2620,
+          3830
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8837,
+        "indices": [
+          4212,
+          4374
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8839,
+        "indices": [
+          5584
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8849,
+        "indices": [
+          6638
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8893,
+        "indices": [
+          5336
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8923,
+        "indices": [
+          2382,
+          5614
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8929,
+        "indices": [
+          4126
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8933,
+        "indices": [
+          4442
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8951,
+        "indices": [
+          7404
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 8999,
+        "indices": [
+          572
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9011,
+        "indices": [
+          4052,
+          4294,
+          5444
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9013,
+        "indices": [
+          8214
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9041,
+        "indices": [
+          4972
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9043,
+        "indices": [
+          6204
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9059,
+        "indices": [
+          8100
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9103,
+        "indices": [
+          8996
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9133,
+        "indices": [
+          3498,
+          9104
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9137,
+        "indices": [
+          5160,
+          5396
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9199,
+        "indices": [
+          1964
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9221,
+        "indices": [
+          4802,
+          8470
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9277,
+        "indices": [
+          2422
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9311,
+        "indices": [
+          9300
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9323,
+        "indices": [
+          1512,
+          7226
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9337,
+        "indices": [
+          5726
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9349,
+        "indices": [
+          28
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9377,
+        "indices": [
+          1596,
+          2118
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9413,
+        "indices": [
+          6674
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9431,
+        "indices": [
+          2766,
+          3920
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9433,
+        "indices": [
+          178,
+          9026
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9463,
+        "indices": [
+          3760
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9467,
+        "indices": [
+          1598
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9473,
+        "indices": [
+          6156
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9511,
+        "indices": [
+          1132
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9533,
+        "indices": [
+          3122
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9539,
+        "indices": [
+          1060,
+          9172
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9613,
+        "indices": [
+          4830
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9631,
+        "indices": [
+          860
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9677,
+        "indices": [
+          7094
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9689,
+        "indices": [
+          3068,
+          5280
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9733,
+        "indices": [
+          138
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9739,
+        "indices": [
+          3374
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9743,
+        "indices": [
+          152
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9767,
+        "indices": [
+          2410,
+          4586
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9791,
+        "indices": [
+          7318
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9803,
+        "indices": [
+          3562
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9811,
+        "indices": [
+          1366
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9829,
+        "indices": [
+          4562,
+          7548
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9833,
+        "indices": [
+          4234
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9839,
+        "indices": [
+          4844
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9859,
+        "indices": [
+          1514,
+          3812
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9871,
+        "indices": [
+          2980
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9883,
+        "indices": [
+          9622
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9901,
+        "indices": [
+          8550
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9907,
+        "indices": [
+          5968
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9923,
+        "indices": [
+          938
+        ],
+        "odd_cup_target_intersection": []
+      },
+      {
+        "p": 9949,
+        "indices": [
+          4810,
+          9112
+        ],
+        "odd_cup_target_intersection": []
+      }
+    ]
+  },
+  "rank_one_boundary": {
+    "p": 37,
+    "irregular_indices": [
+      32
+    ],
+    "ell": 149,
+    "e": 4,
+    "xi": 16,
+    "symbols": {
+      "34": [
+        85,
+        20
+      ],
+      "32": [
+        81,
+        13
+      ]
+    },
+    "relative_sum_mod_p_cubed": 31487,
+    "relative_p_squared_digit": 23,
+    "relative_class_number_p_valuation": 1,
+    "odd_teichmueller_sum_valuation_counts": {
+      "1": 16,
+      "2": 1,
+      "0": 1
+    },
+    "even_unramified_radical_dimension": 1,
+    "cup_vanishes_by_norm_image_theorem": true,
+    "actual_cups_computed_by_number_field_norm_algorithm": false,
+    "scope": "A nonzero unramified radical and Frobenius symbol; cup vanishing follows from the stated norm theorem and verified class-group inputs."
+  },
+  "universal_cup_injectivity_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "verify_general_root_ideal_cup_correction.py": "bf15a909d0e99e935bea98b6f693833bd03f391573ef522e1ebafaadd63d91fe",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

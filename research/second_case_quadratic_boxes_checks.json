@@ -1,0 +1,1295 @@
+{
+  "polynomial_division": {
+    "pairs": 529984,
+    "nonzero_branch_solutions": 1456,
+    "zero_branch_candidates": 729,
+    "zero_branch_solutions": 9,
+    "nonconstant_zero_branch_solutions": 6
+  },
+  "parameter_family": [
+    {
+      "rank": 1,
+      "widths": [
+        1
+      ],
+      "steps": [
+        5
+      ],
+      "N": 17,
+      "character_count": 2,
+      "triple_box_count": 4
+    },
+    {
+      "rank": 2,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        -29
+      ],
+      "N": 191,
+      "character_count": 6,
+      "triple_box_count": 28
+    },
+    {
+      "rank": 3,
+      "widths": [
+        2,
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        289,
+        -607
+      ],
+      "N": 3659,
+      "character_count": 18,
+      "triple_box_count": 196
+    },
+    {
+      "rank": 4,
+      "widths": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        289,
+        4913,
+        -10433
+      ],
+      "N": 62615,
+      "character_count": 54,
+      "triple_box_count": 1372
+    },
+    {
+      "rank": 5,
+      "widths": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        -177475
+      ],
+      "N": 1064867,
+      "character_count": 162,
+      "triple_box_count": 9604
+    },
+    {
+      "rank": 6,
+      "widths": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        1419857,
+        -3017189
+      ],
+      "N": 18103151,
+      "character_count": 486,
+      "triple_box_count": 67228
+    }
+  ],
+  "fifth_row_boundary": {
+    "p": 383,
+    "N": 191,
+    "nonconstant_coordinate_values": 191,
+    "forbidden_fifth_row_frequency": 49,
+    "coefficient": 10,
+    "lower_circle_frequency_if_nonzero": 13,
+    "lower_coefficient": 5,
+    "direct_full_interpolations_for_boundary": 2,
+    "scope": "Highest-four model satisfying the new parameters; the fifth row excludes it."
+  },
+  "full_models": [
+    {
+      "p": 281,
+      "N": 35,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        13,
+        14
+      ],
+      "box_residues": [
+        3,
+        11,
+        12,
+        24,
+        25,
+        33
+      ],
+      "used_residues": [
+        3,
+        11,
+        12,
+        24,
+        25,
+        33
+      ],
+      "even_weights": [
+        12,
+        24,
+        38,
+        46,
+        60,
+        68,
+        82,
+        94,
+        108,
+        116,
+        130,
+        138,
+        152,
+        164,
+        178,
+        186,
+        200,
+        208,
+        222,
+        234,
+        248,
+        256,
+        270,
+        278
+      ],
+      "middle_circle_degree": 24,
+      "high_positions": 70,
+      "coordinate_squares": [
+        0,
+        4,
+        279
+      ],
+      "correction_nonzero": false,
+      "matrix_entries": 78400,
+      "forbidden_V4_frequency": 39,
+      "forbidden_V4_coefficient": 277,
+      "old_cube_obstructions": [
+        {
+          "N": 4,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "N": 5,
+          "reflection_fixed_point": 3,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "N": 7,
+          "reflection_fixed_point": 4,
+          "nontrivial_midpoint_relation": [
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "N": 8,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            7
+          ]
+        },
+        {
+          "N": 10,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "N": 14,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            10
+          ]
+        },
+        {
+          "N": 20,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            19
+          ]
+        },
+        {
+          "N": 28,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            24
+          ]
+        },
+        {
+          "N": 35,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            11,
+            33,
+            24
+          ]
+        },
+        {
+          "N": 40,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            39
+          ]
+        },
+        {
+          "N": 56,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            52
+          ]
+        },
+        {
+          "N": 70,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            33,
+            68,
+            68
+          ]
+        },
+        {
+          "N": 140,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            129,
+            24,
+            94
+          ]
+        },
+        {
+          "N": 280,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            256,
+            129,
+            103
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 281,
+      "N": 35,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        13,
+        14
+      ],
+      "box_residues": [
+        3,
+        11,
+        12,
+        24,
+        25,
+        33
+      ],
+      "used_residues": [
+        3,
+        11,
+        12,
+        24,
+        25,
+        33
+      ],
+      "even_weights": [
+        12,
+        24,
+        38,
+        46,
+        60,
+        68,
+        82,
+        94,
+        108,
+        116,
+        130,
+        138,
+        152,
+        164,
+        178,
+        186,
+        200,
+        208,
+        222,
+        234,
+        248,
+        256,
+        270,
+        278
+      ],
+      "middle_circle_degree": 24,
+      "high_positions": 70,
+      "coordinate_squares": [
+        0,
+        4,
+        279
+      ],
+      "correction_nonzero": true,
+      "matrix_entries": 78400,
+      "forbidden_V4_frequency": 39,
+      "forbidden_V4_coefficient": 277,
+      "old_cube_obstructions": [
+        {
+          "N": 4,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "N": 5,
+          "reflection_fixed_point": 3,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "N": 7,
+          "reflection_fixed_point": 4,
+          "nontrivial_midpoint_relation": [
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "N": 8,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            7
+          ]
+        },
+        {
+          "N": 10,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "N": 14,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            10
+          ]
+        },
+        {
+          "N": 20,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            19
+          ]
+        },
+        {
+          "N": 28,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            24
+          ]
+        },
+        {
+          "N": 35,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            11,
+            33,
+            24
+          ]
+        },
+        {
+          "N": 40,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            39
+          ]
+        },
+        {
+          "N": 56,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            10,
+            52
+          ]
+        },
+        {
+          "N": 70,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            33,
+            68,
+            68
+          ]
+        },
+        {
+          "N": 140,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            129,
+            24,
+            94
+          ]
+        },
+        {
+          "N": 280,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            256,
+            129,
+            103
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 383,
+      "N": 191,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        162
+      ],
+      "box_residues": [
+        3,
+        15,
+        32,
+        160,
+        177,
+        189
+      ],
+      "used_residues": [
+        3,
+        15,
+        32,
+        160,
+        177,
+        189
+      ],
+      "even_weights": [
+        32,
+        160,
+        194,
+        206,
+        368,
+        380
+      ],
+      "middle_circle_degree": 32,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "correction_nonzero": false,
+      "matrix_entries": 145924,
+      "forbidden_V4_frequency": 195,
+      "forbidden_V4_coefficient": 379,
+      "old_cube_obstructions": [
+        {
+          "N": 191,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            15,
+            32,
+            189
+          ]
+        },
+        {
+          "N": 382,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            32,
+            223,
+            223
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 383,
+      "N": 191,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        162
+      ],
+      "box_residues": [
+        3,
+        15,
+        32,
+        160,
+        177,
+        189
+      ],
+      "used_residues": [
+        3,
+        15,
+        32,
+        160,
+        177,
+        189
+      ],
+      "even_weights": [
+        32,
+        160,
+        194,
+        206,
+        368,
+        380
+      ],
+      "middle_circle_degree": 32,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "correction_nonzero": true,
+      "matrix_entries": 145924,
+      "forbidden_V4_frequency": 195,
+      "forbidden_V4_coefficient": 379,
+      "old_cube_obstructions": [
+        {
+          "N": 191,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            15,
+            32,
+            189
+          ]
+        },
+        {
+          "N": 382,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            32,
+            223,
+            223
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 521,
+      "N": 65,
+      "widths": [
+        2,
+        2
+      ],
+      "steps": [
+        38,
+        62
+      ],
+      "box_residues": [
+        3,
+        6,
+        9,
+        30,
+        33,
+        36,
+        57,
+        60,
+        63
+      ],
+      "used_residues": [
+        3,
+        6,
+        9,
+        30,
+        33,
+        36,
+        57,
+        60,
+        63
+      ],
+      "even_weights": [
+        6,
+        30,
+        36,
+        60,
+        68,
+        74,
+        98,
+        122,
+        128,
+        136,
+        160,
+        166,
+        190,
+        198,
+        204,
+        228,
+        252,
+        258,
+        266,
+        290,
+        296,
+        320,
+        328,
+        334,
+        358,
+        382,
+        388,
+        396,
+        420,
+        426,
+        450,
+        458,
+        464,
+        488,
+        512,
+        518
+      ],
+      "middle_circle_degree": 74,
+      "high_positions": 130,
+      "coordinate_squares": [
+        0,
+        4,
+        519
+      ],
+      "correction_nonzero": false,
+      "matrix_entries": 270400,
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 517,
+      "old_cube_obstructions": [
+        {
+          "N": 4,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "N": 5,
+          "reflection_fixed_point": 3,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "N": 8,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            7
+          ]
+        },
+        {
+          "N": 10,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "N": 13,
+          "reflection_fixed_point": 7,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            11
+          ]
+        },
+        {
+          "N": 20,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            19
+          ]
+        },
+        {
+          "N": 26,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            24
+          ]
+        },
+        {
+          "N": 40,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            39
+          ]
+        },
+        {
+          "N": 52,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            50
+          ]
+        },
+        {
+          "N": 65,
+          "reflection_fixed_point": 33,
+          "nontrivial_midpoint_relation": [
+            33,
+            3,
+            63
+          ]
+        },
+        {
+          "N": 104,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            102
+          ]
+        },
+        {
+          "N": 130,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            63,
+            63
+          ]
+        },
+        {
+          "N": 260,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            193,
+            63
+          ]
+        },
+        {
+          "N": 520,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            258,
+            518
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 521,
+      "N": 65,
+      "widths": [
+        2,
+        2
+      ],
+      "steps": [
+        38,
+        62
+      ],
+      "box_residues": [
+        3,
+        6,
+        9,
+        30,
+        33,
+        36,
+        57,
+        60,
+        63
+      ],
+      "used_residues": [
+        3,
+        6,
+        9,
+        30,
+        33,
+        36,
+        57,
+        60,
+        63
+      ],
+      "even_weights": [
+        6,
+        30,
+        36,
+        60,
+        68,
+        74,
+        98,
+        122,
+        128,
+        136,
+        160,
+        166,
+        190,
+        198,
+        204,
+        228,
+        252,
+        258,
+        266,
+        290,
+        296,
+        320,
+        328,
+        334,
+        358,
+        382,
+        388,
+        396,
+        420,
+        426,
+        450,
+        458,
+        464,
+        488,
+        512,
+        518
+      ],
+      "middle_circle_degree": 74,
+      "high_positions": 130,
+      "coordinate_squares": [
+        0,
+        4,
+        519
+      ],
+      "correction_nonzero": true,
+      "matrix_entries": 270400,
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 517,
+      "old_cube_obstructions": [
+        {
+          "N": 4,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "N": 5,
+          "reflection_fixed_point": 3,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "N": 8,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            7
+          ]
+        },
+        {
+          "N": 10,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            9
+          ]
+        },
+        {
+          "N": 13,
+          "reflection_fixed_point": 7,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            11
+          ]
+        },
+        {
+          "N": 20,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            19
+          ]
+        },
+        {
+          "N": 26,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            24
+          ]
+        },
+        {
+          "N": 40,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            0,
+            1,
+            39
+          ]
+        },
+        {
+          "N": 52,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            50
+          ]
+        },
+        {
+          "N": 65,
+          "reflection_fixed_point": 33,
+          "nontrivial_midpoint_relation": [
+            33,
+            3,
+            63
+          ]
+        },
+        {
+          "N": 104,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            3,
+            8,
+            102
+          ]
+        },
+        {
+          "N": 130,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            63,
+            63
+          ]
+        },
+        {
+          "N": 260,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            193,
+            63
+          ]
+        },
+        {
+          "N": 520,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            128,
+            258,
+            518
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 983,
+      "N": 491,
+      "widths": [
+        2,
+        2
+      ],
+      "steps": [
+        17,
+        231
+      ],
+      "box_residues": [
+        3,
+        15,
+        32,
+        229,
+        246,
+        263,
+        460,
+        477,
+        489
+      ],
+      "used_residues": [
+        3,
+        15,
+        229,
+        246,
+        263,
+        477,
+        489
+      ],
+      "even_weights": [
+        246,
+        494,
+        506,
+        720,
+        754,
+        968,
+        980
+      ],
+      "middle_circle_degree": 246,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "correction_nonzero": false,
+      "matrix_entries": 964324,
+      "forbidden_V4_frequency": 495,
+      "forbidden_V4_coefficient": 979,
+      "old_cube_obstructions": [
+        {
+          "N": 491,
+          "reflection_fixed_point": 246,
+          "nontrivial_midpoint_relation": [
+            246,
+            3,
+            489
+          ]
+        },
+        {
+          "N": 982,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            737,
+            3,
+            489
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 983,
+      "N": 491,
+      "widths": [
+        2,
+        2
+      ],
+      "steps": [
+        17,
+        231
+      ],
+      "box_residues": [
+        3,
+        15,
+        32,
+        229,
+        246,
+        263,
+        460,
+        477,
+        489
+      ],
+      "used_residues": [
+        3,
+        15,
+        229,
+        246,
+        263,
+        477,
+        489
+      ],
+      "even_weights": [
+        246,
+        494,
+        506,
+        720,
+        754,
+        968,
+        980
+      ],
+      "middle_circle_degree": 246,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "correction_nonzero": true,
+      "matrix_entries": 964324,
+      "forbidden_V4_frequency": 495,
+      "forbidden_V4_coefficient": 979,
+      "old_cube_obstructions": [
+        {
+          "N": 491,
+          "reflection_fixed_point": 246,
+          "nontrivial_midpoint_relation": [
+            246,
+            3,
+            489
+          ]
+        },
+        {
+          "N": 982,
+          "reflection_fixed_point": null,
+          "nontrivial_midpoint_relation": [
+            737,
+            3,
+            489
+          ]
+        }
+      ],
+      "old_progression_covers": [],
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    }
+  ],
+  "actual_descent": {
+    "p": 3511,
+    "N": 90,
+    "widths": [
+      2,
+      1
+    ],
+    "steps": [
+      79,
+      27
+    ],
+    "residues": [
+      3,
+      14,
+      25,
+      66,
+      77,
+      88
+    ],
+    "irregular_indices": [
+      1416,
+      1724
+    ],
+    "ell": 35111,
+    "e": 10,
+    "xi": 30778,
+    "symbols": {
+      "3508": [
+        299,
+        3124
+      ],
+      "4": [
+        28154,
+        255
+      ],
+      "1416": [
+        24107,
+        883
+      ],
+      "1724": [
+        27505,
+        1291
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums": {
+      "1416": 15322611403,
+      "1724": 38892066755
+    },
+    "nonzero_p_squared_digits": {
+      "1416": 1243,
+      "1724": 3155
+    },
+    "relative_class_number_valuation": 2,
+    "detection_matrix": [
+      [
+        883,
+        1291
+      ],
+      [
+        2150,
+        2895
+      ]
+    ],
+    "scope": "Regular odd sums use the full Bernoulli spectrum and standard mod-p congruence; existing bounded second-case coverage."
+  },
+  "source_sha256": {
+    "verify_second_case_quadratic_boxes.py": "a39c1ead24b802bd171ad3fd8b9b64727c56f8de68f018b25b682b4f00b26739",
+    "verify_second_case_boolean_fibres.py": "3233e41fb94eb3227ee2767d8a6411a82f4029ab59a684aa2b61f8b2138b46dd",
+    "verify_second_case_progression_modules.py": "df3d1742b279e69e577fa423569a82114091448404939f155e95d29c36a6d399",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "products": {
+    "homogeneous_norms": [
+      {
+        "p": 3,
+        "homogeneous_norm": "A**2 - A*B + B**2"
+      },
+      {
+        "p": 5,
+        "homogeneous_norm": "A**4 - A**3*B + A**2*B**2 - A*B**3 + B**4"
+      },
+      {
+        "p": 7,
+        "homogeneous_norm": "A**6 - A**5*B + A**4*B**2 - A**3*B**3 + A**2*B**4 - A*B**5 + B**6"
+      },
+      {
+        "p": 11,
+        "homogeneous_norm": "A**10 - A**9*B + A**8*B**2 - A**7*B**3 + A**6*B**4 - A**5*B**5 + A**4*B**6 - A**3*B**7 + A**2*B**8 - A*B**9 + B**10"
+      }
+    ],
+    "epsilon_identities": [
+      {
+        "p": 5,
+        "epsilon_zero_equals_product_eta_squared": true
+      },
+      {
+        "p": 7,
+        "epsilon_zero_equals_product_eta_squared": true
+      },
+      {
+        "p": 11,
+        "epsilon_zero_equals_product_eta_squared": true
+      },
+      {
+        "p": 13,
+        "epsilon_zero_equals_product_eta_squared": true
+      },
+      {
+        "p": 17,
+        "epsilon_zero_equals_product_eta_squared": true
+      },
+      {
+        "p": 19,
+        "epsilon_zero_equals_product_eta_squared": true
+      }
+    ],
+    "exact_legal_ratio_products": 12
+  },
+  "class_algebra": {
+    "centering_primes": [
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149,
+      151,
+      157,
+      163,
+      167,
+      173,
+      179,
+      181,
+      191,
+      193,
+      197,
+      199
+    ],
+    "full_quadratic_formula_free_wedge_verified": true,
+    "odd_quadratic_term_discarded": false
+  },
+  "formal_configurations": [
+    {
+      "p": 7,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 3,
+      "ordered_centered_cup_relations": 30,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 24,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 11,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 5,
+      "ordered_centered_cup_relations": 90,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 80,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 13,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 6,
+      "ordered_centered_cup_relations": 132,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 120,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 17,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 8,
+      "ordered_centered_cup_relations": 240,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 224,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 19,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 9,
+      "ordered_centered_cup_relations": 306,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 288,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 23,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 11,
+      "ordered_centered_cup_relations": 462,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 440,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 29,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 14,
+      "ordered_centered_cup_relations": 756,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 728,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 31,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 15,
+      "ordered_centered_cup_relations": 870,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 840,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 37,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 18,
+      "ordered_centered_cup_relations": 1260,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 1224,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": true,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 43,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 21,
+      "ordered_centered_cup_relations": 1722,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 1680,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 59,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 29,
+      "ordered_centered_cup_relations": 3306,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 3248,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": true,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 97,
+      "exponent": 2,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 48,
+      "ordered_centered_cup_relations": 9120,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 9024,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": false,
+      "integer_source_Galois_cocycle_checks": 0
+    },
+    {
+      "p": 59,
+      "exponent": 44,
+      "formal_not_a_Fermat_state": true,
+      "distinct_even_classes": 29,
+      "ordered_centered_cup_relations": 3306,
+      "relations_nonzero_before_imposing_z_cup_C_zero": 3248,
+      "product_identity_verified": true,
+      "arithmetic_Z_nonzero_verified_here": true,
+      "integer_source_Galois_cocycle_checks": 3364
+    }
+  ],
+  "recomputed_arithmetic_boundary_37": {
+    "p": 37,
+    "irregular_indices": [
+      32
+    ],
+    "ell": 149,
+    "e": 4,
+    "xi": 16,
+    "symbols": {
+      "34": [
+        85,
+        20
+      ],
+      "32": [
+        81,
+        13
+      ]
+    },
+    "relative_sum_mod_p_cubed": 31487,
+    "relative_p_squared_digit": 23,
+    "relative_class_number_p_valuation": 1,
+    "odd_teichmueller_sum_valuation_counts": {
+      "1": 16,
+      "2": 1,
+      "0": 1
+    },
+    "even_unramified_radical_dimension": 1,
+    "cup_vanishes_by_norm_image_theorem": true,
+    "actual_cups_computed_by_number_field_norm_algorithm": false,
+    "scope": "A nonzero unramified radical and Frobenius symbol; cup vanishing follows from the stated norm theorem and verified class-group inputs."
+  },
+  "arithmetic_boundary_59": {
+    "p": 59,
+    "irregular_indices": [
+      44
+    ],
+    "ell": 709,
+    "xi": 551,
+    "D_44": 30,
+    "raw_symbol": 645,
+    "relative_sum_mod_p_cubed": 69620,
+    "odd_teichmueller_sum_valuation_counts": {
+      "1": 27,
+      "2": 1,
+      "0": 1
+    },
+    "relative_class_number_p_valuation": 1,
+    "even_unramified_radical_dimension": 1,
+    "direct_local_character_expansion": {
+      "p": 59,
+      "even_characters_checked": 28,
+      "zero_characters": [
+        44
+      ],
+      "method": "Direct eta exponential polynomial and finite logarithm, compared with Bernoulli coefficients."
+    },
+    "unit_primary_input": "Standard local circular-unit/Bernoulli character expansion, as in the preceding rank-one argument.",
+    "cup_vanishes_by_norm_image_theorem": true,
+    "actual_cups_computed_by_number_field_norm_algorithm": false
+  },
+  "scope": "Cup consequences plus product identity, not field-level binomial realizations.",
+  "all_formal_configurations_realizable_as_Fermat_states": false,
+  "new_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md": "018cc6b7e65c4a976e0338e2bc6cb47c02317dc35b8e712fbf9761c4ff52ba52",
+    "verify_state_product_and_cup_radical_limit.py": "b019067b639c16ac454850938735c7dff26ffd6eb9d2c7ccbd127aa4905729ab",
+    "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
+    "GENERAL_ROOT_IDEAL_CUP_CORRECTION.md": "08fc72b37cc6b518d8308be8353c3c0abae532f6662fdcff86c1ace192eae28c",
+    "verify_general_root_ideal_cup_correction.py": "bf15a909d0e99e935bea98b6f693833bd03f391573ef522e1ebafaadd63d91fe",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "general_root_ideal_cup_correction_checks.json": "4292c2fd143df5912ab01e964b94b670e31c20f04c417fc7ede3ff0e2850f653"
+  }
+}

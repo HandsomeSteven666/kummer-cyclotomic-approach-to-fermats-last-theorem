@@ -1,0 +1,132 @@
+[
+  {
+    "p": 11743,
+    "ell": 11,
+    "degree": 309,
+    "index": 38,
+    "irregular_weight": 9580,
+    "generator": 3,
+    "fermat_quotient": 10790,
+    "target_symbol": 8647,
+    "regular_symbol": 2045,
+    "regular_weight": 310,
+    "relative_sum_mod_p_cubed": 1242875115637,
+    "factor_sha256": "8c3179013ca983ce031e4f4e51530954f9a55261405ffd146e2251ba2200f4e8",
+    "excluded_pairs": [
+      {
+        "a": 3,
+        "b": 9,
+        "ratio": 8,
+        "expected": 0,
+        "actual": 5137
+      },
+      {
+        "a": 4,
+        "b": 8,
+        "ratio": 5,
+        "expected": 0,
+        "actual": 5982
+      },
+      {
+        "a": 5,
+        "b": 7,
+        "ratio": 9,
+        "expected": 0,
+        "actual": 3855
+      },
+      {
+        "a": 6,
+        "b": 6,
+        "ratio": 4,
+        "expected": 0,
+        "actual": 9396
+      }
+    ]
+  },
+  {
+    "p": 357787,
+    "ell": 23,
+    "degree": 16263,
+    "index": 22,
+    "irregular_weight": 16264,
+    "generator": 2,
+    "fermat_quotient": 14988,
+    "target_symbol": 271730,
+    "regular_symbol": 258270,
+    "regular_weight": 48790,
+    "relative_sum_mod_p_cubed": 22542831730680900,
+    "factor_sha256": "5a987a063389b7128e1d3f9a2c490f48253dd5715757013903afd5c05af74773",
+    "excluded_pairs": [
+      {
+        "a": 3,
+        "b": 21,
+        "ratio": 12,
+        "expected": 0,
+        "actual": 123844
+      },
+      {
+        "a": 4,
+        "b": 20,
+        "ratio": 8,
+        "expected": 0,
+        "actual": 47539
+      },
+      {
+        "a": 5,
+        "b": 19,
+        "ratio": 6,
+        "expected": 0,
+        "actual": 191331
+      },
+      {
+        "a": 6,
+        "b": 18,
+        "ratio": 14,
+        "expected": 0,
+        "actual": 348733
+      },
+      {
+        "a": 7,
+        "b": 17,
+        "ratio": 4,
+        "expected": 0,
+        "actual": 196432
+      },
+      {
+        "a": 8,
+        "b": 16,
+        "ratio": 10,
+        "expected": 0,
+        "actual": 302395
+      },
+      {
+        "a": 9,
+        "b": 15,
+        "ratio": 3,
+        "expected": 0,
+        "actual": 340224
+      },
+      {
+        "a": 10,
+        "b": 14,
+        "ratio": 18,
+        "expected": 0,
+        "actual": 297031
+      },
+      {
+        "a": 11,
+        "b": 13,
+        "ratio": 7,
+        "expected": 0,
+        "actual": 85368
+      },
+      {
+        "a": 12,
+        "b": 12,
+        "ratio": 21,
+        "expected": 0,
+        "actual": 357365
+      }
+    ]
+  }
+]

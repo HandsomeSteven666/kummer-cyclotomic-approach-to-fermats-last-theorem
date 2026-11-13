@@ -1,0 +1,496 @@
+{
+  "multiaffine_division": {
+    "nonzero_pairs": 6400,
+    "solutions": 160,
+    "constant_zero_branch_solutions": 3
+  },
+  "arbitrary_rank_family": [
+    {
+      "rank": 1,
+      "N": 17,
+      "steps": [
+        5
+      ],
+      "character_count": 2,
+      "triple_box_characters": 4
+    },
+    {
+      "rank": 2,
+      "N": 89,
+      "steps": [
+        17,
+        -12
+      ],
+      "character_count": 4,
+      "triple_box_characters": 16
+    },
+    {
+      "rank": 3,
+      "N": 1823,
+      "steps": [
+        17,
+        289,
+        -301
+      ],
+      "character_count": 8,
+      "triple_box_characters": 64
+    },
+    {
+      "rank": 4,
+      "N": 31301,
+      "steps": [
+        17,
+        289,
+        4913,
+        -5214
+      ],
+      "character_count": 16,
+      "triple_box_characters": 256
+    },
+    {
+      "rank": 5,
+      "N": 532427,
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        -88735
+      ],
+      "character_count": 32,
+      "triple_box_characters": 1024
+    },
+    {
+      "rank": 6,
+      "N": 9051569,
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        1419857,
+        -1508592
+      ],
+      "character_count": 64,
+      "triple_box_characters": 4096
+    },
+    {
+      "rank": 7,
+      "N": 153876983,
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        1419857,
+        24137569,
+        -25646161
+      ],
+      "character_count": 128,
+      "triple_box_characters": 16384
+    },
+    {
+      "rank": 8,
+      "N": 2615909021,
+      "steps": [
+        17,
+        289,
+        4913,
+        83521,
+        1419857,
+        24137569,
+        410338673,
+        -435984834
+      ],
+      "character_count": 256,
+      "triple_box_characters": 65536
+    }
+  ],
+  "cube_boundaries": {
+    "failed_properness_model": {
+      "p": 31,
+      "N": 15,
+      "steps": [
+        5,
+        0
+      ],
+      "coordinate_values": [
+        1,
+        5,
+        25
+      ],
+      "scope": "Highest-four model only."
+    },
+    "restored_zero_positions": 84
+  },
+  "full_formal_models": [
+    {
+      "p": 83,
+      "N": 41,
+      "steps": [
+        8,
+        38
+      ],
+      "residues": [
+        3,
+        6,
+        36,
+        39
+      ],
+      "even_weights": [
+        6,
+        36,
+        44,
+        80
+      ],
+      "extra_circle_degree": 6,
+      "correction_nonzero": false,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 6724,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 45,
+      "forbidden_V4_coefficient": 79,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 83,
+      "N": 41,
+      "steps": [
+        8,
+        38
+      ],
+      "residues": [
+        3,
+        6,
+        36,
+        39
+      ],
+      "even_weights": [
+        6,
+        36,
+        44,
+        80
+      ],
+      "extra_circle_degree": 6,
+      "correction_nonzero": true,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 6724,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 45,
+      "forbidden_V4_coefficient": 79,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 131,
+      "N": 65,
+      "steps": [
+        9,
+        61
+      ],
+      "residues": [
+        3,
+        7,
+        59,
+        63
+      ],
+      "even_weights": [
+        68,
+        72,
+        124,
+        128
+      ],
+      "extra_circle_degree": 72,
+      "correction_nonzero": false,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 16900,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 127,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 131,
+      "N": 65,
+      "steps": [
+        9,
+        61
+      ],
+      "residues": [
+        3,
+        7,
+        59,
+        63
+      ],
+      "even_weights": [
+        68,
+        72,
+        124,
+        128
+      ],
+      "extra_circle_degree": 72,
+      "correction_nonzero": true,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 16900,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 127,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 521,
+      "N": 65,
+      "steps": [
+        9,
+        61
+      ],
+      "residues": [
+        3,
+        7,
+        59,
+        63
+      ],
+      "even_weights": [
+        68,
+        72,
+        124,
+        128,
+        198,
+        202,
+        254,
+        258,
+        328,
+        332,
+        384,
+        388,
+        458,
+        462,
+        514,
+        518
+      ],
+      "extra_circle_degree": 72,
+      "correction_nonzero": false,
+      "high_positions": 130,
+      "coordinate_squares": [
+        0,
+        4,
+        519
+      ],
+      "full_matrix_entries_checked": 270400,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 517,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 521,
+      "N": 65,
+      "steps": [
+        9,
+        61
+      ],
+      "residues": [
+        3,
+        7,
+        59,
+        63
+      ],
+      "even_weights": [
+        68,
+        72,
+        124,
+        128,
+        198,
+        202,
+        254,
+        258,
+        328,
+        332,
+        384,
+        388,
+        458,
+        462,
+        514,
+        518
+      ],
+      "extra_circle_degree": 72,
+      "correction_nonzero": true,
+      "high_positions": 130,
+      "coordinate_squares": [
+        0,
+        4,
+        519
+      ],
+      "full_matrix_entries_checked": 270400,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 69,
+      "forbidden_V4_coefficient": 517,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 719,
+      "N": 359,
+      "steps": [
+        11,
+        43,
+        310
+      ],
+      "residues": [
+        3,
+        9,
+        41,
+        52,
+        308,
+        319,
+        351,
+        357
+      ],
+      "even_weights": [
+        52,
+        308,
+        362,
+        368,
+        400,
+        678,
+        710,
+        716
+      ],
+      "extra_circle_degree": 52,
+      "correction_nonzero": false,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 515524,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 363,
+      "forbidden_V4_coefficient": 715,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    },
+    {
+      "p": 719,
+      "N": 359,
+      "steps": [
+        11,
+        43,
+        310
+      ],
+      "residues": [
+        3,
+        9,
+        41,
+        52,
+        308,
+        319,
+        351,
+        357
+      ],
+      "even_weights": [
+        52,
+        308,
+        362,
+        368,
+        400,
+        678,
+        710,
+        716
+      ],
+      "extra_circle_degree": 52,
+      "correction_nonzero": true,
+      "high_positions": 0,
+      "coordinate_squares": [
+        1
+      ],
+      "full_matrix_entries_checked": 515524,
+      "old_progression_covers": [],
+      "forbidden_V4_frequency": 363,
+      "forbidden_V4_coefficient": 715,
+      "scope": "Full formal symbol model, not a Fermat state or actual irregular spectrum."
+    }
+  ],
+  "actual_descent": {
+    "p": 673,
+    "N": 56,
+    "steps": [
+      18,
+      43
+    ],
+    "residues": [
+      3,
+      16,
+      41,
+      54
+    ],
+    "irregular_indices": [
+      408,
+      502
+    ],
+    "ell": 2693,
+    "e": 4,
+    "xi": 16,
+    "symbols": {
+      "670": [
+        2570,
+        561
+      ],
+      "4": [
+        1885,
+        351
+      ],
+      "408": [
+        2170,
+        213
+      ],
+      "502": [
+        1879,
+        639
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums_mod_p_cubed": {
+      "408": 301650714,
+      "502": 244581660
+    },
+    "relative_valuation_two_digits": {
+      "408": 666,
+      "502": 540
+    },
+    "odd_sum_valuation_counts": {
+      "1": 333,
+      "2": 2,
+      "0": 1
+    },
+    "relative_class_number_valuation": 2,
+    "detection_matrix": [
+      [
+        213,
+        639
+      ],
+      [
+        195,
+        375
+      ]
+    ],
+    "scope": "Finite second-case descent inside the previously established bounded coverage."
+  },
+  "source_sha256": {
+    "verify_second_case_boolean_fibres.py": "3233e41fb94eb3227ee2767d8a6411a82f4029ab59a684aa2b61f8b2138b46dd",
+    "verify_second_case_paired_residue_fibres.py": "313ba68f09bb99fd670e4e05fc5332da6da3a990a3952e866fd62100e0b10a93",
+    "verify_second_case_progression_modules.py": "df3d1742b279e69e577fa423569a82114091448404939f155e95d29c36a6d399",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

@@ -2,6 +2,8 @@
 
 令 \(p\ge5\) 为素数，设 \(x^p+y^p=z^p\) 是假想本原第二情形反例，\(p\mid z\)。取有理素数 \(\ell\ne p\)，设 \(f=\operatorname{ord}_p(\ell)>1\)，\(e=(\ell^f-1)/p\)，并要求 \(p\nmid e\)。本页的起点判据适用于两种模 \(4\) 的指数，不以实子域类数为输入。
 
+当 \(p\ge7\) 时，[偶符号的完整分布方程](SECOND_CASE_EVEN_DISTRIBUTION_SEEDS.md)去掉了 \(p\nmid e\) 的要求，并给出更宽的附加条件。
+
 ## 1. 整数起点的奇谱与偶谱
 
 设 \(K=\mathbb Q(\zeta_p)\)，\(F=K^+\)，\(h=(p-1)/2\)，\(\lambda=1-\zeta_p\)。记 \(\xi\) 为 \(\zeta_p\) 在一个 \(\ell\) 上素理想处的剩余，\(\psi(v)=\log_\xi(v^e)\)。写

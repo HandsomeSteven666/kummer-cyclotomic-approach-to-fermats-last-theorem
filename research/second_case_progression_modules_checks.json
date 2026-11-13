@@ -1,0 +1,311 @@
+{
+  "polynomial_reduction": [
+    {
+      "p": 5,
+      "degree_bound": 1,
+      "pairs": 576,
+      "solutions": 96,
+      "nonconstant_coordinate_solutions": 0
+    },
+    {
+      "p": 5,
+      "degree_bound": 2,
+      "pairs": 15376,
+      "solutions": 496,
+      "nonconstant_coordinate_solutions": 0
+    },
+    {
+      "p": 7,
+      "degree_bound": 2,
+      "pairs": 116964,
+      "solutions": 2052,
+      "nonconstant_coordinate_solutions": 0
+    },
+    {
+      "p": 5,
+      "degree_bound": 3,
+      "pairs": 389376,
+      "solutions": 2576,
+      "nonconstant_coordinate_solutions": 80
+    }
+  ],
+  "noncollision_bounds": {
+    "modules": 499,
+    "forbidden_leading_collisions": 200744,
+    "lower_leading_separations": 499
+  },
+  "binomial_coefficient_rows": 2816,
+  "regular_weight_character_separation": 2643,
+  "highest_four_boundary": {
+    "p": 283,
+    "N": 47,
+    "degree_bound": 3,
+    "coordinate_value_count": 47,
+    "forbidden_relative_frequency_in_next_row": 38,
+    "scope": "Highest-four-coefficient fibre model; the next relevant full row excludes it."
+  },
+  "full_formal_models": [
+    {
+      "p": 59,
+      "N": 29,
+      "degree_bound": 2,
+      "delta": 17,
+      "residues": [
+        3,
+        15,
+        27
+      ],
+      "allowed_even_weight_count": 3,
+      "extra_circle_degree": 44,
+      "V2_nonzero": false,
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V4": 33,
+      "forbidden_coefficient": 55,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 59,
+      "N": 29,
+      "degree_bound": 2,
+      "delta": 17,
+      "residues": [
+        3,
+        15,
+        27
+      ],
+      "allowed_even_weight_count": 3,
+      "extra_circle_degree": 44,
+      "V2_nonzero": false,
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V4": 33,
+      "forbidden_coefficient": 55,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 131,
+      "N": 65,
+      "degree_bound": 4,
+      "delta": 50,
+      "residues": [
+        3,
+        18,
+        33,
+        48,
+        63
+      ],
+      "allowed_even_weight_count": 5,
+      "extra_circle_degree": 18,
+      "V2_nonzero": false,
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V4": 69,
+      "forbidden_coefficient": 127,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 131,
+      "N": 65,
+      "degree_bound": 4,
+      "delta": 50,
+      "residues": [
+        3,
+        18,
+        33,
+        48,
+        63
+      ],
+      "allowed_even_weight_count": 5,
+      "extra_circle_degree": 18,
+      "V2_nonzero": false,
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V4": 69,
+      "forbidden_coefficient": 127,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 283,
+      "N": 47,
+      "degree_bound": 3,
+      "delta": 33,
+      "residues": [
+        3,
+        17,
+        31,
+        45
+      ],
+      "allowed_even_weight_count": 12,
+      "extra_circle_degree": 64,
+      "V2_nonzero": false,
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V4": 51,
+      "forbidden_coefficient": 279,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 283,
+      "N": 47,
+      "degree_bound": 3,
+      "delta": 33,
+      "residues": [
+        3,
+        17,
+        31,
+        45
+      ],
+      "allowed_even_weight_count": 12,
+      "extra_circle_degree": 64,
+      "V2_nonzero": false,
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V4": 51,
+      "forbidden_coefficient": 279,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 311,
+      "N": 31,
+      "degree_bound": 2,
+      "delta": 18,
+      "residues": [
+        3,
+        16,
+        29
+      ],
+      "allowed_even_weight_count": 15,
+      "extra_circle_degree": 16,
+      "V2_nonzero": false,
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V4": 35,
+      "forbidden_coefficient": 307,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 311,
+      "N": 31,
+      "degree_bound": 2,
+      "delta": 18,
+      "residues": [
+        3,
+        16,
+        29
+      ],
+      "allowed_even_weight_count": 15,
+      "extra_circle_degree": 16,
+      "V2_nonzero": false,
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V4": 35,
+      "forbidden_coefficient": 307,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 349,
+      "N": 87,
+      "degree_bound": 5,
+      "delta": 1,
+      "residues": [
+        0,
+        1,
+        2,
+        3,
+        85,
+        86
+      ],
+      "allowed_even_weight_count": 10,
+      "extra_circle_degree": 2,
+      "V2_nonzero": true,
+      "correction_nonzero": false,
+      "forbidden_frequency_after_V4": 91,
+      "forbidden_coefficient": 345,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    },
+    {
+      "p": 349,
+      "N": 87,
+      "degree_bound": 5,
+      "delta": 1,
+      "residues": [
+        0,
+        1,
+        2,
+        3,
+        85,
+        86
+      ],
+      "allowed_even_weight_count": 10,
+      "extra_circle_degree": 2,
+      "V2_nonzero": true,
+      "correction_nonzero": true,
+      "forbidden_frequency_after_V4": 91,
+      "forbidden_coefficient": 345,
+      "scope": "Full formal symbol model, not an actual Fermat state."
+    }
+  ],
+  "actual_descent": {
+    "p": 9829,
+    "N": 351,
+    "degree_bound": 10,
+    "delta": 176,
+    "residues": [
+      0,
+      1,
+      2,
+      3,
+      174,
+      175,
+      176,
+      177,
+      178,
+      349,
+      350
+    ],
+    "irregular_indices": [
+      4562,
+      7548
+    ],
+    "symbols": {
+      "9826": [
+        29536,
+        1626
+      ],
+      "4": [
+        34122,
+        1321
+      ],
+      "4562": [
+        32137,
+        347
+      ],
+      "7548": [
+        24340,
+        7191
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums_mod_p_cubed": {
+      "4562": 897886285854,
+      "7548": 262970354002
+    },
+    "nonzero_relative_valuation_two_digits": {
+      "4562": 9294,
+      "7548": 2722
+    },
+    "relative_class_number_valuation": 2,
+    "detection_matrix": [
+      [
+        347,
+        7191
+      ],
+      [
+        6859,
+        2552
+      ]
+    ],
+    "scope": "Regular character sums use the full Bernoulli spectrum and mod-p congruence; alternative descent in existing coverage."
+  },
+  "source_sha256": {
+    "verify_second_case_progression_modules.py": "df3d1742b279e69e577fa423569a82114091448404939f155e95d29c36a6d399",
+    "verify_second_case_paired_residue_fibres.py": "313ba68f09bb99fd670e4e05fc5332da6da3a990a3952e866fd62100e0b10a93",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

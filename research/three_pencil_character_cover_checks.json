@@ -1,0 +1,2673 @@
+{
+  "geometric_character_rank_checks": [
+    {
+      "p": 7,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 7,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 7,
+      "selected_even_characters": [
+        2,
+        4
+      ],
+      "geometric_rank": 5,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 11,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 11,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 11,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 11,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 11,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "geometric_rank": 11,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 13,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "geometric_rank": 14,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 17,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "geometric_rank": 20,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        16
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 19,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "geometric_rank": 23,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        16
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        18
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        20
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 23,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "geometric_rank": 29,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        16
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        18
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        20
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        22
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        24
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        26
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 29,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "geometric_rank": 38,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        16
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        18
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        20
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        22
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        24
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        26
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        28
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        30
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        32
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        34
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 37,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "geometric_rank": 50,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        2
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        4
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        6
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        8
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        10
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        12
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        14
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        16
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        18
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        20
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        22
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        24
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        26
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        28
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        30
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        32
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        34
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        36
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        38
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        40
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        42
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        44
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        46
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        48
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        50
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        52
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        54
+      ],
+      "geometric_rank": 3,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        56
+      ],
+      "geometric_rank": 2,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    },
+    {
+      "p": 59,
+      "selected_even_characters": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "geometric_rank": 83,
+      "geometric_relation_foundation": "Rohrlich theorem, as stated in Banerjee-Merel Theorem 29.",
+      "full_geometric_kernel_proved_by_finite_matrix": false
+    }
+  ],
+  "exact_descent_checks": [
+    {
+      "p": 7,
+      "k": 2,
+      "g": 3,
+      "q": 2,
+      "deck_action_multiplier": 5,
+      "number_of_root_equations": 3,
+      "cover_degree": 343,
+      "genus": 4803,
+      "integer_exponent_sigma_order_verified": 6,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 7,
+      "k": 4,
+      "g": 3,
+      "q": 4,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 2,
+      "cover_degree": 49,
+      "genus": 687,
+      "integer_exponent_sigma_order_verified": 6,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 11,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 3,
+      "cover_degree": 1331,
+      "genus": 58565,
+      "integer_exponent_sigma_order_verified": 10,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 11,
+      "k": 4,
+      "g": 2,
+      "q": 5,
+      "deck_action_multiplier": 7,
+      "number_of_root_equations": 3,
+      "cover_degree": 1331,
+      "genus": 58565,
+      "integer_exponent_sigma_order_verified": 10,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 11,
+      "k": 6,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 3,
+      "cover_degree": 1331,
+      "genus": 58565,
+      "integer_exponent_sigma_order_verified": 10,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "g": 2,
+      "q": 3,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 121,
+      "genus": 5325,
+      "integer_exponent_sigma_order_verified": 10,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 13,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 7,
+      "number_of_root_equations": 3,
+      "cover_degree": 2197,
+      "genus": 142806,
+      "integer_exponent_sigma_order_verified": 12,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 13,
+      "k": 4,
+      "g": 2,
+      "q": 3,
+      "deck_action_multiplier": 5,
+      "number_of_root_equations": 3,
+      "cover_degree": 2197,
+      "genus": 142806,
+      "integer_exponent_sigma_order_verified": 12,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 13,
+      "k": 6,
+      "g": 2,
+      "q": 12,
+      "deck_action_multiplier": 11,
+      "number_of_root_equations": 3,
+      "cover_degree": 2197,
+      "genus": 142806,
+      "integer_exponent_sigma_order_verified": 12,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 13,
+      "k": 8,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 3,
+      "cover_degree": 2197,
+      "genus": 142806,
+      "integer_exponent_sigma_order_verified": 12,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 13,
+      "k": 10,
+      "g": 2,
+      "q": 10,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 169,
+      "genus": 10986,
+      "integer_exponent_sigma_order_verified": 12,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 2,
+      "g": 3,
+      "q": 9,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 4,
+      "g": 3,
+      "q": 13,
+      "deck_action_multiplier": 12,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 6,
+      "g": 3,
+      "q": 15,
+      "deck_action_multiplier": 7,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 8,
+      "g": 3,
+      "q": 16,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 10,
+      "g": 3,
+      "q": 8,
+      "deck_action_multiplier": 11,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 12,
+      "g": 3,
+      "q": 4,
+      "deck_action_multiplier": 5,
+      "number_of_root_equations": 3,
+      "cover_degree": 4913,
+      "genus": 584648,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 17,
+      "k": 14,
+      "g": 3,
+      "q": 2,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 2,
+      "cover_degree": 289,
+      "genus": 34392,
+      "integer_exponent_sigma_order_verified": 16,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 4,
+      "g": 2,
+      "q": 16,
+      "deck_action_multiplier": 12,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 6,
+      "g": 2,
+      "q": 7,
+      "deck_action_multiplier": 3,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 8,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 15,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 10,
+      "g": 2,
+      "q": 17,
+      "deck_action_multiplier": 18,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 12,
+      "g": 2,
+      "q": 11,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 14,
+      "g": 2,
+      "q": 6,
+      "deck_action_multiplier": 13,
+      "number_of_root_equations": 3,
+      "cover_degree": 6859,
+      "genus": 1042569,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 19,
+      "k": 16,
+      "g": 2,
+      "q": 5,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 361,
+      "genus": 54873,
+      "integer_exponent_sigma_order_verified": 18,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 2,
+      "g": 5,
+      "q": 2,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 4,
+      "g": 5,
+      "q": 4,
+      "deck_action_multiplier": 7,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 6,
+      "g": 5,
+      "q": 8,
+      "deck_action_multiplier": 15,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 8,
+      "g": 5,
+      "q": 16,
+      "deck_action_multiplier": 19,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 10,
+      "g": 5,
+      "q": 9,
+      "deck_action_multiplier": 21,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 12,
+      "g": 5,
+      "q": 18,
+      "deck_action_multiplier": 22,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 14,
+      "g": 5,
+      "q": 13,
+      "deck_action_multiplier": 11,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 16,
+      "g": 5,
+      "q": 3,
+      "deck_action_multiplier": 17,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 18,
+      "g": 5,
+      "q": 6,
+      "deck_action_multiplier": 20,
+      "number_of_root_equations": 3,
+      "cover_degree": 12167,
+      "genus": 2798411,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 23,
+      "k": 20,
+      "g": 5,
+      "q": 12,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 2,
+      "cover_degree": 529,
+      "genus": 121671,
+      "integer_exponent_sigma_order_verified": 22,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 15,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 4,
+      "g": 2,
+      "q": 16,
+      "deck_action_multiplier": 11,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 6,
+      "g": 2,
+      "q": 6,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 8,
+      "g": 2,
+      "q": 24,
+      "deck_action_multiplier": 17,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 10,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 26,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 12,
+      "g": 2,
+      "q": 7,
+      "deck_action_multiplier": 21,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 14,
+      "g": 2,
+      "q": 28,
+      "deck_action_multiplier": 27,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 16,
+      "g": 2,
+      "q": 25,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 18,
+      "g": 2,
+      "q": 13,
+      "deck_action_multiplier": 18,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 20,
+      "g": 2,
+      "q": 23,
+      "deck_action_multiplier": 19,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 22,
+      "g": 2,
+      "q": 5,
+      "deck_action_multiplier": 12,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 24,
+      "g": 2,
+      "q": 20,
+      "deck_action_multiplier": 3,
+      "number_of_root_equations": 3,
+      "cover_degree": 24389,
+      "genus": 9194654,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 29,
+      "k": 26,
+      "g": 2,
+      "q": 22,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 841,
+      "genus": 317058,
+      "integer_exponent_sigma_order_verified": 28,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 19,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 4,
+      "g": 2,
+      "q": 16,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 6,
+      "g": 2,
+      "q": 27,
+      "deck_action_multiplier": 22,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 8,
+      "g": 2,
+      "q": 34,
+      "deck_action_multiplier": 24,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 10,
+      "g": 2,
+      "q": 25,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 12,
+      "g": 2,
+      "q": 26,
+      "deck_action_multiplier": 20,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 14,
+      "g": 2,
+      "q": 30,
+      "deck_action_multiplier": 5,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 16,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 29,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 18,
+      "g": 2,
+      "q": 36,
+      "deck_action_multiplier": 35,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 20,
+      "g": 2,
+      "q": 33,
+      "deck_action_multiplier": 18,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 22,
+      "g": 2,
+      "q": 21,
+      "deck_action_multiplier": 23,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 24,
+      "g": 2,
+      "q": 10,
+      "deck_action_multiplier": 15,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 26,
+      "g": 2,
+      "q": 3,
+      "deck_action_multiplier": 13,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 28,
+      "g": 2,
+      "q": 12,
+      "deck_action_multiplier": 31,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 30,
+      "g": 2,
+      "q": 11,
+      "deck_action_multiplier": 17,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 32,
+      "g": 2,
+      "q": 7,
+      "deck_action_multiplier": 32,
+      "number_of_root_equations": 3,
+      "cover_degree": 50653,
+      "genus": 31860738,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 37,
+      "k": 34,
+      "g": 2,
+      "q": 28,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 1369,
+      "genus": 861102,
+      "integer_exponent_sigma_order_verified": 36,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 2,
+      "g": 2,
+      "q": 4,
+      "deck_action_multiplier": 30,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 4,
+      "g": 2,
+      "q": 16,
+      "deck_action_multiplier": 37,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 6,
+      "g": 2,
+      "q": 5,
+      "deck_action_multiplier": 24,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 8,
+      "g": 2,
+      "q": 20,
+      "deck_action_multiplier": 6,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 10,
+      "g": 2,
+      "q": 21,
+      "deck_action_multiplier": 31,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 12,
+      "g": 2,
+      "q": 25,
+      "deck_action_multiplier": 52,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 14,
+      "g": 2,
+      "q": 41,
+      "deck_action_multiplier": 13,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 16,
+      "g": 2,
+      "q": 46,
+      "deck_action_multiplier": 18,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 18,
+      "g": 2,
+      "q": 7,
+      "deck_action_multiplier": 34,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 20,
+      "g": 2,
+      "q": 28,
+      "deck_action_multiplier": 38,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 22,
+      "g": 2,
+      "q": 53,
+      "deck_action_multiplier": 39,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 24,
+      "g": 2,
+      "q": 35,
+      "deck_action_multiplier": 54,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 26,
+      "g": 2,
+      "q": 22,
+      "deck_action_multiplier": 43,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 28,
+      "g": 2,
+      "q": 29,
+      "deck_action_multiplier": 55,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 30,
+      "g": 2,
+      "q": 57,
+      "deck_action_multiplier": 58,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 32,
+      "g": 2,
+      "q": 51,
+      "deck_action_multiplier": 44,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 34,
+      "g": 2,
+      "q": 27,
+      "deck_action_multiplier": 11,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 36,
+      "g": 2,
+      "q": 49,
+      "deck_action_multiplier": 47,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 38,
+      "g": 2,
+      "q": 19,
+      "deck_action_multiplier": 56,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 40,
+      "g": 2,
+      "q": 17,
+      "deck_action_multiplier": 14,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 42,
+      "g": 2,
+      "q": 9,
+      "deck_action_multiplier": 33,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 44,
+      "g": 2,
+      "q": 36,
+      "deck_action_multiplier": 23,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 46,
+      "g": 2,
+      "q": 26,
+      "deck_action_multiplier": 50,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 48,
+      "g": 2,
+      "q": 45,
+      "deck_action_multiplier": 42,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 50,
+      "g": 2,
+      "q": 3,
+      "deck_action_multiplier": 40,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 52,
+      "g": 2,
+      "q": 12,
+      "deck_action_multiplier": 10,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 54,
+      "g": 2,
+      "q": 48,
+      "deck_action_multiplier": 32,
+      "number_of_root_equations": 3,
+      "cover_degree": 205379,
+      "genus": 339286109,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    },
+    {
+      "p": 59,
+      "k": 56,
+      "g": 2,
+      "q": 15,
+      "deck_action_multiplier": 8,
+      "number_of_root_equations": 2,
+      "cover_degree": 3481,
+      "genus": 5750613,
+      "integer_exponent_sigma_order_verified": 58,
+      "cusp_root_T0_leading_sign": 1,
+      "cusp_root_Tx_Ty_leading_value": 1,
+      "deck_fixed_subspace_dimension": 0
+    }
+  ],
+  "affine_unique_lift_checks": [
+    {
+      "p": 7,
+      "k": 2,
+      "dimension": 3,
+      "all_translation_vectors_checked": 343,
+      "unique_fixed_point_by_invertible_one_minus_lambda": true
+    },
+    {
+      "p": 7,
+      "k": 4,
+      "dimension": 2,
+      "all_translation_vectors_checked": 49,
+      "unique_fixed_point_by_invertible_one_minus_lambda": true
+    },
+    {
+      "p": 11,
+      "k": 2,
+      "dimension": 3,
+      "all_translation_vectors_checked": 1331,
+      "unique_fixed_point_by_invertible_one_minus_lambda": true
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "dimension": 2,
+      "all_translation_vectors_checked": 121,
+      "unique_fixed_point_by_invertible_one_minus_lambda": true
+    }
+  ],
+  "local_three_family_checks": [
+    {
+      "p": 7,
+      "v_p_z": 2,
+      "v_p_r_plus_one": 13,
+      "source_Fermat_equation_verified_mod_p_exponent": 20,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 77,
+      "G_and_H_perturbation_lambda_depth": 13,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 7,
+      "v_p_z": 3,
+      "v_p_r_plus_one": 20,
+      "source_Fermat_equation_verified_mod_p_exponent": 27,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 119,
+      "G_and_H_perturbation_lambda_depth": 19,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 11,
+      "v_p_z": 2,
+      "v_p_r_plus_one": 21,
+      "source_Fermat_equation_verified_mod_p_exponent": 28,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 209,
+      "G_and_H_perturbation_lambda_depth": 21,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 11,
+      "v_p_z": 3,
+      "v_p_r_plus_one": 32,
+      "source_Fermat_equation_verified_mod_p_exponent": 39,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 319,
+      "G_and_H_perturbation_lambda_depth": 31,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 37,
+      "v_p_z": 2,
+      "v_p_r_plus_one": 73,
+      "source_Fermat_equation_verified_mod_p_exponent": 80,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 2627,
+      "G_and_H_perturbation_lambda_depth": 73,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 37,
+      "v_p_z": 3,
+      "v_p_r_plus_one": 110,
+      "source_Fermat_equation_verified_mod_p_exponent": 117,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 3959,
+      "G_and_H_perturbation_lambda_depth": 109,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 59,
+      "v_p_z": 2,
+      "v_p_r_plus_one": 117,
+      "source_Fermat_equation_verified_mod_p_exponent": 124,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 6785,
+      "G_and_H_perturbation_lambda_depth": 117,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    },
+    {
+      "p": 59,
+      "v_p_z": 3,
+      "v_p_r_plus_one": 176,
+      "source_Fermat_equation_verified_mod_p_exponent": 183,
+      "H_of_s_mod_p_squared": 1,
+      "beta_perturbation_lambda_depth": 10207,
+      "G_and_H_perturbation_lambda_depth": 175,
+      "all_three_function_families_local_pth_powers_by_filtration": true,
+      "selected_cover_has_unique_Q_p_lift_by_affine_descent": true
+    }
+  ],
+  "actual_59": {
+    "p": 59,
+    "k": 56,
+    "g": 2,
+    "q": 15,
+    "deck_action_multiplier": 8,
+    "number_of_root_equations": 2,
+    "cover_degree": 3481,
+    "genus": 5750613,
+    "integer_exponent_sigma_order_verified": 58,
+    "cusp_root_T0_leading_sign": 1,
+    "cusp_root_Tx_Ty_leading_value": 1,
+    "deck_fixed_subspace_dimension": 0,
+    "j_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "integer_w_j": [
+      58,
+      55,
+      50,
+      43,
+      34,
+      23,
+      10,
+      54,
+      37,
+      18,
+      56,
+      33,
+      8,
+      40,
+      11,
+      39,
+      6,
+      30,
+      52,
+      13,
+      31,
+      47,
+      2,
+      14,
+      24,
+      32,
+      38,
+      42,
+      44,
+      44,
+      42,
+      38,
+      32,
+      24,
+      14,
+      2,
+      47,
+      31,
+      13,
+      52,
+      30,
+      6,
+      39,
+      11,
+      40,
+      8,
+      33,
+      56,
+      18,
+      37,
+      54,
+      10,
+      23,
+      34,
+      43,
+      50,
+      55,
+      58
+    ],
+    "integer_d_j": [
+      -14,
+      -13,
+      -12,
+      -10,
+      -8,
+      -5,
+      -2,
+      -13,
+      -9,
+      -4,
+      -14,
+      -8,
+      -2,
+      -10,
+      -2,
+      -9,
+      -1,
+      -7,
+      -13,
+      -3,
+      -7,
+      -11,
+      0,
+      -3,
+      -6,
+      -8,
+      -9,
+      -10,
+      -11,
+      -11,
+      -10,
+      -9,
+      -8,
+      -6,
+      -3,
+      0,
+      -11,
+      -7,
+      -3,
+      -13,
+      -7,
+      -1,
+      -9,
+      -2,
+      -10,
+      -2,
+      -8,
+      -14,
+      -4,
+      -9,
+      -13,
+      -2,
+      -5,
+      -8,
+      -10,
+      -12,
+      -13,
+      -14
+    ]
+  },
+  "actual_fallback_16843": {
+    "p": 16843,
+    "irregular_indices": [
+      16840
+    ],
+    "chosen_regular_character": 2,
+    "number_of_root_equations": 3,
+    "cover_degree": 4778134229107,
+    "genus": 677625726791550272421,
+    "full_model_expansion_computed": false
+  },
+  "scope": "Character quotient ranks, exact Q-descent data, local source points; no global rational point computation.",
+  "all_second_case_exponents_closed": false,
+  "first_case_closed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "THREE_PENCIL_REGULAR_CHARACTER_COVERS.md": "f206a98fa1a5a291486c05990475a23b128b33d6c0147ad3e6295c3cc7523e1c",
+    "verify_three_pencil_character_covers.py": "3800b577ebf8ad9347407b8ca0423c0c24ed80c5c6454f1e18e69dfce62bc779",
+    "SECOND_CASE_THREE_PAIR_SPECTRA.md": "6e9e59e63cd60fc3ea6626429424de073add0cdba72ea1fb619795d2b9278ddf",
+    "RATIONAL_NORM_SATURATION_AND_LINEAR_CLASS.md": "d34a4af9a61a1885768aa752bc83d0d9c2e2b7e3b93c76a9da8ed912a223e6f8",
+    "LOCAL_POWER_FILTRATION.md": "09a0d0b936acb17e14e183ed6178977e4630446fe80601067cf386235342399a",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "three_pencil_regular_cover_59.json": "8c25da08a5edc133e0e2a756d5a55d2bd4009841daafa9a0b223a3b7e97504be"
+  }
+}

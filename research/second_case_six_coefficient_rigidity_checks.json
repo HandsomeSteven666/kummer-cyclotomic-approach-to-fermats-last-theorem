@@ -1,0 +1,4575 @@
+{
+  "symbolic": {
+    "symbolic_cubic_identities": 2,
+    "highest_degree_ratio_identities": 4
+  },
+  "quadratic_lemma": {
+    "field": 5,
+    "nonconstant_quotient_triples_tested": 1860000,
+    "first_cubic_solutions": 12000,
+    "six_polynomial_extensions": 0
+  },
+  "actual_coefficient_identities": {
+    "top_six_interpolations": 285,
+    "lower_highest_six_interpolations": 466
+  },
+  "shift_lifting": [
+    {
+      "N": 19,
+      "widths": [
+        2
+      ],
+      "steps": [
+        12
+      ],
+      "support_shift_pairs": 133,
+      "unique_monomial_lifts": 29
+    },
+    {
+      "N": 35,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        13,
+        14
+      ],
+      "support_shift_pairs": 2205,
+      "unique_monomial_lifts": 508
+    },
+    {
+      "N": 191,
+      "widths": [
+        2,
+        1
+      ],
+      "steps": [
+        17,
+        162
+      ],
+      "support_shift_pairs": 12033,
+      "unique_monomial_lifts": 508
+    }
+  ],
+  "mixed_radix": {
+    "parameter_sets": 62,
+    "triple_box_characters": 177155,
+    "rows": [
+      {
+        "widths": [
+          1
+        ],
+        "N": 4,
+        "offset": 0,
+        "steps": [
+          1
+        ],
+        "character_count": 2
+      },
+      {
+        "widths": [
+          2
+        ],
+        "N": 7,
+        "offset": 3,
+        "steps": [
+          1
+        ],
+        "character_count": 3
+      },
+      {
+        "widths": [
+          1,
+          1
+        ],
+        "N": 16,
+        "offset": -2,
+        "steps": [
+          1,
+          4
+        ],
+        "character_count": 4
+      },
+      {
+        "widths": [
+          1,
+          2
+        ],
+        "N": 28,
+        "offset": -4,
+        "steps": [
+          1,
+          4
+        ],
+        "character_count": 6
+      },
+      {
+        "widths": [
+          2,
+          1
+        ],
+        "N": 28,
+        "offset": -4,
+        "steps": [
+          1,
+          7
+        ],
+        "character_count": 6
+      },
+      {
+        "widths": [
+          2,
+          2
+        ],
+        "N": 49,
+        "offset": 17,
+        "steps": [
+          1,
+          7
+        ],
+        "character_count": 9
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1
+        ],
+        "N": 64,
+        "offset": -10,
+        "steps": [
+          1,
+          4,
+          16
+        ],
+        "character_count": 8
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2
+        ],
+        "N": 112,
+        "offset": -18,
+        "steps": [
+          1,
+          4,
+          16
+        ],
+        "character_count": 12
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1
+        ],
+        "N": 112,
+        "offset": -18,
+        "steps": [
+          1,
+          4,
+          28
+        ],
+        "character_count": 12
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2
+        ],
+        "N": 196,
+        "offset": -32,
+        "steps": [
+          1,
+          4,
+          28
+        ],
+        "character_count": 18
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1
+        ],
+        "N": 112,
+        "offset": -18,
+        "steps": [
+          1,
+          7,
+          28
+        ],
+        "character_count": 12
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2
+        ],
+        "N": 196,
+        "offset": -32,
+        "steps": [
+          1,
+          7,
+          28
+        ],
+        "character_count": 18
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1
+        ],
+        "N": 196,
+        "offset": -32,
+        "steps": [
+          1,
+          7,
+          49
+        ],
+        "character_count": 18
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2
+        ],
+        "N": 343,
+        "offset": 115,
+        "steps": [
+          1,
+          7,
+          49
+        ],
+        "character_count": 27
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 256,
+        "offset": -42,
+        "steps": [
+          1,
+          4,
+          16,
+          64
+        ],
+        "character_count": 16
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 448,
+        "offset": -74,
+        "steps": [
+          1,
+          4,
+          16,
+          64
+        ],
+        "character_count": 24
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "N": 448,
+        "offset": -74,
+        "steps": [
+          1,
+          4,
+          16,
+          112
+        ],
+        "character_count": 24
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          4,
+          16,
+          112
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "N": 448,
+        "offset": -74,
+        "steps": [
+          1,
+          4,
+          28,
+          112
+        ],
+        "character_count": 24
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          4,
+          28,
+          112
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          4,
+          28,
+          196
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "N": 1372,
+        "offset": -228,
+        "steps": [
+          1,
+          4,
+          28,
+          196
+        ],
+        "character_count": 54
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "N": 448,
+        "offset": -74,
+        "steps": [
+          1,
+          7,
+          28,
+          112
+        ],
+        "character_count": 24
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          7,
+          28,
+          112
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          7,
+          28,
+          196
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "N": 1372,
+        "offset": -228,
+        "steps": [
+          1,
+          7,
+          28,
+          196
+        ],
+        "character_count": 54
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "N": 784,
+        "offset": -130,
+        "steps": [
+          1,
+          7,
+          49,
+          196
+        ],
+        "character_count": 36
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "N": 1372,
+        "offset": -228,
+        "steps": [
+          1,
+          7,
+          49,
+          196
+        ],
+        "character_count": 54
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "N": 1372,
+        "offset": -228,
+        "steps": [
+          1,
+          7,
+          49,
+          343
+        ],
+        "character_count": 54
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "N": 2401,
+        "offset": 801,
+        "steps": [
+          1,
+          7,
+          49,
+          343
+        ],
+        "character_count": 81
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 1024,
+        "offset": -170,
+        "steps": [
+          1,
+          4,
+          16,
+          64,
+          256
+        ],
+        "character_count": 32
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 1792,
+        "offset": -298,
+        "steps": [
+          1,
+          4,
+          16,
+          64,
+          256
+        ],
+        "character_count": 48
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "N": 1792,
+        "offset": -298,
+        "steps": [
+          1,
+          4,
+          16,
+          64,
+          448
+        ],
+        "character_count": 48
+      },
+      {
+        "widths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          16,
+          64,
+          448
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "N": 1792,
+        "offset": -298,
+        "steps": [
+          1,
+          4,
+          16,
+          112,
+          448
+        ],
+        "character_count": 48
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          16,
+          112,
+          448
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          16,
+          112,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          4,
+          16,
+          112,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "N": 1792,
+        "offset": -298,
+        "steps": [
+          1,
+          4,
+          28,
+          112,
+          448
+        ],
+        "character_count": 48
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          28,
+          112,
+          448
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          28,
+          112,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          4,
+          28,
+          112,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          4,
+          28,
+          196,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          4,
+          28,
+          196,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          4,
+          28,
+          196,
+          1372
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "N": 9604,
+        "offset": -1600,
+        "steps": [
+          1,
+          4,
+          28,
+          196,
+          1372
+        ],
+        "character_count": 162
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 1792,
+        "offset": -298,
+        "steps": [
+          1,
+          7,
+          28,
+          112,
+          448
+        ],
+        "character_count": 48
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          7,
+          28,
+          112,
+          448
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          7,
+          28,
+          112,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          28,
+          112,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          7,
+          28,
+          196,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          28,
+          196,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          28,
+          196,
+          1372
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "N": 9604,
+        "offset": -1600,
+        "steps": [
+          1,
+          7,
+          28,
+          196,
+          1372
+        ],
+        "character_count": 162
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "N": 3136,
+        "offset": -522,
+        "steps": [
+          1,
+          7,
+          49,
+          196,
+          784
+        ],
+        "character_count": 72
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          49,
+          196,
+          784
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          49,
+          196,
+          1372
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "N": 9604,
+        "offset": -1600,
+        "steps": [
+          1,
+          7,
+          49,
+          196,
+          1372
+        ],
+        "character_count": 162
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "N": 5488,
+        "offset": -914,
+        "steps": [
+          1,
+          7,
+          49,
+          343,
+          1372
+        ],
+        "character_count": 108
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "N": 9604,
+        "offset": -1600,
+        "steps": [
+          1,
+          7,
+          49,
+          343,
+          1372
+        ],
+        "character_count": 162
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "N": 9604,
+        "offset": -1600,
+        "steps": [
+          1,
+          7,
+          49,
+          343,
+          2401
+        ],
+        "character_count": 162
+      },
+      {
+        "widths": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "N": 16807,
+        "offset": 5603,
+        "steps": [
+          1,
+          7,
+          49,
+          343,
+          2401
+        ],
+        "character_count": 243
+      }
+    ]
+  },
+  "actual_spectra": {
+    "independently_recomputed_spectra": 118,
+    "affine_cube_passes": 117,
+    "failures": [
+      809
+    ],
+    "rows": [
+      {
+        "p": 157,
+        "indices": [
+          62,
+          110
+        ],
+        "embedding": {
+          "N": 156,
+          "offset": 62,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            48,
+            141
+          ],
+          "residues": [
+            47,
+            62,
+            95,
+            110
+          ]
+        },
+        "regular_retention_weight": 154
+      },
+      {
+        "p": 353,
+        "indices": [
+          186,
+          300
+        ],
+        "embedding": {
+          "N": 352,
+          "offset": 186,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            114,
+            219
+          ],
+          "residues": [
+            53,
+            167,
+            186,
+            300
+          ]
+        },
+        "regular_retention_weight": 350
+      },
+      {
+        "p": 379,
+        "indices": [
+          100,
+          174
+        ],
+        "embedding": {
+          "N": 378,
+          "offset": 100,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            74,
+            105
+          ],
+          "residues": [
+            100,
+            174,
+            205,
+            279
+          ]
+        },
+        "regular_retention_weight": 376
+      },
+      {
+        "p": 467,
+        "indices": [
+          94,
+          194
+        ],
+        "embedding": {
+          "N": 466,
+          "offset": 94,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            100,
+            179
+          ],
+          "residues": [
+            94,
+            194,
+            273,
+            373
+          ]
+        },
+        "regular_retention_weight": 464
+      },
+      {
+        "p": 491,
+        "indices": [
+          292,
+          336,
+          338
+        ],
+        "embedding": {
+          "N": 490,
+          "offset": 292,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            44,
+            46,
+            307
+          ],
+          "residues": [
+            109,
+            153,
+            155,
+            199,
+            292,
+            336,
+            338,
+            382
+          ]
+        },
+        "regular_retention_weight": 488
+      },
+      {
+        "p": 547,
+        "indices": [
+          270,
+          486
+        ],
+        "embedding": {
+          "N": 546,
+          "offset": 270,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            216,
+            337
+          ],
+          "residues": [
+            61,
+            270,
+            277,
+            486
+          ]
+        },
+        "regular_retention_weight": 544
+      },
+      {
+        "p": 587,
+        "indices": [
+          90,
+          92
+        ],
+        "embedding": {
+          "N": 586,
+          "offset": 90,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2,
+            405
+          ],
+          "residues": [
+            90,
+            92,
+            495,
+            497
+          ]
+        },
+        "regular_retention_weight": 584
+      },
+      {
+        "p": 617,
+        "indices": [
+          20,
+          174,
+          338
+        ],
+        "embedding": {
+          "N": 616,
+          "offset": 20,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            154,
+            318,
+            105
+          ],
+          "residues": [
+            20,
+            125,
+            174,
+            279,
+            338,
+            443,
+            492,
+            597
+          ]
+        },
+        "regular_retention_weight": 614
+      },
+      {
+        "p": 631,
+        "indices": [
+          80,
+          226
+        ],
+        "embedding": {
+          "N": 630,
+          "offset": 80,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            146,
+            325
+          ],
+          "residues": [
+            80,
+            226,
+            405,
+            551
+          ]
+        },
+        "regular_retention_weight": 628
+      },
+      {
+        "p": 647,
+        "indices": [
+          236,
+          242,
+          554
+        ],
+        "embedding": {
+          "N": 646,
+          "offset": 236,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            6,
+            318,
+            497
+          ],
+          "residues": [
+            87,
+            93,
+            236,
+            242,
+            405,
+            411,
+            554,
+            560
+          ]
+        },
+        "regular_retention_weight": 644
+      },
+      {
+        "p": 673,
+        "indices": [
+          408,
+          502
+        ],
+        "embedding": {
+          "N": 672,
+          "offset": 408,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            94,
+            435
+          ],
+          "residues": [
+            171,
+            265,
+            408,
+            502
+          ]
+        },
+        "regular_retention_weight": 670
+      },
+      {
+        "p": 691,
+        "indices": [
+          12,
+          200
+        ],
+        "embedding": {
+          "N": 690,
+          "offset": 12,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            188,
+            479
+          ],
+          "residues": [
+            12,
+            200,
+            491,
+            679
+          ]
+        },
+        "regular_retention_weight": 688
+      },
+      {
+        "p": 809,
+        "indices": [
+          330,
+          628
+        ],
+        "embedding": null,
+        "regular_retention_weight": null
+      },
+      {
+        "p": 929,
+        "indices": [
+          520,
+          820
+        ],
+        "embedding": {
+          "N": 928,
+          "offset": 520,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            300,
+            517
+          ],
+          "residues": [
+            109,
+            409,
+            520,
+            820
+          ]
+        },
+        "regular_retention_weight": 926
+      },
+      {
+        "p": 1151,
+        "indices": [
+          534,
+          784,
+          968
+        ],
+        "embedding": {
+          "N": 1150,
+          "offset": 534,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            250,
+            434,
+            549
+          ],
+          "residues": [
+            68,
+            183,
+            367,
+            534,
+            617,
+            784,
+            968,
+            1083
+          ]
+        },
+        "regular_retention_weight": 1148
+      },
+      {
+        "p": 1217,
+        "indices": [
+          784,
+          866,
+          1118
+        ],
+        "embedding": {
+          "N": 1216,
+          "offset": 784,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            82,
+            334,
+            449
+          ],
+          "residues": [
+            17,
+            99,
+            351,
+            433,
+            784,
+            866,
+            1118,
+            1200
+          ]
+        },
+        "regular_retention_weight": 1214
+      },
+      {
+        "p": 1291,
+        "indices": [
+          206,
+          824
+        ],
+        "embedding": {
+          "N": 1290,
+          "offset": 206,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            618,
+            261
+          ],
+          "residues": [
+            206,
+            467,
+            824,
+            1085
+          ]
+        },
+        "regular_retention_weight": 1288
+      },
+      {
+        "p": 1297,
+        "indices": [
+          202,
+          220
+        ],
+        "embedding": {
+          "N": 1296,
+          "offset": 202,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            18,
+            875
+          ],
+          "residues": [
+            202,
+            220,
+            1077,
+            1095
+          ]
+        },
+        "regular_retention_weight": 1294
+      },
+      {
+        "p": 1307,
+        "indices": [
+          382,
+          852
+        ],
+        "embedding": {
+          "N": 1306,
+          "offset": 382,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            470,
+            73
+          ],
+          "residues": [
+            382,
+            455,
+            852,
+            925
+          ]
+        },
+        "regular_retention_weight": 1304
+      },
+      {
+        "p": 1663,
+        "indices": [
+          270,
+          1508
+        ],
+        "embedding": {
+          "N": 1662,
+          "offset": 270,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1238,
+            1547
+          ],
+          "residues": [
+            155,
+            270,
+            1393,
+            1508
+          ]
+        },
+        "regular_retention_weight": 1660
+      },
+      {
+        "p": 1669,
+        "indices": [
+          388,
+          1086
+        ],
+        "embedding": {
+          "N": 1668,
+          "offset": 388,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            698,
+            195
+          ],
+          "residues": [
+            388,
+            583,
+            1086,
+            1281
+          ]
+        },
+        "regular_retention_weight": 1666
+      },
+      {
+        "p": 1733,
+        "indices": [
+          810,
+          942
+        ],
+        "embedding": {
+          "N": 1732,
+          "offset": 810,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            132,
+            1713
+          ],
+          "residues": [
+            791,
+            810,
+            923,
+            942
+          ]
+        },
+        "regular_retention_weight": 1730
+      },
+      {
+        "p": 1789,
+        "indices": [
+          848,
+          1442
+        ],
+        "embedding": {
+          "N": 1788,
+          "offset": 848,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            594,
+            1287
+          ],
+          "residues": [
+            347,
+            848,
+            941,
+            1442
+          ]
+        },
+        "regular_retention_weight": 1786
+      },
+      {
+        "p": 1811,
+        "indices": [
+          550,
+          698,
+          1520
+        ],
+        "embedding": {
+          "N": 1810,
+          "offset": 550,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            148,
+            970,
+            1403
+          ],
+          "residues": [
+            143,
+            291,
+            550,
+            698,
+            1113,
+            1261,
+            1520,
+            1668
+          ]
+        },
+        "regular_retention_weight": 1808
+      },
+      {
+        "p": 1847,
+        "indices": [
+          954,
+          1016,
+          1558
+        ],
+        "embedding": {
+          "N": 1846,
+          "offset": 954,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            62,
+            604,
+            1119
+          ],
+          "residues": [
+            227,
+            289,
+            831,
+            893,
+            954,
+            1016,
+            1558,
+            1620
+          ]
+        },
+        "regular_retention_weight": 1844
+      },
+      {
+        "p": 1933,
+        "indices": [
+          1058,
+          1320
+        ],
+        "embedding": {
+          "N": 1932,
+          "offset": 1058,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            262,
+            1487
+          ],
+          "residues": [
+            613,
+            875,
+            1058,
+            1320
+          ]
+        },
+        "regular_retention_weight": 1930
+      },
+      {
+        "p": 1997,
+        "indices": [
+          772,
+          1888
+        ],
+        "embedding": {
+          "N": 1996,
+          "offset": 772,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1116,
+            1333
+          ],
+          "residues": [
+            109,
+            772,
+            1225,
+            1888
+          ]
+        },
+        "regular_retention_weight": 1994
+      },
+      {
+        "p": 2003,
+        "indices": [
+          60,
+          600
+        ],
+        "embedding": {
+          "N": 2002,
+          "offset": 60,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            540,
+            1343
+          ],
+          "residues": [
+            60,
+            600,
+            1403,
+            1943
+          ]
+        },
+        "regular_retention_weight": 2000
+      },
+      {
+        "p": 2087,
+        "indices": [
+          376,
+          1298
+        ],
+        "embedding": {
+          "N": 2086,
+          "offset": 376,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            922,
+            413
+          ],
+          "residues": [
+            376,
+            789,
+            1298,
+            1711
+          ]
+        },
+        "regular_retention_weight": 2084
+      },
+      {
+        "p": 2273,
+        "indices": [
+          876,
+          2166
+        ],
+        "embedding": {
+          "N": 2272,
+          "offset": 876,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1290,
+            1503
+          ],
+          "residues": [
+            107,
+            876,
+            1397,
+            2166
+          ]
+        },
+        "regular_retention_weight": 2270
+      },
+      {
+        "p": 2309,
+        "indices": [
+          1660,
+          1772
+        ],
+        "embedding": {
+          "N": 2308,
+          "offset": 1660,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            112,
+            1185
+          ],
+          "residues": [
+            537,
+            649,
+            1660,
+            1772
+          ]
+        },
+        "regular_retention_weight": 2306
+      },
+      {
+        "p": 2371,
+        "indices": [
+          242,
+          2274
+        ],
+        "embedding": {
+          "N": 2370,
+          "offset": 242,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2032,
+            2225
+          ],
+          "residues": [
+            97,
+            242,
+            2129,
+            2274
+          ]
+        },
+        "regular_retention_weight": 2368
+      },
+      {
+        "p": 2383,
+        "indices": [
+          842,
+          2278
+        ],
+        "embedding": {
+          "N": 2382,
+          "offset": 842,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1436,
+            1645
+          ],
+          "residues": [
+            105,
+            842,
+            1541,
+            2278
+          ]
+        },
+        "regular_retention_weight": 2380
+      },
+      {
+        "p": 2423,
+        "indices": [
+          290,
+          884
+        ],
+        "embedding": {
+          "N": 2422,
+          "offset": 290,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            594,
+            1249
+          ],
+          "residues": [
+            290,
+            884,
+            1539,
+            2133
+          ]
+        },
+        "regular_retention_weight": 2420
+      },
+      {
+        "p": 2441,
+        "indices": [
+          366,
+          1750
+        ],
+        "embedding": {
+          "N": 2440,
+          "offset": 366,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1384,
+            325
+          ],
+          "residues": [
+            366,
+            691,
+            1750,
+            2075
+          ]
+        },
+        "regular_retention_weight": 2438
+      },
+      {
+        "p": 2591,
+        "indices": [
+          854,
+          2574
+        ],
+        "embedding": {
+          "N": 2590,
+          "offset": 854,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1720,
+            1753
+          ],
+          "residues": [
+            17,
+            854,
+            1737,
+            2574
+          ]
+        },
+        "regular_retention_weight": 2588
+      },
+      {
+        "p": 2671,
+        "indices": [
+          404,
+          2394
+        ],
+        "embedding": {
+          "N": 2670,
+          "offset": 404,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1990,
+            2543
+          ],
+          "residues": [
+            277,
+            404,
+            2267,
+            2394
+          ]
+        },
+        "regular_retention_weight": 2668
+      },
+      {
+        "p": 2789,
+        "indices": [
+          1984,
+          2154
+        ],
+        "embedding": {
+          "N": 2788,
+          "offset": 1984,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            170,
+            1439
+          ],
+          "residues": [
+            635,
+            805,
+            1984,
+            2154
+          ]
+        },
+        "regular_retention_weight": 2786
+      },
+      {
+        "p": 2909,
+        "indices": [
+          400,
+          950
+        ],
+        "embedding": {
+          "N": 2908,
+          "offset": 400,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            550,
+            1559
+          ],
+          "residues": [
+            400,
+            950,
+            1959,
+            2509
+          ]
+        },
+        "regular_retention_weight": 2906
+      },
+      {
+        "p": 2939,
+        "indices": [
+          332,
+          1102,
+          2748
+        ],
+        "embedding": {
+          "N": 2938,
+          "offset": 332,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            770,
+            2416,
+            2027
+          ],
+          "residues": [
+            191,
+            332,
+            580,
+            1102,
+            1837,
+            2359,
+            2607,
+            2748
+          ]
+        },
+        "regular_retention_weight": 2936
+      },
+      {
+        "p": 2957,
+        "indices": [
+          138,
+          788
+        ],
+        "embedding": {
+          "N": 2956,
+          "offset": 138,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            650,
+            2031
+          ],
+          "residues": [
+            138,
+            788,
+            2169,
+            2819
+          ]
+        },
+        "regular_retention_weight": 2954
+      },
+      {
+        "p": 3391,
+        "indices": [
+          2232,
+          2534
+        ],
+        "embedding": {
+          "N": 3390,
+          "offset": 2232,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            302,
+            2015
+          ],
+          "residues": [
+            857,
+            1159,
+            2232,
+            2534
+          ]
+        },
+        "regular_retention_weight": 3388
+      },
+      {
+        "p": 3407,
+        "indices": [
+          2076,
+          2558
+        ],
+        "embedding": {
+          "N": 3406,
+          "offset": 2076,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            482,
+            2179
+          ],
+          "residues": [
+            849,
+            1331,
+            2076,
+            2558
+          ]
+        },
+        "regular_retention_weight": 3404
+      },
+      {
+        "p": 3511,
+        "indices": [
+          1416,
+          1724
+        ],
+        "embedding": {
+          "N": 3510,
+          "offset": 1416,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            308,
+            371
+          ],
+          "residues": [
+            1416,
+            1724,
+            1787,
+            2095
+          ]
+        },
+        "regular_retention_weight": 3508
+      },
+      {
+        "p": 3517,
+        "indices": [
+          1836,
+          2586
+        ],
+        "embedding": {
+          "N": 3516,
+          "offset": 1836,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            750,
+            2611
+          ],
+          "residues": [
+            931,
+            1681,
+            1836,
+            2586
+          ]
+        },
+        "regular_retention_weight": 3514
+      },
+      {
+        "p": 3533,
+        "indices": [
+          2314,
+          3136
+        ],
+        "embedding": {
+          "N": 3532,
+          "offset": 2314,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            822,
+            1615
+          ],
+          "residues": [
+            397,
+            1219,
+            2314,
+            3136
+          ]
+        },
+        "regular_retention_weight": 3530
+      },
+      {
+        "p": 3539,
+        "indices": [
+          2082,
+          2130
+        ],
+        "embedding": {
+          "N": 3538,
+          "offset": 2082,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            48,
+            2865
+          ],
+          "residues": [
+            1409,
+            1457,
+            2082,
+            2130
+          ]
+        },
+        "regular_retention_weight": 3536
+      },
+      {
+        "p": 3559,
+        "indices": [
+          344,
+          1592
+        ],
+        "embedding": {
+          "N": 3558,
+          "offset": 344,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1248,
+            1623
+          ],
+          "residues": [
+            344,
+            1592,
+            1967,
+            3215
+          ]
+        },
+        "regular_retention_weight": 3556
+      },
+      {
+        "p": 3593,
+        "indices": [
+          360,
+          642
+        ],
+        "embedding": {
+          "N": 3592,
+          "offset": 360,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            282,
+            2591
+          ],
+          "residues": [
+            360,
+            642,
+            2951,
+            3233
+          ]
+        },
+        "regular_retention_weight": 3590
+      },
+      {
+        "p": 3617,
+        "indices": [
+          16,
+          2856
+        ],
+        "embedding": {
+          "N": 3616,
+          "offset": 16,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2840,
+            745
+          ],
+          "residues": [
+            16,
+            761,
+            2856,
+            3601
+          ]
+        },
+        "regular_retention_weight": 3614
+      },
+      {
+        "p": 3637,
+        "indices": [
+          2526,
+          3202
+        ],
+        "embedding": {
+          "N": 3636,
+          "offset": 2526,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            676,
+            1545
+          ],
+          "residues": [
+            435,
+            1111,
+            2526,
+            3202
+          ]
+        },
+        "regular_retention_weight": 3634
+      },
+      {
+        "p": 3833,
+        "indices": [
+          1840,
+          1998,
+          3286
+        ],
+        "embedding": {
+          "N": 3832,
+          "offset": 1840,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            158,
+            1446,
+            2381
+          ],
+          "residues": [
+            389,
+            547,
+            1835,
+            1840,
+            1993,
+            1998,
+            3286,
+            3444
+          ]
+        },
+        "regular_retention_weight": 3830
+      },
+      {
+        "p": 3851,
+        "indices": [
+          216,
+          404
+        ],
+        "embedding": {
+          "N": 3850,
+          "offset": 216,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            188,
+            3231
+          ],
+          "residues": [
+            216,
+            404,
+            3447,
+            3635
+          ]
+        },
+        "regular_retention_weight": 3848
+      },
+      {
+        "p": 3881,
+        "indices": [
+          1686,
+          2138
+        ],
+        "embedding": {
+          "N": 3880,
+          "offset": 1686,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            452,
+            57
+          ],
+          "residues": [
+            1686,
+            1743,
+            2138,
+            2195
+          ]
+        },
+        "regular_retention_weight": 3878
+      },
+      {
+        "p": 4003,
+        "indices": [
+          82,
+          142,
+          2610
+        ],
+        "embedding": {
+          "N": 4002,
+          "offset": 82,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            60,
+            2528,
+            1251
+          ],
+          "residues": [
+            82,
+            142,
+            1333,
+            1393,
+            2610,
+            2670,
+            3861,
+            3921
+          ]
+        },
+        "regular_retention_weight": 4000
+      },
+      {
+        "p": 4157,
+        "indices": [
+          658,
+          2322
+        ],
+        "embedding": {
+          "N": 4156,
+          "offset": 658,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1664,
+            1177
+          ],
+          "residues": [
+            658,
+            1835,
+            2322,
+            3499
+          ]
+        },
+        "regular_retention_weight": 4154
+      },
+      {
+        "p": 4243,
+        "indices": [
+          2712,
+          4146
+        ],
+        "embedding": {
+          "N": 4242,
+          "offset": 2712,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1434,
+            1627
+          ],
+          "residues": [
+            97,
+            1531,
+            2712,
+            4146
+          ]
+        },
+        "regular_retention_weight": 4240
+      },
+      {
+        "p": 4259,
+        "indices": [
+          3580,
+          3726
+        ],
+        "embedding": {
+          "N": 4258,
+          "offset": 3580,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            146,
+            1211
+          ],
+          "residues": [
+            533,
+            679,
+            3580,
+            3726
+          ]
+        },
+        "regular_retention_weight": 4256
+      },
+      {
+        "p": 4409,
+        "indices": [
+          636,
+          672
+        ],
+        "embedding": {
+          "N": 4408,
+          "offset": 636,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            36,
+            3101
+          ],
+          "residues": [
+            636,
+            672,
+            3737,
+            3773
+          ]
+        },
+        "regular_retention_weight": 4406
+      },
+      {
+        "p": 4451,
+        "indices": [
+          2896,
+          2978
+        ],
+        "embedding": {
+          "N": 4450,
+          "offset": 2896,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            82,
+            3027
+          ],
+          "residues": [
+            1473,
+            1555,
+            2896,
+            2978
+          ]
+        },
+        "regular_retention_weight": 4448
+      },
+      {
+        "p": 4591,
+        "indices": [
+          2292,
+          3596
+        ],
+        "embedding": {
+          "N": 4590,
+          "offset": 2292,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1304,
+            3293
+          ],
+          "residues": [
+            995,
+            2292,
+            2299,
+            3596
+          ]
+        },
+        "regular_retention_weight": 4588
+      },
+      {
+        "p": 4657,
+        "indices": [
+          1578,
+          2416,
+          4110
+        ],
+        "embedding": {
+          "N": 4656,
+          "offset": 1578,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            838,
+            2532,
+            2787
+          ],
+          "residues": [
+            292,
+            547,
+            1578,
+            2241,
+            2416,
+            3079,
+            4110,
+            4365
+          ]
+        },
+        "regular_retention_weight": 4654
+      },
+      {
+        "p": 4663,
+        "indices": [
+          216,
+          4278
+        ],
+        "embedding": {
+          "N": 4662,
+          "offset": 216,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            4062,
+            169
+          ],
+          "residues": [
+            216,
+            385,
+            4278,
+            4447
+          ]
+        },
+        "regular_retention_weight": 4660
+      },
+      {
+        "p": 4951,
+        "indices": [
+          1914,
+          2468,
+          3890
+        ],
+        "embedding": {
+          "N": 4950,
+          "offset": 1914,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            554,
+            1976,
+            3543
+          ],
+          "residues": [
+            507,
+            1061,
+            1914,
+            2468,
+            2483,
+            3037,
+            3890,
+            4444
+          ]
+        },
+        "regular_retention_weight": 4948
+      },
+      {
+        "p": 5009,
+        "indices": [
+          1544,
+          4956
+        ],
+        "embedding": {
+          "N": 5008,
+          "offset": 1544,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            3412,
+            3517
+          ],
+          "residues": [
+            53,
+            1544,
+            3465,
+            4956
+          ]
+        },
+        "regular_retention_weight": 5006
+      },
+      {
+        "p": 5209,
+        "indices": [
+          644,
+          2928
+        ],
+        "embedding": {
+          "N": 5208,
+          "offset": 644,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2284,
+            1637
+          ],
+          "residues": [
+            644,
+            2281,
+            2928,
+            4565
+          ]
+        },
+        "regular_retention_weight": 5206
+      },
+      {
+        "p": 5479,
+        "indices": [
+          1826,
+          4802
+        ],
+        "embedding": {
+          "N": 5478,
+          "offset": 1826,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2976,
+            4329
+          ],
+          "residues": [
+            677,
+            1826,
+            3653,
+            4802
+          ]
+        },
+        "regular_retention_weight": 5476
+      },
+      {
+        "p": 5641,
+        "indices": [
+          4580,
+          5258
+        ],
+        "embedding": {
+          "N": 5640,
+          "offset": 4580,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            678,
+            1443
+          ],
+          "residues": [
+            383,
+            1061,
+            4580,
+            5258
+          ]
+        },
+        "regular_retention_weight": 5638
+      },
+      {
+        "p": 5669,
+        "indices": [
+          2218,
+          2680
+        ],
+        "embedding": {
+          "N": 5668,
+          "offset": 2218,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            462,
+            771
+          ],
+          "residues": [
+            2218,
+            2680,
+            2989,
+            3451
+          ]
+        },
+        "regular_retention_weight": 5666
+      },
+      {
+        "p": 5903,
+        "indices": [
+          3970,
+          5000
+        ],
+        "embedding": {
+          "N": 5902,
+          "offset": 3970,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1030,
+            2835
+          ],
+          "residues": [
+            903,
+            1933,
+            3970,
+            5000
+          ]
+        },
+        "regular_retention_weight": 5900
+      },
+      {
+        "p": 5939,
+        "indices": [
+          342,
+          5014
+        ],
+        "embedding": {
+          "N": 5938,
+          "offset": 342,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            4672,
+            583
+          ],
+          "residues": [
+            342,
+            925,
+            5014,
+            5597
+          ]
+        },
+        "regular_retention_weight": 5936
+      },
+      {
+        "p": 6173,
+        "indices": [
+          5008,
+          5894
+        ],
+        "embedding": {
+          "N": 6172,
+          "offset": 5008,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            886,
+            1443
+          ],
+          "residues": [
+            279,
+            1165,
+            5008,
+            5894
+          ]
+        },
+        "regular_retention_weight": 6170
+      },
+      {
+        "p": 6247,
+        "indices": [
+          1492,
+          3474
+        ],
+        "embedding": {
+          "N": 6246,
+          "offset": 1492,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1982,
+            1281
+          ],
+          "residues": [
+            1492,
+            2773,
+            3474,
+            4755
+          ]
+        },
+        "regular_retention_weight": 6244
+      },
+      {
+        "p": 6263,
+        "indices": [
+          3286,
+          4226
+        ],
+        "embedding": {
+          "N": 6262,
+          "offset": 3286,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            940,
+            5013
+          ],
+          "residues": [
+            2037,
+            2977,
+            3286,
+            4226
+          ]
+        },
+        "regular_retention_weight": 6260
+      },
+      {
+        "p": 6287,
+        "indices": [
+          4452,
+          5034
+        ],
+        "embedding": {
+          "N": 6286,
+          "offset": 4452,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            582,
+            3087
+          ],
+          "residues": [
+            1253,
+            1835,
+            4452,
+            5034
+          ]
+        },
+        "regular_retention_weight": 6284
+      },
+      {
+        "p": 6343,
+        "indices": [
+          750,
+          5820
+        ],
+        "embedding": {
+          "N": 6342,
+          "offset": 750,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            5070,
+            6115
+          ],
+          "residues": [
+            523,
+            750,
+            5593,
+            5820
+          ]
+        },
+        "regular_retention_weight": 6340
+      },
+      {
+        "p": 6373,
+        "indices": [
+          2838,
+          4226
+        ],
+        "embedding": {
+          "N": 6372,
+          "offset": 2838,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1388,
+            5681
+          ],
+          "residues": [
+            2147,
+            2838,
+            3535,
+            4226
+          ]
+        },
+        "regular_retention_weight": 6370
+      },
+      {
+        "p": 6449,
+        "indices": [
+          4884,
+          5830
+        ],
+        "embedding": {
+          "N": 6448,
+          "offset": 4884,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            946,
+            2183
+          ],
+          "residues": [
+            619,
+            1565,
+            4884,
+            5830
+          ]
+        },
+        "regular_retention_weight": 6446
+      },
+      {
+        "p": 6569,
+        "indices": [
+          1692,
+          1776
+        ],
+        "embedding": {
+          "N": 6568,
+          "offset": 1692,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            84,
+            3101
+          ],
+          "residues": [
+            1692,
+            1776,
+            4793,
+            4877
+          ]
+        },
+        "regular_retention_weight": 6566
+      },
+      {
+        "p": 6619,
+        "indices": [
+          1952,
+          3170
+        ],
+        "embedding": {
+          "N": 6618,
+          "offset": 1952,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1218,
+            1497
+          ],
+          "residues": [
+            1952,
+            3170,
+            3449,
+            4667
+          ]
+        },
+        "regular_retention_weight": 6616
+      },
+      {
+        "p": 6659,
+        "indices": [
+          2950,
+          4014
+        ],
+        "embedding": {
+          "N": 6658,
+          "offset": 2950,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1064,
+            6353
+          ],
+          "residues": [
+            2645,
+            2950,
+            3709,
+            4014
+          ]
+        },
+        "regular_retention_weight": 6656
+      },
+      {
+        "p": 6763,
+        "indices": [
+          4144,
+          6218,
+          6230
+        ],
+        "embedding": {
+          "N": 6762,
+          "offset": 4144,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            2074,
+            2086,
+            1077
+          ],
+          "residues": [
+            533,
+            545,
+            1542,
+            2619,
+            4144,
+            5221,
+            6218,
+            6230
+          ]
+        },
+        "regular_retention_weight": 6760
+      },
+      {
+        "p": 6833,
+        "indices": [
+          2254,
+          5144
+        ],
+        "embedding": {
+          "N": 6832,
+          "offset": 2254,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2890,
+            6267
+          ],
+          "residues": [
+            1689,
+            2254,
+            4579,
+            5144
+          ]
+        },
+        "regular_retention_weight": 6830
+      },
+      {
+        "p": 7057,
+        "indices": [
+          4154,
+          4972
+        ],
+        "embedding": {
+          "N": 7056,
+          "offset": 4154,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            818,
+            4987
+          ],
+          "residues": [
+            2085,
+            2903,
+            4154,
+            4972
+          ]
+        },
+        "regular_retention_weight": 7054
+      },
+      {
+        "p": 7069,
+        "indices": [
+          1478,
+          2570
+        ],
+        "embedding": {
+          "N": 7068,
+          "offset": 1478,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1092,
+            3021
+          ],
+          "residues": [
+            1478,
+            2570,
+            4499,
+            5591
+          ]
+        },
+        "regular_retention_weight": 7066
+      },
+      {
+        "p": 7207,
+        "indices": [
+          1670,
+          5774
+        ],
+        "embedding": {
+          "N": 7206,
+          "offset": 1670,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            4104,
+            6969
+          ],
+          "residues": [
+            1433,
+            1670,
+            5537,
+            5774
+          ]
+        },
+        "regular_retention_weight": 7204
+      },
+      {
+        "p": 7213,
+        "indices": [
+          1436,
+          6930
+        ],
+        "embedding": {
+          "N": 7212,
+          "offset": 1436,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            5494,
+            6059
+          ],
+          "residues": [
+            283,
+            1436,
+            5777,
+            6930
+          ]
+        },
+        "regular_retention_weight": 7210
+      },
+      {
+        "p": 7687,
+        "indices": [
+          1246,
+          3216,
+          6516
+        ],
+        "embedding": {
+          "N": 7686,
+          "offset": 1246,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            1970,
+            5270,
+            5641
+          ],
+          "residues": [
+            800,
+            1171,
+            1246,
+            3216,
+            4471,
+            6441,
+            6516,
+            6887
+          ]
+        },
+        "regular_retention_weight": 7684
+      },
+      {
+        "p": 7727,
+        "indices": [
+          950,
+          3756
+        ],
+        "embedding": {
+          "N": 7726,
+          "offset": 950,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2806,
+            3021
+          ],
+          "residues": [
+            950,
+            3756,
+            3971,
+            6777
+          ]
+        },
+        "regular_retention_weight": 7724
+      },
+      {
+        "p": 7901,
+        "indices": [
+          2472,
+          4286
+        ],
+        "embedding": {
+          "N": 7900,
+          "offset": 2472,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1814,
+            1143
+          ],
+          "residues": [
+            2472,
+            3615,
+            4286,
+            5429
+          ]
+        },
+        "regular_retention_weight": 7898
+      },
+      {
+        "p": 7949,
+        "indices": [
+          2506,
+          3436
+        ],
+        "embedding": {
+          "N": 7948,
+          "offset": 2506,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            930,
+            2007
+          ],
+          "residues": [
+            2506,
+            3436,
+            4513,
+            5443
+          ]
+        },
+        "regular_retention_weight": 7946
+      },
+      {
+        "p": 8089,
+        "indices": [
+          44,
+          3906
+        ],
+        "embedding": {
+          "N": 8088,
+          "offset": 44,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            3862,
+            4139
+          ],
+          "residues": [
+            44,
+            3906,
+            4183,
+            8045
+          ]
+        },
+        "regular_retention_weight": 8086
+      },
+      {
+        "p": 8101,
+        "indices": [
+          5968,
+          7898
+        ],
+        "embedding": {
+          "N": 8100,
+          "offset": 5968,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1930,
+            2335
+          ],
+          "residues": [
+            203,
+            2133,
+            5968,
+            7898
+          ]
+        },
+        "regular_retention_weight": 8098
+      },
+      {
+        "p": 8161,
+        "indices": [
+          2424,
+          2758
+        ],
+        "embedding": {
+          "N": 8160,
+          "offset": 2424,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            334,
+            2979
+          ],
+          "residues": [
+            2424,
+            2758,
+            5403,
+            5737
+          ]
+        },
+        "regular_retention_weight": 8158
+      },
+      {
+        "p": 8369,
+        "indices": [
+          7398,
+          8348
+        ],
+        "embedding": {
+          "N": 8368,
+          "offset": 7398,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            950,
+            991
+          ],
+          "residues": [
+            21,
+            971,
+            7398,
+            8348
+          ]
+        },
+        "regular_retention_weight": 8366
+      },
+      {
+        "p": 8419,
+        "indices": [
+          174,
+          2658
+        ],
+        "embedding": {
+          "N": 8418,
+          "offset": 174,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2484,
+            5587
+          ],
+          "residues": [
+            174,
+            2658,
+            5761,
+            8245
+          ]
+        },
+        "regular_retention_weight": 8416
+      },
+      {
+        "p": 8537,
+        "indices": [
+          6806,
+          7190
+        ],
+        "embedding": {
+          "N": 8536,
+          "offset": 6806,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            384,
+            3077
+          ],
+          "residues": [
+            1347,
+            1731,
+            6806,
+            7190
+          ]
+        },
+        "regular_retention_weight": 8534
+      },
+      {
+        "p": 8609,
+        "indices": [
+          6070,
+          6778
+        ],
+        "embedding": {
+          "N": 8608,
+          "offset": 6070,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            708,
+            4369
+          ],
+          "residues": [
+            1831,
+            2539,
+            6070,
+            6778
+          ]
+        },
+        "regular_retention_weight": 8606
+      },
+      {
+        "p": 8677,
+        "indices": [
+          2658,
+          6794
+        ],
+        "embedding": {
+          "N": 8676,
+          "offset": 2658,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            4136,
+            7901
+          ],
+          "residues": [
+            1883,
+            2658,
+            6019,
+            6794
+          ]
+        },
+        "regular_retention_weight": 8674
+      },
+      {
+        "p": 8731,
+        "indices": [
+          6654,
+          7274
+        ],
+        "embedding": {
+          "N": 8730,
+          "offset": 6654,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            620,
+            3533
+          ],
+          "residues": [
+            1457,
+            2077,
+            6654,
+            7274
+          ]
+        },
+        "regular_retention_weight": 8728
+      },
+      {
+        "p": 8753,
+        "indices": [
+          1050,
+          4784
+        ],
+        "embedding": {
+          "N": 8752,
+          "offset": 1050,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            3734,
+            2919
+          ],
+          "residues": [
+            1050,
+            3969,
+            4784,
+            7703
+          ]
+        },
+        "regular_retention_weight": 8750
+      },
+      {
+        "p": 8831,
+        "indices": [
+          1552,
+          2620,
+          3830
+        ],
+        "embedding": {
+          "N": 8830,
+          "offset": 1552,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            1068,
+            2278,
+            2381
+          ],
+          "residues": [
+            1552,
+            2620,
+            3830,
+            3933,
+            4898,
+            5001,
+            6211,
+            7279
+          ]
+        },
+        "regular_retention_weight": 8828
+      },
+      {
+        "p": 8837,
+        "indices": [
+          4212,
+          4374
+        ],
+        "embedding": {
+          "N": 8836,
+          "offset": 4212,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            162,
+            251
+          ],
+          "residues": [
+            4212,
+            4374,
+            4463,
+            4625
+          ]
+        },
+        "regular_retention_weight": 8834
+      },
+      {
+        "p": 8923,
+        "indices": [
+          2382,
+          5614
+        ],
+        "embedding": {
+          "N": 8922,
+          "offset": 2382,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            3232,
+            927
+          ],
+          "residues": [
+            2382,
+            3309,
+            5614,
+            6541
+          ]
+        },
+        "regular_retention_weight": 8920
+      },
+      {
+        "p": 9011,
+        "indices": [
+          4052,
+          4294,
+          5444
+        ],
+        "embedding": {
+          "N": 9010,
+          "offset": 4052,
+          "widths": [
+            1,
+            1,
+            1
+          ],
+          "steps": [
+            242,
+            1392,
+            8283
+          ],
+          "residues": [
+            3325,
+            3567,
+            4052,
+            4294,
+            4717,
+            4959,
+            5444,
+            5686
+          ]
+        },
+        "regular_retention_weight": 9008
+      },
+      {
+        "p": 9133,
+        "indices": [
+          3498,
+          9104
+        ],
+        "embedding": {
+          "N": 9132,
+          "offset": 3498,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            5606,
+            5663
+          ],
+          "residues": [
+            29,
+            3498,
+            5635,
+            9104
+          ]
+        },
+        "regular_retention_weight": 9130
+      },
+      {
+        "p": 9137,
+        "indices": [
+          5160,
+          5396
+        ],
+        "embedding": {
+          "N": 9136,
+          "offset": 5160,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            236,
+            7717
+          ],
+          "residues": [
+            3741,
+            3977,
+            5160,
+            5396
+          ]
+        },
+        "regular_retention_weight": 9134
+      },
+      {
+        "p": 9221,
+        "indices": [
+          4802,
+          8470
+        ],
+        "embedding": {
+          "N": 9220,
+          "offset": 4802,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            3668,
+            5169
+          ],
+          "residues": [
+            751,
+            4419,
+            4802,
+            8470
+          ]
+        },
+        "regular_retention_weight": 9218
+      },
+      {
+        "p": 9323,
+        "indices": [
+          1512,
+          7226
+        ],
+        "embedding": {
+          "N": 9322,
+          "offset": 1512,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            5714,
+            585
+          ],
+          "residues": [
+            1512,
+            2097,
+            7226,
+            7811
+          ]
+        },
+        "regular_retention_weight": 9320
+      },
+      {
+        "p": 9377,
+        "indices": [
+          1596,
+          2118
+        ],
+        "embedding": {
+          "N": 9376,
+          "offset": 1596,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            522,
+            5663
+          ],
+          "residues": [
+            1596,
+            2118,
+            7259,
+            7781
+          ]
+        },
+        "regular_retention_weight": 9374
+      },
+      {
+        "p": 9431,
+        "indices": [
+          2766,
+          3920
+        ],
+        "embedding": {
+          "N": 9430,
+          "offset": 2766,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            1154,
+            2745
+          ],
+          "residues": [
+            2766,
+            3920,
+            5511,
+            6665
+          ]
+        },
+        "regular_retention_weight": 9428
+      },
+      {
+        "p": 9433,
+        "indices": [
+          178,
+          9026
+        ],
+        "embedding": {
+          "N": 9432,
+          "offset": 178,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            8848,
+            229
+          ],
+          "residues": [
+            178,
+            407,
+            9026,
+            9255
+          ]
+        },
+        "regular_retention_weight": 9430
+      },
+      {
+        "p": 9539,
+        "indices": [
+          1060,
+          9172
+        ],
+        "embedding": {
+          "N": 9538,
+          "offset": 1060,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            8112,
+            8845
+          ],
+          "residues": [
+            367,
+            1060,
+            8479,
+            9172
+          ]
+        },
+        "regular_retention_weight": 9536
+      },
+      {
+        "p": 9689,
+        "indices": [
+          3068,
+          5280
+        ],
+        "embedding": {
+          "N": 9688,
+          "offset": 3068,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2212,
+            1341
+          ],
+          "residues": [
+            3068,
+            4409,
+            5280,
+            6621
+          ]
+        },
+        "regular_retention_weight": 9686
+      },
+      {
+        "p": 9767,
+        "indices": [
+          2410,
+          4586
+        ],
+        "embedding": {
+          "N": 9766,
+          "offset": 2410,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2176,
+            2771
+          ],
+          "residues": [
+            2410,
+            4586,
+            5181,
+            7357
+          ]
+        },
+        "regular_retention_weight": 9764
+      },
+      {
+        "p": 9829,
+        "indices": [
+          4562,
+          7548
+        ],
+        "embedding": {
+          "N": 9828,
+          "offset": 4562,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2986,
+            7547
+          ],
+          "residues": [
+            2281,
+            4562,
+            5267,
+            7548
+          ]
+        },
+        "regular_retention_weight": 9826
+      },
+      {
+        "p": 9859,
+        "indices": [
+          1514,
+          3812
+        ],
+        "embedding": {
+          "N": 9858,
+          "offset": 1514,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            2298,
+            4533
+          ],
+          "residues": [
+            1514,
+            3812,
+            6047,
+            8345
+          ]
+        },
+        "regular_retention_weight": 9856
+      },
+      {
+        "p": 9949,
+        "indices": [
+          4810,
+          9112
+        ],
+        "embedding": {
+          "N": 9948,
+          "offset": 4810,
+          "widths": [
+            1,
+            1
+          ],
+          "steps": [
+            4302,
+            5975
+          ],
+          "residues": [
+            837,
+            4810,
+            5139,
+            9112
+          ]
+        },
+        "regular_retention_weight": 9946
+      }
+    ]
+  },
+  "formal_models": {
+    "full_highest_models": [
+      {
+        "p": 29,
+        "N": 7,
+        "offset": 5,
+        "widths": [
+          2
+        ],
+        "steps": [
+          6
+        ],
+        "residues": [
+          3,
+          4,
+          5
+        ],
+        "contains_weight_four": true,
+        "correction_nonzero": false,
+        "regular_retention_weight": 22,
+        "forbidden_frequency": 1,
+        "forbidden_coefficient": 7,
+        "matrix_entries": 784,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      },
+      {
+        "p": 29,
+        "N": 7,
+        "offset": 5,
+        "widths": [
+          2
+        ],
+        "steps": [
+          6
+        ],
+        "residues": [
+          3,
+          4,
+          5
+        ],
+        "contains_weight_four": true,
+        "correction_nonzero": true,
+        "regular_retention_weight": 22,
+        "forbidden_frequency": 1,
+        "forbidden_coefficient": 7,
+        "matrix_entries": 784,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      },
+      {
+        "p": 191,
+        "N": 19,
+        "offset": 17,
+        "widths": [
+          2
+        ],
+        "steps": [
+          12
+        ],
+        "residues": [
+          3,
+          10,
+          17
+        ],
+        "contains_weight_four": false,
+        "correction_nonzero": false,
+        "regular_retention_weight": 186,
+        "forbidden_frequency": 15,
+        "forbidden_coefficient": 5,
+        "matrix_entries": 36100,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      },
+      {
+        "p": 191,
+        "N": 19,
+        "offset": 17,
+        "widths": [
+          2
+        ],
+        "steps": [
+          12
+        ],
+        "residues": [
+          3,
+          10,
+          17
+        ],
+        "contains_weight_four": false,
+        "correction_nonzero": true,
+        "regular_retention_weight": 186,
+        "forbidden_frequency": 15,
+        "forbidden_coefficient": 5,
+        "matrix_entries": 36100,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      },
+      {
+        "p": 983,
+        "N": 491,
+        "offset": 489,
+        "widths": [
+          2,
+          2
+        ],
+        "steps": [
+          17,
+          231
+        ],
+        "residues": [
+          3,
+          15,
+          32,
+          229,
+          246,
+          263,
+          460,
+          477,
+          489
+        ],
+        "contains_weight_four": false,
+        "correction_nonzero": false,
+        "regular_retention_weight": 978,
+        "forbidden_frequency": 487,
+        "forbidden_coefficient": 5,
+        "matrix_entries": 964324,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      },
+      {
+        "p": 983,
+        "N": 491,
+        "offset": 489,
+        "widths": [
+          2,
+          2
+        ],
+        "steps": [
+          17,
+          231
+        ],
+        "residues": [
+          3,
+          15,
+          32,
+          229,
+          246,
+          263,
+          460,
+          477,
+          489
+        ],
+        "contains_weight_four": false,
+        "correction_nonzero": true,
+        "regular_retention_weight": 978,
+        "forbidden_frequency": 487,
+        "forbidden_coefficient": 5,
+        "matrix_entries": 964324,
+        "scope": "Full formal symbol model; the regular high-symbol repair excludes it."
+      }
+    ],
+    "low_degree_countermodel": {
+      "p": 179,
+      "N": 89,
+      "even_weights": [
+        92,
+        104,
+        170
+      ],
+      "highest_circle_degree": 4,
+      "coordinate_exponent": 83,
+      "scope": "Full formal matrix, not a Fermat state."
+    },
+    "failed_lift_boundary": {
+      "field": 11,
+      "torus_order": 5,
+      "scope": "Two cubics hold in the character quotient but not in the ordinary polynomial ring."
+    }
+  },
+  "actual_descent": {
+    "p": 1217,
+    "irregular_indices": [
+      784,
+      866,
+      1118
+    ],
+    "embedding": {
+      "N": 1216,
+      "offset": 784,
+      "widths": [
+        1,
+        1,
+        1
+      ],
+      "steps": [
+        82,
+        334,
+        449
+      ],
+      "residues": [
+        17,
+        99,
+        351,
+        433,
+        784,
+        866,
+        1118,
+        1200
+      ]
+    },
+    "regular_retention_weight": 1214,
+    "ell": 31643,
+    "e": 26,
+    "xi": 25704,
+    "symbols": {
+      "1214": [
+        25836,
+        1125
+      ],
+      "784": [
+        23871,
+        923
+      ],
+      "866": [
+        23150,
+        852
+      ],
+      "1118": [
+        27898,
+        25
+      ]
+    },
+    "wendt_gcd_coefficients": [
+      1
+    ],
+    "relative_sums_mod_p_cubed": {
+      "784": 518381150,
+      "866": 1224860603,
+      "1118": 937529337
+    },
+    "relative_valuation_two_digits": {
+      "784": 350,
+      "866": 827,
+      "1118": 633
+    },
+    "relative_class_number_valuation": 3,
+    "detection_matrix": [
+      [
+        923,
+        852,
+        25
+      ],
+      [
+        535,
+        988,
+        1182
+      ],
+      [
+        438,
+        1100,
+        49
+      ]
+    ],
+    "scope": "Regular sums use the full Bernoulli spectrum and mod-p congruence; existing bounded coverage."
+  },
+  "source_sha256": {
+    "verify_second_case_six_coefficient_rigidity.py": "202b9c6a18fde86a5963ff8723b5feff75f85369b8c769ae669ffa462bd2912c",
+    "verify_second_case_boolean_fibres.py": "3233e41fb94eb3227ee2767d8a6411a82f4029ab59a684aa2b61f8b2138b46dd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "second_case_support_elimination_checks.json": "feda95b75bcb762ef1252136007ad74cdee2ac8b6f0a1bd3133ec1a95cb15c24"
+  }
+}

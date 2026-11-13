@@ -6,6 +6,15 @@
 | --- | --- |
 | [主手稿](KUMMER_PROOF_WORKING.md) | 指数约化、指数 4 的下降、圆分因子分解和正则素数路线 |
 | [研究状态](RESEARCH_STATUS.md) | 各个结论的证明范围、所用基础与待解决的问题 |
+| [三组因子的正则字符覆盖](research/THREE_PENCIL_REGULAR_CHARACTER_COVERS.md) | 保留原始费马曲线，以单个正则字符构造可降至 Q 的 p² 或 p³ 次无分歧覆盖，第二情形点唯一提升；全局点集仍待确定 |
+| [有理范数的饱和与剩余线性类](research/RATIONAL_NORM_SATURATION_AND_LINEAR_CLASS.md) | 精确识别有理范数点的商方程，重证正则字符二的全局限制；恢复 FLT 还须保留有理类 \([p(x+y)]\)，没有将目标替换成更强猜想 |
+| [范数覆盖与共同核扭曲](research/NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md) | 保留同一对坐标的加法实现条件，给出有限扭曲族及超椭圆商；保存 59 个亏格 58 的精确模型，并证明深 p 进局部条件不能单独排除残余 |
+| [状态乘积恒等式与杯积残余边界](research/STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md) | 精确消去公共参数；在实际 59 的根式空间中构造遵守整数 Galois 对称性、仍不发生碰撞的必要系统配置，定位必须补入的二项式信息 |
+| [无主化的联合杯积共同核](research/GENERAL_JOINT_CUP_RADICAL.md) | 允许任意字符重数，证明联合必要系统的精确核；共同核为零时无需辅助整数起点即可下降，保留真实算术检测条件 |
+| [非主根理想的全局杯积](research/GENERAL_ROOT_IDEAL_CUP_CORRECTION.md) | 保留奇部修正，在指标和无交条件下去掉主化前提；给出可替代辅助整数起点的条件下降及真实检测障碍 |
+| [六系数刚性与单正则符号保持](research/SECOND_CASE_SIX_COEFFICIENT_RIGIDITY.md) | 两条三次恒等式统一处理仿射一次、二次谱，自动选择一个正则高权重完成保持与联合检测，去掉最高单位前提 |
+| [短字符关系的二次矩形提升](research/SECOND_CASE_QUADRATIC_BOXES.md) | 容纳部分立方体顶点碰撞，用第五项修复零补项分支，证明混合一次、二次谱的完整保持与联合检测 |
+| [多维立方体谱的多重一次刚性](research/SECOND_CASE_BOOLEAN_FIBRES.md) | 在三倍盒子字符无碰撞时，用多变量唯一分解直接证明陪集恒定、完整保持及联合检测，允许任意谱维数 |
 | [素数指数至 10,000 的有界证明](research/BOUNDED_CYCLOTOMIC_PROOF_10000.md) | 在文中所列基础下，用可复算的有限证书处理两种情形 |
 | [素数指数小于 163,625,003 的文献辅助界](research/SECOND_CASE_REDUCED_WENDT_SEED.md#5-连续区间的双公式复算) | 双公式复算新增区间的 550 个不规则对 |
 | [素数指数至 500,000 的文献辅助界](research/SECOND_CASE_SPARSE_DEPTH.md) | 采用发表的不规则对与实子域类数检验，重新核对第二情形的全部深度残值 |
@@ -33,6 +42,20 @@
 | [范数纤维的无例外种子界](research/SECOND_CASE_NORM_FIBRE_NO_EXCEPTIONS.md) | 去掉例外比值与结式条件，收紧种子界，并证明这一族种子的密度上限 |
 | [作用核商域与小素数检测](research/SECOND_CASE_ACTION_KERNEL_DETECTION.md) | 将检测约化到忠实作用与次数 \(p\) 的子域，分别给出允许不完全分裂的 GRH 界与指定剩余类的无条件界 |
 | [偶根式的精确剩余次数检测](research/SECOND_CASE_EXACT_ORDER_DETECTION.md) | 用作用核与筛法同时指定剩余次数、根式检测和支撑保持条件，并复算一个作用阶为八的完整下降 |
+| [大剩余次数的整数起点证书](research/SECOND_CASE_LARGE_RESIDUE_SEEDS.md) | 用 Frobenius 折半和逐比值检验，仅以剩余次数为 16263 的素数 23 闭合 \(p=357787\) 的第二情形 |
+| [偶符号分布与二次域范数](research/SECOND_CASE_EVEN_DISTRIBUTION_SEEDS.md) | 给出允许零费马商的小素数起点判据及正则符号的二次范数公式，并仅以 \(7\) 完成 \(p=3083\) 的第二情形下降 |
+| [圆分子域的射线字符与理想格](research/SECOND_CASE_SUBFIELD_RAY_AND_IDEAL.md) | 给出逐字符的导子与主理想 Artin 公式，并用八次理想格独立检测 \(p=3664249\) 的不分歧方向 |
+| [三个非高余因子的 Artin 消失](research/SECOND_CASE_COFACTOR_SPECTRA.md) | 在不规则指标至多十个时，证明全部实际非高素因子的共同分裂，并得到三个变量支撑的联合约束 |
+| [完整符号矩阵与支撑保持](research/SECOND_CASE_COMPLETED_SUPPORT_MATRIX.md) | 补齐零分子的局部符号，给出无辅助素数大小限制的谱和集判据，并证明单不规则指标的保持定理 |
+| [字符纤维与相交谱消去](research/SECOND_CASE_SPECTRAL_FIBRES_AND_ELIMINATION.md) | 将保持推广到任意多个同余指标，并用最高系数恒等式与唯一频率处理和集相交的谱 |
+| [二次特征残留与双符号保持](research/SECOND_CASE_QUADRATIC_CHARACTER_PROFILES.md) | 完整分类一族混合谱的形式非高配置，用正则权重二符号排除，并证明它与不分歧检测独立 |
+| [任意双指标的零补项分类](research/SECOND_CASE_TWO_WEIGHT_ZERO_CORRECTION.md) | 对任意两个容许偶权重，证明补项消失后的非高配置只有二次特征族，从而得到统一双符号保持条件 |
+| [任意双指标的完整保持定理](research/SECOND_CASE_TWO_WEIGHT_SUPPORT_THEOREM.md) | 去掉零补项前提，以最高偶及权重二两个非零符号保证一般状态中的完整支撑保持，并复算 929 的下降 |
+| [前三个圆分权重的保持与检测](research/SECOND_CASE_TOP_THREE_SEPARATION.md) | 不规则指标至多两个时，从三个最高权重中选择全局非零单位，去掉最高单位非零前提，证明保持与任意偶不分歧方向的检测相容 |
+| [高端不规则指标区间的统一保持](research/SECOND_CASE_HIGH_BAND_RETENTION.md) | 对最高一段足够窄的指标区间，不限制不规则指标个数，证明保持与联合检测存在性，并复算 34759 的三个方向完整下降 |
+| [三指标稀疏平方与四次特征修复](research/SECOND_CASE_THREE_WEIGHT_SQUARE.md) | 分类任意三权重的零补项坐标；完整处理一族四次特征谱的非零补项及较低最高权重，并核对 491 的三方向下降 |
+| [双同余类的完整补项刚性](research/SECOND_CASE_PAIRED_RESIDUE_FIBRES.md) | 对模 N 落在 −2、3 两类的任意多个指标，证明陪集坐标刚性、低符号保持及无最高单位非零前提的联合检测，并核对 53279 的下降 |
+| [多维等差字符空间的完整保持](research/SECOND_CASE_PROGRESSION_MODULES.md) | 在明确稀疏界内，将坐标降为低次数多项式并用完整行消去非常数部分；通过正则零坐标处理最高单位消失，并核对 9829 的下降 |
 | [完全分裂投影与零点密度](research/SECOND_CASE_TWIST_ZERO_DENSITY.md) | 用作用核扭曲精确恢复完全分裂，排除近 1 零点对主项的阻碍，并给出内部窗口的必要零点数 |
 | [零点相位与弯曲窗口](research/SECOND_CASE_ZERO_PHASE_WINDOW.md) | 用随高度衰减的零点权重和显式相位筛加强检测，并证明正权平均的低高度限制 |
 | [两尺度零点平衡](research/SECOND_CASE_TWO_SCALE_ZERO_BALANCE.md) | 联立两次显式公式，消去一段共同负号带并量化带外补偿 |

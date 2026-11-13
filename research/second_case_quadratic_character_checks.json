@@ -1,0 +1,412 @@
+{
+  "source_sha256": {
+    "verify_second_case_quadratic_character.py": "92510b989e6f2b347e74259fc2492ac898fe7dc49d3d6e1a1f5df7ce5cbede3d",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  },
+  "formal_full_profiles": [
+    {
+      "p": 19,
+      "enclosing_even_spectrum": [
+        12,
+        16
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        7
+      ],
+      "tau": 15,
+      "correction_nonzero": false,
+      "V_k": 8,
+      "q_coefficients": [
+        0,
+        0
+      ],
+      "forbidden_weight_after_V2": 11,
+      "forbidden_coefficient": 8
+    },
+    {
+      "p": 19,
+      "enclosing_even_spectrum": [
+        12,
+        16
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        7
+      ],
+      "tau": 12,
+      "correction_nonzero": true,
+      "V_k": 5,
+      "q_coefficients": [
+        15,
+        11
+      ],
+      "forbidden_weight_after_V2": 11,
+      "forbidden_coefficient": 14
+    },
+    {
+      "p": 23,
+      "enclosing_even_spectrum": [
+        14,
+        20
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        9
+      ],
+      "tau": 21,
+      "correction_nonzero": false,
+      "V_k": 18,
+      "q_coefficients": [
+        0,
+        0
+      ],
+      "forbidden_weight_after_V2": 13,
+      "forbidden_coefficient": 4
+    },
+    {
+      "p": 23,
+      "enclosing_even_spectrum": [
+        14,
+        20
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        9
+      ],
+      "tau": 4,
+      "correction_nonzero": true,
+      "V_k": 5,
+      "q_coefficients": [
+        3,
+        2
+      ],
+      "forbidden_weight_after_V2": 13,
+      "forbidden_coefficient": 15
+    },
+    {
+      "p": 43,
+      "enclosing_even_spectrum": [
+        24,
+        40
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        19
+      ],
+      "tau": 31,
+      "correction_nonzero": false,
+      "V_k": 30,
+      "q_coefficients": [
+        0,
+        0
+      ],
+      "forbidden_weight_after_V2": 23,
+      "forbidden_coefficient": 24
+    },
+    {
+      "p": 43,
+      "enclosing_even_spectrum": [
+        24,
+        40
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        19
+      ],
+      "tau": 17,
+      "correction_nonzero": true,
+      "V_k": 9,
+      "q_coefficients": [
+        19,
+        24
+      ],
+      "forbidden_weight_after_V2": 23,
+      "forbidden_coefficient": 9
+    },
+    {
+      "p": 47,
+      "enclosing_even_spectrum": [
+        26,
+        44
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        21
+      ],
+      "tau": 8,
+      "correction_nonzero": false,
+      "V_k": 43,
+      "q_coefficients": [
+        0,
+        0
+      ],
+      "forbidden_weight_after_V2": 25,
+      "forbidden_coefficient": 31
+    },
+    {
+      "p": 47,
+      "enclosing_even_spectrum": [
+        26,
+        44
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        21
+      ],
+      "tau": 40,
+      "correction_nonzero": true,
+      "V_k": 17,
+      "q_coefficients": [
+        36,
+        13
+      ],
+      "forbidden_weight_after_V2": 25,
+      "forbidden_coefficient": 14
+    },
+    {
+      "p": 59,
+      "enclosing_even_spectrum": [
+        32,
+        56
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        27
+      ],
+      "tau": 5,
+      "correction_nonzero": false,
+      "V_k": 40,
+      "q_coefficients": [
+        0,
+        0
+      ],
+      "forbidden_weight_after_V2": 31,
+      "forbidden_coefficient": 49
+    },
+    {
+      "p": 59,
+      "enclosing_even_spectrum": [
+        32,
+        56
+      ],
+      "enclosing_odd_spectrum": [
+        3,
+        27
+      ],
+      "tau": 13,
+      "correction_nonzero": true,
+      "V_k": 46,
+      "q_coefficients": [
+        6,
+        4
+      ],
+      "forbidden_weight_after_V2": 31,
+      "forbidden_coefficient": 33
+    }
+  ],
+  "linear_polynomial_checks": [
+    {
+      "p": 5,
+      "tested_nonzero_linear_pairs": 576,
+      "solutions": 96
+    },
+    {
+      "p": 7,
+      "tested_nonzero_linear_pairs": 2304,
+      "solutions": 288
+    },
+    {
+      "p": 11,
+      "tested_nonzero_linear_pairs": 14400,
+      "solutions": 1200
+    }
+  ],
+  "low_weight_local_checks": [
+    {
+      "p": 7,
+      "lambda_squared_coefficient": 1
+    },
+    {
+      "p": 11,
+      "lambda_squared_coefficient": 8
+    },
+    {
+      "p": 13,
+      "lambda_squared_coefficient": 10
+    },
+    {
+      "p": 17,
+      "lambda_squared_coefficient": 6
+    },
+    {
+      "p": 19,
+      "lambda_squared_coefficient": 17
+    },
+    {
+      "p": 23,
+      "lambda_squared_coefficient": 11
+    },
+    {
+      "p": 29,
+      "lambda_squared_coefficient": 3
+    },
+    {
+      "p": 31,
+      "lambda_squared_coefficient": 20
+    },
+    {
+      "p": 37,
+      "lambda_squared_coefficient": 10
+    },
+    {
+      "p": 41,
+      "lambda_squared_coefficient": 35
+    },
+    {
+      "p": 43,
+      "lambda_squared_coefficient": 17
+    },
+    {
+      "p": 47,
+      "lambda_squared_coefficient": 46
+    },
+    {
+      "p": 53,
+      "lambda_squared_coefficient": 32
+    },
+    {
+      "p": 59,
+      "lambda_squared_coefficient": 43
+    },
+    {
+      "p": 61,
+      "lambda_squared_coefficient": 47
+    },
+    {
+      "p": 67,
+      "lambda_squared_coefficient": 60
+    },
+    {
+      "p": 71,
+      "lambda_squared_coefficient": 34
+    },
+    {
+      "p": 73,
+      "lambda_squared_coefficient": 38
+    },
+    {
+      "p": 79,
+      "lambda_squared_coefficient": 51
+    },
+    {
+      "p": 83,
+      "lambda_squared_coefficient": 19
+    },
+    {
+      "p": 89,
+      "lambda_squared_coefficient": 76
+    },
+    {
+      "p": 97,
+      "lambda_squared_coefficient": 2
+    },
+    {
+      "p": 101,
+      "lambda_squared_coefficient": 61
+    },
+    {
+      "p": 103,
+      "lambda_squared_coefficient": 15
+    },
+    {
+      "p": 107,
+      "lambda_squared_coefficient": 78
+    },
+    {
+      "p": 109,
+      "lambda_squared_coefficient": 84
+    },
+    {
+      "p": 113,
+      "lambda_squared_coefficient": 40
+    },
+    {
+      "p": 127,
+      "lambda_squared_coefficient": 82
+    },
+    {
+      "p": 131,
+      "lambda_squared_coefficient": 30
+    },
+    {
+      "p": 137,
+      "lambda_squared_coefficient": 117
+    },
+    {
+      "p": 139,
+      "lambda_squared_coefficient": 55
+    },
+    {
+      "p": 149,
+      "lambda_squared_coefficient": 90
+    },
+    {
+      "p": 151,
+      "lambda_squared_coefficient": 22
+    },
+    {
+      "p": 157,
+      "lambda_squared_coefficient": 121
+    },
+    {
+      "p": 163,
+      "lambda_squared_coefficient": 146
+    },
+    {
+      "p": 167,
+      "lambda_squared_coefficient": 80
+    },
+    {
+      "p": 173,
+      "lambda_squared_coefficient": 18
+    },
+    {
+      "p": 179,
+      "lambda_squared_coefficient": 41
+    },
+    {
+      "p": 181,
+      "lambda_squared_coefficient": 49
+    },
+    {
+      "p": 191,
+      "lambda_squared_coefficient": 187
+    },
+    {
+      "p": 193,
+      "lambda_squared_coefficient": 4
+    },
+    {
+      "p": 197,
+      "lambda_squared_coefficient": 119
+    },
+    {
+      "p": 199,
+      "lambda_squared_coefficient": 29
+    }
+  ],
+  "small_quotient_orders_through_1000": [
+    [
+      31,
+      3
+    ]
+  ],
+  "actual_wolstenholme_spectrum_check": {
+    "p": 16843,
+    "irregular_indices": [
+      16840
+    ]
+  },
+  "scope": "Formal matrix profiles and conditional retention; no Fermat counterexample or new exponent coverage."
+}

@@ -1,0 +1,309 @@
+{
+  "three_term_square": {
+    "supports_checked": 514419,
+    "small_torsion_cosets": 418
+  },
+  "two_term_square": {
+    "nonantipodal_pairs": 66920,
+    "square_compatible_pairs": 1910
+  },
+  "four_term_arcs": {
+    "cyclic_positions": 1158985,
+    "integer_obstructions": [
+      -44,
+      -38,
+      -28,
+      8,
+      18,
+      24
+    ]
+  },
+  "small_dilations": {
+    "global_small_orders": 416,
+    "antipodal_fibre_small_orders": 119
+  },
+  "antipodal_fibres": {
+    "leading_frequency_systems": 104640,
+    "order_two_fibre_survivors": 10
+  },
+  "monomial_blocks": {
+    "complete_degree_blocks": 4320,
+    "quadratic_models": 41
+  },
+  "quartic_fibre_polynomials": {
+    "linear_pairs": 17280,
+    "proportional_solutions": 1584
+  },
+  "quartic_top_systems": {
+    "top_eight_systems": 110,
+    "constant_square_survivors": 6
+  },
+  "quartic_lower_leading_and_regular_separator_checks": 156,
+  "formal_profiles": {
+    "quartic_full_matrices": [
+      {
+        "p": 53,
+        "even_spectrum": [
+          16,
+          42,
+          50
+        ],
+        "quartic_coefficients": [
+          12,
+          42
+        ],
+        "q_coefficient": 0,
+        "correction_nonzero": false,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 53,
+        "even_spectrum": [
+          16,
+          42,
+          50
+        ],
+        "quartic_coefficients": [
+          12,
+          42
+        ],
+        "q_coefficient": 1,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 53,
+        "even_spectrum": [
+          16,
+          42,
+          50
+        ],
+        "quartic_coefficients": [
+          12,
+          42
+        ],
+        "q_coefficient": 50,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 101,
+        "even_spectrum": [
+          28,
+          78,
+          98
+        ],
+        "quartic_coefficients": [
+          46,
+          56
+        ],
+        "q_coefficient": 0,
+        "correction_nonzero": false,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 101,
+        "even_spectrum": [
+          28,
+          78,
+          98
+        ],
+        "quartic_coefficients": [
+          46,
+          56
+        ],
+        "q_coefficient": 1,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 101,
+        "even_spectrum": [
+          28,
+          78,
+          98
+        ],
+        "quartic_coefficients": [
+          46,
+          56
+        ],
+        "q_coefficient": 98,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 197,
+        "even_spectrum": [
+          52,
+          150,
+          194
+        ],
+        "quartic_coefficients": [
+          106,
+          92
+        ],
+        "q_coefficient": 0,
+        "correction_nonzero": false,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 197,
+        "even_spectrum": [
+          52,
+          150,
+          194
+        ],
+        "quartic_coefficients": [
+          106,
+          92
+        ],
+        "q_coefficient": 1,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      },
+      {
+        "p": 197,
+        "even_spectrum": [
+          52,
+          150,
+          194
+        ],
+        "quartic_coefficients": [
+          106,
+          92
+        ],
+        "q_coefficient": 194,
+        "correction_nonzero": true,
+        "forbidden_V4_frequency": 4,
+        "forbidden_coefficient": 6
+      }
+    ],
+    "V2_nonzero_quadratic_boundary": {
+      "p": 199,
+      "even_spectrum": [
+        98,
+        102,
+        196
+      ],
+      "V2": 1,
+      "V4": 0
+    }
+  },
+  "actual_descent": {
+    "p": 491,
+    "ell": 983,
+    "e": 2,
+    "xi": 25,
+    "irregular_indices": [
+      292,
+      336,
+      338
+    ],
+    "correction_witnesses": [
+      {
+        "support": [
+          292
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          336
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          338
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          292,
+          336
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          292,
+          338
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          336,
+          338
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      },
+      {
+        "support": [
+          292,
+          336,
+          338
+        ],
+        "kind": "square_disjoint",
+        "degree": 2
+      }
+    ],
+    "symbols": {
+      "488": [
+        604,
+        231
+      ],
+      "4": [
+        441,
+        176
+      ],
+      "292": [
+        516,
+        254
+      ],
+      "336": [
+        903,
+        121
+      ],
+      "338": [
+        829,
+        269
+      ]
+    },
+    "relative_class_number": {
+      "odd_character_count": 245,
+      "relative_class_number_valuation": 3,
+      "irregular_sums": {
+        "292": 94262671,
+        "336": 86789160,
+        "338": 111379422
+      }
+    },
+    "conjugate_detection_rank": 3,
+    "scope": "Already covered exponent; no new continuous exponent range."
+  },
+  "source_sha256": {
+    "verify_second_case_three_weight_square.py": "1bce18e4b3ee7eb9833b5de1cbeb0b00a97c8c21c02a01736b1c3d9a22bac62e",
+    "verify_second_case_support_elimination.py": "c39f9808dff6363cf959a739ad0188a5b63b592a21a82e90b4bdd86d4207c43f",
+    "verify_second_case_quadratic_character.py": "92510b989e6f2b347e74259fc2492ac898fe7dc49d3d6e1a1f5df7ce5cbede3d",
+    "verify_second_case_two_weight_zero_correction.py": "18aa043713ca31846689b6cca6bb075e928ea71621e16eeb75ad61eef5b2fe2a",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_support_matrix.py": "f8a3192315dcbd98be641efc796a057631b76d774bbfac26e910e9e61438633f",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

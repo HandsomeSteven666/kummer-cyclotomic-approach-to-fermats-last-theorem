@@ -1,0 +1,183 @@
+{
+  "irregularity_limit": 10,
+  "max_degree": 209,
+  "single_even_max_degree": 65,
+  "exceptional_ranks": [
+    {
+      "p": 157,
+      "indices": [
+        62,
+        110
+      ],
+      "odd_rank": 4,
+      "even_rank": 4
+    },
+    {
+      "p": 379,
+      "indices": [
+        100,
+        174
+      ],
+      "odd_rank": 4,
+      "even_rank": 4
+    },
+    {
+      "p": 467,
+      "indices": [
+        94,
+        194
+      ],
+      "odd_rank": 4,
+      "even_rank": 4
+    },
+    {
+      "p": 587,
+      "indices": [
+        90,
+        92
+      ],
+      "odd_rank": 4,
+      "even_rank": 4
+    },
+    {
+      "p": 617,
+      "indices": [
+        20,
+        174,
+        338
+      ],
+      "odd_rank": 6,
+      "even_rank": 6
+    },
+    {
+      "p": 691,
+      "indices": [
+        12,
+        200
+      ],
+      "odd_rank": 4,
+      "even_rank": 4
+    },
+    {
+      "p": 4003,
+      "indices": [
+        82,
+        142,
+        2610
+      ],
+      "odd_rank": 6,
+      "even_rank": 6
+    }
+  ],
+  "complementary_residues": [
+    {
+      "mode": "odd",
+      "p": 283,
+      "k": 20,
+      "complement": 262,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 182
+    },
+    {
+      "mode": "odd",
+      "p": 3617,
+      "k": 16,
+      "complement": 3600,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 577
+    },
+    {
+      "mode": "odd",
+      "p": 43867,
+      "k": 18,
+      "complement": 43848,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 42739
+    },
+    {
+      "mode": "even",
+      "p": 131,
+      "k": 22,
+      "complement": 110,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 4
+    },
+    {
+      "mode": "even",
+      "p": 283,
+      "k": 20,
+      "complement": 264,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 64
+    },
+    {
+      "mode": "even",
+      "p": 593,
+      "k": 22,
+      "complement": 572,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 41
+    },
+    {
+      "mode": "even",
+      "p": 683,
+      "k": 32,
+      "complement": 652,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 403
+    },
+    {
+      "mode": "even",
+      "p": 3617,
+      "k": 16,
+      "complement": 3602,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 108
+    },
+    {
+      "mode": "even",
+      "p": 43867,
+      "k": 18,
+      "complement": 43850,
+      "bases": [
+        2,
+        3
+      ],
+      "residue": 6319
+    }
+  ],
+  "synthetic_rank_and_dimension": [
+    [
+      14,
+      24
+    ],
+    [
+      13,
+      24
+    ]
+  ]
+}

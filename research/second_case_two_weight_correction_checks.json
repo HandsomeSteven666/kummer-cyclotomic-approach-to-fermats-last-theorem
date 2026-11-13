@@ -1,0 +1,399 @@
+{
+  "source_sha256": {
+    "verify_second_case_two_weight_correction.py": "f357ca72d5a2df29be57619c8f3f5a7d97ba364c9286a0f018f0e9fab063ee04",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_quadratic_character.py": "92510b989e6f2b347e74259fc2492ac898fe7dc49d3d6e1a1f5df7ce5cbede3d",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_support_matrix.py": "f8a3192315dcbd98be641efc796a057631b76d774bbfac26e910e9e61438633f"
+  },
+  "fibre_correction_systems": 2423,
+  "cyclic_arc_checks": {
+    "two_term_tests": 30636,
+    "single_term_arc_tests": 814
+  },
+  "ordinary_polynomial_checks": [
+    {
+      "p": 5,
+      "two_term_pairs": 384,
+      "two_term_solutions": 64,
+      "single_term_cases": [
+        {
+          "r": 1,
+          "s": 0,
+          "solutions": 16
+        },
+        {
+          "r": 1,
+          "s": -1,
+          "solutions": 0
+        },
+        {
+          "r": -1,
+          "s": -1,
+          "solutions": 16
+        },
+        {
+          "r": -1,
+          "s": -2,
+          "solutions": 0
+        },
+        {
+          "r": 2,
+          "s": 0,
+          "solutions": 0
+        },
+        {
+          "r": -2,
+          "s": -2,
+          "solutions": 0
+        }
+      ],
+      "r_zero_monomial_solutions": 56
+    },
+    {
+      "p": 7,
+      "two_term_pairs": 1728,
+      "two_term_solutions": 216,
+      "single_term_cases": [
+        {
+          "r": 1,
+          "s": 0,
+          "solutions": 36
+        },
+        {
+          "r": 1,
+          "s": -1,
+          "solutions": 0
+        },
+        {
+          "r": -1,
+          "s": -1,
+          "solutions": 36
+        },
+        {
+          "r": -1,
+          "s": -2,
+          "solutions": 0
+        },
+        {
+          "r": 2,
+          "s": 0,
+          "solutions": 0
+        },
+        {
+          "r": -2,
+          "s": -2,
+          "solutions": 0
+        }
+      ],
+      "r_zero_monomial_solutions": 120
+    },
+    {
+      "p": 11,
+      "two_term_pairs": 12000,
+      "two_term_solutions": 1000,
+      "single_term_cases": [
+        {
+          "r": 1,
+          "s": 0,
+          "solutions": 100
+        },
+        {
+          "r": 1,
+          "s": -1,
+          "solutions": 0
+        },
+        {
+          "r": -1,
+          "s": -1,
+          "solutions": 100
+        },
+        {
+          "r": -1,
+          "s": -2,
+          "solutions": 0
+        },
+        {
+          "r": 2,
+          "s": 0,
+          "solutions": 0
+        },
+        {
+          "r": -2,
+          "s": -2,
+          "solutions": 0
+        }
+      ],
+      "r_zero_monomial_solutions": 320
+    }
+  ],
+  "top_six_systems": 98180,
+  "surviving_monomial_correction_patterns": [
+    {
+      "p": 59,
+      "even_spectrum": [
+        32,
+        56
+      ],
+      "q_weight": 32,
+      "a_weight": 3
+    },
+    {
+      "p": 59,
+      "even_spectrum": [
+        32,
+        56
+      ],
+      "q_weight": 56,
+      "a_weight": 27
+    },
+    {
+      "p": 67,
+      "even_spectrum": [
+        36,
+        64
+      ],
+      "q_weight": 36,
+      "a_weight": 3
+    },
+    {
+      "p": 67,
+      "even_spectrum": [
+        36,
+        64
+      ],
+      "q_weight": 64,
+      "a_weight": 31
+    },
+    {
+      "p": 71,
+      "even_spectrum": [
+        38,
+        68
+      ],
+      "q_weight": 38,
+      "a_weight": 3
+    },
+    {
+      "p": 71,
+      "even_spectrum": [
+        38,
+        68
+      ],
+      "q_weight": 68,
+      "a_weight": 33
+    },
+    {
+      "p": 79,
+      "even_spectrum": [
+        42,
+        76
+      ],
+      "q_weight": 42,
+      "a_weight": 3
+    },
+    {
+      "p": 79,
+      "even_spectrum": [
+        42,
+        76
+      ],
+      "q_weight": 76,
+      "a_weight": 37
+    },
+    {
+      "p": 83,
+      "even_spectrum": [
+        44,
+        80
+      ],
+      "q_weight": 44,
+      "a_weight": 3
+    },
+    {
+      "p": 83,
+      "even_spectrum": [
+        44,
+        80
+      ],
+      "q_weight": 80,
+      "a_weight": 39
+    },
+    {
+      "p": 103,
+      "even_spectrum": [
+        54,
+        100
+      ],
+      "q_weight": 54,
+      "a_weight": 3
+    },
+    {
+      "p": 103,
+      "even_spectrum": [
+        54,
+        100
+      ],
+      "q_weight": 100,
+      "a_weight": 49
+    },
+    {
+      "p": 107,
+      "even_spectrum": [
+        56,
+        104
+      ],
+      "q_weight": 56,
+      "a_weight": 3
+    },
+    {
+      "p": 107,
+      "even_spectrum": [
+        56,
+        104
+      ],
+      "q_weight": 104,
+      "a_weight": 51
+    },
+    {
+      "p": 127,
+      "even_spectrum": [
+        66,
+        124
+      ],
+      "q_weight": 66,
+      "a_weight": 3
+    },
+    {
+      "p": 127,
+      "even_spectrum": [
+        66,
+        124
+      ],
+      "q_weight": 124,
+      "a_weight": 61
+    },
+    {
+      "p": 131,
+      "even_spectrum": [
+        68,
+        128
+      ],
+      "q_weight": 68,
+      "a_weight": 3
+    },
+    {
+      "p": 131,
+      "even_spectrum": [
+        68,
+        128
+      ],
+      "q_weight": 128,
+      "a_weight": 63
+    },
+    {
+      "p": 139,
+      "even_spectrum": [
+        72,
+        136
+      ],
+      "q_weight": 72,
+      "a_weight": 3
+    },
+    {
+      "p": 139,
+      "even_spectrum": [
+        72,
+        136
+      ],
+      "q_weight": 136,
+      "a_weight": 67
+    },
+    {
+      "p": 151,
+      "even_spectrum": [
+        78,
+        148
+      ],
+      "q_weight": 78,
+      "a_weight": 3
+    },
+    {
+      "p": 151,
+      "even_spectrum": [
+        78,
+        148
+      ],
+      "q_weight": 148,
+      "a_weight": 73
+    }
+  ],
+  "q_zero_profile_checks": [
+    {
+      "p": 59,
+      "q_zero_positions": 2,
+      "V2_forbidden_frequency": 31,
+      "V2_forbidden_coefficient": 53
+    },
+    {
+      "p": 67,
+      "q_zero_positions": 2,
+      "V2_forbidden_frequency": 35,
+      "V2_forbidden_coefficient": 61
+    },
+    {
+      "p": 71,
+      "q_zero_positions": 10,
+      "V2_forbidden_frequency": 37,
+      "V2_forbidden_coefficient": 65
+    }
+  ],
+  "descent_929": {
+    "p": 929,
+    "ell": 7433,
+    "e": 8,
+    "xi": 6561,
+    "indices": [
+      520,
+      820
+    ],
+    "wendt_gcd_degree": 0,
+    "symbols": [
+      [
+        1499,
+        519
+      ],
+      [
+        4560,
+        181
+      ],
+      [
+        6280,
+        797
+      ],
+      [
+        3277,
+        834
+      ]
+    ],
+    "relative_sums_mod_p_cubed": [
+      153621298,
+      157936503
+    ],
+    "class_number": {
+      "odd_character_count": 464,
+      "relative_class_number_valuation": 2,
+      "irregular_sums": {
+        "520": 153621298,
+        "820": 157936503
+      }
+    }
+  },
+  "older_auxiliary_not_passing_double_symbol": {
+    "p": 157,
+    "ell": 419191,
+    "D2": 0,
+    "D_p_minus_3": 131
+  },
+  "scope": "Full two-weight support retention with two nonzero circular symbols; no general seed theorem or complete FLT proof."
+}

@@ -1,0 +1,1357 @@
+{
+  "scope": "Exact finite linear algebra and spectrum checks; synthetic tensors only.",
+  "models": [
+    {
+      "name": "odd-dimensional joint detection",
+      "synthetic": true,
+      "p": 37,
+      "labels_per_basis_vector": [
+        4,
+        10,
+        16
+      ],
+      "unit_matrix_ranks": {
+        "24": 2,
+        "12": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "4": 0,
+        "10": 0,
+        "16": 0
+      },
+      "columns": 51,
+      "difference_rank": 51,
+      "joint_rank": 51,
+      "predicted_rank": 51,
+      "fourier_ranks": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "nonisolated labels with hidden radical",
+      "synthetic": true,
+      "p": 37,
+      "labels_per_basis_vector": [
+        4,
+        4,
+        10
+      ],
+      "unit_matrix_ranks": {
+        "24": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "4": 1,
+        "10": 0
+      },
+      "columns": 51,
+      "difference_rank": 34,
+      "joint_rank": 34,
+      "predicted_rank": 34,
+      "fourier_ranks": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 14739
+    },
+    {
+      "name": "self-character block removes radical",
+      "synthetic": true,
+      "p": 37,
+      "labels_per_basis_vector": [
+        4,
+        4,
+        10
+      ],
+      "unit_matrix_ranks": {
+        "24": 2,
+        "30": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "4": 0,
+        "10": 0
+      },
+      "columns": 51,
+      "difference_rank": 51,
+      "joint_rank": 51,
+      "predicted_rank": 51,
+      "fourier_ranks": [
+        3,
+        3,
+        1,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 7/0",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        0
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "0": 1
+      },
+      "columns": 2,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 8
+    },
+    {
+      "name": "seeded tensor 7/1",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        0,
+        0
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0
+      },
+      "columns": 4,
+      "difference_rank": 4,
+      "joint_rank": 4,
+      "predicted_rank": 4,
+      "fourier_ranks": [
+        0,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 7/2",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        0,
+        2,
+        0
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "0": 0,
+        "2": 1
+      },
+      "columns": 6,
+      "difference_rank": 4,
+      "joint_rank": 4,
+      "predicted_rank": 4,
+      "fourier_ranks": [
+        0,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 24
+    },
+    {
+      "name": "seeded tensor 7/3",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 2,
+      "character_radical_dimensions": {
+        "0": 1,
+        "2": 1
+      },
+      "columns": 8,
+      "difference_rank": 4,
+      "joint_rank": 4,
+      "predicted_rank": 4,
+      "fourier_ranks": [
+        0,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 64
+    },
+    {
+      "name": "seeded tensor 7/4",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "4": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 6,
+      "difference_rank": 4,
+      "joint_rank": 4,
+      "predicted_rank": 4,
+      "fourier_ranks": [
+        2,
+        0,
+        2
+      ],
+      "kernel_generator_row_evaluations": 24
+    },
+    {
+      "name": "seeded tensor 7/5",
+      "synthetic": true,
+      "p": 7,
+      "labels_per_basis_vector": [
+        2,
+        4
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "4": 0
+      },
+      "columns": 4,
+      "difference_rank": 4,
+      "joint_rank": 4,
+      "predicted_rank": 4,
+      "fourier_ranks": [
+        2,
+        1,
+        1
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 11/0",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        4
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "4": 1
+      },
+      "columns": 4,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 64
+    },
+    {
+      "name": "seeded tensor 11/1",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        0,
+        6
+      ],
+      "unit_matrix_ranks": {
+        "6": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "6": 0
+      },
+      "columns": 8,
+      "difference_rank": 8,
+      "joint_rank": 8,
+      "predicted_rank": 8,
+      "fourier_ranks": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 11/2",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        4,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "6": 2,
+        "8": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "4": 0
+      },
+      "columns": 12,
+      "difference_rank": 12,
+      "joint_rank": 12,
+      "predicted_rank": 12,
+      "fourier_ranks": [
+        3,
+        1,
+        2,
+        3,
+        3
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 11/3",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        6,
+        4,
+        8,
+        0
+      ],
+      "unit_matrix_ranks": {
+        "2": 2,
+        "8": 4,
+        "6": 2,
+        "4": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0
+      },
+      "columns": 16,
+      "difference_rank": 16,
+      "joint_rank": 16,
+      "predicted_rank": 16,
+      "fourier_ranks": [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 11/4",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "8": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 12,
+      "difference_rank": 8,
+      "joint_rank": 8,
+      "predicted_rank": 8,
+      "fourier_ranks": [
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 192
+    },
+    {
+      "name": "seeded tensor 11/5",
+      "synthetic": true,
+      "p": 11,
+      "labels_per_basis_vector": [
+        2,
+        0
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 2,
+      "character_radical_dimensions": {
+        "0": 1,
+        "2": 1
+      },
+      "columns": 8,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 256
+    },
+    {
+      "name": "seeded tensor 13/0",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        6
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "6": 1
+      },
+      "columns": 5,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 125
+    },
+    {
+      "name": "seeded tensor 13/1",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        4,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "8": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "4": 0
+      },
+      "columns": 10,
+      "difference_rank": 10,
+      "joint_rank": 10,
+      "predicted_rank": 10,
+      "fourier_ranks": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 13/2",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        6,
+        4,
+        10
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 3,
+      "character_radical_dimensions": {
+        "4": 1,
+        "6": 1,
+        "10": 1
+      },
+      "columns": 15,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 1125
+    },
+    {
+      "name": "seeded tensor 13/3",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        6,
+        4,
+        0,
+        8
+      ],
+      "unit_matrix_ranks": {
+        "8": 2,
+        "10": 2,
+        "2": 2,
+        "6": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0
+      },
+      "columns": 20,
+      "difference_rank": 20,
+      "joint_rank": 20,
+      "predicted_rank": 20,
+      "fourier_ranks": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 13/4",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "10": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 15,
+      "difference_rank": 10,
+      "joint_rank": 10,
+      "predicted_rank": 10,
+      "fourier_ranks": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 375
+    },
+    {
+      "name": "seeded tensor 13/5",
+      "synthetic": true,
+      "p": 13,
+      "labels_per_basis_vector": [
+        0,
+        10
+      ],
+      "unit_matrix_ranks": {
+        "4": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "10": 0
+      },
+      "columns": 10,
+      "difference_rank": 10,
+      "joint_rank": 10,
+      "predicted_rank": 10,
+      "fourier_ranks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 17/0",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        0
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "0": 1
+      },
+      "columns": 7,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 343
+    },
+    {
+      "name": "seeded tensor 17/1",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        4,
+        12
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "4": 0,
+        "12": 0
+      },
+      "columns": 14,
+      "difference_rank": 14,
+      "joint_rank": 14,
+      "predicted_rank": 14,
+      "fourier_ranks": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 17/2",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        6,
+        14,
+        8
+      ],
+      "unit_matrix_ranks": {
+        "14": 2,
+        "4": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "6": 0,
+        "8": 0,
+        "14": 0
+      },
+      "columns": 21,
+      "difference_rank": 21,
+      "joint_rank": 21,
+      "predicted_rank": 21,
+      "fourier_ranks": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 17/3",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        6,
+        12,
+        10,
+        10
+      ],
+      "unit_matrix_ranks": {
+        "2": 2,
+        "12": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "6": 0,
+        "10": 1,
+        "12": 0
+      },
+      "columns": 28,
+      "difference_rank": 21,
+      "joint_rank": 21,
+      "predicted_rank": 21,
+      "fourier_ranks": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      "kernel_generator_row_evaluations": 1372
+    },
+    {
+      "name": "seeded tensor 17/4",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "14": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 21,
+      "difference_rank": 14,
+      "joint_rank": 14,
+      "predicted_rank": 14,
+      "fourier_ranks": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 1029
+    },
+    {
+      "name": "seeded tensor 17/5",
+      "synthetic": true,
+      "p": 17,
+      "labels_per_basis_vector": [
+        6,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "10": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "6": 0
+      },
+      "columns": 14,
+      "difference_rank": 14,
+      "joint_rank": 14,
+      "predicted_rank": 14,
+      "fourier_ranks": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 19/0",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        16
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "16": 1
+      },
+      "columns": 8,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 512
+    },
+    {
+      "name": "seeded tensor 19/1",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        4,
+        12
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 2,
+      "character_radical_dimensions": {
+        "4": 1,
+        "12": 1
+      },
+      "columns": 16,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 2048
+    },
+    {
+      "name": "seeded tensor 19/2",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        16,
+        10,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "12": 2,
+        "8": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "10": 0,
+        "16": 0
+      },
+      "columns": 24,
+      "difference_rank": 24,
+      "joint_rank": 24,
+      "predicted_rank": 24,
+      "fourier_ranks": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 19/3",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        6,
+        8,
+        10,
+        14
+      ],
+      "unit_matrix_ranks": {
+        "6": 2,
+        "4": 2,
+        "2": 2,
+        "16": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "14": 0
+      },
+      "columns": 32,
+      "difference_rank": 32,
+      "joint_rank": 32,
+      "predicted_rank": 32,
+      "fourier_ranks": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 19/4",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "16": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 24,
+      "difference_rank": 16,
+      "joint_rank": 16,
+      "predicted_rank": 16,
+      "fourier_ranks": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 1536
+    },
+    {
+      "name": "seeded tensor 19/5",
+      "synthetic": true,
+      "p": 19,
+      "labels_per_basis_vector": [
+        16,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "2": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "2": 0,
+        "16": 0
+      },
+      "columns": 16,
+      "difference_rank": 16,
+      "joint_rank": 16,
+      "predicted_rank": 16,
+      "fourier_ranks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 23/0",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        20
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "20": 1
+      },
+      "columns": 10,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 1000
+    },
+    {
+      "name": "seeded tensor 23/1",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        8,
+        12
+      ],
+      "unit_matrix_ranks": {
+        "4": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "8": 0,
+        "12": 0
+      },
+      "columns": 20,
+      "difference_rank": 20,
+      "joint_rank": 20,
+      "predicted_rank": 20,
+      "fourier_ranks": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 23/2",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        4,
+        18,
+        0
+      ],
+      "unit_matrix_ranks": {
+        "2": 2,
+        "20": 2,
+        "6": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "4": 0,
+        "18": 0
+      },
+      "columns": 30,
+      "difference_rank": 30,
+      "joint_rank": 30,
+      "predicted_rank": 30,
+      "fourier_ranks": [
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 23/3",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        0,
+        14,
+        4,
+        18
+      ],
+      "unit_matrix_ranks": {
+        "20": 2,
+        "6": 4,
+        "2": 2
+      },
+      "radical_dimension": 0,
+      "character_radical_dimensions": {
+        "0": 0,
+        "4": 0,
+        "14": 0,
+        "18": 0
+      },
+      "columns": 40,
+      "difference_rank": 40,
+      "joint_rank": 40,
+      "predicted_rank": 40,
+      "fourier_ranks": [
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "kernel_generator_row_evaluations": 0
+    },
+    {
+      "name": "seeded tensor 23/4",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        2,
+        2,
+        2
+      ],
+      "unit_matrix_ranks": {
+        "20": 2
+      },
+      "radical_dimension": 1,
+      "character_radical_dimensions": {
+        "2": 1
+      },
+      "columns": 30,
+      "difference_rank": 20,
+      "joint_rank": 20,
+      "predicted_rank": 20,
+      "fourier_ranks": [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "kernel_generator_row_evaluations": 3000
+    },
+    {
+      "name": "seeded tensor 23/5",
+      "synthetic": true,
+      "p": 23,
+      "labels_per_basis_vector": [
+        2,
+        0
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 2,
+      "character_radical_dimensions": {
+        "0": 1,
+        "2": 1
+      },
+      "columns": 20,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 4000
+    },
+    {
+      "name": "weight-zero pair is undetectable",
+      "synthetic": true,
+      "p": 37,
+      "labels_per_basis_vector": [
+        4,
+        34
+      ],
+      "unit_matrix_ranks": {},
+      "radical_dimension": 2,
+      "character_radical_dimensions": {
+        "4": 1,
+        "34": 1
+      },
+      "columns": 34,
+      "difference_rank": 0,
+      "joint_rank": 0,
+      "predicted_rank": 0,
+      "fourier_ranks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_generator_row_evaluations": 19652
+    }
+  ],
+  "actual_spectrum_census": {
+    "source": "general_root_ideal_cup_correction_checks.json",
+    "independent_Bernoulli_rebuild_this_run": false,
+    "irregular_spectra": 497,
+    "strong_even_isotropy_passes": 495,
+    "repeated_label_exceptions": [
+      {
+        "p": 1217,
+        "indices": [
+          784,
+          866,
+          1118
+        ],
+        "unordered_resonances": [
+          [
+            784,
+            784,
+            866
+          ]
+        ]
+      },
+      {
+        "p": 9829,
+        "indices": [
+          4562,
+          7548
+        ],
+        "unordered_resonances": [
+          [
+            4562,
+            7548,
+            7548
+          ]
+        ]
+      }
+    ],
+    "distinct_label_failures": []
+  },
+  "arithmetic_cup_blocks_computed": false,
+  "universal_common_radical_zero_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
+    "verify_general_joint_cup_radical.py": "db91d980778edaedb033b663b82d46574fa8230da638065d69b4f449e9ef0dcd",
+    "GENERAL_ROOT_IDEAL_CUP_CORRECTION.md": "08fc72b37cc6b518d8308be8353c3c0abae532f6662fdcff86c1ace192eae28c",
+    "FINITE_FIELD_CUP_ROW_RIGIDITY.md": "cf599cbb09bbb3e3452918b63f572afe90620374bcd24f25dc5b819d4660c46d",
+    "general_root_ideal_cup_correction_checks.json": "4292c2fd143df5912ab01e964b94b670e31c20f04c417fc7ede3ff0e2850f653"
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "p": 59,
+  "field": {
+    "polynomial": "1+T+...+T^58",
+    "chosen_root": "zeta_59",
+    "coefficient_order": "ascending powers T^0,T^1,...,T^57",
+    "coefficients_are_exact_rational_strings": true
+  },
+  "q_1": [
+    "29/59",
+    "0",
+    "-28/59",
+    "-55/59",
+    "-81/59",
+    "-106/59",
+    "-130/59",
+    "-153/59",
+    "-175/59",
+    "-196/59",
+    "-216/59",
+    "-235/59",
+    "-253/59",
+    "-270/59",
+    "-286/59",
+    "-301/59",
+    "-315/59",
+    "-328/59",
+    "-340/59",
+    "-351/59",
+    "-361/59",
+    "-370/59",
+    "-378/59",
+    "-385/59",
+    "-391/59",
+    "-396/59",
+    "-400/59",
+    "-403/59",
+    "-405/59",
+    "-406/59",
+    "-406/59",
+    "-405/59",
+    "-403/59",
+    "-400/59",
+    "-396/59",
+    "-391/59",
+    "-385/59",
+    "-378/59",
+    "-370/59",
+    "-361/59",
+    "-351/59",
+    "-340/59",
+    "-328/59",
+    "-315/59",
+    "-301/59",
+    "-286/59",
+    "-270/59",
+    "-253/59",
+    "-235/59",
+    "-216/59",
+    "-196/59",
+    "-175/59",
+    "-153/59",
+    "-130/59",
+    "-106/59",
+    "-81/59",
+    "-55/59",
+    "-28/59"
+  ],
+  "q_2": [
+    "435/59",
+    "0",
+    "406/59",
+    "1/59",
+    "378/59",
+    "3/59",
+    "351/59",
+    "6/59",
+    "325/59",
+    "10/59",
+    "300/59",
+    "15/59",
+    "276/59",
+    "21/59",
+    "253/59",
+    "28/59",
+    "231/59",
+    "36/59",
+    "210/59",
+    "45/59",
+    "190/59",
+    "55/59",
+    "171/59",
+    "66/59",
+    "153/59",
+    "78/59",
+    "136/59",
+    "91/59",
+    "120/59",
+    "105/59",
+    "105/59",
+    "120/59",
+    "91/59",
+    "136/59",
+    "78/59",
+    "153/59",
+    "66/59",
+    "171/59",
+    "55/59",
+    "190/59",
+    "45/59",
+    "210/59",
+    "36/59",
+    "231/59",
+    "28/59",
+    "253/59",
+    "21/59",
+    "276/59",
+    "15/59",
+    "300/59",
+    "10/59",
+    "325/59",
+    "6/59",
+    "351/59",
+    "3/59",
+    "378/59",
+    "1/59",
+    "406/59"
+  ],
+  "U": {
+    "description": "product eta_a^exponent; eta_a=zeta^((1-a)/2)*(1-zeta^a)/(1-zeta)",
+    "factors": [
+      {
+        "eta_index": 1,
+        "exponent": 1
+      },
+      {
+        "eta_index": 2,
+        "exponent": 41
+      },
+      {
+        "eta_index": 3,
+        "exponent": 16
+      },
+      {
+        "eta_index": 4,
+        "exponent": 29
+      },
+      {
+        "eta_index": 5,
+        "exponent": 22
+      },
+      {
+        "eta_index": 6,
+        "exponent": 7
+      },
+      {
+        "eta_index": 7,
+        "exponent": 28
+      },
+      {
+        "eta_index": 8,
+        "exponent": 9
+      },
+      {
+        "eta_index": 9,
+        "exponent": 20
+      },
+      {
+        "eta_index": 10,
+        "exponent": 17
+      },
+      {
+        "eta_index": 11,
+        "exponent": 4
+      },
+      {
+        "eta_index": 12,
+        "exponent": 51
+      },
+      {
+        "eta_index": 13,
+        "exponent": 3
+      },
+      {
+        "eta_index": 14,
+        "exponent": 27
+      },
+      {
+        "eta_index": 15,
+        "exponent": 57
+      },
+      {
+        "eta_index": 16,
+        "exponent": 15
+      },
+      {
+        "eta_index": 17,
+        "exponent": 19
+      },
+      {
+        "eta_index": 18,
+        "exponent": 53
+      },
+      {
+        "eta_index": 19,
+        "exponent": 21
+      },
+      {
+        "eta_index": 20,
+        "exponent": 48
+      },
+      {
+        "eta_index": 21,
+        "exponent": 35
+      },
+      {
+        "eta_index": 22,
+        "exponent": 46
+      },
+      {
+        "eta_index": 23,
+        "exponent": 49
+      },
+      {
+        "eta_index": 24,
+        "exponent": 26
+      },
+      {
+        "eta_index": 25,
+        "exponent": 12
+      },
+      {
+        "eta_index": 26,
+        "exponent": 5
+      },
+      {
+        "eta_index": 27,
+        "exponent": 25
+      },
+      {
+        "eta_index": 28,
+        "exponent": 45
+      },
+      {
+        "eta_index": 29,
+        "exponent": 36
+      }
+    ],
+    "residue_mod_709": 572,
+    "D_44_at_709": 30
+  },
+  "curve": "Z^2 = (1-rho*Y^59)*((1-4*q_2)-rho*(1-4*q_1)*Y^59)",
+  "coefficient_blocks": {
+    "0": [
+      "-1681/59",
+      "0",
+      "-1624/59",
+      "-4/59",
+      "-1512/59",
+      "-12/59",
+      "-1404/59",
+      "-24/59",
+      "-1300/59",
+      "-40/59",
+      "-1200/59",
+      "-60/59",
+      "-1104/59",
+      "-84/59",
+      "-1012/59",
+      "-112/59",
+      "-924/59",
+      "-144/59",
+      "-840/59",
+      "-180/59",
+      "-760/59",
+      "-220/59",
+      "-684/59",
+      "-264/59",
+      "-612/59",
+      "-312/59",
+      "-544/59",
+      "-364/59",
+      "-480/59",
+      "-420/59",
+      "-420/59",
+      "-480/59",
+      "-364/59",
+      "-544/59",
+      "-312/59",
+      "-612/59",
+      "-264/59",
+      "-684/59",
+      "-220/59",
+      "-760/59",
+      "-180/59",
+      "-840/59",
+      "-144/59",
+      "-924/59",
+      "-112/59",
+      "-1012/59",
+      "-84/59",
+      "-1104/59",
+      "-60/59",
+      "-1200/59",
+      "-40/59",
+      "-1300/59",
+      "-24/59",
+      "-1404/59",
+      "-12/59",
+      "-1512/59",
+      "-4/59",
+      "-1624/59"
+    ],
+    "59": [
+      "1738/59",
+      "0",
+      "1512/59",
+      "-216/59",
+      "1188/59",
+      "-412/59",
+      "884/59",
+      "-588/59",
+      "600/59",
+      "-744/59",
+      "336/59",
+      "-880/59",
+      "92/59",
+      "-996/59",
+      "-132/59",
+      "-1092/59",
+      "-336/59",
+      "-1168/59",
+      "-520/59",
+      "-1224/59",
+      "-684/59",
+      "-1260/59",
+      "-828/59",
+      "-1276/59",
+      "-952/59",
+      "-1272/59",
+      "-1056/59",
+      "-1248/59",
+      "-1140/59",
+      "-1204/59",
+      "-1204/59",
+      "-1140/59",
+      "-1248/59",
+      "-1056/59",
+      "-1272/59",
+      "-952/59",
+      "-1276/59",
+      "-828/59",
+      "-1260/59",
+      "-684/59",
+      "-1224/59",
+      "-520/59",
+      "-1168/59",
+      "-336/59",
+      "-1092/59",
+      "-132/59",
+      "-996/59",
+      "92/59",
+      "-880/59",
+      "336/59",
+      "-744/59",
+      "600/59",
+      "-588/59",
+      "884/59",
+      "-412/59",
+      "1188/59",
+      "-216/59",
+      "1512/59"
+    ],
+    "118": [
+      "-57/59",
+      "0",
+      "112/59",
+      "220/59",
+      "324/59",
+      "424/59",
+      "520/59",
+      "612/59",
+      "700/59",
+      "784/59",
+      "864/59",
+      "940/59",
+      "1012/59",
+      "1080/59",
+      "1144/59",
+      "1204/59",
+      "1260/59",
+      "1312/59",
+      "1360/59",
+      "1404/59",
+      "1444/59",
+      "1480/59",
+      "1512/59",
+      "1540/59",
+      "1564/59",
+      "1584/59",
+      "1600/59",
+      "1612/59",
+      "1620/59",
+      "1624/59",
+      "1624/59",
+      "1620/59",
+      "1612/59",
+      "1600/59",
+      "1584/59",
+      "1564/59",
+      "1540/59",
+      "1512/59",
+      "1480/59",
+      "1444/59",
+      "1404/59",
+      "1360/59",
+      "1312/59",
+      "1260/59",
+      "1204/59",
+      "1144/59",
+      "1080/59",
+      "1012/59",
+      "940/59",
+      "864/59",
+      "784/59",
+      "700/59",
+      "612/59",
+      "520/59",
+      "424/59",
+      "324/59",
+      "220/59",
+      "112/59"
+    ]
+  },
+  "coefficient_rule": "at degree 0 multiply by 1; degree 59 by rho; degree 118 by rho^2",
+  "character_delta_2_to_44_minus_1": 35,
+  "twists": [
+    {
+      "s": 0,
+      "rho_equals_U_to_integer_power": 0,
+      "rho_Kummer_exponent_mod_59": 0,
+      "Frobenius_digit_at_709": 0
+    },
+    {
+      "s": 1,
+      "rho_equals_U_to_integer_power": 70,
+      "rho_Kummer_exponent_mod_59": 11,
+      "Frobenius_digit_at_709": 35
+    },
+    {
+      "s": 2,
+      "rho_equals_U_to_integer_power": 140,
+      "rho_Kummer_exponent_mod_59": 22,
+      "Frobenius_digit_at_709": 11
+    },
+    {
+      "s": 3,
+      "rho_equals_U_to_integer_power": 210,
+      "rho_Kummer_exponent_mod_59": 33,
+      "Frobenius_digit_at_709": 46
+    },
+    {
+      "s": 4,
+      "rho_equals_U_to_integer_power": 280,
+      "rho_Kummer_exponent_mod_59": 44,
+      "Frobenius_digit_at_709": 22
+    },
+    {
+      "s": 5,
+      "rho_equals_U_to_integer_power": 350,
+      "rho_Kummer_exponent_mod_59": 55,
+      "Frobenius_digit_at_709": 57
+    },
+    {
+      "s": 6,
+      "rho_equals_U_to_integer_power": 420,
+      "rho_Kummer_exponent_mod_59": 7,
+      "Frobenius_digit_at_709": 33
+    },
+    {
+      "s": 7,
+      "rho_equals_U_to_integer_power": 490,
+      "rho_Kummer_exponent_mod_59": 18,
+      "Frobenius_digit_at_709": 9
+    },
+    {
+      "s": 8,
+      "rho_equals_U_to_integer_power": 560,
+      "rho_Kummer_exponent_mod_59": 29,
+      "Frobenius_digit_at_709": 44
+    },
+    {
+      "s": 9,
+      "rho_equals_U_to_integer_power": 630,
+      "rho_Kummer_exponent_mod_59": 40,
+      "Frobenius_digit_at_709": 20
+    },
+    {
+      "s": 10,
+      "rho_equals_U_to_integer_power": 700,
+      "rho_Kummer_exponent_mod_59": 51,
+      "Frobenius_digit_at_709": 55
+    },
+    {
+      "s": 11,
+      "rho_equals_U_to_integer_power": 770,
+      "rho_Kummer_exponent_mod_59": 3,
+      "Frobenius_digit_at_709": 31
+    },
+    {
+      "s": 12,
+      "rho_equals_U_to_integer_power": 840,
+      "rho_Kummer_exponent_mod_59": 14,
+      "Frobenius_digit_at_709": 7
+    },
+    {
+      "s": 13,
+      "rho_equals_U_to_integer_power": 910,
+      "rho_Kummer_exponent_mod_59": 25,
+      "Frobenius_digit_at_709": 42
+    },
+    {
+      "s": 14,
+      "rho_equals_U_to_integer_power": 980,
+      "rho_Kummer_exponent_mod_59": 36,
+      "Frobenius_digit_at_709": 18
+    },
+    {
+      "s": 15,
+      "rho_equals_U_to_integer_power": 1050,
+      "rho_Kummer_exponent_mod_59": 47,
+      "Frobenius_digit_at_709": 53
+    },
+    {
+      "s": 16,
+      "rho_equals_U_to_integer_power": 1120,
+      "rho_Kummer_exponent_mod_59": 58,
+      "Frobenius_digit_at_709": 29
+    },
+    {
+      "s": 17,
+      "rho_equals_U_to_integer_power": 1190,
+      "rho_Kummer_exponent_mod_59": 10,
+      "Frobenius_digit_at_709": 5
+    },
+    {
+      "s": 18,
+      "rho_equals_U_to_integer_power": 1260,
+      "rho_Kummer_exponent_mod_59": 21,
+      "Frobenius_digit_at_709": 40
+    },
+    {
+      "s": 19,
+      "rho_equals_U_to_integer_power": 1330,
+      "rho_Kummer_exponent_mod_59": 32,
+      "Frobenius_digit_at_709": 16
+    },
+    {
+      "s": 20,
+      "rho_equals_U_to_integer_power": 1400,
+      "rho_Kummer_exponent_mod_59": 43,
+      "Frobenius_digit_at_709": 51
+    },
+    {
+      "s": 21,
+      "rho_equals_U_to_integer_power": 1470,
+      "rho_Kummer_exponent_mod_59": 54,
+      "Frobenius_digit_at_709": 27
+    },
+    {
+      "s": 22,
+      "rho_equals_U_to_integer_power": 1540,
+      "rho_Kummer_exponent_mod_59": 6,
+      "Frobenius_digit_at_709": 3
+    },
+    {
+      "s": 23,
+      "rho_equals_U_to_integer_power": 1610,
+      "rho_Kummer_exponent_mod_59": 17,
+      "Frobenius_digit_at_709": 38
+    },
+    {
+      "s": 24,
+      "rho_equals_U_to_integer_power": 1680,
+      "rho_Kummer_exponent_mod_59": 28,
+      "Frobenius_digit_at_709": 14
+    },
+    {
+      "s": 25,
+      "rho_equals_U_to_integer_power": 1750,
+      "rho_Kummer_exponent_mod_59": 39,
+      "Frobenius_digit_at_709": 49
+    },
+    {
+      "s": 26,
+      "rho_equals_U_to_integer_power": 1820,
+      "rho_Kummer_exponent_mod_59": 50,
+      "Frobenius_digit_at_709": 25
+    },
+    {
+      "s": 27,
+      "rho_equals_U_to_integer_power": 1890,
+      "rho_Kummer_exponent_mod_59": 2,
+      "Frobenius_digit_at_709": 1
+    },
+    {
+      "s": 28,
+      "rho_equals_U_to_integer_power": 1960,
+      "rho_Kummer_exponent_mod_59": 13,
+      "Frobenius_digit_at_709": 36
+    },
+    {
+      "s": 29,
+      "rho_equals_U_to_integer_power": 2030,
+      "rho_Kummer_exponent_mod_59": 24,
+      "Frobenius_digit_at_709": 12
+    },
+    {
+      "s": 30,
+      "rho_equals_U_to_integer_power": 2100,
+      "rho_Kummer_exponent_mod_59": 35,
+      "Frobenius_digit_at_709": 47
+    },
+    {
+      "s": 31,
+      "rho_equals_U_to_integer_power": 2170,
+      "rho_Kummer_exponent_mod_59": 46,
+      "Frobenius_digit_at_709": 23
+    },
+    {
+      "s": 32,
+      "rho_equals_U_to_integer_power": 2240,
+      "rho_Kummer_exponent_mod_59": 57,
+      "Frobenius_digit_at_709": 58
+    },
+    {
+      "s": 33,
+      "rho_equals_U_to_integer_power": 2310,
+      "rho_Kummer_exponent_mod_59": 9,
+      "Frobenius_digit_at_709": 34
+    },
+    {
+      "s": 34,
+      "rho_equals_U_to_integer_power": 2380,
+      "rho_Kummer_exponent_mod_59": 20,
+      "Frobenius_digit_at_709": 10
+    },
+    {
+      "s": 35,
+      "rho_equals_U_to_integer_power": 2450,
+      "rho_Kummer_exponent_mod_59": 31,
+      "Frobenius_digit_at_709": 45
+    },
+    {
+      "s": 36,
+      "rho_equals_U_to_integer_power": 2520,
+      "rho_Kummer_exponent_mod_59": 42,
+      "Frobenius_digit_at_709": 21
+    },
+    {
+      "s": 37,
+      "rho_equals_U_to_integer_power": 2590,
+      "rho_Kummer_exponent_mod_59": 53,
+      "Frobenius_digit_at_709": 56
+    },
+    {
+      "s": 38,
+      "rho_equals_U_to_integer_power": 2660,
+      "rho_Kummer_exponent_mod_59": 5,
+      "Frobenius_digit_at_709": 32
+    },
+    {
+      "s": 39,
+      "rho_equals_U_to_integer_power": 2730,
+      "rho_Kummer_exponent_mod_59": 16,
+      "Frobenius_digit_at_709": 8
+    },
+    {
+      "s": 40,
+      "rho_equals_U_to_integer_power": 2800,
+      "rho_Kummer_exponent_mod_59": 27,
+      "Frobenius_digit_at_709": 43
+    },
+    {
+      "s": 41,
+      "rho_equals_U_to_integer_power": 2870,
+      "rho_Kummer_exponent_mod_59": 38,
+      "Frobenius_digit_at_709": 19
+    },
+    {
+      "s": 42,
+      "rho_equals_U_to_integer_power": 2940,
+      "rho_Kummer_exponent_mod_59": 49,
+      "Frobenius_digit_at_709": 54
+    },
+    {
+      "s": 43,
+      "rho_equals_U_to_integer_power": 3010,
+      "rho_Kummer_exponent_mod_59": 1,
+      "Frobenius_digit_at_709": 30
+    },
+    {
+      "s": 44,
+      "rho_equals_U_to_integer_power": 3080,
+      "rho_Kummer_exponent_mod_59": 12,
+      "Frobenius_digit_at_709": 6
+    },
+    {
+      "s": 45,
+      "rho_equals_U_to_integer_power": 3150,
+      "rho_Kummer_exponent_mod_59": 23,
+      "Frobenius_digit_at_709": 41
+    },
+    {
+      "s": 46,
+      "rho_equals_U_to_integer_power": 3220,
+      "rho_Kummer_exponent_mod_59": 34,
+      "Frobenius_digit_at_709": 17
+    },
+    {
+      "s": 47,
+      "rho_equals_U_to_integer_power": 3290,
+      "rho_Kummer_exponent_mod_59": 45,
+      "Frobenius_digit_at_709": 52
+    },
+    {
+      "s": 48,
+      "rho_equals_U_to_integer_power": 3360,
+      "rho_Kummer_exponent_mod_59": 56,
+      "Frobenius_digit_at_709": 28
+    },
+    {
+      "s": 49,
+      "rho_equals_U_to_integer_power": 3430,
+      "rho_Kummer_exponent_mod_59": 8,
+      "Frobenius_digit_at_709": 4
+    },
+    {
+      "s": 50,
+      "rho_equals_U_to_integer_power": 3500,
+      "rho_Kummer_exponent_mod_59": 19,
+      "Frobenius_digit_at_709": 39
+    },
+    {
+      "s": 51,
+      "rho_equals_U_to_integer_power": 3570,
+      "rho_Kummer_exponent_mod_59": 30,
+      "Frobenius_digit_at_709": 15
+    },
+    {
+      "s": 52,
+      "rho_equals_U_to_integer_power": 3640,
+      "rho_Kummer_exponent_mod_59": 41,
+      "Frobenius_digit_at_709": 50
+    },
+    {
+      "s": 53,
+      "rho_equals_U_to_integer_power": 3710,
+      "rho_Kummer_exponent_mod_59": 52,
+      "Frobenius_digit_at_709": 26
+    },
+    {
+      "s": 54,
+      "rho_equals_U_to_integer_power": 3780,
+      "rho_Kummer_exponent_mod_59": 4,
+      "Frobenius_digit_at_709": 2
+    },
+    {
+      "s": 55,
+      "rho_equals_U_to_integer_power": 3850,
+      "rho_Kummer_exponent_mod_59": 15,
+      "Frobenius_digit_at_709": 37
+    },
+    {
+      "s": 56,
+      "rho_equals_U_to_integer_power": 3920,
+      "rho_Kummer_exponent_mod_59": 26,
+      "Frobenius_digit_at_709": 13
+    },
+    {
+      "s": 57,
+      "rho_equals_U_to_integer_power": 3990,
+      "rho_Kummer_exponent_mod_59": 37,
+      "Frobenius_digit_at_709": 48
+    },
+    {
+      "s": 58,
+      "rho_equals_U_to_integer_power": 4060,
+      "rho_Kummer_exponent_mod_59": 48,
+      "Frobenius_digit_at_709": 24
+    }
+  ],
+  "smooth_projective_genus": 58,
+  "full_global_point_sets_computed": false,
+  "pairwise_nonisomorphic_curves_proved": false,
+  "all_twists_have_second_case_p_adic_points": true
+}
