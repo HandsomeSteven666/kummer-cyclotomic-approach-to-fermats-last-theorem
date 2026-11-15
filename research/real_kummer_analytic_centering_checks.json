@@ -1,0 +1,447 @@
+{
+  "real_structure_controls": [
+    {
+      "p": 13,
+      "odd_Artin_weights": [
+        -1,
+        -3,
+        -5,
+        -7,
+        -9
+      ],
+      "exact_diagonal_intertwining_checks": 60,
+      "real_fixed_basis_dimension": 12,
+      "even_weight_negative_control_failures": 12
+    },
+    {
+      "p": 17,
+      "odd_Artin_weights": [
+        -1,
+        -3,
+        -5,
+        -7,
+        -9
+      ],
+      "exact_diagonal_intertwining_checks": 80,
+      "real_fixed_basis_dimension": 16,
+      "even_weight_negative_control_failures": 16
+    },
+    {
+      "p": 37,
+      "odd_Artin_weights": [
+        -1,
+        -3,
+        -5,
+        -7,
+        -9
+      ],
+      "exact_diagonal_intertwining_checks": 180,
+      "real_fixed_basis_dimension": 36,
+      "even_weight_negative_control_failures": 36
+    },
+    {
+      "p": 631,
+      "odd_Artin_weights": [
+        -1,
+        -3,
+        -5,
+        -7,
+        -9
+      ],
+      "exact_diagonal_intertwining_checks": 3150,
+      "real_fixed_basis_dimension": 630,
+      "even_weight_negative_control_failures": 630
+    },
+    {
+      "p": 2003,
+      "odd_Artin_weights": [
+        -1,
+        -3,
+        -5,
+        -7,
+        -9
+      ],
+      "exact_diagonal_intertwining_checks": 10010,
+      "real_fixed_basis_dimension": 2002,
+      "even_weight_negative_control_failures": 2002
+    }
+  ],
+  "complete_centered_Fourier_controls": [
+    {
+      "p": 3,
+      "dimension": 1,
+      "Artin_classes": 3,
+      "raw_characters": 2,
+      "rank": 1,
+      "exact_Fourier_mean_reductions": 3,
+      "independent_cyclotomic_variance": "75/4",
+      "origin_excluded_operator_upper_bound": "51/2",
+      "exact_projected_discrepancy_energy": "75/4",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 3,
+      "dimension": 2,
+      "Artin_classes": 9,
+      "raw_characters": 4,
+      "rank": 3,
+      "exact_Fourier_mean_reductions": 9,
+      "independent_cyclotomic_variance": "735/16",
+      "origin_excluded_operator_upper_bound": "927/4",
+      "exact_projected_discrepancy_energy": "735/16",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 3,
+      "dimension": 3,
+      "Artin_classes": 27,
+      "raw_characters": 8,
+      "rank": 7,
+      "exact_Fourier_mean_reductions": 27,
+      "independent_cyclotomic_variance": "11475/32",
+      "origin_excluded_operator_upper_bound": "2403/2",
+      "exact_projected_discrepancy_energy": "11475/32",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 3,
+      "dimension": 4,
+      "Artin_classes": 81,
+      "raw_characters": 16,
+      "rank": 15,
+      "exact_Fourier_mean_reductions": 81,
+      "independent_cyclotomic_variance": "169671/128",
+      "origin_excluded_operator_upper_bound": "90801/16",
+      "exact_projected_discrepancy_energy": "169671/128",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 5,
+      "dimension": 1,
+      "Artin_classes": 5,
+      "raw_characters": 4,
+      "rank": 3,
+      "exact_Fourier_mean_reductions": 5,
+      "independent_cyclotomic_variance": "175/4",
+      "origin_excluded_operator_upper_bound": "60",
+      "exact_projected_discrepancy_energy": "175/4",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 5,
+      "dimension": 2,
+      "Artin_classes": 25,
+      "raw_characters": 16,
+      "rank": 15,
+      "exact_Fourier_mean_reductions": 25,
+      "independent_cyclotomic_variance": "29015/64",
+      "origin_excluded_operator_upper_bound": "4025/8",
+      "exact_projected_discrepancy_energy": "29015/64",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 5,
+      "dimension": 3,
+      "Artin_classes": 125,
+      "raw_characters": 64,
+      "rank": 63,
+      "exact_Fourier_mean_reductions": 125,
+      "independent_cyclotomic_variance": "1113115/512",
+      "origin_excluded_operator_upper_bound": "217125/64",
+      "exact_projected_discrepancy_energy": "1113115/512",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 7,
+      "dimension": 2,
+      "Artin_classes": 49,
+      "raw_characters": 36,
+      "rank": 35,
+      "exact_Fourier_mean_reductions": 49,
+      "independent_cyclotomic_variance": "182105/324",
+      "origin_excluded_operator_upper_bound": "32389/36",
+      "exact_projected_discrepancy_energy": "182105/324",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    },
+    {
+      "p": 13,
+      "dimension": 1,
+      "Artin_classes": 13,
+      "raw_characters": 12,
+      "rank": 11,
+      "exact_Fourier_mean_reductions": 13,
+      "independent_cyclotomic_variance": "3107/18",
+      "origin_excluded_operator_upper_bound": "520/3",
+      "exact_projected_discrepancy_energy": "3107/18",
+      "all_coordinate_marginal_subspaces_annihilated": true,
+      "projection_identity_and_zero_row": true
+    }
+  ],
+  "same_support_conductor_controls": [
+    {
+      "p": 13,
+      "support": "0",
+      "dimension": 1,
+      "global_conductor_exponent": 11,
+      "nonzero_coefficient_filtration_model_checks": 3,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "A",
+      "dimension": 2,
+      "global_conductor_exponent": 23,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "B",
+      "dimension": 2,
+      "global_conductor_exponent": 19,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "0A",
+      "dimension": 3,
+      "global_conductor_exponent": 23,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "0B",
+      "dimension": 3,
+      "global_conductor_exponent": 19,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "AB",
+      "dimension": 4,
+      "global_conductor_exponent": 23,
+      "nonzero_coefficient_filtration_model_checks": 81,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 13,
+      "support": "0AB",
+      "dimension": 5,
+      "global_conductor_exponent": 23,
+      "nonzero_coefficient_filtration_model_checks": 243,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "0",
+      "dimension": 1,
+      "global_conductor_exponent": 35,
+      "nonzero_coefficient_filtration_model_checks": 3,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "A",
+      "dimension": 2,
+      "global_conductor_exponent": 71,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "B",
+      "dimension": 2,
+      "global_conductor_exponent": 67,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "0A",
+      "dimension": 3,
+      "global_conductor_exponent": 71,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "0B",
+      "dimension": 3,
+      "global_conductor_exponent": 67,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "AB",
+      "dimension": 4,
+      "global_conductor_exponent": 71,
+      "nonzero_coefficient_filtration_model_checks": 81,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 37,
+      "support": "0AB",
+      "dimension": 5,
+      "global_conductor_exponent": 71,
+      "nonzero_coefficient_filtration_model_checks": 243,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "0",
+      "dimension": 1,
+      "global_conductor_exponent": 629,
+      "nonzero_coefficient_filtration_model_checks": 3,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "A",
+      "dimension": 2,
+      "global_conductor_exponent": 1259,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "B",
+      "dimension": 2,
+      "global_conductor_exponent": 1255,
+      "nonzero_coefficient_filtration_model_checks": 9,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "0A",
+      "dimension": 3,
+      "global_conductor_exponent": 1259,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "0B",
+      "dimension": 3,
+      "global_conductor_exponent": 1255,
+      "nonzero_coefficient_filtration_model_checks": 27,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "AB",
+      "dimension": 4,
+      "global_conductor_exponent": 1259,
+      "nonzero_coefficient_filtration_model_checks": 81,
+      "fresh_local_class_field_conductor_computation": false
+    },
+    {
+      "p": 631,
+      "support": "0AB",
+      "dimension": 5,
+      "global_conductor_exponent": 1259,
+      "nonzero_coefficient_filtration_model_checks": 243,
+      "fresh_local_class_field_conductor_computation": false
+    }
+  ],
+  "entire_contour_model_controls": {
+    "models": [
+      {
+        "half_degree": 1,
+        "entire_completed_Gaussian_model_residue_identity": true
+      },
+      {
+        "half_degree": 6,
+        "entire_completed_Gaussian_model_residue_identity": true
+      },
+      {
+        "half_degree": 18,
+        "entire_completed_Gaussian_model_residue_identity": true
+      },
+      {
+        "half_degree": 315,
+        "entire_completed_Gaussian_model_residue_identity": true
+      }
+    ],
+    "Gaussian_contour_primitive_derivative_checked": true,
+    "tail_majorant_completed_square_checked": true,
+    "actual_Hecke_value_or_numerical_contour_integration": false
+  },
+  "actual_zero_Artin_class_prime": {
+    "p": 37,
+    "ell": 21017,
+    "xi": 2389,
+    "fresh_D2_D4_D6_D8_D32": [
+      0,
+      0,
+      14,
+      7,
+      3
+    ],
+    "exact_character_at_prime_checks": 46656,
+    "common_rational_prime_coefficient": 36,
+    "centered_rational_prime_coefficient": 0,
+    "prime_norm_is_a_square": false,
+    "this_prime_is_an_auxiliary_descent_certificate": false
+  },
+  "root_number_partial_theorem_source": {
+    "author": "Jacques Queyrut",
+    "title": "Sur l'equation fonctionnelle des series L d'Artin pour des caracteres reels",
+    "year": 1974,
+    "journal": "Memoires de la SMF",
+    "volume": 37,
+    "url": "https://www.numdam.org/item/10.24033/msmf.140.pdf",
+    "checked_printed_pages": [
+      133,
+      135
+    ],
+    "quadratic_extension_trivial_restriction_hypothesis_proved_in_manuscript": true,
+    "partial_root_number_theorem_used_as_standard_input": true,
+    "root_number_reciprocity_reproved_or_numerically_computed": false
+  },
+  "recent_large_sieve_scope_rechecked": {
+    "url": "https://arxiv.org/abs/2610.04045",
+    "checked_on": "2026-11-15",
+    "latest_listed_version": "v1",
+    "submission_date": "2026-10-02",
+    "full_text_url": "https://arxiv.org/html/2610.04045v1",
+    "actual_varying_p_unit_twist_energy_bound_supplied": false
+  },
+  "analytic_results_proved_in_companion_manuscript": {
+    "real_Kummer_root_number_one_with_checked_standard_partial_theorem": true,
+    "same_conductor_centering_commutes_with_completed_FE": true,
+    "full_conductor_scale_smoothed_ideal_energy_reduction": true,
+    "positive_log_mass_reduction_for_original_L_functions": true
+  },
+  "actual_continued_Hecke_values_or_zeros_computed": false,
+  "fixed_polynomial_length_truncation_substituted_for_actual_L": false,
+  "uniform_mean_or_nonzero_Artin_energy_bound_proved": false,
+  "uniform_target_plus_dense_positive_log_mass_bound_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md": "dacd87fec8ca99701a99a19a3019fe865d8373f1108932a4d4315190ed068b5f",
+    "verify_real_kummer_analytic_centering.py": "1c0b6558b5161461e13f54a1b4c3991b3f944dd231284980ea033b07dc70fe1f",
+    "DENSE_UNIT_TRACE_GRAM_AND_COMMON_FROBENIUS.md": "27a2d432e3e58cf73dbe5eade2b8c0b0b4e2e8884b6d2f41bc4ac595c15e38d1",
+    "dense_unit_trace_gram_checks.json": "049e4c935a5870b1547b5faac3c487b76ef461521ccace3a01ebbea3f767ec35",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31",
+    "unit_block_detector_checks.json": "ca549e9f4774182d0b490db201fe72def2253b2ec42ee6e3345da13382f0f332",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md": "851b13702680eacd3b29db7bb4586f4e16f79ac611a4176e40a947f88d648ff0",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

@@ -1,0 +1,1434 @@
+{
+  "parameter_and_S3_families": [
+    {
+      "p": 7,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true,
+      "first_case_parameters": [
+        3,
+        5
+      ],
+      "orbits": [
+        [
+          3,
+          5
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 3,
+          "delta": [
+            4,
+            5,
+            5
+          ],
+          "orbit": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false,
+      "first_case_parameters": [],
+      "orbits": [],
+      "representatives": []
+    },
+    {
+      "p": 13,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true,
+      "first_case_parameters": [
+        4,
+        10
+      ],
+      "orbits": [
+        [
+          4,
+          10
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 4,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "orbit": [
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 19,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 23,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 29,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 31,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 37,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true,
+      "first_case_parameters": [
+        11,
+        27
+      ],
+      "orbits": [
+        [
+          11,
+          27
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 11,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "orbit": [
+            11,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "p": 41,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 43,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 47,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 53,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 59,
+      "first_case_local_parameter_count": 12,
+      "distinct_first_case_templates": 12,
+      "first_case_S3_orbit_count": 2,
+      "known_symmetry_cover_representatives_with_second_case": 3,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false,
+      "first_case_parameters": [
+        4,
+        5,
+        12,
+        15,
+        16,
+        21,
+        39,
+        44,
+        45,
+        48,
+        55,
+        56
+      ],
+      "orbits": [
+        [
+          4,
+          15,
+          21,
+          39,
+          45,
+          56
+        ],
+        [
+          5,
+          12,
+          16,
+          44,
+          48,
+          55
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 4,
+          "delta": [
+            32,
+            17,
+            34
+          ],
+          "orbit": [
+            4,
+            15,
+            21,
+            39,
+            45,
+            56
+          ]
+        },
+        {
+          "t": 5,
+          "delta": [
+            54,
+            9,
+            11
+          ],
+          "orbit": [
+            5,
+            12,
+            16,
+            44,
+            48,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "p": 61,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 67,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 71,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 73,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 79,
+      "first_case_local_parameter_count": 8,
+      "distinct_first_case_templates": 7,
+      "first_case_S3_orbit_count": 2,
+      "known_symmetry_cover_representatives_with_second_case": 3,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 83,
+      "first_case_local_parameter_count": 6,
+      "distinct_first_case_templates": 6,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false,
+      "first_case_parameters": [
+        9,
+        31,
+        37,
+        47,
+        53,
+        75
+      ],
+      "orbits": [
+        [
+          9,
+          31,
+          37,
+          47,
+          53,
+          75
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 9,
+          "delta": [
+            48,
+            35,
+            45
+          ],
+          "orbit": [
+            9,
+            31,
+            37,
+            47,
+            53,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "p": 89,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 97,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 101,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 103,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 107,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 109,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 113,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 127,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 131,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 137,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 139,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 149,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 151,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 157,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 163,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 167,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 173,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 179,
+      "first_case_local_parameter_count": 6,
+      "distinct_first_case_templates": 6,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 181,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 191,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 193,
+      "first_case_local_parameter_count": 8,
+      "distinct_first_case_templates": 7,
+      "first_case_S3_orbit_count": 2,
+      "known_symmetry_cover_representatives_with_second_case": 3,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 197,
+      "first_case_local_parameter_count": 0,
+      "distinct_first_case_templates": 0,
+      "first_case_S3_orbit_count": 0,
+      "known_symmetry_cover_representatives_with_second_case": 1,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": false,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": false
+    },
+    {
+      "p": 199,
+      "first_case_local_parameter_count": 2,
+      "distinct_first_case_templates": 1,
+      "first_case_S3_orbit_count": 1,
+      "known_symmetry_cover_representatives_with_second_case": 2,
+      "harmonic_orbit_present": false,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true
+    },
+    {
+      "p": 1093,
+      "first_case_local_parameter_count": 17,
+      "distinct_first_case_templates": 16,
+      "first_case_S3_orbit_count": 4,
+      "known_symmetry_cover_representatives_with_second_case": 5,
+      "harmonic_orbit_present": true,
+      "cubic_orbit_present": true,
+      "cubic_twist_has_Q_p_point_by_complete_local_classification": true,
+      "first_case_parameters": [
+        2,
+        126,
+        152,
+        282,
+        374,
+        377,
+        530,
+        531,
+        547,
+        563,
+        564,
+        717,
+        720,
+        812,
+        942,
+        968,
+        1092
+      ],
+      "orbits": [
+        [
+          2,
+          547,
+          1092
+        ],
+        [
+          126,
+          374,
+          377,
+          717,
+          720,
+          968
+        ],
+        [
+          152,
+          942
+        ],
+        [
+          282,
+          530,
+          531,
+          563,
+          564,
+          812
+        ]
+      ],
+      "representatives": [
+        {
+          "t": 2,
+          "delta": [
+            1068,
+            3,
+            1069
+          ],
+          "orbit": [
+            2,
+            547,
+            1092
+          ]
+        },
+        {
+          "t": 126,
+          "delta": [
+            88,
+            452,
+            777
+          ],
+          "orbit": [
+            126,
+            374,
+            377,
+            717,
+            720,
+            968
+          ]
+        },
+        {
+          "t": 152,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "orbit": [
+            152,
+            942
+          ]
+        },
+        {
+          "t": 282,
+          "delta": [
+            5,
+            210,
+            907
+          ],
+          "orbit": [
+            282,
+            530,
+            531,
+            563,
+            564,
+            812
+          ]
+        }
+      ]
+    }
+  ],
+  "exact_twisted_unit_descent": [
+    {
+      "p": 7,
+      "g": 3,
+      "q": 2,
+      "Xi_log_second_coefficient": 2,
+      "twisted_constant_cocycle_order_verified": 6,
+      "first_case_local_coefficient_tests": 5
+    },
+    {
+      "p": 11,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 5,
+      "twisted_constant_cocycle_order_verified": 10,
+      "first_case_local_coefficient_tests": 9
+    },
+    {
+      "p": 13,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 7,
+      "twisted_constant_cocycle_order_verified": 12,
+      "first_case_local_coefficient_tests": 11
+    },
+    {
+      "p": 19,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 15,
+      "twisted_constant_cocycle_order_verified": 18,
+      "first_case_local_coefficient_tests": 17
+    },
+    {
+      "p": 37,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 20,
+      "twisted_constant_cocycle_order_verified": 36,
+      "first_case_local_coefficient_tests": 35
+    },
+    {
+      "p": 59,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 27,
+      "twisted_constant_cocycle_order_verified": 58,
+      "first_case_local_coefficient_tests": 57
+    },
+    {
+      "p": 83,
+      "g": 2,
+      "q": 4,
+      "Xi_log_second_coefficient": 38,
+      "twisted_constant_cocycle_order_verified": 82,
+      "first_case_local_coefficient_tests": 81
+    }
+  ],
+  "exact_variable_reordering": {
+    "exact_rational_function_identities": 6,
+    "projective_S3_relations": true
+  },
+  "actual_quadratic_point_checks": [
+    {
+      "p": 7,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "d1879b8b19d79ab523c1470b7c21e7fc7432aecd893638f8879cec50f50d0f81"
+    },
+    {
+      "p": 11,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "05bcd09563c48c85581f4c0274a2fea297d3da0229caf2088f201e36e3225419"
+    },
+    {
+      "p": 13,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "bff538fa7b4a32f29509e716c47af255979b5b0825d2ea3a54e207b322f81246"
+    }
+  ],
+  "first_case_local_source_points": [
+    {
+      "p": 7,
+      "first_case_local_source_points": [
+        {
+          "t": 3,
+          "delta": [
+            4,
+            5,
+            5
+          ],
+          "x": -2,
+          "y_residue": 1121319,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 5,
+          "delta": [
+            4,
+            5,
+            5
+          ],
+          "x": -4,
+          "y_residue": 5358106,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "first_case_local_source_points": []
+    },
+    {
+      "p": 13,
+      "first_case_local_source_points": [
+        {
+          "t": 4,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "x": -3,
+          "y_residue": 632101409,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 10,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "x": -9,
+          "y_residue": 592872628,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        }
+      ]
+    },
+    {
+      "p": 37,
+      "first_case_local_source_points": [
+        {
+          "t": 11,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "x": -10,
+          "y_residue": 2656352145928,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 27,
+          "delta": [
+            11,
+            12,
+            12
+          ],
+          "x": -26,
+          "y_residue": 206866930060,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        }
+      ]
+    },
+    {
+      "p": 59,
+      "first_case_local_source_points": [
+        {
+          "t": 4,
+          "delta": [
+            32,
+            17,
+            34
+          ],
+          "x": -3,
+          "y_residue": 130419971187987,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 5,
+          "delta": [
+            54,
+            9,
+            11
+          ],
+          "x": -4,
+          "y_residue": 78383778571627,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 12,
+          "delta": [
+            8,
+            55,
+            11
+          ],
+          "x": -11,
+          "y_residue": 46630250023554,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 15,
+          "delta": [
+            16,
+            33,
+            34
+          ],
+          "x": -14,
+          "y_residue": 57788987024370,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 16,
+          "delta": [
+            10,
+            9,
+            55
+          ],
+          "x": -15,
+          "y_residue": 86386885992312,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 21,
+          "delta": [
+            33,
+            17,
+            33
+          ],
+          "x": -20,
+          "y_residue": 35588370840511,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 39,
+          "delta": [
+            33,
+            33,
+            17
+          ],
+          "x": -38,
+          "y_residue": 143971322279399,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 44,
+          "delta": [
+            10,
+            55,
+            9
+          ],
+          "x": -43,
+          "y_residue": 44367058115371,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 45,
+          "delta": [
+            16,
+            34,
+            33
+          ],
+          "x": -44,
+          "y_residue": 75721292294894,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 48,
+          "delta": [
+            8,
+            11,
+            55
+          ],
+          "x": -47,
+          "y_residue": 97311722033620,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 55,
+          "delta": [
+            54,
+            11,
+            9
+          ],
+          "x": -54,
+          "y_residue": 36559076210791,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 56,
+          "delta": [
+            32,
+            34,
+            17
+          ],
+          "x": -55,
+          "y_residue": 103724033699022,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        }
+      ]
+    },
+    {
+      "p": 83,
+      "first_case_local_source_points": [
+        {
+          "t": 9,
+          "delta": [
+            48,
+            35,
+            45
+          ],
+          "x": -8,
+          "y_residue": 1395880764287564,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 31,
+          "delta": [
+            44,
+            49,
+            35
+          ],
+          "x": -30,
+          "y_residue": 1556022373424651,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 37,
+          "delta": [
+            34,
+            49,
+            45
+          ],
+          "x": -36,
+          "y_residue": 1921856876153593,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 47,
+          "delta": [
+            34,
+            45,
+            49
+          ],
+          "x": -46,
+          "y_residue": 1776309228837434,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 53,
+          "delta": [
+            44,
+            35,
+            49
+          ],
+          "x": -52,
+          "y_residue": 1151552757010624,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        },
+        {
+          "t": 75,
+          "delta": [
+            48,
+            45,
+            35
+          ],
+          "x": -74,
+          "y_residue": 1234657434060388,
+          "equation_precision": 9,
+          "selected_twist_locally_split_by_character_two": true
+        }
+      ]
+    }
+  ],
+  "all_local_boundary_branch_checks": [
+    {
+      "p": 7,
+      "small_coordinate_p_valuation": 1,
+      "exact_lambda_valuation_checks": 42,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": true,
+      "even_character_two_still_zero_on_z_branch": true
+    },
+    {
+      "p": 7,
+      "small_coordinate_p_valuation": 2,
+      "exact_lambda_valuation_checks": 42,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": false,
+      "even_character_two_still_zero_on_z_branch": true
+    },
+    {
+      "p": 11,
+      "small_coordinate_p_valuation": 1,
+      "exact_lambda_valuation_checks": 70,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": true,
+      "even_character_two_still_zero_on_z_branch": true
+    },
+    {
+      "p": 11,
+      "small_coordinate_p_valuation": 2,
+      "exact_lambda_valuation_checks": 70,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": false,
+      "even_character_two_still_zero_on_z_branch": true
+    },
+    {
+      "p": 13,
+      "small_coordinate_p_valuation": 1,
+      "exact_lambda_valuation_checks": 84,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": true,
+      "even_character_two_still_zero_on_z_branch": true
+    },
+    {
+      "p": 13,
+      "small_coordinate_p_valuation": 2,
+      "exact_lambda_valuation_checks": 84,
+      "z_branch_even_template": [
+        0,
+        0,
+        0
+      ],
+      "x_branch_even_template": [
+        -1,
+        0,
+        1
+      ],
+      "y_branch_from_exact_swap": [
+        -1,
+        1,
+        0
+      ],
+      "raw_reordered_class_not_a_local_pth_power_when_m_is_one": false,
+      "even_character_two_still_zero_on_z_branch": true
+    }
+  ],
+  "direct_cyclotomic_character_two_checks": [
+    {
+      "p": 7,
+      "actual_cyclotomic_field_character_checks": [
+        {
+          "t": 3,
+          "observed_character_two_coefficients": [
+            4,
+            5,
+            5
+          ],
+          "expected_template": [
+            4,
+            5,
+            5
+          ],
+          "all_three_twisted_local_classes_zero": true
+        },
+        {
+          "t": 5,
+          "observed_character_two_coefficients": [
+            4,
+            5,
+            5
+          ],
+          "expected_template": [
+            4,
+            5,
+            5
+          ],
+          "all_three_twisted_local_classes_zero": true
+        }
+      ],
+      "source_points_are_Q_p_approximations_not_global_Fermat_points": true
+    },
+    {
+      "p": 13,
+      "actual_cyclotomic_field_character_checks": [
+        {
+          "t": 4,
+          "observed_character_two_coefficients": [
+            11,
+            12,
+            12
+          ],
+          "expected_template": [
+            11,
+            12,
+            12
+          ],
+          "all_three_twisted_local_classes_zero": true
+        },
+        {
+          "t": 10,
+          "observed_character_two_coefficients": [
+            11,
+            12,
+            12
+          ],
+          "expected_template": [
+            11,
+            12,
+            12
+          ],
+          "all_three_twisted_local_classes_zero": true
+        }
+      ],
+      "source_points_are_Q_p_approximations_not_global_Fermat_points": true
+    }
+  ],
+  "actual_59": {
+    "p": 59,
+    "first_case_local_parameter_count": 12,
+    "distinct_first_case_templates": 12,
+    "first_case_S3_orbit_count": 2,
+    "known_symmetry_cover_representatives_with_second_case": 3,
+    "harmonic_orbit_present": false,
+    "cubic_orbit_present": false,
+    "cubic_twist_has_Q_p_point_by_complete_local_classification": false,
+    "first_case_parameters": [
+      4,
+      5,
+      12,
+      15,
+      16,
+      21,
+      39,
+      44,
+      45,
+      48,
+      55,
+      56
+    ],
+    "orbits": [
+      [
+        4,
+        15,
+        21,
+        39,
+        45,
+        56
+      ],
+      [
+        5,
+        12,
+        16,
+        44,
+        48,
+        55
+      ]
+    ],
+    "representatives": [
+      {
+        "t": 4,
+        "delta": [
+          32,
+          17,
+          34
+        ],
+        "orbit": [
+          4,
+          15,
+          21,
+          39,
+          45,
+          56
+        ]
+      },
+      {
+        "t": 5,
+        "delta": [
+          54,
+          9,
+          11
+        ],
+        "orbit": [
+          5,
+          12,
+          16,
+          44,
+          48,
+          55
+        ]
+      }
+    ]
+  },
+  "scope": "Both-case finite-cover reduction, exact unit cocycles, S3 symmetries and quadratic points; not global rational-point exclusion.",
+  "full_FLT_proved": false,
+  "all_non_cuspidal_rational_points_excluded": false,
+  "new_continuous_exponent_range": false,
+  "source_sha256": {
+    "ALL_CASE_REGULAR_TWISTS_AND_QUADRATIC_POINTS.md": "b54ccb362df8f4a9bd9cc77f04361d443fbd962aff902b637533f26dff0763b1",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "THREE_PENCIL_REGULAR_CHARACTER_COVERS.md": "f206a98fa1a5a291486c05990475a23b128b33d6c0147ad3e6295c3cc7523e1c",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_three_pencil_character_covers.py": "3800b577ebf8ad9347407b8ca0423c0c24ed80c5c6454f1e18e69dfce62bc779",
+    "all_case_regular_twists_59.json": "d9cc4ef58508743d1043cfb06457fed63d9761f871b38680c79734504a4be6a0",
+    "three_pencil_regular_cover_59.json": "8c25da08a5edc133e0e2a756d5a55d2bd4009841daafa9a0b223a3b7e97504be"
+  }
+}

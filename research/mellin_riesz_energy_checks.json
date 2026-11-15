@@ -1,0 +1,289 @@
+{
+  "unitary_Mellin_kernel_controls": {
+    "unitary_multiplier_controls": 12,
+    "independent_exact_critical_Gram_pairs": 64,
+    "independent_beta_integral_controls": [
+      {
+        "k": 3,
+        "height_cutoff": 32,
+        "partial_beta_norm_interval": "[0.142857142810250096356975762086308464562179116187508304627171197695 +/- 7.61e-67]",
+        "rigorous_omitted_tail_upper": "[4.764361865243269203496677369786124604322205203399421509917446600173703723148e-11 +/- 3.42e-87]",
+        "full_kernel_norm_exact": "1/7"
+      },
+      {
+        "k": 13,
+        "height_cutoff": 32,
+        "partial_beta_norm_interval": "[0.0370370370370370370370322647754423640240349037714222182995020290925 +/- 2.49e-68]",
+        "rigorous_omitted_tail_upper": "[1.049536583463155575840653841828499137194041080092249949453104901921238487142e-23 +/- 1.56e-99]",
+        "full_kernel_norm_exact": "1/27"
+      },
+      {
+        "k": 37,
+        "height_cutoff": 64,
+        "partial_beta_norm_interval": "[0.01333333333333333333333333333333333333333333333333332804664882934837 +/- 4.19e-69]",
+        "rigorous_omitted_tail_upper": "[2.765442045272484698784612924883820222059783908957701352693716867338824150242e-52 +/- 5.14e-128]",
+        "full_kernel_norm_exact": "1/75"
+      }
+    ],
+    "kernel_norm_assumed_to_bound_infinite_arithmetic_sum": false
+  },
+  "finite_energy_cutoff_and_explicit_tail_controls": {
+    "uniform_tail_rational_upper": "1958917/3672000",
+    "integer_energy_cutoff_controls": [
+      {
+        "p": 13,
+        "support": "target",
+        "q_exponent": 11,
+        "log_new_energy_cutoff_interval": "[75.7794651323649365553596440743116246412089604737963880006 +/- 2.99e-56]",
+        "log_previous_maximum_cutoff_interval": "[114.717869258981940095817213997720508508389813171313366071 +/- 4.40e-55]",
+        "energy_cutoff_binary_sha256": "37a520e13acf524e4eb3b92ba77228c543c46fadac312bb5abf0b53ff359db6d",
+        "explicit_energy_tail_upper_interval": "[5.68134035081806135398757234017296136550655004408622581e-10 +/- 5.93e-64]"
+      },
+      {
+        "p": 13,
+        "support": "A",
+        "q_exponent": 23,
+        "log_new_energy_cutoff_interval": "[102.937752446663560819455393455591468071360946985840962075 +/- 5.38e-56]",
+        "log_previous_maximum_cutoff_interval": "[145.497261548520380928459063296504331766053028508435851468 +/- 4.22e-55]",
+        "energy_cutoff_binary_sha256": "5eb070d0a1f8213faa0e307b972e5d9be0ed4a7d9f793265a99f3daabdaf72c6",
+        "explicit_energy_tail_upper_interval": "[5.68134035081806135398757233506531541177167587341287329e-10 +/- 3.76e-64]"
+      },
+      {
+        "p": 13,
+        "support": "B",
+        "q_exponent": 19,
+        "log_new_energy_cutoff_interval": "[93.8849900085640193980901436618315200544011910931372745292 +/- 5.80e-56]",
+        "log_previous_maximum_cutoff_interval": "[135.237464118674233984245113530243057346831956729395023002 +/- 1.01e-55]",
+        "energy_cutoff_binary_sha256": "18554c836234011b3c2ba5196b15dc66de62194a4933cc505fdf9aaa1a9be911",
+        "explicit_energy_tail_upper_interval": "[5.68134035081806135398757233506531541459844247413444106e-10 +/- 4.81e-64]"
+      },
+      {
+        "p": 37,
+        "support": "target",
+        "q_exponent": 35,
+        "log_new_energy_cutoff_interval": "[298.168549259348026704059292103914094217871312591817831692 +/- 4.59e-55]",
+        "log_previous_maximum_cutoff_interval": "[443.695470269617717620459122333603634802129873630656681012 +/- 9.55e-56]",
+        "energy_cutoff_binary_sha256": "ec578057f8a4615eff6b123e6dcee7ddc8de6d52945a7ebf5beda4e1f2762e86",
+        "explicit_energy_tail_upper_interval": "[9.1188813445701613281747272973555433428432235615487725e-41 +/- 1.10e-94]"
+      },
+      {
+        "p": 37,
+        "support": "A",
+        "q_exponent": 71,
+        "log_new_energy_cutoff_interval": "[412.868294719811626701634095771971827659403188890083921596 +/- 4.62e-55]",
+        "log_previous_maximum_cutoff_interval": "[573.688515124809797617710566490735732702532666768691582903 +/- 2.70e-55]",
+        "energy_cutoff_binary_sha256": "43acfcfa802d09b068d2bcf87fdc31029778f6571927fced653d66cb4781ba43",
+        "explicit_energy_tail_upper_interval": "[9.1188813445701613281747272973555433428432235615487725e-41 +/- 1.48e-94]"
+      },
+      {
+        "p": 37,
+        "support": "B",
+        "q_exponent": 67,
+        "log_new_energy_cutoff_interval": "[400.123878557537893368570228697743190610344091523609911606 +/- 4.05e-55]",
+        "log_previous_maximum_cutoff_interval": "[559.244843474232899840238183806609944046932356420021038249 +/- 5.45e-55]",
+        "energy_cutoff_binary_sha256": "fb2c235c6092ffedeb4f015f550195d4afccd5f628c0d35a9ac116b5229032a8",
+        "explicit_energy_tail_upper_interval": "[9.1188813445701613281747272973555433428432235615487725e-41 +/- 1.27e-94]"
+      },
+      {
+        "p": 631,
+        "support": "target",
+        "q_exponent": 629,
+        "log_new_energy_cutoff_interval": "[8821.46052075517017537876069470609805566791654462598982121 +/- 3.09e-54]",
+        "log_previous_maximum_cutoff_interval": "[12968.8051915145777601797300694125373552867386274421433994 +/- 3.74e-53]",
+        "energy_cutoff_binary_sha256": "dd9ffc54797d07e4b0c8b00b9838c4f68c94ca8adfac5006ce41af1d40527a2b",
+        "explicit_energy_tail_upper_interval": "[3.6793475576996459289356318056599031389572261580414879e-1298 +/- 7.87e-1351]"
+      },
+      {
+        "p": 631,
+        "support": "A",
+        "q_exponent": 1259,
+        "log_new_energy_cutoff_interval": "[12405.4040737560210186895886016555018257689918761677968639 +/- 5.03e-54]",
+        "log_previous_maximum_cutoff_interval": "[17030.6078849155420492653350306218616280679573365228580477 +/- 5.02e-53]",
+        "energy_cutoff_binary_sha256": "516f323d7812dcf5942b59c9510496981dff80f3ddc26c8e566d26d7c9da5587",
+        "explicit_energy_tail_upper_interval": "[3.679347557699645928935631805659903138957226158041488e-1298 +/- 2.25e-1350]"
+      },
+      {
+        "p": 631,
+        "support": "B",
+        "q_exponent": 1255,
+        "log_new_energy_cutoff_interval": "[12382.6488765941108546050754085955056113556517153326107874 +/- 3.94e-53]",
+        "log_previous_maximum_cutoff_interval": "[17004.8186614653771966362200784871992517328384875763138278 +/- 5.12e-53]",
+        "energy_cutoff_binary_sha256": "ccaea3e94c2ecf307e2aaa878f76f12bd1f04edf44ba8e2cd13ea982a7dfe9c8",
+        "explicit_energy_tail_upper_interval": "[3.679347557699645928935631805659903138957226158041488e-1298 +/- 2.25e-1350]"
+      }
+    ]
+  },
+  "independent_incomplete_energy_kernel_controls": [
+    {
+      "k": 1,
+      "norms": [
+        149,
+        223
+      ],
+      "H": 1000,
+      "independent_positive_and_alternating_forms_overlap": true
+    },
+    {
+      "k": 2,
+      "norms": [
+        149,
+        149
+      ],
+      "H": 5329,
+      "independent_positive_and_alternating_forms_overlap": true
+    },
+    {
+      "k": 3,
+      "norms": [
+        223,
+        5329
+      ],
+      "H": 100000,
+      "independent_positive_and_alternating_forms_overlap": true
+    }
+  ],
+  "fresh_actual_ideal_enumeration": {
+    "p": 37,
+    "norm_bound": 100000,
+    "all_p_coprime_integral_ideals": 13447,
+    "prime_ideals": 9522,
+    "two_prime_factor_ideals_including_squares": 3924,
+    "rational_norm_blocks": 270,
+    "nonsplit_primes": [
+      {
+        "ell": 73,
+        "f": 2,
+        "prime_ideal_norm": 5329,
+        "prime_ideal_multiplicity": 18
+      }
+    ],
+    "fresh_symbol_samples": [
+      {
+        "ell": 149,
+        "xi": 16,
+        "D2": 33,
+        "D4": 35
+      },
+      {
+        "ell": 223,
+        "xi": 60,
+        "D2": 7,
+        "D4": 13
+      },
+      {
+        "ell": 21017,
+        "xi": 2389,
+        "D2": 0,
+        "D4": 0
+      }
+    ]
+  },
+  "independent_actual_norm_Gram_controls": [
+    {
+      "norms": [
+        149,
+        223
+      ],
+      "independent_cyclotomic_cross": "-1/36"
+    },
+    {
+      "norms": [
+        149,
+        22201
+      ],
+      "independent_cyclotomic_cross": "-37/4"
+    },
+    {
+      "norms": [
+        5329,
+        21017
+      ],
+      "independent_cyclotomic_cross": "648"
+    },
+    {
+      "norms": [
+        33227,
+        49729
+      ],
+      "independent_cyclotomic_cross": "-925/6"
+    }
+  ],
+  "actual_finite_Riesz_energies": [
+    {
+      "p": 37,
+      "sigma": "3/5",
+      "smoothing_order": 1,
+      "finite_Y_interval": [
+        38,
+        100000
+      ],
+      "exact_ideal_norm_pairs": 36315,
+      "full_finite_Riesz_energy_interval": "[0.0597681052469932764700489188512105801874568029165636698228 +/- 4.47e-59]",
+      "common_mean_energy_interval": "[0.00821774217404170309509405093634189232273090080461390013277 +/- 2.73e-60]",
+      "centered_variance_energy_interval": "[0.0515503630729515733749548679148686878647259021119497696901 +/- 4.56e-59]",
+      "norm_diagonal_energy_interval": "[0.0561781844548005323929401124559236566679034874366695140650 +/- 5.34e-59]",
+      "offdiagonal_energy_interval": "[0.00358992079219274407710880639528692351955331547989415575788 +/- 3.85e-60]",
+      "actual_infinite_energy_upper_bound_inferred": false
+    },
+    {
+      "p": 37,
+      "sigma": "3/5",
+      "smoothing_order": 2,
+      "finite_Y_interval": [
+        38,
+        100000
+      ],
+      "exact_ideal_norm_pairs": 36315,
+      "full_finite_Riesz_energy_interval": "[0.0309408971274127041324852738004991307258307393435329668682 +/- 3.32e-59]",
+      "common_mean_energy_interval": "[0.00358416819823436177299800275750870498157329925258689002488 +/- 2.54e-60]",
+      "centered_variance_energy_interval": "[0.0273567289291783423594872710429904257442574400909460768433 +/- 1.51e-59]",
+      "norm_diagonal_energy_interval": "[0.0294746290493567064393702358783056314618110329831110476140 +/- 4.58e-59]",
+      "offdiagonal_energy_interval": "[0.00146626807805599769311503792219349926401970636042191925413 +/- 3.16e-60]",
+      "actual_infinite_energy_upper_bound_inferred": false
+    },
+    {
+      "p": 37,
+      "sigma": "3/5",
+      "smoothing_order": 37,
+      "finite_Y_interval": [
+        38,
+        100000
+      ],
+      "exact_ideal_norm_pairs": 36315,
+      "full_finite_Riesz_energy_interval": "[0.000733609360809312980194591294248459747395129410335527115677 +/- 4.19e-61]",
+      "common_mean_energy_interval": "[1.89500745465344385701804818986953208873635339132152601388e-6 +/- 1.20e-63]",
+      "centered_variance_energy_interval": "[0.000731714353354659536337573246058590215306393056944205589663 +/- 3.40e-61]",
+      "norm_diagonal_energy_interval": "[0.000783315655344211518481639755565028010453273145761099105514 +/- 1.88e-61]",
+      "offdiagonal_energy_interval": "[-4.97062945348985382870484613165682630581437354255719898373e-5 +/- 2.56e-62]",
+      "actual_infinite_energy_upper_bound_inferred": false
+    }
+  ],
+  "proved_in_companion_manuscript": {
+    "critical_kernel_norm_exactly_one_over_two_k_plus_one": true,
+    "kernel_normalized_sup_bound_has_no_factorial_or_degree_loss": true,
+    "full_transform_is_unitary_involution": true,
+    "actual_L_weighted_energy_Plancherel_identity": true,
+    "geometric_count_energy_controls_original_positive_log_mass": true,
+    "explicit_finite_energy_range_has_uniform_tail_below_one": true
+  },
+  "actual_full_H_energy_integral_computed": false,
+  "required_small_p_dependence_of_actual_finite_energy_proved": false,
+  "uniform_target_plus_dense_positive_log_mass_bound_proved": false,
+  "actual_detection_Hecke_values_or_zeros_computed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "MELLIN_UNITARITY_AND_FINITE_RIESZ_ENERGY.md": "d6623668cd304b6069026ff669d30baf0558ae3ee0665714f98512298e35088b",
+    "verify_mellin_riesz_energy.py": "c2ab90ca46aef7bf410a9163be0edf62d22b79fb52a6a1756ac088178e603590",
+    "RIESZ_COUNTS_AND_SHARP_DUAL_OBSTRUCTIONS.md": "4667e2a2674ad04aceb9194a80f4d11e2b0257983cd1561bdda511786ca7be9c",
+    "riesz_counts_checks.json": "795d27d0dea34002d2ccbff6f74f458c140032eb1502a89606dbc2780b9bd098",
+    "PROJECTED_IDEAL_COUNTS_AND_POSITIVE_SMOOTHING.md": "21352d687f12b950e0382342323b0a97f2fe5f8629185579f338a33db29ecb3f",
+    "projected_ideal_counts_checks.json": "5167a28f436eac6760625ab49668573acdb66d120ddd9599930bc093ea189cd3",
+    "verify_projected_ideal_counts.py": "6126d94f59708cabc8da2539f15928678628b42e56dbad89e92173e9eb50de72",
+    "REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md": "dacd87fec8ca99701a99a19a3019fe865d8373f1108932a4d4315190ed068b5f",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "verify_critical_moment_transfer.py": "091f194185bd36cc869ba8c778e10af56ea614b6146bbf7e79c1c40d9d881aba",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31"
+  }
+}

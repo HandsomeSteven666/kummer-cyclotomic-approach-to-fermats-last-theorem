@@ -1,0 +1,41 @@
+{
+  "p": 59,
+  "coefficient_field": "Q(zeta_59)",
+  "base": "u^59+v^59=1",
+  "centre_root": "V^59=product((1-zeta^i*u)^i,i=1..58)",
+  "b": "sum((-1)^a*zeta^(-a*(a+1)/2)*u^a*product(v-zeta^j,j=1..58-a),a=0..58)",
+  "L": "(-1)^(29*59-29*30/2)*product(1-zeta^j,j=1..29)",
+  "F_S": "L*b/59",
+  "F_R": "(-1)^29*Phi_59(u)/u^29",
+  "phase_data": {
+    "p": 59,
+    "g": 2,
+    "q": 30,
+    "c_S": 13,
+    "c_R": 37,
+    "a_S": 11,
+    "a_R": 54,
+    "deck_arithmetic_multiplier": 4
+  },
+  "S_Q": {
+    "u": "v",
+    "v": "u",
+    "V": "zeta^11*F_S/V"
+  },
+  "R_Q": {
+    "u": "1/u",
+    "v": "-v/u",
+    "V": "zeta^54*F_R/V"
+  },
+  "Q_descent": "sigma(zeta)=zeta^2,sigma(V)=R0(u)^(-29)/D(u)*V^30; sigma(u)=u,sigma(v)=v",
+  "D": "product(((u-zeta^j)/(u-1))^((((30*j) mod 59)-30*j)/59),j=1..58)",
+  "R0": "(-1)^29*Phi_59(u)/(u-1)^29",
+  "H_Q_field": "fixed field of sigma",
+  "Z_Q_field": "fixed field of sigma,S_Q,R_Q",
+  "g_Z": 16211,
+  "g_B": 551,
+  "g_U": 32451,
+  "g_D": 261,
+  "degree_Z_to_D": 59,
+  "global_point_set_computed": false
+}

@@ -1,0 +1,1110 @@
+{
+  "exact_vector_block_Fourier_controls": [
+    {
+      "p_group_model": 3,
+      "block_dimensions": [
+        1,
+        2,
+        2
+      ],
+      "complete_Fourier_coefficients_checked": 243,
+      "good_N_elements": 128,
+      "density_in_full_group": "64/243",
+      "zero_flag_projection_checks": 8,
+      "nonempty_support_groups": 7,
+      "positive_coefficient_total_weight": 7,
+      "wrong_scalar_denominator_block_weights": [
+        "1",
+        "4",
+        "4"
+      ],
+      "actual_Kummer_field_existence_claimed": false
+    },
+    {
+      "p_group_model": 5,
+      "block_dimensions": [
+        1,
+        1,
+        2
+      ],
+      "complete_Fourier_coefficients_checked": 625,
+      "good_N_elements": 384,
+      "density_in_full_group": "96/625",
+      "zero_flag_projection_checks": 8,
+      "nonempty_support_groups": 7,
+      "positive_coefficient_total_weight": 7,
+      "wrong_scalar_denominator_block_weights": [
+        "1",
+        "1",
+        "6"
+      ],
+      "actual_Kummer_field_existence_claimed": false
+    },
+    {
+      "p_group_model": 7,
+      "block_dimensions": [
+        1,
+        1,
+        1
+      ],
+      "complete_Fourier_coefficients_checked": 343,
+      "good_N_elements": 216,
+      "density_in_full_group": "36/343",
+      "zero_flag_projection_checks": 8,
+      "nonempty_support_groups": 7,
+      "positive_coefficient_total_weight": 7,
+      "wrong_scalar_denominator_block_weights": [
+        "1",
+        "1",
+        "1"
+      ],
+      "actual_Kummer_field_existence_claimed": false
+    }
+  ],
+  "cross_block_local_moment_controls": {
+    "cross_block_pairs": 128,
+    "position_count_pairs_checked": 532168,
+    "individual_degenerate_coefficients_retained": [
+      [
+        31,
+        6
+      ],
+      [
+        127,
+        8
+      ]
+    ],
+    "irregular_set_sparsity_or_sumset_condition_used": false
+  },
+  "exact_mass_and_dense_orbit_controls": [
+    {
+      "p_group_model": 5,
+      "sparse_weight": "22/9",
+      "dense_weight": "32/9",
+      "target_weight": 1,
+      "all_nonempty_groups_total_weight": 7,
+      "orbit_rows": [
+        {
+          "active_blocks": "A",
+          "all_dense_coefficients": 16,
+          "orbits": 4,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/6"
+        },
+        {
+          "active_blocks": "B",
+          "all_dense_coefficients": 16,
+          "orbits": 4,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/6"
+        },
+        {
+          "active_blocks": "0A",
+          "all_dense_coefficients": 64,
+          "orbits": 16,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/24"
+        },
+        {
+          "active_blocks": "0B",
+          "all_dense_coefficients": 64,
+          "orbits": 16,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/24"
+        },
+        {
+          "active_blocks": "AB",
+          "all_dense_coefficients": 256,
+          "orbits": 64,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/144"
+        },
+        {
+          "active_blocks": "0AB",
+          "all_dense_coefficients": 1024,
+          "orbits": 256,
+          "orbit_length": 4,
+          "inherited_weight_per_orbit": "1/576"
+        }
+      ]
+    },
+    {
+      "p_group_model": 7,
+      "sparse_weight": "15/8",
+      "dense_weight": "33/8",
+      "target_weight": 1,
+      "all_nonempty_groups_total_weight": 7,
+      "orbit_rows": [
+        {
+          "active_blocks": "A",
+          "all_dense_coefficients": 36,
+          "orbits": 6,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/8"
+        },
+        {
+          "active_blocks": "B",
+          "all_dense_coefficients": 36,
+          "orbits": 6,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/8"
+        },
+        {
+          "active_blocks": "0A",
+          "all_dense_coefficients": 216,
+          "orbits": 36,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/48"
+        },
+        {
+          "active_blocks": "0B",
+          "all_dense_coefficients": 216,
+          "orbits": 36,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/48"
+        },
+        {
+          "active_blocks": "AB",
+          "all_dense_coefficients": 1296,
+          "orbits": 216,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/384"
+        },
+        {
+          "active_blocks": "0AB",
+          "all_dense_coefficients": 7776,
+          "orbits": 1296,
+          "orbit_length": 6,
+          "inherited_weight_per_orbit": "1/2304"
+        }
+      ]
+    },
+    {
+      "p_group_model": 13,
+      "sparse_weight": "54/49",
+      "dense_weight": "240/49",
+      "target_weight": 1,
+      "all_nonempty_groups_total_weight": 7,
+      "orbit_rows": [
+        {
+          "active_blocks": "A",
+          "all_dense_coefficients": 144,
+          "orbits": 12,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/14"
+        },
+        {
+          "active_blocks": "B",
+          "all_dense_coefficients": 144,
+          "orbits": 12,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/14"
+        },
+        {
+          "active_blocks": "0A",
+          "all_dense_coefficients": 1728,
+          "orbits": 144,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/168"
+        },
+        {
+          "active_blocks": "0B",
+          "all_dense_coefficients": 1728,
+          "orbits": 144,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/168"
+        },
+        {
+          "active_blocks": "AB",
+          "all_dense_coefficients": 20736,
+          "orbits": 1728,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/2352"
+        },
+        {
+          "active_blocks": "0AB",
+          "all_dense_coefficients": 248832,
+          "orbits": 20736,
+          "orbit_length": 12,
+          "inherited_weight_per_orbit": "1/28224"
+        }
+      ]
+    }
+  ],
+  "growing_regular_block_controls": {
+    "exact_Bernoulli_bound_checks": [
+      {
+        "k": 2,
+        "numerator_abs": 1,
+        "denominator": 6
+      },
+      {
+        "k": 4,
+        "numerator_abs": 1,
+        "denominator": 30
+      },
+      {
+        "k": 6,
+        "numerator_abs": 1,
+        "denominator": 42
+      },
+      {
+        "k": 8,
+        "numerator_abs": 1,
+        "denominator": 30
+      },
+      {
+        "k": 10,
+        "numerator_abs": 5,
+        "denominator": 66
+      },
+      {
+        "k": 12,
+        "numerator_abs": 691,
+        "denominator": 2730
+      },
+      {
+        "k": 14,
+        "numerator_abs": 7,
+        "denominator": 6
+      },
+      {
+        "k": 16,
+        "numerator_abs": 3617,
+        "denominator": 510
+      },
+      {
+        "k": 18,
+        "numerator_abs": 43867,
+        "denominator": 798
+      },
+      {
+        "k": 20,
+        "numerator_abs": 174611,
+        "denominator": 330
+      },
+      {
+        "k": 22,
+        "numerator_abs": 854513,
+        "denominator": 138
+      },
+      {
+        "k": 24,
+        "numerator_abs": 236364091,
+        "denominator": 2730
+      },
+      {
+        "k": 26,
+        "numerator_abs": 8553103,
+        "denominator": 6
+      },
+      {
+        "k": 28,
+        "numerator_abs": 23749461029,
+        "denominator": 870
+      },
+      {
+        "k": 30,
+        "numerator_abs": 8615841276005,
+        "denominator": 14322
+      },
+      {
+        "k": 32,
+        "numerator_abs": 7709321041217,
+        "denominator": 510
+      },
+      {
+        "k": 34,
+        "numerator_abs": 2577687858367,
+        "denominator": 6
+      },
+      {
+        "k": 36,
+        "numerator_abs": 26315271553053477373,
+        "denominator": 1919190
+      },
+      {
+        "k": 38,
+        "numerator_abs": 2929993913841559,
+        "denominator": 6
+      },
+      {
+        "k": 40,
+        "numerator_abs": 261082718496449122051,
+        "denominator": 13530
+      },
+      {
+        "k": 42,
+        "numerator_abs": 1520097643918070802691,
+        "denominator": 1806
+      },
+      {
+        "k": 44,
+        "numerator_abs": 27833269579301024235023,
+        "denominator": 690
+      },
+      {
+        "k": 46,
+        "numerator_abs": 596451111593912163277961,
+        "denominator": 282
+      },
+      {
+        "k": 48,
+        "numerator_abs": 5609403368997817686249127547,
+        "denominator": 46410
+      },
+      {
+        "k": 50,
+        "numerator_abs": 495057205241079648212477525,
+        "denominator": 66
+      },
+      {
+        "k": 52,
+        "numerator_abs": 801165718135489957347924991853,
+        "denominator": 1590
+      },
+      {
+        "k": 54,
+        "numerator_abs": 29149963634884862421418123812691,
+        "denominator": 798
+      },
+      {
+        "k": 56,
+        "numerator_abs": 2479392929313226753685415739663229,
+        "denominator": 870
+      },
+      {
+        "k": 58,
+        "numerator_abs": 84483613348880041862046775994036021,
+        "denominator": 354
+      },
+      {
+        "k": 60,
+        "numerator_abs": 1215233140483755572040304994079820246041491,
+        "denominator": 56786730
+      },
+      {
+        "k": 62,
+        "numerator_abs": 12300585434086858541953039857403386151,
+        "denominator": 6
+      },
+      {
+        "k": 64,
+        "numerator_abs": 106783830147866529886385444979142647942017,
+        "denominator": 510
+      },
+      {
+        "k": 66,
+        "numerator_abs": 1472600022126335654051619428551932342241899101,
+        "denominator": 64722
+      },
+      {
+        "k": 68,
+        "numerator_abs": 78773130858718728141909149208474606244347001,
+        "denominator": 30
+      },
+      {
+        "k": 70,
+        "numerator_abs": 1505381347333367003803076567377857208511438160235,
+        "denominator": 4686
+      },
+      {
+        "k": 72,
+        "numerator_abs": 5827954961669944110438277244641067365282488301844260429,
+        "denominator": 140100870
+      },
+      {
+        "k": 74,
+        "numerator_abs": 34152417289221168014330073731472635186688307783087,
+        "denominator": 6
+      },
+      {
+        "k": 76,
+        "numerator_abs": 24655088825935372707687196040585199904365267828865801,
+        "denominator": 30
+      },
+      {
+        "k": 78,
+        "numerator_abs": 414846365575400828295179035549542073492199375372400483487,
+        "denominator": 3318
+      },
+      {
+        "k": 80,
+        "numerator_abs": 4603784299479457646935574969019046849794257872751288919656867,
+        "denominator": 230010
+      }
+    ],
+    "finite_admissible_regular_blocks": [
+      {
+        "p": 13,
+        "m_found_by_explicit_sufficient_checks": 2,
+        "A_weights": [
+          2,
+          4
+        ],
+        "B_weights": [
+          6,
+          8
+        ]
+      },
+      {
+        "p": 37,
+        "m_found_by_explicit_sufficient_checks": 2,
+        "A_weights": [
+          2,
+          4
+        ],
+        "B_weights": [
+          6,
+          8
+        ]
+      },
+      {
+        "p": 631,
+        "m_found_by_explicit_sufficient_checks": 2,
+        "A_weights": [
+          2,
+          4
+        ],
+        "B_weights": [
+          6,
+          8
+        ]
+      },
+      {
+        "p": 2003,
+        "m_found_by_explicit_sufficient_checks": 3,
+        "A_weights": [
+          2,
+          4,
+          6
+        ],
+        "B_weights": [
+          8,
+          10,
+          12
+        ]
+      },
+      {
+        "p": 4001,
+        "m_found_by_explicit_sufficient_checks": 4,
+        "A_weights": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "B_weights": [
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "p": 89209,
+        "m_found_by_explicit_sufficient_checks": 4,
+        "A_weights": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "B_weights": [
+          10,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "finite_support_proportion_checks": [
+      {
+        "p": 13,
+        "m": 2,
+        "support_at_most": 1,
+        "exact_fraction": "1/7",
+        "proven_elementary_bound": "4/13"
+      },
+      {
+        "p": 631,
+        "m": 4,
+        "support_at_most": 1,
+        "exact_fraction": "1/62909596",
+        "proven_elementary_bound": "8/251239591"
+      },
+      {
+        "p": 89209,
+        "m": 4,
+        "support_at_most": 1,
+        "exact_fraction": "1/177488774322805",
+        "proven_elementary_bound": "8/709947138956329"
+      },
+      {
+        "p": 631,
+        "m": 8,
+        "support_at_most": 2,
+        "exact_fraction": "1103/2493298879427880878",
+        "proven_elementary_bound": "256/63121332085847281"
+      }
+    ],
+    "actual_Hecke_mass_inferred_from_finite_arithmetic": false
+  },
+  "actual_symbol_and_full_index_replay": {
+    "actual_auxiliary_symbol_rows": [
+      {
+        "p": 631,
+        "ell": 918737,
+        "E": 1456,
+        "xi": 579630,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          80,
+          226
+        ],
+        "raw_symbols_and_digits": [
+          [
+            1,
+            0
+          ],
+          [
+            59168,
+            439
+          ],
+          [
+            817592,
+            433
+          ],
+          [
+            829367,
+            174
+          ],
+          [
+            196798,
+            70
+          ],
+          [
+            131935,
+            611
+          ]
+        ],
+        "both_unit_blocks_nonzero": true,
+        "chosen_cross_block_pair": [
+          4,
+          6
+        ]
+      },
+      {
+        "p": 631,
+        "ell": 6311,
+        "E": 10,
+        "xi": 1200,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          80,
+          226
+        ],
+        "raw_symbols_and_digits": [
+          [
+            6156,
+            28
+          ],
+          [
+            692,
+            260
+          ],
+          [
+            5615,
+            353
+          ],
+          [
+            3951,
+            617
+          ],
+          [
+            2463,
+            562
+          ],
+          [
+            4439,
+            554
+          ]
+        ],
+        "both_unit_blocks_nonzero": true,
+        "chosen_cross_block_pair": [
+          2,
+          6
+        ]
+      },
+      {
+        "p": 2003,
+        "ell": 4007,
+        "E": 2,
+        "xi": 25,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          60,
+          600
+        ],
+        "raw_symbols_and_digits": [
+          [
+            1819,
+            370
+          ],
+          [
+            841,
+            555
+          ],
+          [
+            3504,
+            1481
+          ],
+          [
+            3892,
+            1944
+          ],
+          [
+            3612,
+            729
+          ],
+          [
+            1139,
+            1931
+          ]
+        ],
+        "both_unit_blocks_nonzero": true,
+        "chosen_cross_block_pair": [
+          2,
+          6
+        ]
+      },
+      {
+        "p": 4001,
+        "ell": 24007,
+        "E": 6,
+        "xi": 10534,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          534
+        ],
+        "raw_symbols_and_digits": [
+          [
+            1866,
+            3175
+          ],
+          [
+            6957,
+            2579
+          ],
+          [
+            5986,
+            3564
+          ],
+          [
+            12837,
+            2636
+          ],
+          [
+            10384,
+            1981
+          ]
+        ],
+        "both_unit_blocks_nonzero": true,
+        "chosen_cross_block_pair": [
+          2,
+          6
+        ]
+      },
+      {
+        "p": 89209,
+        "ell": 892091,
+        "E": 10,
+        "xi": 1024,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          44606
+        ],
+        "raw_symbols_and_digits": [
+          [
+            176190,
+            31148
+          ],
+          [
+            494489,
+            64807
+          ],
+          [
+            752377,
+            4179
+          ],
+          [
+            437540,
+            87068
+          ],
+          [
+            76887,
+            83335
+          ]
+        ],
+        "both_unit_blocks_nonzero": true,
+        "chosen_cross_block_pair": [
+          2,
+          6
+        ]
+      }
+    ],
+    "p631_canonical_D2_is_zero": true,
+    "p631_source_unit_index_probe": [
+      6311,
+      1200
+    ],
+    "exact_unit_index_replay": {
+      "exact_unit_index_Bezout_identities": 1,
+      "full_unit_ranks": [
+        314
+      ],
+      "total_nontrivial_even_characters_certified": 314,
+      "Fourier_transform_or_gcd_search_used_in_replay": false
+    },
+    "p631_odd_space_zero_from_verified_full_unit_index": true,
+    "p631_original_odd_zero_cubic_window": [
+      157248,
+      398161
+    ],
+    "p631_previous_integer_relation_window_fails_here": true,
+    "p631_full_R_plus_class_certificate": {
+      "all_odd_sums_count": 315,
+      "counts_by_p_valuation": {
+        "0": 1,
+        "1": 312,
+        "2": 2
+      },
+      "all_mod_p_cubed_sums_nonzero": true,
+      "exceptional_sums_exponent_valuation_value": [
+        [
+          79,
+          2,
+          60520472
+        ],
+        [
+          225,
+          2,
+          106308987
+        ],
+        [
+          629,
+          0,
+          86411663
+        ]
+      ],
+      "full_odd_vector_little_endian_width_bytes": 4,
+      "full_odd_vector_sha256": "6ee1fd83e3deee4d0010a4a7ad5b14eab34d32d38b03d9638766e5690ca09d8d",
+      "all_irregular_sums_independently_checked_by_two_formulas": true,
+      "relative_class_number_p_valuation": 2,
+      "upper_bound_R_plus_dimension": 2,
+      "real_class_number_or_full_unit_index_used": false
+    },
+    "p631_both_cases_closed_relative_to_stated_foundations": true,
+    "p631_first_case_uses_proved_partial_Btop_necessary_condition": true,
+    "real_class_condition_used_only_in_this_recorded_branch": true,
+    "inherited_certificate_file": "integer_annihilator_localization_checks.json",
+    "inherited_certificate_sha256": "14e3b61713c945718604699988e66df3c69929ec0a10df4b1006a6e3c3ad22b8",
+    "new_continuous_exponent_range": false
+  },
+  "resolved_actual_frobenius_collision": {
+    "p": 37,
+    "rows": [
+      {
+        "ell": 2887,
+        "xi": 1136,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          32
+        ],
+        "raw_symbols_and_digits": [
+          [
+            2313,
+            28
+          ],
+          [
+            343,
+            6
+          ],
+          [
+            1136,
+            1
+          ],
+          [
+            950,
+            15
+          ],
+          [
+            1812,
+            36
+          ]
+        ],
+        "target_over_D2_power31": 34,
+        "D4_over_D2_power3": 14,
+        "D6_power7_over_D8_power5": 17,
+        "B_pair_trace_counts_before_Phi37_reduction": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          3,
+          2,
+          0,
+          4,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          4,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "B_pair_trace_after_Phi37_reduction": [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          2,
+          1,
+          -1,
+          3,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          3,
+          -1,
+          1,
+          2,
+          -1,
+          0,
+          0,
+          -1
+        ]
+      },
+      {
+        "ell": 3257,
+        "xi": 765,
+        "weights": [
+          2,
+          4,
+          6,
+          8,
+          32
+        ],
+        "raw_symbols_and_digits": [
+          [
+            3126,
+            5
+          ],
+          [
+            2455,
+            11
+          ],
+          [
+            1981,
+            20
+          ],
+          [
+            1981,
+            20
+          ],
+          [
+            2222,
+            2
+          ]
+        ],
+        "target_over_D2_power31": 34,
+        "D4_over_D2_power3": 14,
+        "D6_power7_over_D8_power5": 30,
+        "B_pair_trace_counts_before_Phi37_reduction": [
+          2,
+          1,
+          0,
+          2,
+          3,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          3,
+          2,
+          0,
+          1
+        ],
+        "B_pair_trace_after_Phi37_reduction": [
+          1,
+          0,
+          -1,
+          1,
+          2,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          2,
+          1,
+          -1
+        ]
+      }
+    ],
+    "old_target_A_matching_multiplier": 13,
+    "old_target_A_traces_all_conjugate": true,
+    "new_B_dense_actual_trace_distinguishes_pair": true,
+    "used_as_general_large_sieve_or_Hecke_mass_proof": false,
+    "used_as_descent_auxiliaries": false
+  },
+  "inherited_conditional_exponent_budget": {
+    "theta_input": "7/8",
+    "kappa_unproved_moment_input": "1/3",
+    "B": "1",
+    "tau": "1/100",
+    "eta_conditional": "1/50",
+    "low_zero_gap": "23/200",
+    "Hecke_high_zero_gap": "13/600",
+    "Dirichlet_gap_before_mesh_loss": "193/2400",
+    "Dirichlet_grid_intervals": 2500,
+    "worst_Dirichlet_grid_exponent": "-1001/12500",
+    "Mellin_decay_order": 300,
+    "high_tail_gap": "199/100",
+    "generic_prime_power_gap": "1/2",
+    "faithful_prime_power_gap_in_small_window": "3/2",
+    "generic_convexity_proves_proposed_moment": false,
+    "short_Dirichlet_detector_assumed": false,
+    "conditional_bridge_is_unconditional_FLT": false
+  },
+  "sparse_unit_subfamily_log_mass_bound_proved_in_companion_manuscript": true,
+  "pure_target_group_diluted_or_removed": false,
+  "dense_family_size_used_to_assert_statistical_independence": false,
+  "actual_analytically_continued_Hecke_values_computed": false,
+  "uniform_target_plus_dense_positive_log_mass_bound_proved": false,
+  "uniform_low_cost_odd_annihilator_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31",
+    "verify_unit_block_detector.py": "fdbbc2b88c8f67e1231a2d3194ca9c3e6c1fba3f15ab97bd46fcbd68d4e57814",
+    "INTEGER_ANNIHILATORS_AND_WEIGHTED_LOCALIZATION.md": "0202d55631dfe7732ef9d1df0b113dd2d7ac67decfe52b17692ecdd8cfa087da",
+    "integer_annihilator_localization_checks.json": "14e3b61713c945718604699988e66df3c69929ec0a10df4b1006a6e3c3ad22b8",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md": "b7d44f5ee9f2a1207d1c9f486a925c91243619abd1a8d4a586b8d7cc331c6d78",
+    "split_auxiliary_unit_index_witnesses.json": "8c8e5bc3626c884deaad4ea3597e42a30f3e54ff2dc49c2e716a0f66193f782d",
+    "verify_split_auxiliary_two_moments.py": "c223c936203516ba014d76a82dcaf32ab2172f30dfd333d535a6f2d100b0455a",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md": "34b2628c5dc660623d1e26647bfde6272c9736d2eb68933b5b18d268b1b4bd27",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b",
+    "verify_gaussian_moment_detector.py": "0109f40bef971ff0aff3f49bc9f7c5dedbd5a339c8b8f069e8e2ef67cfb34856",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276"
+  }
+}

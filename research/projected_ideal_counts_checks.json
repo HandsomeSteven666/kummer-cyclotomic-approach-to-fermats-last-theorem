@@ -1,0 +1,2721 @@
+{
+  "fresh_actual_ideal_enumeration": {
+    "p": 37,
+    "norm_bound": 100000,
+    "all_p_coprime_integral_ideals": 13447,
+    "prime_ideals": 9522,
+    "two_prime_factor_ideals_including_squares": 3924,
+    "rational_norm_blocks": 270,
+    "nonsplit_primes": [
+      {
+        "ell": 73,
+        "f": 2,
+        "prime_ideal_norm": 5329,
+        "prime_ideal_multiplicity": 18
+      }
+    ],
+    "fresh_symbol_samples": [
+      {
+        "ell": 149,
+        "xi": 16,
+        "D2": 33,
+        "D4": 35
+      },
+      {
+        "ell": 223,
+        "xi": 60,
+        "D2": 7,
+        "D4": 13
+      },
+      {
+        "ell": 21017,
+        "xi": 2389,
+        "D2": 0,
+        "D4": 0
+      }
+    ]
+  },
+  "actual_ordinary_prefix_profiles": {
+    "all_norm_endpoint_profiles": [
+      {
+        "endpoint": 149,
+        "nonbaseline_ideals": 36,
+        "full_count_mean_square": "419/12",
+        "common_count_mean": "1/36",
+        "centered_count_variance": "45251/1296",
+        "faithful_u2_axis_count": "-1",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 223,
+        "nonbaseline_ideals": 72,
+        "full_count_mean_square": "628/9",
+        "common_count_mean": "1/18",
+        "centered_count_variance": "22607/324",
+        "faithful_u2_axis_count": "-2",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 593,
+        "nonbaseline_ideals": 108,
+        "full_count_mean_square": "1181/12",
+        "common_count_mean": "1/12",
+        "centered_count_variance": "14171/144",
+        "faithful_u2_axis_count": "-3",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 1259,
+        "nonbaseline_ideals": 144,
+        "full_count_mean_square": "799/6",
+        "common_count_mean": "1/9",
+        "centered_count_variance": "21571/162",
+        "faithful_u2_axis_count": "-4",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 1481,
+        "nonbaseline_ideals": 180,
+        "full_count_mean_square": "5599/36",
+        "common_count_mean": "5/36",
+        "centered_count_variance": "201539/1296",
+        "faithful_u2_axis_count": "-5",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 1777,
+        "nonbaseline_ideals": 216,
+        "full_count_mean_square": "515/3",
+        "common_count_mean": "1/6",
+        "centered_count_variance": "6179/36",
+        "faithful_u2_axis_count": "-6",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 1999,
+        "nonbaseline_ideals": 252,
+        "full_count_mean_square": "2401/12",
+        "common_count_mean": "7/36",
+        "centered_count_variance": "259259/1296",
+        "faithful_u2_axis_count": "-7",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 2221,
+        "nonbaseline_ideals": 288,
+        "full_count_mean_square": "3779/18",
+        "common_count_mean": "2/9",
+        "centered_count_variance": "34003/162",
+        "faithful_u2_axis_count": "-8",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 2591,
+        "nonbaseline_ideals": 324,
+        "full_count_mean_square": "2563/12",
+        "common_count_mean": "1/4",
+        "centered_count_variance": "10249/48",
+        "faithful_u2_axis_count": "-9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 2887,
+        "nonbaseline_ideals": 360,
+        "full_count_mean_square": "1451/6",
+        "common_count_mean": "5/18",
+        "centered_count_variance": "78329/324",
+        "faithful_u2_axis_count": "-10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 3109,
+        "nonbaseline_ideals": 396,
+        "full_count_mean_square": "9499/36",
+        "common_count_mean": "11/36",
+        "centered_count_variance": "341843/1296",
+        "faithful_u2_axis_count": "-11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 3257,
+        "nonbaseline_ideals": 432,
+        "full_count_mean_square": "6403/18",
+        "common_count_mean": "1/3",
+        "centered_count_variance": "6401/18",
+        "faithful_u2_axis_count": "-12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 3331,
+        "nonbaseline_ideals": 468,
+        "full_count_mean_square": "15889/36",
+        "common_count_mean": "13/36",
+        "centered_count_variance": "571835/1296",
+        "faithful_u2_axis_count": "-13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 3701,
+        "nonbaseline_ideals": 504,
+        "full_count_mean_square": "9707/18",
+        "common_count_mean": "7/18",
+        "centered_count_variance": "174677/324",
+        "faithful_u2_axis_count": "-14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 3923,
+        "nonbaseline_ideals": 540,
+        "full_count_mean_square": "6437/12",
+        "common_count_mean": "5/12",
+        "centered_count_variance": "77219/144",
+        "faithful_u2_axis_count": "-15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 4219,
+        "nonbaseline_ideals": 576,
+        "full_count_mean_square": "10861/18",
+        "common_count_mean": "4/9",
+        "centered_count_variance": "97717/162",
+        "faithful_u2_axis_count": "-16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 4441,
+        "nonbaseline_ideals": 612,
+        "full_count_mean_square": "7427/12",
+        "common_count_mean": "17/36",
+        "centered_count_variance": "801827/1296",
+        "faithful_u2_axis_count": "-17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 4663,
+        "nonbaseline_ideals": 648,
+        "full_count_mean_square": "5432/9",
+        "common_count_mean": "1/2",
+        "centered_count_variance": "21719/36",
+        "faithful_u2_axis_count": "-18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 5107,
+        "nonbaseline_ideals": 684,
+        "full_count_mean_square": "21839/36",
+        "common_count_mean": "19/36",
+        "centered_count_variance": "785843/1296",
+        "faithful_u2_axis_count": "-19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 5329,
+        "nonbaseline_ideals": 702,
+        "full_count_mean_square": "34187/36",
+        "common_count_mean": "667/36",
+        "centered_count_variance": "785843/1296",
+        "faithful_u2_axis_count": "-1",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 5477,
+        "nonbaseline_ideals": 738,
+        "full_count_mean_square": "5759/6",
+        "common_count_mean": "167/9",
+        "centered_count_variance": "99715/162",
+        "faithful_u2_axis_count": "-2",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 6143,
+        "nonbaseline_ideals": 774,
+        "full_count_mean_square": "36547/36",
+        "common_count_mean": "223/12",
+        "centered_count_variance": "32153/48",
+        "faithful_u2_axis_count": "-3",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 6217,
+        "nonbaseline_ideals": 810,
+        "full_count_mean_square": "3193/3",
+        "common_count_mean": "335/18",
+        "centered_count_variance": "232619/324",
+        "faithful_u2_axis_count": "-4",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 6661,
+        "nonbaseline_ideals": 846,
+        "full_count_mean_square": "38233/36",
+        "common_count_mean": "671/36",
+        "centered_count_variance": "926147/1296",
+        "faithful_u2_axis_count": "-5",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 6883,
+        "nonbaseline_ideals": 882,
+        "full_count_mean_square": "21701/18",
+        "common_count_mean": "56/3",
+        "centered_count_variance": "5143/6",
+        "faithful_u2_axis_count": "-6",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 7253,
+        "nonbaseline_ideals": 918,
+        "full_count_mean_square": "42871/36",
+        "common_count_mean": "673/36",
+        "centered_count_variance": "1090427/1296",
+        "faithful_u2_axis_count": "-7",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 7549,
+        "nonbaseline_ideals": 954,
+        "full_count_mean_square": "22871/18",
+        "common_count_mean": "337/18",
+        "centered_count_variance": "298109/324",
+        "faithful_u2_axis_count": "-8",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 7919,
+        "nonbaseline_ideals": 990,
+        "full_count_mean_square": "50017/36",
+        "common_count_mean": "75/4",
+        "centered_count_variance": "149443/144",
+        "faithful_u2_axis_count": "-9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 7993,
+        "nonbaseline_ideals": 1026,
+        "full_count_mean_square": "8555/6",
+        "common_count_mean": "169/9",
+        "centered_count_variance": "173863/162",
+        "faithful_u2_axis_count": "-10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 8363,
+        "nonbaseline_ideals": 1062,
+        "full_count_mean_square": "55157/36",
+        "common_count_mean": "677/36",
+        "centered_count_variance": "1527323/1296",
+        "faithful_u2_axis_count": "-11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 8807,
+        "nonbaseline_ideals": 1098,
+        "full_count_mean_square": "14690/9",
+        "common_count_mean": "113/6",
+        "centered_count_variance": "45991/36",
+        "faithful_u2_axis_count": "-12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 9029,
+        "nonbaseline_ideals": 1134,
+        "full_count_mean_square": "64877/36",
+        "common_count_mean": "679/36",
+        "centered_count_variance": "1874531/1296",
+        "faithful_u2_axis_count": "-13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 9103,
+        "nonbaseline_ideals": 1170,
+        "full_count_mean_square": "16712/9",
+        "common_count_mean": "170/9",
+        "centered_count_variance": "121508/81",
+        "faithful_u2_axis_count": "-14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 9473,
+        "nonbaseline_ideals": 1206,
+        "full_count_mean_square": "64525/36",
+        "common_count_mean": "227/12",
+        "centered_count_variance": "68857/48",
+        "faithful_u2_axis_count": "-15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 9547,
+        "nonbaseline_ideals": 1242,
+        "full_count_mean_square": "5393/3",
+        "common_count_mean": "341/18",
+        "centered_count_variance": "466163/324",
+        "faithful_u2_axis_count": "-16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 9769,
+        "nonbaseline_ideals": 1278,
+        "full_count_mean_square": "69197/36",
+        "common_count_mean": "683/36",
+        "centered_count_variance": "2024603/1296",
+        "faithful_u2_axis_count": "-17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 10139,
+        "nonbaseline_ideals": 1314,
+        "full_count_mean_square": "17975/9",
+        "common_count_mean": "19",
+        "centered_count_variance": "14726/9",
+        "faithful_u2_axis_count": "-18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 10657,
+        "nonbaseline_ideals": 1350,
+        "full_count_mean_square": "17642/9",
+        "common_count_mean": "18",
+        "centered_count_variance": "14726/9",
+        "faithful_u2_axis_count": "-19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 11027,
+        "nonbaseline_ideals": 1386,
+        "full_count_mean_square": "70307/36",
+        "common_count_mean": "649/36",
+        "centered_count_variance": "2109851/1296",
+        "faithful_u2_axis_count": "-20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 11471,
+        "nonbaseline_ideals": 1422,
+        "full_count_mean_square": "1995",
+        "common_count_mean": "325/18",
+        "centered_count_variance": "540755/324",
+        "faithful_u2_axis_count": "-21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 12211,
+        "nonbaseline_ideals": 1458,
+        "full_count_mean_square": "74071/36",
+        "common_count_mean": "217/12",
+        "centered_count_variance": "83065/48",
+        "faithful_u2_axis_count": "-22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 12433,
+        "nonbaseline_ideals": 1494,
+        "full_count_mean_square": "35311/18",
+        "common_count_mean": "163/9",
+        "centered_count_variance": "264661/162",
+        "faithful_u2_axis_count": "-23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 13099,
+        "nonbaseline_ideals": 1530,
+        "full_count_mean_square": "69169/36",
+        "common_count_mean": "653/36",
+        "centered_count_variance": "2063675/1296",
+        "faithful_u2_axis_count": "-24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 13469,
+        "nonbaseline_ideals": 1566,
+        "full_count_mean_square": "16873/9",
+        "common_count_mean": "109/6",
+        "centered_count_variance": "6179/4",
+        "faithful_u2_axis_count": "-25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 13691,
+        "nonbaseline_ideals": 1602,
+        "full_count_mean_square": "72029/36",
+        "common_count_mean": "655/36",
+        "centered_count_variance": "2164019/1296",
+        "faithful_u2_axis_count": "-26",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 13913,
+        "nonbaseline_ideals": 1638,
+        "full_count_mean_square": "6220/3",
+        "common_count_mean": "164/9",
+        "centered_count_variance": "141044/81",
+        "faithful_u2_axis_count": "-27",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 14431,
+        "nonbaseline_ideals": 1674,
+        "full_count_mean_square": "18341/9",
+        "common_count_mean": "155/9",
+        "centered_count_variance": "141044/81",
+        "faithful_u2_axis_count": "-28",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 14653,
+        "nonbaseline_ideals": 1710,
+        "full_count_mean_square": "24337/12",
+        "common_count_mean": "69/4",
+        "centered_count_variance": "83065/48",
+        "faithful_u2_axis_count": "-29",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 15319,
+        "nonbaseline_ideals": 1746,
+        "full_count_mean_square": "18460/9",
+        "common_count_mean": "311/18",
+        "centered_count_variance": "567839/324",
+        "faithful_u2_axis_count": "-30",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 15467,
+        "nonbaseline_ideals": 1782,
+        "full_count_mean_square": "24223/12",
+        "common_count_mean": "623/36",
+        "centered_count_variance": "2227955/1296",
+        "faithful_u2_axis_count": "-31",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 15541,
+        "nonbaseline_ideals": 1818,
+        "full_count_mean_square": "35267/18",
+        "common_count_mean": "52/3",
+        "centered_count_variance": "9953/6",
+        "faithful_u2_axis_count": "-32",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 16651,
+        "nonbaseline_ideals": 1854,
+        "full_count_mean_square": "73651/36",
+        "common_count_mean": "625/36",
+        "centered_count_variance": "2260811/1296",
+        "faithful_u2_axis_count": "-33",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 17021,
+        "nonbaseline_ideals": 1890,
+        "full_count_mean_square": "39271/18",
+        "common_count_mean": "313/18",
+        "centered_count_variance": "608909/324",
+        "faithful_u2_axis_count": "-34",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 17317,
+        "nonbaseline_ideals": 1926,
+        "full_count_mean_square": "27539/12",
+        "common_count_mean": "209/12",
+        "centered_count_variance": "286787/144",
+        "faithful_u2_axis_count": "-35",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 17539,
+        "nonbaseline_ideals": 1962,
+        "full_count_mean_square": "44603/18",
+        "common_count_mean": "157/9",
+        "centered_count_variance": "352129/162",
+        "faithful_u2_axis_count": "-36",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 17761,
+        "nonbaseline_ideals": 1998,
+        "full_count_mean_square": "29785/12",
+        "common_count_mean": "629/36",
+        "centered_count_variance": "2821139/1296",
+        "faithful_u2_axis_count": "-37",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 17909,
+        "nonbaseline_ideals": 2034,
+        "full_count_mean_square": "23689/9",
+        "common_count_mean": "35/2",
+        "centered_count_variance": "83731/36",
+        "faithful_u2_axis_count": "-38",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 18131,
+        "nonbaseline_ideals": 2070,
+        "full_count_mean_square": "34051/12",
+        "common_count_mean": "631/36",
+        "centered_count_variance": "3279347/1296",
+        "faithful_u2_axis_count": "-39",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 18353,
+        "nonbaseline_ideals": 2106,
+        "full_count_mean_square": "2710",
+        "common_count_mean": "158/9",
+        "centered_count_variance": "194546/81",
+        "faithful_u2_axis_count": "-40",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 18427,
+        "nonbaseline_ideals": 2142,
+        "full_count_mean_square": "99995/36",
+        "common_count_mean": "211/12",
+        "centered_count_variance": "355459/144",
+        "faithful_u2_axis_count": "-41",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 18797,
+        "nonbaseline_ideals": 2178,
+        "full_count_mean_square": "26236/9",
+        "common_count_mean": "317/18",
+        "centered_count_variance": "844007/324",
+        "faithful_u2_axis_count": "-42",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 19463,
+        "nonbaseline_ideals": 2214,
+        "full_count_mean_square": "11577/4",
+        "common_count_mean": "635/36",
+        "centered_count_variance": "3347723/1296",
+        "faithful_u2_axis_count": "-43",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 19759,
+        "nonbaseline_ideals": 2250,
+        "full_count_mean_square": "25120/9",
+        "common_count_mean": "53/3",
+        "centered_count_variance": "2479",
+        "faithful_u2_axis_count": "-44",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 20129,
+        "nonbaseline_ideals": 2286,
+        "full_count_mean_square": "33143/12",
+        "common_count_mean": "637/36",
+        "centered_count_variance": "3173675/1296",
+        "faithful_u2_axis_count": "-45",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 21017,
+        "nonbaseline_ideals": 2322,
+        "full_count_mean_square": "63983/12",
+        "common_count_mean": "1933/36",
+        "centered_count_variance": "3173675/1296",
+        "faithful_u2_axis_count": "-9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 21313,
+        "nonbaseline_ideals": 2358,
+        "full_count_mean_square": "96779/18",
+        "common_count_mean": "967/18",
+        "centered_count_variance": "806933/324",
+        "faithful_u2_axis_count": "-10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 21683,
+        "nonbaseline_ideals": 2394,
+        "full_count_mean_square": "64759/12",
+        "common_count_mean": "215/4",
+        "centered_count_variance": "120361/48",
+        "faithful_u2_axis_count": "-11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 21757,
+        "nonbaseline_ideals": 2430,
+        "full_count_mean_square": "96461/18",
+        "common_count_mean": "484/9",
+        "centered_count_variance": "399637/162",
+        "faithful_u2_axis_count": "-12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 22201,
+        "nonbaseline_ideals": 3096,
+        "full_count_mean_square": "290861/36",
+        "common_count_mean": "285/4",
+        "centered_count_variance": "432419/144",
+        "faithful_u2_axis_count": "-12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 22349,
+        "nonbaseline_ideals": 3132,
+        "full_count_mean_square": "143975/18",
+        "common_count_mean": "1283/18",
+        "centered_count_variance": "945461/324",
+        "faithful_u2_axis_count": "-13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 22571,
+        "nonbaseline_ideals": 3168,
+        "full_count_mean_square": "293251/36",
+        "common_count_mean": "2567/36",
+        "centered_count_variance": "3967547/1296",
+        "faithful_u2_axis_count": "-14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 23311,
+        "nonbaseline_ideals": 3204,
+        "full_count_mean_square": "73250/9",
+        "common_count_mean": "214/3",
+        "centered_count_variance": "27454/9",
+        "faithful_u2_axis_count": "-15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 23459,
+        "nonbaseline_ideals": 3240,
+        "full_count_mean_square": "289861/36",
+        "common_count_mean": "2569/36",
+        "centered_count_variance": "3835235/1296",
+        "faithful_u2_axis_count": "-16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 23977,
+        "nonbaseline_ideals": 3276,
+        "full_count_mean_square": "143323/18",
+        "common_count_mean": "1285/18",
+        "centered_count_variance": "928589/324",
+        "faithful_u2_axis_count": "-17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 24421,
+        "nonbaseline_ideals": 3312,
+        "full_count_mean_square": "294455/36",
+        "common_count_mean": "857/12",
+        "centered_count_variance": "443371/144",
+        "faithful_u2_axis_count": "-18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 25013,
+        "nonbaseline_ideals": 3348,
+        "full_count_mean_square": "48971/6",
+        "common_count_mean": "643/9",
+        "centered_count_variance": "495319/162",
+        "faithful_u2_axis_count": "-19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 25087,
+        "nonbaseline_ideals": 3384,
+        "full_count_mean_square": "32569/4",
+        "common_count_mean": "2573/36",
+        "centered_count_variance": "3932027/1296",
+        "faithful_u2_axis_count": "-20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 25309,
+        "nonbaseline_ideals": 3420,
+        "full_count_mean_square": "25262/3",
+        "common_count_mean": "143/2",
+        "centered_count_variance": "39701/12",
+        "faithful_u2_axis_count": "-21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 25457,
+        "nonbaseline_ideals": 3456,
+        "full_count_mean_square": "307985/36",
+        "common_count_mean": "2575/36",
+        "centered_count_variance": "4456835/1296",
+        "faithful_u2_axis_count": "-22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 25679,
+        "nonbaseline_ideals": 3492,
+        "full_count_mean_square": "77392/9",
+        "common_count_mean": "644/9",
+        "centered_count_variance": "281792/81",
+        "faithful_u2_axis_count": "-23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 26641,
+        "nonbaseline_ideals": 3528,
+        "full_count_mean_square": "308707/36",
+        "common_count_mean": "859/12",
+        "centered_count_variance": "165649/48",
+        "faithful_u2_axis_count": "-24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 26863,
+        "nonbaseline_ideals": 3564,
+        "full_count_mean_square": "8469",
+        "common_count_mean": "1289/18",
+        "centered_count_variance": "1082435/324",
+        "faithful_u2_axis_count": "-25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 27011,
+        "nonbaseline_ideals": 3600,
+        "full_count_mean_square": "101167/12",
+        "common_count_mean": "2579/36",
+        "centered_count_variance": "4274795/1296",
+        "faithful_u2_axis_count": "-26",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 27529,
+        "nonbaseline_ideals": 3636,
+        "full_count_mean_square": "150947/18",
+        "common_count_mean": "215/3",
+        "centered_count_variance": "19499/6",
+        "faithful_u2_axis_count": "-27",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 27751,
+        "nonbaseline_ideals": 3672,
+        "full_count_mean_square": "311533/36",
+        "common_count_mean": "2581/36",
+        "centered_count_variance": "4553627/1296",
+        "faithful_u2_axis_count": "-28",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 29009,
+        "nonbaseline_ideals": 3708,
+        "full_count_mean_square": "78350/9",
+        "common_count_mean": "1291/18",
+        "centered_count_variance": "1153919/324",
+        "faithful_u2_axis_count": "-29",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 29231,
+        "nonbaseline_ideals": 3744,
+        "full_count_mean_square": "311861/36",
+        "common_count_mean": "287/4",
+        "centered_count_variance": "506123/144",
+        "faithful_u2_axis_count": "-30",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 29453,
+        "nonbaseline_ideals": 3780,
+        "full_count_mean_square": "76322/9",
+        "common_count_mean": "646/9",
+        "centered_count_variance": "269582/81",
+        "faithful_u2_axis_count": "-31",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 29527,
+        "nonbaseline_ideals": 3816,
+        "full_count_mean_square": "309443/36",
+        "common_count_mean": "2585/36",
+        "centered_count_variance": "4457723/1296",
+        "faithful_u2_axis_count": "-32",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 30119,
+        "nonbaseline_ideals": 3852,
+        "full_count_mean_square": "76919/9",
+        "common_count_mean": "431/6",
+        "centered_count_variance": "121915/36",
+        "faithful_u2_axis_count": "-33",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 30341,
+        "nonbaseline_ideals": 3888,
+        "full_count_mean_square": "308423/36",
+        "common_count_mean": "2587/36",
+        "centered_count_variance": "4410659/1296",
+        "faithful_u2_axis_count": "-34",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 30637,
+        "nonbaseline_ideals": 3924,
+        "full_count_mean_square": "77921/9",
+        "common_count_mean": "647/9",
+        "centered_count_variance": "282680/81",
+        "faithful_u2_axis_count": "-35",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 30859,
+        "nonbaseline_ideals": 3960,
+        "full_count_mean_square": "77783/9",
+        "common_count_mean": "638/9",
+        "centered_count_variance": "293003/81",
+        "faithful_u2_axis_count": "1",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 31081,
+        "nonbaseline_ideals": 3996,
+        "full_count_mean_square": "322825/36",
+        "common_count_mean": "851/12",
+        "centered_count_variance": "63011/16",
+        "faithful_u2_axis_count": "0",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 32117,
+        "nonbaseline_ideals": 4032,
+        "full_count_mean_square": "81520/9",
+        "common_count_mean": "1277/18",
+        "centered_count_variance": "1303991/324",
+        "faithful_u2_axis_count": "-1",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 32191,
+        "nonbaseline_ideals": 4068,
+        "full_count_mean_square": "108199/12",
+        "common_count_mean": "2555/36",
+        "centered_count_variance": "5157467/1296",
+        "faithful_u2_axis_count": "-2",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 32413,
+        "nonbaseline_ideals": 4104,
+        "full_count_mean_square": "81407/9",
+        "common_count_mean": "71",
+        "centered_count_variance": "36038/9",
+        "faithful_u2_axis_count": "-3",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 32561,
+        "nonbaseline_ideals": 4140,
+        "full_count_mean_square": "325991/36",
+        "common_count_mean": "2557/36",
+        "centered_count_variance": "5197427/1296",
+        "faithful_u2_axis_count": "-4",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 32783,
+        "nonbaseline_ideals": 4176,
+        "full_count_mean_square": "54355/6",
+        "common_count_mean": "1279/18",
+        "centered_count_variance": "1299329/324",
+        "faithful_u2_axis_count": "-5",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 33227,
+        "nonbaseline_ideals": 5472,
+        "full_count_mean_square": "317185/36",
+        "common_count_mean": "2557/36",
+        "centered_count_variance": "4880411/1296",
+        "faithful_u2_axis_count": "-4",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 33301,
+        "nonbaseline_ideals": 5508,
+        "full_count_mean_square": "77407/9",
+        "common_count_mean": "1279/18",
+        "centered_count_variance": "1150811/324",
+        "faithful_u2_axis_count": "-5",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 33893,
+        "nonbaseline_ideals": 5544,
+        "full_count_mean_square": "35035/4",
+        "common_count_mean": "853/12",
+        "centered_count_variance": "533651/144",
+        "faithful_u2_axis_count": "-6",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 33967,
+        "nonbaseline_ideals": 5580,
+        "full_count_mean_square": "159205/18",
+        "common_count_mean": "640/9",
+        "centered_count_variance": "613645/162",
+        "faithful_u2_axis_count": "-7",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 34337,
+        "nonbaseline_ideals": 5616,
+        "full_count_mean_square": "321133/36",
+        "common_count_mean": "2561/36",
+        "centered_count_variance": "5002067/1296",
+        "faithful_u2_axis_count": "-8",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 34781,
+        "nonbaseline_ideals": 5652,
+        "full_count_mean_square": "80908/9",
+        "common_count_mean": "427/6",
+        "centered_count_variance": "47101/12",
+        "faithful_u2_axis_count": "-9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 35447,
+        "nonbaseline_ideals": 5688,
+        "full_count_mean_square": "321023/36",
+        "common_count_mean": "2563/36",
+        "centered_count_variance": "4987859/1296",
+        "faithful_u2_axis_count": "-10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 35521,
+        "nonbaseline_ideals": 5724,
+        "full_count_mean_square": "82193/9",
+        "common_count_mean": "641/9",
+        "centered_count_variance": "328856/81",
+        "faithful_u2_axis_count": "-11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 36187,
+        "nonbaseline_ideals": 5760,
+        "full_count_mean_square": "333559/36",
+        "common_count_mean": "285/4",
+        "centered_count_variance": "603211/144",
+        "faithful_u2_axis_count": "-12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 36779,
+        "nonbaseline_ideals": 5796,
+        "full_count_mean_square": "83846/9",
+        "common_count_mean": "1283/18",
+        "centered_count_variance": "1372367/324",
+        "faithful_u2_axis_count": "-13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 37223,
+        "nonbaseline_ideals": 5832,
+        "full_count_mean_square": "342461/36",
+        "common_count_mean": "2567/36",
+        "centered_count_variance": "5739107/1296",
+        "faithful_u2_axis_count": "-14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 37889,
+        "nonbaseline_ideals": 5868,
+        "full_count_mean_square": "58219/6",
+        "common_count_mean": "214/3",
+        "centered_count_variance": "83065/18",
+        "faithful_u2_axis_count": "-15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 37963,
+        "nonbaseline_ideals": 5904,
+        "full_count_mean_square": "38801/4",
+        "common_count_mean": "2569/36",
+        "centered_count_variance": "5971763/1296",
+        "faithful_u2_axis_count": "-16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 38333,
+        "nonbaseline_ideals": 5940,
+        "full_count_mean_square": "29986/3",
+        "common_count_mean": "1285/18",
+        "centered_count_variance": "1587263/324",
+        "faithful_u2_axis_count": "-17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 38629,
+        "nonbaseline_ideals": 5976,
+        "full_count_mean_square": "118255/12",
+        "common_count_mean": "857/12",
+        "centered_count_variance": "684611/144",
+        "faithful_u2_axis_count": "-18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 38851,
+        "nonbaseline_ideals": 6012,
+        "full_count_mean_square": "174737/18",
+        "common_count_mean": "643/9",
+        "centered_count_variance": "745735/162",
+        "faithful_u2_axis_count": "-19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 39443,
+        "nonbaseline_ideals": 6048,
+        "full_count_mean_square": "117391/12",
+        "common_count_mean": "2573/36",
+        "centered_count_variance": "6057899/1296",
+        "faithful_u2_axis_count": "-20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 39887,
+        "nonbaseline_ideals": 6084,
+        "full_count_mean_square": "20085/2",
+        "common_count_mean": "143/2",
+        "centered_count_variance": "19721/4",
+        "faithful_u2_axis_count": "-21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 40627,
+        "nonbaseline_ideals": 6120,
+        "full_count_mean_square": "358231/36",
+        "common_count_mean": "2575/36",
+        "centered_count_variance": "6265691/1296",
+        "faithful_u2_axis_count": "-22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 40849,
+        "nonbaseline_ideals": 6156,
+        "full_count_mean_square": "178723/18",
+        "common_count_mean": "644/9",
+        "centered_count_variance": "779035/162",
+        "faithful_u2_axis_count": "-23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 41737,
+        "nonbaseline_ideals": 6192,
+        "full_count_mean_square": "121279/12",
+        "common_count_mean": "859/12",
+        "centered_count_variance": "717467/144",
+        "faithful_u2_axis_count": "-24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 41959,
+        "nonbaseline_ideals": 6228,
+        "full_count_mean_square": "92945/9",
+        "common_count_mean": "1289/18",
+        "centered_count_variance": "1684499/324",
+        "faithful_u2_axis_count": "-25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 42181,
+        "nonbaseline_ideals": 6264,
+        "full_count_mean_square": "125069/12",
+        "common_count_mean": "2579/36",
+        "centered_count_variance": "6856211/1296",
+        "faithful_u2_axis_count": "-26",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 42403,
+        "nonbaseline_ideals": 6300,
+        "full_count_mean_square": "96656/9",
+        "common_count_mean": "215/3",
+        "centered_count_variance": "50431/9",
+        "faithful_u2_axis_count": "-27",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 42773,
+        "nonbaseline_ideals": 6336,
+        "full_count_mean_square": "95375/9",
+        "common_count_mean": "212/3",
+        "centered_count_variance": "50431/9",
+        "faithful_u2_axis_count": "-28",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 43291,
+        "nonbaseline_ideals": 6372,
+        "full_count_mean_square": "377743/36",
+        "common_count_mean": "2545/36",
+        "centered_count_variance": "7121723/1296",
+        "faithful_u2_axis_count": "-29",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 43661,
+        "nonbaseline_ideals": 6408,
+        "full_count_mean_square": "192727/18",
+        "common_count_mean": "1273/18",
+        "centered_count_variance": "1848557/324",
+        "faithful_u2_axis_count": "-30",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 44179,
+        "nonbaseline_ideals": 6444,
+        "full_count_mean_square": "384727/36",
+        "common_count_mean": "283/4",
+        "centered_count_variance": "818107/144",
+        "faithful_u2_axis_count": "-31",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 44549,
+        "nonbaseline_ideals": 6480,
+        "full_count_mean_square": "193109/18",
+        "common_count_mean": "637/9",
+        "centered_count_variance": "926443/162",
+        "faithful_u2_axis_count": "-32",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 44623,
+        "nonbaseline_ideals": 6516,
+        "full_count_mean_square": "128249/12",
+        "common_count_mean": "2549/36",
+        "centered_count_variance": "7353491/1296",
+        "faithful_u2_axis_count": "-33",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 44771,
+        "nonbaseline_ideals": 6552,
+        "full_count_mean_square": "95948/9",
+        "common_count_mean": "425/6",
+        "centered_count_variance": "203167/36",
+        "faithful_u2_axis_count": "-34",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 45289,
+        "nonbaseline_ideals": 6588,
+        "full_count_mean_square": "381281/36",
+        "common_count_mean": "2551/36",
+        "centered_count_variance": "7218515/1296",
+        "faithful_u2_axis_count": "-35",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 45659,
+        "nonbaseline_ideals": 6624,
+        "full_count_mean_square": "186535/18",
+        "common_count_mean": "638/9",
+        "centered_count_variance": "864727/162",
+        "faithful_u2_axis_count": "-36",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 46103,
+        "nonbaseline_ideals": 6660,
+        "full_count_mean_square": "125615/12",
+        "common_count_mean": "851/12",
+        "centered_count_variance": "783179/144",
+        "faithful_u2_axis_count": "-37",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 46399,
+        "nonbaseline_ideals": 6696,
+        "full_count_mean_square": "185573/18",
+        "common_count_mean": "1277/18",
+        "centered_count_variance": "1709585/324",
+        "faithful_u2_axis_count": "-38",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 46769,
+        "nonbaseline_ideals": 6732,
+        "full_count_mean_square": "123073/12",
+        "common_count_mean": "2555/36",
+        "centered_count_variance": "6763859/1296",
+        "faithful_u2_axis_count": "-39",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 47287,
+        "nonbaseline_ideals": 6768,
+        "full_count_mean_square": "30589/3",
+        "common_count_mean": "71",
+        "centered_count_variance": "15466/3",
+        "faithful_u2_axis_count": "-40",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 47657,
+        "nonbaseline_ideals": 6804,
+        "full_count_mean_square": "364693/36",
+        "common_count_mean": "2557/36",
+        "centered_count_variance": "6590699/1296",
+        "faithful_u2_axis_count": "-41",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 48397,
+        "nonbaseline_ideals": 6840,
+        "full_count_mean_square": "183119/18",
+        "common_count_mean": "1279/18",
+        "centered_count_variance": "1660301/324",
+        "faithful_u2_axis_count": "-42",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 48619,
+        "nonbaseline_ideals": 6876,
+        "full_count_mean_square": "370297/36",
+        "common_count_mean": "853/12",
+        "centered_count_variance": "83731/16",
+        "faithful_u2_axis_count": "-43",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 48767,
+        "nonbaseline_ideals": 6912,
+        "full_count_mean_square": "60271/6",
+        "common_count_mean": "640/9",
+        "centered_count_variance": "808117/162",
+        "faithful_u2_axis_count": "-44",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 48989,
+        "nonbaseline_ideals": 6948,
+        "full_count_mean_square": "374635/36",
+        "common_count_mean": "2561/36",
+        "centered_count_variance": "6928139/1296",
+        "faithful_u2_axis_count": "-45",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 49211,
+        "nonbaseline_ideals": 6984,
+        "full_count_mean_square": "93007/9",
+        "common_count_mean": "427/6",
+        "centered_count_variance": "63233/12",
+        "faithful_u2_axis_count": "-46",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 49433,
+        "nonbaseline_ideals": 7020,
+        "full_count_mean_square": "371935/36",
+        "common_count_mean": "2563/36",
+        "centered_count_variance": "6820691/1296",
+        "faithful_u2_axis_count": "-47",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 49729,
+        "nonbaseline_ideals": 7686,
+        "full_count_mean_square": "244631/18",
+        "common_count_mean": "266/3",
+        "centered_count_variance": "34373/6",
+        "faithful_u2_axis_count": "-47",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 49877,
+        "nonbaseline_ideals": 7722,
+        "full_count_mean_square": "488279/36",
+        "common_count_mean": "3193/36",
+        "centered_count_variance": "7382795/1296",
+        "faithful_u2_axis_count": "-48",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 50321,
+        "nonbaseline_ideals": 7758,
+        "full_count_mean_square": "120140/9",
+        "common_count_mean": "1597/18",
+        "centered_count_variance": "1774631/324",
+        "faithful_u2_axis_count": "-49",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 50543,
+        "nonbaseline_ideals": 7794,
+        "full_count_mean_square": "53623/4",
+        "common_count_mean": "355/4",
+        "centered_count_variance": "88467/16",
+        "faithful_u2_axis_count": "-50",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 50839,
+        "nonbaseline_ideals": 7830,
+        "full_count_mean_square": "120349/9",
+        "common_count_mean": "799/9",
+        "centered_count_variance": "444740/81",
+        "faithful_u2_axis_count": "-51",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 51061,
+        "nonbaseline_ideals": 7866,
+        "full_count_mean_square": "53329/4",
+        "common_count_mean": "3197/36",
+        "centered_count_variance": "7057787/1296",
+        "faithful_u2_axis_count": "-52",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 51283,
+        "nonbaseline_ideals": 7902,
+        "full_count_mean_square": "80753/6",
+        "common_count_mean": "533/6",
+        "centered_count_variance": "200429/36",
+        "faithful_u2_axis_count": "-53",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 51431,
+        "nonbaseline_ideals": 7938,
+        "full_count_mean_square": "479305/36",
+        "common_count_mean": "3199/36",
+        "centered_count_variance": "7021379/1296",
+        "faithful_u2_axis_count": "-54",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 51949,
+        "nonbaseline_ideals": 7974,
+        "full_count_mean_square": "79607/6",
+        "common_count_mean": "800/9",
+        "centered_count_variance": "869389/162",
+        "faithful_u2_axis_count": "-55",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 52541,
+        "nonbaseline_ideals": 8010,
+        "full_count_mean_square": "483155/36",
+        "common_count_mean": "1067/12",
+        "centered_count_variance": "794131/144",
+        "faithful_u2_axis_count": "-56",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 52837,
+        "nonbaseline_ideals": 8046,
+        "full_count_mean_square": "119632/9",
+        "common_count_mean": "1601/18",
+        "centered_count_variance": "1743551/324",
+        "faithful_u2_axis_count": "-57",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 53281,
+        "nonbaseline_ideals": 8082,
+        "full_count_mean_square": "160951/12",
+        "common_count_mean": "3203/36",
+        "centered_count_variance": "7123499/1296",
+        "faithful_u2_axis_count": "-58",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 53503,
+        "nonbaseline_ideals": 8118,
+        "full_count_mean_square": "40450/3",
+        "common_count_mean": "89",
+        "centered_count_variance": "16687/3",
+        "faithful_u2_axis_count": "-59",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 54539,
+        "nonbaseline_ideals": 8154,
+        "full_count_mean_square": "489499/36",
+        "common_count_mean": "3205/36",
+        "centered_count_variance": "7349939/1296",
+        "faithful_u2_axis_count": "-60",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 54983,
+        "nonbaseline_ideals": 8190,
+        "full_count_mean_square": "82229/6",
+        "common_count_mean": "1603/18",
+        "centered_count_variance": "1870757/324",
+        "faithful_u2_axis_count": "-61",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 55057,
+        "nonbaseline_ideals": 8226,
+        "full_count_mean_square": "484741/36",
+        "common_count_mean": "1069/12",
+        "centered_count_variance": "88467/16",
+        "faithful_u2_axis_count": "-62",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 55501,
+        "nonbaseline_ideals": 8262,
+        "full_count_mean_square": "81349/6",
+        "common_count_mean": "802/9",
+        "centered_count_variance": "910015/162",
+        "faithful_u2_axis_count": "-63",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 55871,
+        "nonbaseline_ideals": 8298,
+        "full_count_mean_square": "165739/12",
+        "common_count_mean": "3209/36",
+        "centered_count_variance": "7602131/1296",
+        "faithful_u2_axis_count": "-64",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 56093,
+        "nonbaseline_ideals": 8334,
+        "full_count_mean_square": "126529/9",
+        "common_count_mean": "535/6",
+        "centered_count_variance": "73297/12",
+        "faithful_u2_axis_count": "-65",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 56167,
+        "nonbaseline_ideals": 8370,
+        "full_count_mean_square": "499991/36",
+        "common_count_mean": "3211/36",
+        "centered_count_variance": "7689155/1296",
+        "faithful_u2_axis_count": "-66",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 56611,
+        "nonbaseline_ideals": 8406,
+        "full_count_mean_square": "255701/18",
+        "common_count_mean": "803/9",
+        "centered_count_variance": "1011691/162",
+        "faithful_u2_axis_count": "-67",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 57203,
+        "nonbaseline_ideals": 8442,
+        "full_count_mean_square": "175109/12",
+        "common_count_mean": "357/4",
+        "centered_count_variance": "318089/48",
+        "faithful_u2_axis_count": "-68",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 57943,
+        "nonbaseline_ideals": 8478,
+        "full_count_mean_square": "14603",
+        "common_count_mean": "1607/18",
+        "centered_count_variance": "2148923/324",
+        "faithful_u2_axis_count": "-69",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 58313,
+        "nonbaseline_ideals": 8514,
+        "full_count_mean_square": "531193/36",
+        "common_count_mean": "3215/36",
+        "centered_count_variance": "8786723/1296",
+        "faithful_u2_axis_count": "-70",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 58757,
+        "nonbaseline_ideals": 8550,
+        "full_count_mean_square": "267043/18",
+        "common_count_mean": "268/3",
+        "centered_count_variance": "123395/18",
+        "faithful_u2_axis_count": "-71",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 58831,
+        "nonbaseline_ideals": 8586,
+        "full_count_mean_square": "542083/36",
+        "common_count_mean": "3217/36",
+        "centered_count_variance": "9165899/1296",
+        "faithful_u2_axis_count": "-72",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 58979,
+        "nonbaseline_ideals": 8622,
+        "full_count_mean_square": "135503/9",
+        "common_count_mean": "1609/18",
+        "centered_count_variance": "2289227/324",
+        "faithful_u2_axis_count": "-73",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 59053,
+        "nonbaseline_ideals": 8658,
+        "full_count_mean_square": "541717/36",
+        "common_count_mean": "1073/12",
+        "centered_count_variance": "338513/48",
+        "faithful_u2_axis_count": "-74",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 59497,
+        "nonbaseline_ideals": 8694,
+        "full_count_mean_square": "133949/9",
+        "common_count_mean": "805/9",
+        "centered_count_variance": "557516/81",
+        "faithful_u2_axis_count": "-75",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 60089,
+        "nonbaseline_ideals": 8730,
+        "full_count_mean_square": "177389/12",
+        "common_count_mean": "3221/36",
+        "centered_count_variance": "8783171/1296",
+        "faithful_u2_axis_count": "-76",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 60607,
+        "nonbaseline_ideals": 8766,
+        "full_count_mean_square": "132874/9",
+        "common_count_mean": "179/2",
+        "centered_count_variance": "243127/36",
+        "faithful_u2_axis_count": "-77",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 61051,
+        "nonbaseline_ideals": 8802,
+        "full_count_mean_square": "527641/36",
+        "common_count_mean": "3223/36",
+        "centered_count_variance": "8607347/1296",
+        "faithful_u2_axis_count": "-78",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 61643,
+        "nonbaseline_ideals": 8838,
+        "full_count_mean_square": "267257/18",
+        "common_count_mean": "806/9",
+        "centered_count_variance": "1106041/162",
+        "faithful_u2_axis_count": "-79",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 61717,
+        "nonbaseline_ideals": 8874,
+        "full_count_mean_square": "177995/12",
+        "common_count_mean": "1075/12",
+        "centered_count_variance": "980315/144",
+        "faithful_u2_axis_count": "-80",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 62383,
+        "nonbaseline_ideals": 8910,
+        "full_count_mean_square": "59063/4",
+        "common_count_mean": "1063/12",
+        "centered_count_variance": "996299/144",
+        "faithful_u2_axis_count": "-44",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 62753,
+        "nonbaseline_ideals": 8946,
+        "full_count_mean_square": "58901/4",
+        "common_count_mean": "1051/12",
+        "centered_count_variance": "1015835/144",
+        "faithful_u2_axis_count": "-8",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 62827,
+        "nonbaseline_ideals": 8982,
+        "full_count_mean_square": "44495/3",
+        "common_count_mean": "1577/18",
+        "centered_count_variance": "2318531/324",
+        "faithful_u2_axis_count": "-9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 63197,
+        "nonbaseline_ideals": 9018,
+        "full_count_mean_square": "538657/36",
+        "common_count_mean": "3155/36",
+        "centered_count_variance": "9437627/1296",
+        "faithful_u2_axis_count": "-10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 63419,
+        "nonbaseline_ideals": 9054,
+        "full_count_mean_square": "135140/9",
+        "common_count_mean": "263/3",
+        "centered_count_variance": "65971/9",
+        "faithful_u2_axis_count": "-11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 63493,
+        "nonbaseline_ideals": 9090,
+        "full_count_mean_square": "135236/9",
+        "common_count_mean": "260/3",
+        "centered_count_variance": "67636/9",
+        "faithful_u2_axis_count": "25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 63863,
+        "nonbaseline_ideals": 9126,
+        "full_count_mean_square": "177815/12",
+        "common_count_mean": "3121/36",
+        "centered_count_variance": "9463379/1296",
+        "faithful_u2_axis_count": "24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 64381,
+        "nonbaseline_ideals": 9162,
+        "full_count_mean_square": "264859/18",
+        "common_count_mean": "1561/18",
+        "centered_count_variance": "2330741/324",
+        "faithful_u2_axis_count": "23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 65269,
+        "nonbaseline_ideals": 9198,
+        "full_count_mean_square": "179005/12",
+        "common_count_mean": "347/4",
+        "centered_count_variance": "354793/48",
+        "faithful_u2_axis_count": "22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 65713,
+        "nonbaseline_ideals": 9234,
+        "full_count_mean_square": "271489/18",
+        "common_count_mean": "781/9",
+        "centered_count_variance": "1223479/162",
+        "faithful_u2_axis_count": "21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 66083,
+        "nonbaseline_ideals": 9270,
+        "full_count_mean_square": "540503/36",
+        "common_count_mean": "3125/36",
+        "centered_count_variance": "9692483/1296",
+        "faithful_u2_axis_count": "20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 66601,
+        "nonbaseline_ideals": 9306,
+        "full_count_mean_square": "270271/18",
+        "common_count_mean": "521/6",
+        "centered_count_variance": "269101/36",
+        "faithful_u2_axis_count": "19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 66749,
+        "nonbaseline_ideals": 9342,
+        "full_count_mean_square": "547535/36",
+        "common_count_mean": "3127/36",
+        "centered_count_variance": "9933131/1296",
+        "faithful_u2_axis_count": "18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 67489,
+        "nonbaseline_ideals": 9378,
+        "full_count_mean_square": "269567/18",
+        "common_count_mean": "782/9",
+        "centered_count_variance": "1203055/162",
+        "faithful_u2_axis_count": "17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 67933,
+        "nonbaseline_ideals": 9414,
+        "full_count_mean_square": "540425/36",
+        "common_count_mean": "1043/12",
+        "centered_count_variance": "1073851/144",
+        "faithful_u2_axis_count": "16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 68821,
+        "nonbaseline_ideals": 9450,
+        "full_count_mean_square": "276851/18",
+        "common_count_mean": "1565/18",
+        "centered_count_variance": "2534093/324",
+        "faithful_u2_axis_count": "15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 69191,
+        "nonbaseline_ideals": 9486,
+        "full_count_mean_square": "552029/36",
+        "common_count_mean": "3131/36",
+        "centered_count_variance": "10069883/1296",
+        "faithful_u2_axis_count": "14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 69709,
+        "nonbaseline_ideals": 9522,
+        "full_count_mean_square": "90443/6",
+        "common_count_mean": "87",
+        "centered_count_variance": "45029/6",
+        "faithful_u2_axis_count": "13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 69857,
+        "nonbaseline_ideals": 9558,
+        "full_count_mean_square": "557705/36",
+        "common_count_mean": "3133/36",
+        "centered_count_variance": "10261691/1296",
+        "faithful_u2_axis_count": "12",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 69931,
+        "nonbaseline_ideals": 9594,
+        "full_count_mean_square": "137656/9",
+        "common_count_mean": "1567/18",
+        "centered_count_variance": "2500127/324",
+        "faithful_u2_axis_count": "11",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 70079,
+        "nonbaseline_ideals": 9630,
+        "full_count_mean_square": "554197/36",
+        "common_count_mean": "1045/12",
+        "centered_count_variance": "374921/48",
+        "faithful_u2_axis_count": "10",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 71263,
+        "nonbaseline_ideals": 9666,
+        "full_count_mean_square": "137333/9",
+        "common_count_mean": "784/9",
+        "centered_count_variance": "621341/81",
+        "faithful_u2_axis_count": "9",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 71411,
+        "nonbaseline_ideals": 9702,
+        "full_count_mean_square": "15086",
+        "common_count_mean": "775/9",
+        "centered_count_variance": "621341/81",
+        "faithful_u2_axis_count": "8",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 71633,
+        "nonbaseline_ideals": 9738,
+        "full_count_mean_square": "60691/4",
+        "common_count_mean": "3101/36",
+        "centered_count_variance": "10047683/1296",
+        "faithful_u2_axis_count": "7",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 71707,
+        "nonbaseline_ideals": 9774,
+        "full_count_mean_square": "136595/9",
+        "common_count_mean": "517/6",
+        "centered_count_variance": "279091/36",
+        "faithful_u2_axis_count": "6",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 72077,
+        "nonbaseline_ideals": 9810,
+        "full_count_mean_square": "180083/12",
+        "common_count_mean": "3103/36",
+        "centered_count_variance": "9820355/1296",
+        "faithful_u2_axis_count": "5",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 72817,
+        "nonbaseline_ideals": 9846,
+        "full_count_mean_square": "274199/18",
+        "common_count_mean": "776/9",
+        "centered_count_variance": "1263439/162",
+        "faithful_u2_axis_count": "4",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 73039,
+        "nonbaseline_ideals": 9882,
+        "full_count_mean_square": "553585/36",
+        "common_count_mean": "345/4",
+        "centered_count_variance": "1143115/144",
+        "faithful_u2_axis_count": "3",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 73483,
+        "nonbaseline_ideals": 9918,
+        "full_count_mean_square": "92117/6",
+        "common_count_mean": "1553/18",
+        "centered_count_variance": "2562509/324",
+        "faithful_u2_axis_count": "2",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 74149,
+        "nonbaseline_ideals": 9954,
+        "full_count_mean_square": "30749/2",
+        "common_count_mean": "1535/18",
+        "centered_count_variance": "2625113/324",
+        "faithful_u2_axis_count": "38",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 74297,
+        "nonbaseline_ideals": 9990,
+        "full_count_mean_square": "543493/36",
+        "common_count_mean": "3071/36",
+        "centered_count_variance": "10134707/1296",
+        "faithful_u2_axis_count": "37",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 75037,
+        "nonbaseline_ideals": 10026,
+        "full_count_mean_square": "276223/18",
+        "common_count_mean": "256/3",
+        "centered_count_variance": "145151/18",
+        "faithful_u2_axis_count": "36",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 75407,
+        "nonbaseline_ideals": 10062,
+        "full_count_mean_square": "548669/36",
+        "common_count_mean": "3073/36",
+        "centered_count_variance": "10308755/1296",
+        "faithful_u2_axis_count": "35",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 75629,
+        "nonbaseline_ideals": 10098,
+        "full_count_mean_square": "137536/9",
+        "common_count_mean": "1537/18",
+        "centered_count_variance": "2588927/324",
+        "faithful_u2_axis_count": "34",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 75703,
+        "nonbaseline_ideals": 10134,
+        "full_count_mean_square": "184711/12",
+        "common_count_mean": "1025/12",
+        "centered_count_variance": "1165907/144",
+        "faithful_u2_axis_count": "33",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 76147,
+        "nonbaseline_ideals": 10170,
+        "full_count_mean_square": "276211/18",
+        "common_count_mean": "769/9",
+        "centered_count_variance": "1303177/162",
+        "faithful_u2_axis_count": "32",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 76369,
+        "nonbaseline_ideals": 10206,
+        "full_count_mean_square": "552929/36",
+        "common_count_mean": "3077/36",
+        "centered_count_variance": "10437515/1296",
+        "faithful_u2_axis_count": "31",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 76961,
+        "nonbaseline_ideals": 10242,
+        "full_count_mean_square": "47285/3",
+        "common_count_mean": "171/2",
+        "centered_count_variance": "101417/12",
+        "faithful_u2_axis_count": "30",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 77479,
+        "nonbaseline_ideals": 10278,
+        "full_count_mean_square": "570439/36",
+        "common_count_mean": "3079/36",
+        "centered_count_variance": "11055563/1296",
+        "faithful_u2_axis_count": "29",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 77849,
+        "nonbaseline_ideals": 10314,
+        "full_count_mean_square": "97907/6",
+        "common_count_mean": "770/9",
+        "centered_count_variance": "1457689/162",
+        "faithful_u2_axis_count": "28",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 78367,
+        "nonbaseline_ideals": 10350,
+        "full_count_mean_square": "582317/36",
+        "common_count_mean": "1027/12",
+        "centered_count_variance": "1274539/144",
+        "faithful_u2_axis_count": "27",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 78737,
+        "nonbaseline_ideals": 10386,
+        "full_count_mean_square": "290815/18",
+        "common_count_mean": "1541/18",
+        "centered_count_variance": "2859989/324",
+        "faithful_u2_axis_count": "26",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 79181,
+        "nonbaseline_ideals": 10422,
+        "full_count_mean_square": "589895/36",
+        "common_count_mean": "3083/36",
+        "centered_count_variance": "11731331/1296",
+        "faithful_u2_axis_count": "25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 79699,
+        "nonbaseline_ideals": 10458,
+        "full_count_mean_square": "294491/18",
+        "common_count_mean": "257/3",
+        "centered_count_variance": "54131/6",
+        "faithful_u2_axis_count": "24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 79847,
+        "nonbaseline_ideals": 10494,
+        "full_count_mean_square": "585107/36",
+        "common_count_mean": "3085/36",
+        "centered_count_variance": "11546627/1296",
+        "faithful_u2_axis_count": "23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 80513,
+        "nonbaseline_ideals": 10530,
+        "full_count_mean_square": "292613/18",
+        "common_count_mean": "1543/18",
+        "centered_count_variance": "2886185/324",
+        "faithful_u2_axis_count": "22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 80809,
+        "nonbaseline_ideals": 10566,
+        "full_count_mean_square": "586601/36",
+        "common_count_mean": "343/4",
+        "centered_count_variance": "1287563/144",
+        "faithful_u2_axis_count": "21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 81031,
+        "nonbaseline_ideals": 10602,
+        "full_count_mean_square": "151415/9",
+        "common_count_mean": "772/9",
+        "centered_count_variance": "766751/81",
+        "faithful_u2_axis_count": "20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 81401,
+        "nonbaseline_ideals": 10638,
+        "full_count_mean_square": "610805/36",
+        "common_count_mean": "3089/36",
+        "centered_count_variance": "12447059/1296",
+        "faithful_u2_axis_count": "19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 81919,
+        "nonbaseline_ideals": 10674,
+        "full_count_mean_square": "306679/18",
+        "common_count_mean": "515/6",
+        "centered_count_variance": "348133/36",
+        "faithful_u2_axis_count": "18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 82067,
+        "nonbaseline_ideals": 10710,
+        "full_count_mean_square": "614503/36",
+        "common_count_mean": "3091/36",
+        "centered_count_variance": "12567827/1296",
+        "faithful_u2_axis_count": "17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 82141,
+        "nonbaseline_ideals": 10746,
+        "full_count_mean_square": "311153/18",
+        "common_count_mean": "773/9",
+        "centered_count_variance": "1605319/162",
+        "faithful_u2_axis_count": "16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 83177,
+        "nonbaseline_ideals": 10782,
+        "full_count_mean_square": "625963/36",
+        "common_count_mean": "1031/12",
+        "centered_count_variance": "160099/16",
+        "faithful_u2_axis_count": "15",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 83399,
+        "nonbaseline_ideals": 10818,
+        "full_count_mean_square": "155980/9",
+        "common_count_mean": "1547/18",
+        "centered_count_variance": "3222071/324",
+        "faithful_u2_axis_count": "14",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 83621,
+        "nonbaseline_ideals": 10854,
+        "full_count_mean_square": "206305/12",
+        "common_count_mean": "3095/36",
+        "centered_count_variance": "12701915/1296",
+        "faithful_u2_axis_count": "13",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 83843,
+        "nonbaseline_ideals": 10890,
+        "full_count_mean_square": "69063/4",
+        "common_count_mean": "3059/36",
+        "centered_count_variance": "13018931/1296",
+        "faithful_u2_axis_count": "49",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 84509,
+        "nonbaseline_ideals": 10926,
+        "full_count_mean_square": "17326",
+        "common_count_mean": "85",
+        "centered_count_variance": "10101",
+        "faithful_u2_axis_count": "48",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 84731,
+        "nonbaseline_ideals": 10962,
+        "full_count_mean_square": "614729/36",
+        "common_count_mean": "3061/36",
+        "centered_count_variance": "12760523/1296",
+        "faithful_u2_axis_count": "47",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 85027,
+        "nonbaseline_ideals": 10998,
+        "full_count_mean_square": "154871/9",
+        "common_count_mean": "1531/18",
+        "centered_count_variance": "3231395/324",
+        "faithful_u2_axis_count": "46",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 85619,
+        "nonbaseline_ideals": 11034,
+        "full_count_mean_square": "206599/12",
+        "common_count_mean": "1021/12",
+        "centered_count_variance": "1436747/144",
+        "faithful_u2_axis_count": "45",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 86137,
+        "nonbaseline_ideals": 11070,
+        "full_count_mean_square": "153325/9",
+        "common_count_mean": "766/9",
+        "centered_count_variance": "793169/81",
+        "faithful_u2_axis_count": "44",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 86729,
+        "nonbaseline_ideals": 11106,
+        "full_count_mean_square": "628483/36",
+        "common_count_mean": "3065/36",
+        "centered_count_variance": "13231163/1296",
+        "faithful_u2_axis_count": "43",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 86951,
+        "nonbaseline_ideals": 11142,
+        "full_count_mean_square": "35015/2",
+        "common_count_mean": "511/6",
+        "centered_count_variance": "369149/36",
+        "faithful_u2_axis_count": "42",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 87691,
+        "nonbaseline_ideals": 11178,
+        "full_count_mean_square": "70475/4",
+        "common_count_mean": "3067/36",
+        "centered_count_variance": "13427411/1296",
+        "faithful_u2_axis_count": "41",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 88357,
+        "nonbaseline_ideals": 12474,
+        "full_count_mean_square": "636079/36",
+        "common_count_mean": "985/12",
+        "centered_count_variance": "174899/16",
+        "faithful_u2_axis_count": "42",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 88801,
+        "nonbaseline_ideals": 12510,
+        "full_count_mean_square": "159577/9",
+        "common_count_mean": "739/9",
+        "centered_count_variance": "890072/81",
+        "faithful_u2_axis_count": "41",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 89393,
+        "nonbaseline_ideals": 12546,
+        "full_count_mean_square": "655853/36",
+        "common_count_mean": "2957/36",
+        "centered_count_variance": "14866859/1296",
+        "faithful_u2_axis_count": "40",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 89689,
+        "nonbaseline_ideals": 12582,
+        "full_count_mean_square": "164464/9",
+        "common_count_mean": "493/6",
+        "centered_count_variance": "138269/12",
+        "faithful_u2_axis_count": "39",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 90059,
+        "nonbaseline_ideals": 12618,
+        "full_count_mean_square": "648683/36",
+        "common_count_mean": "2959/36",
+        "centered_count_variance": "14596907/1296",
+        "faithful_u2_axis_count": "38",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 90281,
+        "nonbaseline_ideals": 12654,
+        "full_count_mean_square": "109631/6",
+        "common_count_mean": "740/9",
+        "centered_count_variance": "1864837/162",
+        "faithful_u2_axis_count": "37",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 90947,
+        "nonbaseline_ideals": 12690,
+        "full_count_mean_square": "71895/4",
+        "common_count_mean": "329/4",
+        "centered_count_variance": "179339/16",
+        "faithful_u2_axis_count": "36",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 91243,
+        "nonbaseline_ideals": 12726,
+        "full_count_mean_square": "53921/3",
+        "common_count_mean": "1481/18",
+        "centered_count_variance": "3630107/324",
+        "faithful_u2_axis_count": "35",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 91909,
+        "nonbaseline_ideals": 12762,
+        "full_count_mean_square": "638611/36",
+        "common_count_mean": "2963/36",
+        "centered_count_variance": "14210627/1296",
+        "faithful_u2_axis_count": "34",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 92353,
+        "nonbaseline_ideals": 12798,
+        "full_count_mean_square": "160909/9",
+        "common_count_mean": "247/3",
+        "centered_count_variance": "11100",
+        "faithful_u2_axis_count": "33",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 92723,
+        "nonbaseline_ideals": 12834,
+        "full_count_mean_square": "634747/36",
+        "common_count_mean": "2965/36",
+        "centered_count_variance": "14059667/1296",
+        "faithful_u2_axis_count": "32",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 93241,
+        "nonbaseline_ideals": 12870,
+        "full_count_mean_square": "34741/2",
+        "common_count_mean": "1483/18",
+        "centered_count_variance": "3428753/324",
+        "faithful_u2_axis_count": "31",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 93463,
+        "nonbaseline_ideals": 12906,
+        "full_count_mean_square": "628729/36",
+        "common_count_mean": "989/12",
+        "centered_count_variance": "170755/16",
+        "faithful_u2_axis_count": "30",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 94351,
+        "nonbaseline_ideals": 12942,
+        "full_count_mean_square": "52732/3",
+        "common_count_mean": "742/9",
+        "centered_count_variance": "873200/81",
+        "faithful_u2_axis_count": "29",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 94573,
+        "nonbaseline_ideals": 12978,
+        "full_count_mean_square": "639353/36",
+        "common_count_mean": "2969/36",
+        "centered_count_variance": "14201747/1296",
+        "faithful_u2_axis_count": "28",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 95239,
+        "nonbaseline_ideals": 13014,
+        "full_count_mean_square": "321961/18",
+        "common_count_mean": "165/2",
+        "centered_count_variance": "398897/36",
+        "faithful_u2_axis_count": "27",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 95461,
+        "nonbaseline_ideals": 13050,
+        "full_count_mean_square": "645529/36",
+        "common_count_mean": "2971/36",
+        "centered_count_variance": "14412203/1296",
+        "faithful_u2_axis_count": "26",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 96053,
+        "nonbaseline_ideals": 13086,
+        "full_count_mean_square": "323197/18",
+        "common_count_mean": "743/9",
+        "centered_count_variance": "1804675/162",
+        "faithful_u2_axis_count": "25",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 96497,
+        "nonbaseline_ideals": 13122,
+        "full_count_mean_square": "645037/36",
+        "common_count_mean": "991/12",
+        "centered_count_variance": "177563/16",
+        "faithful_u2_axis_count": "24",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 97459,
+        "nonbaseline_ideals": 13158,
+        "full_count_mean_square": "53350/3",
+        "common_count_mean": "1487/18",
+        "centered_count_variance": "3550631/324",
+        "faithful_u2_axis_count": "23",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 97607,
+        "nonbaseline_ideals": 13194,
+        "full_count_mean_square": "70349/4",
+        "common_count_mean": "2975/36",
+        "centered_count_variance": "13942451/1296",
+        "faithful_u2_axis_count": "22",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 97829,
+        "nonbaseline_ideals": 13230,
+        "full_count_mean_square": "322253/18",
+        "common_count_mean": "248/3",
+        "centered_count_variance": "66415/6",
+        "faithful_u2_axis_count": "21",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 98347,
+        "nonbaseline_ideals": 13266,
+        "full_count_mean_square": "215885/12",
+        "common_count_mean": "2977/36",
+        "centered_count_variance": "14453051/1296",
+        "faithful_u2_axis_count": "20",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 98717,
+        "nonbaseline_ideals": 13302,
+        "full_count_mean_square": "164014/9",
+        "common_count_mean": "1489/18",
+        "centered_count_variance": "3687383/324",
+        "faithful_u2_axis_count": "19",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 98939,
+        "nonbaseline_ideals": 13338,
+        "full_count_mean_square": "651505/36",
+        "common_count_mean": "331/4",
+        "centered_count_variance": "1619971/144",
+        "faithful_u2_axis_count": "18",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 99013,
+        "nonbaseline_ideals": 13374,
+        "full_count_mean_square": "164291/9",
+        "common_count_mean": "745/9",
+        "centered_count_variance": "923594/81",
+        "faithful_u2_axis_count": "17",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 99679,
+        "nonbaseline_ideals": 13410,
+        "full_count_mean_square": "660601/36",
+        "common_count_mean": "2981/36",
+        "centered_count_variance": "14895275/1296",
+        "faithful_u2_axis_count": "16",
+        "faithful_u2_axis_variance": "0"
+      },
+      {
+        "endpoint": 99901,
+        "nonbaseline_ideals": 13446,
+        "full_count_mean_square": "333017/18",
+        "common_count_mean": "497/6",
+        "centered_count_variance": "139675/12",
+        "faithful_u2_axis_count": "15",
+        "faithful_u2_axis_variance": "0"
+      }
+    ],
+    "finite_interval_optimal_B_squared_for_beta_half": {
+      "full": {
+        "endpoint": 22201,
+        "B_squared": "290861/799236",
+        "ordinary_count_mean_square": "290861/36"
+      },
+      "centered": {
+        "endpoint": 223,
+        "B_squared": "22607/72252",
+        "ordinary_count_mean_square": "22607/324"
+      },
+      "axis": {
+        "endpoint": 61717,
+        "B_squared": "6400/61717",
+        "ordinary_count_mean_square": "6400"
+      }
+    },
+    "independent_Phi_p_endpoint_controls": [
+      {
+        "cutoff": 149,
+        "nonbaseline_ideals": 36,
+        "independent_cyclotomic_second_moment": "419/12",
+        "independent_cyclotomic_mean": "1/36",
+        "centered_variance": "45251/1296"
+      },
+      {
+        "cutoff": 5329,
+        "nonbaseline_ideals": 702,
+        "independent_cyclotomic_second_moment": "34187/36",
+        "independent_cyclotomic_mean": "667/36",
+        "centered_variance": "785843/1296"
+      },
+      {
+        "cutoff": 21017,
+        "nonbaseline_ideals": 2322,
+        "independent_cyclotomic_second_moment": "63983/12",
+        "independent_cyclotomic_mean": "1933/36",
+        "centered_variance": "3173675/1296"
+      },
+      {
+        "cutoff": 100000,
+        "nonbaseline_ideals": 13446,
+        "independent_cyclotomic_second_moment": "333017/18",
+        "independent_cyclotomic_mean": "497/6",
+        "centered_variance": "139675/12"
+      }
+    ],
+    "all_Y_beyond_100000_count_bound_inferred": false,
+    "finite_profile_identified_as_actual_L_value": false
+  },
+  "positive_kernel_and_moment_controls": {
+    "Arb_precision_bits": 192,
+    "independent_exact_Gamma_recurrence_checks": 10,
+    "negative_moment_polynomial_cutoff_controls": [
+      {
+        "p": 37,
+        "half_degree": 18,
+        "u": "2/5",
+        "q_exponent": 71,
+        "polynomial_cutoff": "p^3",
+        "log_upper_bound_for_one_minus_V_at_cutoff": "[-3.0416609079918014975204781919597966248717066573316857913 +/- 9.21e-56]",
+        "upper_bound_for_one_minus_V_at_cutoff": "[0.04775550608646769517127130027612997431142807433168479610 +/- 8.71e-57]",
+        "second_moment_log_interval": "[251.774864492450539717730243194109936902789769384273219873 +/- 6.88e-55]"
+      },
+      {
+        "p": 37,
+        "half_degree": 18,
+        "u": "3/5",
+        "q_exponent": 71,
+        "polynomial_cutoff": "p^3",
+        "log_upper_bound_for_one_minus_V_at_cutoff": "[-11.105759028191591524275721043929806641728364168872305002 +/- 4.28e-55]",
+        "upper_bound_for_one_minus_V_at_cutoff": "[1.502554165126798462590285774527642242191259781326169898e-5 +/- 2.57e-60]",
+        "second_moment_log_interval": "[261.476801505638905809968664449232520903695079129578397761 +/- 6.03e-55]"
+      },
+      {
+        "p": 631,
+        "half_degree": 315,
+        "u": "2/5",
+        "q_exponent": 1259,
+        "polynomial_cutoff": "p^3",
+        "log_upper_bound_for_one_minus_V_at_cutoff": "[-450.33457790299000426676336139776826473921898421348357891 +/- 2.35e-54]",
+        "upper_bound_for_one_minus_V_at_cutoff": "[2.64349081953586107756754930805329148821633789486333561e-196 +/- 6.34e-250]",
+        "second_moment_log_interval": "[8036.65270309682293794685156902533374613163226809378665622 +/- 9.05e-54]"
+      },
+      {
+        "p": 631,
+        "half_degree": 315,
+        "u": "3/5",
+        "q_exponent": 1259,
+        "polynomial_cutoff": "p^3",
+        "log_upper_bound_for_one_minus_V_at_cutoff": "[-790.00905101305306876505760782647935193619254952053395387 +/- 6.72e-54]",
+        "upper_bound_for_one_minus_V_at_cutoff": "[8.0062379124590117496043156775181576608192305712968339e-344 +/- 3.25e-397]",
+        "second_moment_log_interval": "[8206.4366008276193445610239409899789661474751886366272692 +/- 5.35e-53]"
+      }
+    ],
+    "actual_Hecke_tail_sum_computed": false,
+    "complex_height_kernel_assumed_positive": false
+  },
+  "ordinary_count_to_analytic_function_controls": {
+    "one_jump_endpoint_models": [
+      {
+        "minimal_norm": 14,
+        "beta": "0",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "1"
+      },
+      {
+        "minimal_norm": 14,
+        "beta": "1/2",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "6"
+      },
+      {
+        "minimal_norm": 14,
+        "beta": "11/20",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "12"
+      },
+      {
+        "minimal_norm": 38,
+        "beta": "0",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "1"
+      },
+      {
+        "minimal_norm": 38,
+        "beta": "1/2",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "6"
+      },
+      {
+        "minimal_norm": 38,
+        "beta": "11/20",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "12"
+      },
+      {
+        "minimal_norm": 632,
+        "beta": "0",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "1"
+      },
+      {
+        "minimal_norm": 632,
+        "beta": "1/2",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "6"
+      },
+      {
+        "minimal_norm": 632,
+        "beta": "11/20",
+        "sigma": "3/5",
+        "Abel_envelope_factor": "12"
+      }
+    ],
+    "height_exponent_in_log_mass_from_hypothesis": "log(T+3)",
+    "global_counting_hypothesis_verified": false
+  },
+  "ordinary_dual_phase_and_generic_exponent_controls": [
+    {
+      "p": 13,
+      "degree": 12,
+      "Gamma_R_zero_shifts": 6,
+      "Gamma_R_one_shifts": 6,
+      "dual_phase_parameter": -3,
+      "generic_count_exponent": "11/13",
+      "dense_conductor_prefactor_p_exponent": "23/13",
+      "generic_estimate_implies_beta_below_three_fifths": false
+    },
+    {
+      "p": 37,
+      "degree": 36,
+      "Gamma_R_zero_shifts": 18,
+      "Gamma_R_one_shifts": 18,
+      "dual_phase_parameter": -3,
+      "generic_count_exponent": "35/37",
+      "dense_conductor_prefactor_p_exponent": "71/37",
+      "generic_estimate_implies_beta_below_three_fifths": false
+    },
+    {
+      "p": 631,
+      "degree": 630,
+      "Gamma_R_zero_shifts": 315,
+      "Gamma_R_one_shifts": 315,
+      "dual_phase_parameter": -3,
+      "generic_count_exponent": "629/631",
+      "dense_conductor_prefactor_p_exponent": "1259/631",
+      "generic_estimate_implies_beta_below_three_fifths": false
+    },
+    {
+      "p": 2003,
+      "degree": 2002,
+      "Gamma_R_zero_shifts": 1001,
+      "Gamma_R_one_shifts": 1001,
+      "dual_phase_parameter": -3,
+      "generic_count_exponent": "2001/2003",
+      "dense_conductor_prefactor_p_exponent": "4003/2003",
+      "generic_estimate_implies_beta_below_three_fifths": false
+    },
+    {
+      "p": 89209,
+      "degree": 89208,
+      "Gamma_R_zero_shifts": 44604,
+      "Gamma_R_one_shifts": 44604,
+      "dual_phase_parameter": -3,
+      "generic_count_exponent": "89207/89209",
+      "dense_conductor_prefactor_p_exponent": "178415/89209",
+      "generic_estimate_implies_beta_below_three_fifths": false
+    }
+  ],
+  "summation_formula_primary_source": {
+    "authors": [
+      "John B. Friedlander",
+      "Henryk Iwaniec"
+    ],
+    "title": "Summation Formulae for Coefficients of L-functions",
+    "journal": "Canadian Journal of Mathematics",
+    "year": 2005,
+    "volume": 57,
+    "issue": 3,
+    "pages": "494-505",
+    "url": "https://doi.org/10.4153/CJM-2005-021-5",
+    "checked": "Pages 494-497, hypotheses, Proposition 1.1, Theorem 1.2",
+    "coefficient_bound_and_Gamma_shape_hypotheses_checked_in_manuscript": true,
+    "starting_range": "X >= sqrt(q)",
+    "normalization_checked_against_original_page_499": {
+      "leading_constant": "q^(1/(2n))/(pi*sqrt(n))",
+      "remainder_conductor_factor": "q^(1/n)",
+      "original_printed_page_496_leading_constant_typo_corrected": true
+    },
+    "varying_degree_implied_constants_controlled_here": false,
+    "global_square_root_projected_count_estimate_supplied": false
+  },
+  "proved_in_companion_manuscript": {
+    "ordinary_projected_count_hypothesis_implies_all_height_actual_L_bound": true,
+    "no_family_size_or_conductor_loss_in_Abel_transfer": true,
+    "real_axis_smoothing_is_a_positive_probability_tail": true,
+    "explicit_positive_and_negative_moment_tail_bounds": true,
+    "finite_real_axis_count_range_plus_explicit_remainder_interface": true
+  },
+  "uniform_actual_square_root_ideal_count_bound_proved": false,
+  "uniform_target_plus_dense_positive_log_mass_bound_proved": false,
+  "actual_continued_Hecke_values_or_zeros_computed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "PROJECTED_IDEAL_COUNTS_AND_POSITIVE_SMOOTHING.md": "21352d687f12b950e0382342323b0a97f2fe5f8629185579f338a33db29ecb3f",
+    "verify_projected_ideal_counts.py": "6126d94f59708cabc8da2539f15928678628b42e56dbad89e92173e9eb50de72",
+    "REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md": "dacd87fec8ca99701a99a19a3019fe865d8373f1108932a4d4315190ed068b5f",
+    "real_kummer_analytic_centering_checks.json": "4ef02750efbe8d07ca924793152a9853d93aee9ffd57143ca52c22edf247bd98",
+    "DENSE_UNIT_TRACE_GRAM_AND_COMMON_FROBENIUS.md": "27a2d432e3e58cf73dbe5eade2b8c0b0b4e2e8884b6d2f41bc4ac595c15e38d1",
+    "dense_unit_trace_gram_checks.json": "049e4c935a5870b1547b5faac3c487b76ef461521ccace3a01ebbea3f767ec35",
+    "GEOMETRIC_HECKE_MOMENTS_AND_ORBIT_OBSTRUCTIONS.md": "aa9d6331b364081c65b2335e05d129442c07f640b982c01721070859efa429cb",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

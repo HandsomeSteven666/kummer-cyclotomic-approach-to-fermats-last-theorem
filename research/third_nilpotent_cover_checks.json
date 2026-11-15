@@ -1,0 +1,1850 @@
+{
+  "integer_weight_controls": [
+    {
+      "p": 5,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 3,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 4,
+          "d_j_if_p_le_19": [
+            0,
+            -1,
+            -1,
+            -2
+          ]
+        },
+        {
+          "r": 2,
+          "q": 4,
+          "deck_multiplier": 3,
+          "sigma_exact_order": 4,
+          "d_j_if_p_le_19": [
+            1,
+            -3,
+            -4,
+            -12
+          ]
+        }
+      ],
+      "degree_over_F": 125,
+      "degree_over_H": 25,
+      "genus": 626,
+      "group_order": 3125,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 7,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 5,
+          "deck_multiplier": 2,
+          "sigma_exact_order": 6,
+          "d_j_if_p_le_19": [
+            0,
+            -1,
+            -2,
+            -2,
+            -3,
+            -4
+          ]
+        },
+        {
+          "r": 2,
+          "q": 4,
+          "deck_multiplier": 6,
+          "sigma_exact_order": 6,
+          "d_j_if_p_le_19": [
+            3,
+            -1,
+            -5,
+            -4,
+            -12,
+            -20
+          ]
+        }
+      ],
+      "degree_over_F": 343,
+      "degree_over_H": 49,
+      "genus": 4803,
+      "group_order": 16807,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 11,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 6,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 10,
+          "d_j_if_p_le_19": [
+            0,
+            -1,
+            -1,
+            -2,
+            -2,
+            -3,
+            -3,
+            -4,
+            -4,
+            -5
+          ]
+        },
+        {
+          "r": 2,
+          "q": 3,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 10,
+          "d_j_if_p_le_19": [
+            3,
+            -1,
+            2,
+            -4,
+            -1,
+            -9,
+            -6,
+            -16,
+            -13,
+            -25
+          ]
+        }
+      ],
+      "degree_over_F": 1331,
+      "degree_over_H": 121,
+      "genus": 58565,
+      "group_order": 161051,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 13,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 7,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 12,
+          "d_j_if_p_le_19": [
+            0,
+            -1,
+            -1,
+            -2,
+            -2,
+            -3,
+            -3,
+            -4,
+            -4,
+            -5,
+            -5,
+            -6
+          ]
+        },
+        {
+          "r": 2,
+          "q": 10,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 12,
+          "d_j_if_p_le_19": [
+            3,
+            -3,
+            -2,
+            -12,
+            -13,
+            -27,
+            -30,
+            -48,
+            -53,
+            -75,
+            -82,
+            -108
+          ]
+        }
+      ],
+      "degree_over_F": 2197,
+      "degree_over_H": 169,
+      "genus": 142806,
+      "group_order": 371293,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 17,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 6,
+          "deck_multiplier": 9,
+          "sigma_exact_order": 16,
+          "d_j_if_p_le_19": [
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -2,
+            -2,
+            -2,
+            -3,
+            -3,
+            -3,
+            -4,
+            -4,
+            -4,
+            -5,
+            -5
+          ]
+        },
+        {
+          "r": 2,
+          "q": 2,
+          "deck_multiplier": 10,
+          "sigma_exact_order": 16,
+          "d_j_if_p_le_19": [
+            2,
+            8,
+            -1,
+            1,
+            7,
+            -4,
+            -2,
+            4,
+            -9,
+            -7,
+            -1,
+            -16,
+            -14,
+            -8,
+            -25,
+            -23
+          ]
+        }
+      ],
+      "degree_over_F": 4913,
+      "degree_over_H": 289,
+      "genus": 584648,
+      "group_order": 1419857,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 19,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 10,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 18,
+          "d_j_if_p_le_19": [
+            0,
+            -1,
+            -1,
+            -2,
+            -2,
+            -3,
+            -3,
+            -4,
+            -4,
+            -5,
+            -5,
+            -6,
+            -6,
+            -7,
+            -7,
+            -8,
+            -8,
+            -9
+          ]
+        },
+        {
+          "r": 2,
+          "q": 5,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 18,
+          "d_j_if_p_le_19": [
+            5,
+            -1,
+            4,
+            -4,
+            1,
+            -9,
+            -4,
+            -16,
+            -11,
+            -25,
+            -20,
+            -36,
+            -31,
+            -49,
+            -44,
+            -64,
+            -59,
+            -81
+          ]
+        }
+      ],
+      "degree_over_F": 6859,
+      "degree_over_H": 361,
+      "genus": 1042569,
+      "group_order": 2476099,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 23,
+      "g": 5,
+      "descent": [
+        {
+          "r": 1,
+          "q": 14,
+          "deck_multiplier": 2,
+          "sigma_exact_order": 22,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 12,
+          "deck_multiplier": 10,
+          "sigma_exact_order": 22,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 12167,
+      "degree_over_H": 529,
+      "genus": 2798411,
+      "group_order": 6436343,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 29,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 15,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 28,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 22,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 28,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 24389,
+      "degree_over_H": 841,
+      "genus": 9194654,
+      "group_order": 20511149,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 31,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 21,
+          "deck_multiplier": 9,
+          "sigma_exact_order": 30,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 7,
+          "deck_multiplier": 27,
+          "sigma_exact_order": 30,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 29791,
+      "degree_over_H": 961,
+      "genus": 12929295,
+      "group_order": 28629151,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 37,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 19,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 36,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 28,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 36,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 50653,
+      "degree_over_H": 1369,
+      "genus": 31860738,
+      "group_order": 69343957,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 41,
+      "g": 6,
+      "descent": [
+        {
+          "r": 1,
+          "q": 7,
+          "deck_multiplier": 36,
+          "sigma_exact_order": 40,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 8,
+          "deck_multiplier": 11,
+          "sigma_exact_order": 40,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 68921,
+      "degree_over_H": 1681,
+      "genus": 53689460,
+      "group_order": 115856201,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 43,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 29,
+          "deck_multiplier": 9,
+          "sigma_exact_order": 42,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 24,
+          "deck_multiplier": 27,
+          "sigma_exact_order": 42,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 79507,
+      "degree_over_H": 1849,
+      "genus": 68376021,
+      "group_order": 147008443,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 47,
+      "g": 5,
+      "descent": [
+        {
+          "r": 1,
+          "q": 19,
+          "deck_multiplier": 25,
+          "sigma_exact_order": 46,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 32,
+          "deck_multiplier": 31,
+          "sigma_exact_order": 46,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 103823,
+      "degree_over_H": 2209,
+      "genus": 107352983,
+      "group_order": 229345007,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 53,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 27,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 52,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 40,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 52,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 148877,
+      "degree_over_H": 2809,
+      "genus": 197262026,
+      "group_order": 418195493,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 59,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 30,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 58,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 15,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 58,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 205379,
+      "degree_over_H": 3481,
+      "genus": 339286109,
+      "group_order": 714924299,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 61,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 31,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 60,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 46,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 60,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 226981,
+      "degree_over_H": 3721,
+      "genus": 401529390,
+      "group_order": 844596301,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 67,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 34,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 66,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 17,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 66,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 300763,
+      "degree_over_H": 4489,
+      "genus": 644835873,
+      "group_order": 1350125107,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 71,
+      "g": 7,
+      "descent": [
+        {
+          "r": 1,
+          "q": 61,
+          "deck_multiplier": 49,
+          "sigma_exact_order": 70,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 29,
+          "deck_multiplier": 59,
+          "sigma_exact_order": 70,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 357911,
+      "degree_over_H": 5041,
+      "genus": 863997155,
+      "group_order": 1804229351,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 73,
+      "g": 5,
+      "descent": [
+        {
+          "r": 1,
+          "q": 44,
+          "deck_multiplier": 25,
+          "sigma_exact_order": 72,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 38,
+          "deck_multiplier": 52,
+          "sigma_exact_order": 72,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 389017,
+      "degree_over_H": 5329,
+      "genus": 993938436,
+      "group_order": 2073071593,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 79,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 53,
+          "deck_multiplier": 9,
+          "sigma_exact_order": 78,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 44,
+          "deck_multiplier": 27,
+          "sigma_exact_order": 78,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 493039,
+      "degree_over_H": 6241,
+      "genus": 1480103079,
+      "group_order": 3077056399,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 83,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 42,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 82,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 21,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 82,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 571787,
+      "degree_over_H": 6889,
+      "genus": 1898332841,
+      "group_order": 3939040643,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 89,
+      "g": 3,
+      "descent": [
+        {
+          "r": 1,
+          "q": 30,
+          "deck_multiplier": 9,
+          "sigma_exact_order": 88,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 10,
+          "deck_multiplier": 27,
+          "sigma_exact_order": 88,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 704969,
+      "degree_over_H": 7921,
+      "genus": 2697916364,
+      "group_order": 5584059449,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 97,
+      "g": 5,
+      "descent": [
+        {
+          "r": 1,
+          "q": 39,
+          "deck_multiplier": 25,
+          "sigma_exact_order": 96,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 66,
+          "deck_multiplier": 28,
+          "sigma_exact_order": 96,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 912673,
+      "degree_over_H": 9409,
+      "genus": 4160876208,
+      "group_order": 8587340257,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "p": 101,
+      "g": 2,
+      "descent": [
+        {
+          "r": 1,
+          "q": 51,
+          "deck_multiplier": 4,
+          "sigma_exact_order": 100,
+          "d_j_if_p_le_19": null
+        },
+        {
+          "r": 2,
+          "q": 76,
+          "deck_multiplier": 8,
+          "sigma_exact_order": 100,
+          "d_j_if_p_le_19": null
+        }
+      ],
+      "degree_over_F": 1030301,
+      "degree_over_H": 10201,
+      "genus": 5098959650,
+      "group_order": 10510100501,
+      "lower_central_ranks": [
+        2,
+        1,
+        2
+      ]
+    }
+  ],
+  "same_rational_H_model_phase_checks": [
+    {
+      "p": 5,
+      "c0": 2,
+      "same_previously_fixed_Q_model": true
+    },
+    {
+      "p": 7,
+      "c0": 1,
+      "same_previously_fixed_Q_model": true
+    },
+    {
+      "p": 11,
+      "c0": 7,
+      "same_previously_fixed_Q_model": true
+    },
+    {
+      "p": 13,
+      "c0": 5,
+      "same_previously_fixed_Q_model": true
+    },
+    {
+      "p": 19,
+      "c0": 12,
+      "same_previously_fixed_Q_model": true
+    }
+  ],
+  "actual_class_three_group": {
+    "symbolic_BCH_associativity_in_15_variables": true,
+    "finite_groups": [
+      {
+        "p": 5,
+        "all_group_elements_checked": 3125,
+        "all_pth_powers_identity": true,
+        "two_generator_BFS_order": 3125
+      },
+      {
+        "p": 7,
+        "all_group_elements_checked": 16807,
+        "all_pth_powers_identity": true,
+        "two_generator_BFS_order": 16807
+      }
+    ],
+    "three_cycle_central_norm_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "three_cycle_fixed_space_dimension_for_p_at_least_5": 0,
+    "linearly_disjoint_real_cyclic_cubic_unit_tensor_invariants_dimension": 2
+  },
+  "finite_root_and_symbol_controls": [
+    {
+      "p": 5,
+      "ell": 151,
+      "xi": 59,
+      "noncuspidal_F_points": 125,
+      "passing_H_points": 75,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            1,
+            1
+          ],
+          "count": 25,
+          "example_u_v": [
+            37,
+            37
+          ]
+        },
+        {
+          "digits": [
+            1,
+            2
+          ],
+          "count": 25,
+          "example_u_v": [
+            22,
+            87
+          ]
+        },
+        {
+          "digits": [
+            2,
+            1
+          ],
+          "count": 25,
+          "example_u_v": [
+            87,
+            22
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 780,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 4,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 5,
+      "ell": 151,
+      "xi": 8,
+      "noncuspidal_F_points": 125,
+      "passing_H_points": 75,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            2,
+            2
+          ],
+          "count": 25,
+          "example_u_v": [
+            37,
+            37
+          ]
+        },
+        {
+          "digits": [
+            2,
+            4
+          ],
+          "count": 25,
+          "example_u_v": [
+            22,
+            87
+          ]
+        },
+        {
+          "digits": [
+            4,
+            2
+          ],
+          "count": 25,
+          "example_u_v": [
+            87,
+            22
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 780,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 3,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 7,
+      "ell": 379,
+      "xi": 125,
+      "noncuspidal_F_points": 392,
+      "passing_H_points": 294,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            3,
+            5
+          ],
+          "count": 49,
+          "example_u_v": [
+            10,
+            59
+          ]
+        },
+        {
+          "digits": [
+            3,
+            6
+          ],
+          "count": 49,
+          "example_u_v": [
+            38,
+            18
+          ]
+        },
+        {
+          "digits": [
+            5,
+            3
+          ],
+          "count": 49,
+          "example_u_v": [
+            59,
+            10
+          ]
+        },
+        {
+          "digits": [
+            5,
+            6
+          ],
+          "count": 49,
+          "example_u_v": [
+            29,
+            28
+          ]
+        },
+        {
+          "digits": [
+            6,
+            3
+          ],
+          "count": 49,
+          "example_u_v": [
+            18,
+            38
+          ]
+        },
+        {
+          "digits": [
+            6,
+            5
+          ],
+          "count": 49,
+          "example_u_v": [
+            28,
+            29
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 4200,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 0,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 7,
+      "ell": 379,
+      "xi": 86,
+      "noncuspidal_F_points": 392,
+      "passing_H_points": 294,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            3,
+            5
+          ],
+          "count": 49,
+          "example_u_v": [
+            10,
+            59
+          ]
+        },
+        {
+          "digits": [
+            3,
+            6
+          ],
+          "count": 49,
+          "example_u_v": [
+            38,
+            18
+          ]
+        },
+        {
+          "digits": [
+            5,
+            3
+          ],
+          "count": 49,
+          "example_u_v": [
+            59,
+            10
+          ]
+        },
+        {
+          "digits": [
+            5,
+            6
+          ],
+          "count": 49,
+          "example_u_v": [
+            29,
+            28
+          ]
+        },
+        {
+          "digits": [
+            6,
+            3
+          ],
+          "count": 49,
+          "example_u_v": [
+            18,
+            38
+          ]
+        },
+        {
+          "digits": [
+            6,
+            5
+          ],
+          "count": 49,
+          "example_u_v": [
+            28,
+            29
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 4200,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 0,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 11,
+      "ell": 331,
+      "xi": 270,
+      "noncuspidal_F_points": 605,
+      "passing_H_points": 363,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            2,
+            2
+          ],
+          "count": 121,
+          "example_u_v": [
+            44,
+            44
+          ]
+        },
+        {
+          "digits": [
+            2,
+            3
+          ],
+          "count": 121,
+          "example_u_v": [
+            62,
+            38
+          ]
+        },
+        {
+          "digits": [
+            3,
+            2
+          ],
+          "count": 121,
+          "example_u_v": [
+            38,
+            62
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 8052,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 7,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 11,
+      "ell": 331,
+      "xi": 80,
+      "noncuspidal_F_points": 605,
+      "passing_H_points": 363,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            3,
+            3
+          ],
+          "count": 121,
+          "example_u_v": [
+            44,
+            44
+          ]
+        },
+        {
+          "digits": [
+            3,
+            10
+          ],
+          "count": 121,
+          "example_u_v": [
+            62,
+            38
+          ]
+        },
+        {
+          "digits": [
+            10,
+            3
+          ],
+          "count": 121,
+          "example_u_v": [
+            38,
+            62
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 8052,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 5,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 13,
+      "ell": 911,
+      "xi": 900,
+      "noncuspidal_F_points": 3042,
+      "passing_H_points": 1014,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            0,
+            5
+          ],
+          "count": 169,
+          "example_u_v": [
+            35,
+            12
+          ]
+        },
+        {
+          "digits": [
+            0,
+            7
+          ],
+          "count": 169,
+          "example_u_v": [
+            131,
+            115
+          ]
+        },
+        {
+          "digits": [
+            5,
+            0
+          ],
+          "count": 169,
+          "example_u_v": [
+            12,
+            35
+          ]
+        },
+        {
+          "digits": [
+            5,
+            7
+          ],
+          "count": 169,
+          "example_u_v": [
+            75,
+            73
+          ]
+        },
+        {
+          "digits": [
+            7,
+            0
+          ],
+          "count": 169,
+          "example_u_v": [
+            115,
+            131
+          ]
+        },
+        {
+          "digits": [
+            7,
+            5
+          ],
+          "count": 169,
+          "example_u_v": [
+            73,
+            75
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 26520,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 12,
+      "models_asserted_global_Q_Fermat_points": false
+    },
+    {
+      "p": 13,
+      "ell": 911,
+      "xi": 121,
+      "noncuspidal_F_points": 3042,
+      "passing_H_points": 1014,
+      "square_weight_symbol_pairs": [
+        {
+          "digits": [
+            0,
+            9
+          ],
+          "count": 169,
+          "example_u_v": [
+            131,
+            115
+          ]
+        },
+        {
+          "digits": [
+            0,
+            12
+          ],
+          "count": 169,
+          "example_u_v": [
+            35,
+            12
+          ]
+        },
+        {
+          "digits": [
+            9,
+            0
+          ],
+          "count": 169,
+          "example_u_v": [
+            115,
+            131
+          ]
+        },
+        {
+          "digits": [
+            9,
+            12
+          ],
+          "count": 169,
+          "example_u_v": [
+            73,
+            75
+          ]
+        },
+        {
+          "digits": [
+            12,
+            0
+          ],
+          "count": 169,
+          "example_u_v": [
+            12,
+            35
+          ]
+        },
+        {
+          "digits": [
+            12,
+            9
+          ],
+          "count": 169,
+          "example_u_v": [
+            75,
+            73
+          ]
+        }
+      ],
+      "untwisted_third_cover_passing_base_points": 0,
+      "actual_root_and_group_checks": 26520,
+      "circular_pseudo_unit_f2_at_1_symbol_digit": 8,
+      "models_asserted_global_Q_Fermat_points": false
+    }
+  ],
+  "regular_character_actual_local_products_and_finite_trilog_templates": [
+    {
+      "p": 5,
+      "k": 2,
+      "B_k_mod_p": 1,
+      "actual_unit_log_nonzero_coefficient": 4,
+      "direct_product_log_coefficient_checks": 16,
+      "finite_trilog_formula_checks": 4,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 25
+    },
+    {
+      "p": 7,
+      "k": 4,
+      "B_k_mod_p": 3,
+      "actual_unit_log_nonzero_coefficient": 2,
+      "direct_product_log_coefficient_checks": 36,
+      "finite_trilog_formula_checks": 6,
+      "first_case_local_parameters": [
+        3,
+        5
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 49
+    },
+    {
+      "p": 11,
+      "k": 8,
+      "B_k_mod_p": 4,
+      "actual_unit_log_nonzero_coefficient": 10,
+      "direct_product_log_coefficient_checks": 100,
+      "finite_trilog_formula_checks": 10,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 121
+    },
+    {
+      "p": 13,
+      "k": 10,
+      "B_k_mod_p": 5,
+      "actual_unit_log_nonzero_coefficient": 12,
+      "direct_product_log_coefficient_checks": 144,
+      "finite_trilog_formula_checks": 12,
+      "first_case_local_parameters": [
+        4,
+        10
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 169
+    },
+    {
+      "p": 17,
+      "k": 14,
+      "B_k_mod_p": 4,
+      "actual_unit_log_nonzero_coefficient": 14,
+      "direct_product_log_coefficient_checks": 256,
+      "finite_trilog_formula_checks": 16,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 289
+    },
+    {
+      "p": 19,
+      "k": 16,
+      "B_k_mod_p": 15,
+      "actual_unit_log_nonzero_coefficient": 10,
+      "direct_product_log_coefficient_checks": 324,
+      "finite_trilog_formula_checks": 18,
+      "first_case_local_parameters": [
+        8,
+        12
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          13,
+          13
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 361
+    },
+    {
+      "p": 23,
+      "k": 20,
+      "B_k_mod_p": 15,
+      "actual_unit_log_nonzero_coefficient": 10,
+      "direct_product_log_coefficient_checks": 484,
+      "finite_trilog_formula_checks": 22,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 529
+    },
+    {
+      "p": 29,
+      "k": 26,
+      "B_k_mod_p": 27,
+      "actual_unit_log_nonzero_coefficient": 18,
+      "direct_product_log_coefficient_checks": 784,
+      "finite_trilog_formula_checks": 28,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 841
+    },
+    {
+      "p": 31,
+      "k": 28,
+      "B_k_mod_p": 14,
+      "actual_unit_log_nonzero_coefficient": 30,
+      "direct_product_log_coefficient_checks": 900,
+      "finite_trilog_formula_checks": 30,
+      "first_case_local_parameters": [
+        6,
+        26
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          21,
+          21
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 961
+    },
+    {
+      "p": 37,
+      "k": 34,
+      "B_k_mod_p": 2,
+      "actual_unit_log_nonzero_coefficient": 26,
+      "direct_product_log_coefficient_checks": 1296,
+      "finite_trilog_formula_checks": 36,
+      "first_case_local_parameters": [
+        11,
+        27
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 1369
+    },
+    {
+      "p": 41,
+      "k": 38,
+      "B_k_mod_p": 31,
+      "actual_unit_log_nonzero_coefficient": 7,
+      "direct_product_log_coefficient_checks": 1600,
+      "finite_trilog_formula_checks": 40,
+      "first_case_local_parameters": [],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "number_of_templates": 3,
+      "full_unpruned_family_size": 1681
+    },
+    {
+      "p": 43,
+      "k": 40,
+      "B_k_mod_p": 15,
+      "actual_unit_log_nonzero_coefficient": 10,
+      "direct_product_log_coefficient_checks": 1764,
+      "finite_trilog_formula_checks": 42,
+      "first_case_local_parameters": [
+        7,
+        37
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "number_of_templates": 4,
+      "full_unpruned_family_size": 1849
+    },
+    {
+      "p": 59,
+      "k": 56,
+      "B_k_mod_p": 31,
+      "actual_unit_log_nonzero_coefficient": 1,
+      "direct_product_log_coefficient_checks": 3364,
+      "finite_trilog_formula_checks": 58,
+      "first_case_local_parameters": [
+        4,
+        5,
+        12,
+        15,
+        16,
+        21,
+        39,
+        44,
+        45,
+        48,
+        55,
+        56
+      ],
+      "complete_regular_template_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          42
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          42
+        ],
+        [
+          29,
+          35
+        ],
+        [
+          29,
+          55
+        ],
+        [
+          35,
+          29
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          42,
+          5
+        ],
+        [
+          42,
+          13
+        ],
+        [
+          55,
+          29
+        ],
+        [
+          55,
+          35
+        ]
+      ],
+      "number_of_templates": 15,
+      "full_unpruned_family_size": 3481
+    }
+  ],
+  "global_theorem": "Noncuspidal rational Fermat points partition among p^(2*d_p) third-layer twists.",
+  "geometric_independence_uses_Rohrlich": false,
+  "geometric_independence_general_proof": "Two coordinate differences reduce quadratic weights to the independent linear class.",
+  "global_unit_and_class_group_twists_kept": true,
+  "new_continuous_exponent_range": false,
+  "all_global_non_cuspidal_points_excluded": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "EXPLICIT_THIRD_NILPOTENT_COVER_AND_TWISTS.md": "8b96539de870f64e429467912296358d10493336dd4e483767e1da2bbb04ebd8",
+    "verify_third_nilpotent_cover.py": "b0a15f312cb5cc0d153151b146dcd6abebd8210a009aa57e85670c0fc92c5346",
+    "third_nilpotent_cover_models.json": "cc8c0e451a47b0c5242009e02ee63f5dc76331b41ea07bece3d92352fb1b9cc2",
+    "SYMMETRIC_HEISENBERG_QUOTIENT.md": "b7a1a084b808aef17aa9998a9475af422938eeeaef0a9f3c3e9ef7c5fee81b6f",
+    "ODD_REGULAR_HEISENBERG_LIFT.md": "f3ca09f8f2fcf2125994204aac0f9a71fc835bd6042388162a907fd5fd441db8",
+    "CYCLIC_NORM_TRANSFER_AND_GLOBAL_LIFT.md": "b69e73bf0b38b5e82b6d7e5ea9657b0f7ddc2fbfe320e889cb3169252aa9a8a8",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0"
+  }
+}

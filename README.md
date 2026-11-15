@@ -6,6 +6,43 @@
 | --- | --- |
 | [主手稿](KUMMER_PROOF_WORKING.md) | 指数约化、指数 4 的下降、圆分因子分解和正则素数路线 |
 | [研究状态](RESEARCH_STATUS.md) | 各个结论的证明范围、所用基础与待解决的问题 |
+| [相关核与局部带符号 Artin 计数](research/RIESZ_CORRELATION_KERNEL_AND_LOCAL_ARTIN_COUNTS.md) | 证明相关的对数宽度不随平滑阶数缩窄；以带符号局部计数控制归一化能量，常数与次数、导子及块数无关，给无平滑阶数损失的质量接口，统一算术抵消仍待证明 |
+| [剥离乘子尾与有效有限能量](research/EULER_SIEVE_MULTIPLIERS_AND_EFFECTIVE_ENERGY.md) | 给新函数自己的显式能量上限与参数优化，证明右侧零点将强制异范数相关增长；核验 3500 颗实际保留素数，统一相关控制仍待证明 |
+| [对角能量与保留零点的 Euler 剥离](research/DIAGONAL_BOUNDS_AND_INVISIBLE_PRIME_FACTORS.md) | 证明单理想自配对趋零、范数对角次线性界及可见部分的几何控制；对七组保持右半带零点地剥离局部因子，使系数对角达到 p^(1/5) 预算，实际质量与异范数抵消仍待证明 |
+| [本原平滑能量的全长度近恒等传递](research/PRIMITIVE_RIESZ_ENERGY_NEAR_IDENTITY.md) | 对所有范数上限双向转移原、本原能量，逐因子对数代价为 O(p^(−1/5+η))；完整处理纯目标 p 项，核验全部实际共轭分解及残余零 Artin 素数，本原统一抵消仍待证明 |
+| [Mellin 酉性与有限平滑能量](research/MELLIN_UNITARITY_AND_FINITE_RIESZ_ENERGY.md) | 精确消去核能量的次数阶乘损失，证明对偶是酉对合；以保留逐因子对数的有限能量替代最坏点，给更短整数上限及逐因子尾界，实际统一节省仍待证明 |
+| [高阶平滑计数与有限极值证书](research/RIESZ_COUNTS_AND_SHARP_DUAL_OBSTRUCTIONS.md) | 无条件将阶数 p 的平滑平方根常数归约为显式有限区间的代数极值，传递至完整函数质量；修正旧对偶式，证明同 Gamma 型的尖锐共振，所需随 p 的节省仍未取得 |
+| [投影理想计数与正平滑核](research/PROJECTED_IDEAL_COUNTS_AND_POSITIVE_SMOOTHING.md) | 证明普通投影计数若有全范围平方根界，即无导子损失地控制全部高度的实际函数质量；给精确概率核、双尾及共同对偶相位，重算 13447 个理想，所需全局抵消仍未证明 |
+| [实 Kummer 根数与完整函数中心化](research/REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md) | 核对实结构并应用部分根数定理，将共同均值和波动推进至完整函数方程；给保留真实导子长度的平滑展开、全部坐标边际消去及实际正对数能量归约，统一能量界仍待证明 |
+| [稠密单位迹的完整相关与共同项](research/DENSE_UNIT_TRACE_GRAM_AND_COMMON_FROBENIUS.md) | 求出非零轨道全部 Gram 特征值、含零坐标的完整加权投影及尖锐占用界；剥出共同均值后恢复常数乘 p 的波动尺度，重算 264 颗实际素数，保留解析延拓缺口 |
+| [单位分组与固定因子的权重降低](research/UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md) | 对所有 p≥13 用四个正则单位构造八项向量块投影，总权重恒为 7；固定单位及原单单位混合族的实际正对数贡献降至对数级，保留目标和稠密族缺口，并区分一次真实旧 Frobenius 碰撞 |
+| [整数湮灭算子与带权强制](research/INTEGER_ANNIHILATORS_AND_WEIGHTED_LOCALIZATION.md) | 区分支撑成本与次数成本，推广一般状态强制到整数系数；闭合 631 的原失败组合，证明二次共振双下标成本 15 最优，给不要求奇谱稀疏的固定算子条件立方窗口 |
+| [奇部短关系与一般状态强制](research/SHORT_ODD_RELATIONS_AND_UNRESTRICTED_STATE_LOCALIZATION.md) | 最小活跃下标排除任意坐标的 Möbius 乘积退化，用短关系替代奇部逐点消失；无需单独整数起点，给一般条件窗口、固定三项关系，以及不使用实单位指数的三个固定证明 |
+| [目标适配的高正则单位与最小子域](research/TARGET_ADAPTED_REGULAR_UNITS_AND_TAME_DESCENT.md) | 证明共同作用核的最优化及低分歧权重选择，完整保留子域的驯扭曲与导子；重证二次子域正则单位，核验全部 631 个小目标及实际辅助符号，总体检测估计仍待证明 |
+| [条带正对数质量与有限高度检测](research/STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md) | 用 Poisson 核直接将零点计数归约到有限高度正对数积分，有效删除远端尾项；保留条件立方下降预算，完整计算规范单位 Euler 类型，并排除根数及中心值正性的误用 |
+| [几何矩改进、轨道权重与规范单位因子](research/GEOMETRIC_HECKE_MOMENTS_AND_ORBIT_OBSTRUCTIONS.md) | 将检测输入严格弱化为逐因子对数的平均，容许少数混合轨道很大；确定不可稀释的单位 2 为次数 p、判别式 p^(2p−3) 的 ζ 商，给完整有限 Gaussian 相关核，并证明短截断实验不能替代实际函数矩界 |
+| [单直线高斯矩与无需短截断的检测](research/GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md) | 无条件证明实际 Hecke 高斯平方平均控制加权零点数，再给完整条件立方检测；无需另设短多项式检测器，但所需实际矩上界仍未证明 |
+| [有限逆展开与临界截断矩传递](research/FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md) | 重证对变化 p 统一的近 1 ζ 上界；立方长度内 μ=3δ−3·1+1∗1，任意固定多项式长度只需有限普通卷积；原、本原系数的中央归一化混合矩双向只损失 p^ε，短零点检测及振荡估计仍待证明 |
+| [实子域理想因子的剥离与单位扭曲大筛](research/PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md) | 对全部复合理想精确剥离共同 ζ 因子，保留临界带右半部零点，并证明固定右半带上的统一趋零代价；给完整理想平均、真实逆系数和 13447 个实际理想的核验，核读近期固定阶大筛的适用范围 |
+| [正 Euler 商与混合系数的精确二阶矩](research/POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md) | 无条件消去非完全分裂素数的全部幂次，构造整数非负系数 Euler 商；求出混合迹 Gram 矩阵的完整谱、列秩与重复控制界，并给出两个实际素数的完全相同系数列；零点密度仍待证明 |
+| [Kummer 扭曲密度与立方范围检测](research/KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md) | 精确的多根式 Frobenius 投影与统一导子，证明加权 Hecke 密度指数小于 3 时可进入代数下降范围；核读近期原稿，明确普通 Dirichlet 密度不能替代尚未证明的混合估计 |
+| [单个正则符号与高阶矩下降](research/SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md) | 三值函数的矩消去将两个正则符号减为一个；给二次规模的权重选择界，并在真实平方共振的 89209 上用三次均值、完整单位指数及两份独立 Bernoulli 零集证书完成两种情形 |
+| [完全分裂辅助素数的立方范围与双正则矩](research/SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md) | 在 ℓ<1+p³/108 内统一强制一般非主理想状态的高因子；字符 2、4 同时去掉零坐标和正号，容许 ℓ≡1 mod p²，补齐 631 的实际盲区并给出三个完整固定指数证书 |
+| [Möbius 局部强制与内在下降](research/MOBIUS_LOCALIZATION_AND_INTRINSIC_DESCENT.md) | 饱和多项式及一个正则字符，对全部一般状态直接强制辅助素数处于高因子，合并起点与保持；含小域计数界、四个完整固定指数及九次剩余域实例，并保留 631 在三次辅助处的真实一维残余 |
+| [奇剩余次数的一般理想下降](research/ODD_RESIDUE_GENERAL_IDEAL_DESCENT.md) | 奇部在辅助处不可见时，两个系数直接保持一般非主理想状态的全部支撑，无需稀疏偶谱；同一素数闭合 67、461、1297 的两种情形，含五次剩余域和真实双指标例，并保留 37 的强制检测盲点 |
+| [统一三阶单位、精确分歧与三次检测](research/CANONICAL_THIRD_UNIT_AND_CUBIC_FROBENIUS.md) | 用已证明的三阶 Soulé 本原性逐项确定全部指数的同一个单位基；给次数 p 数域的判别式，三次辅助素数的完整检测律及密度，并构造实际整数支撑进入证书 |
+| [三阶乘积根、有理对称与剩余单模型](research/THIRD_COVER_SYMMETRY_AND_QUADRATIC_ROOT.md) | 独立重证三组平方权重关系，实际求根并给完整有理 S₃ 作用；核读 K₄ 部分定理使全部第三层仅有一条单位线，正则分支压为单模型，并在 16843 构造局部不可见而辅助处可检测的真实单位基 |
+| [显式三阶幂零覆盖与有限三对数扭曲](research/EXPLICIT_THIRD_NILPOTENT_COVER_AND_TWISTS.md) | 三个根方程直接实现阶 p⁵ 的三阶群，无需尖点子群分类；两种情形穷尽于有限有理扭曲族，Bₚ₋₃ 正则时用有限三对数压至至多 p+1 个，尚缺全局非尖点排除 |
+| [三循环范数传递与全局提升](research/CYCLIC_NORM_TRANSFER_AND_GLOBAL_LIFT.md) | 任意数域费马点的伪单位引理，将唯一提升推广到三循环商的全部有理点；给出实际范数单根方程、局部筛及二阶消失而三阶非零的准确边界 |
+| [有理对称 Heisenberg 商与二面体下降](research/SYMMETRIC_HEISENBERG_QUOTIENT.md) | 显式高斯二项式根给出有理 S₃ 作用；单个 p 次商的亏格为 (p−1)(p²−2p−9)/12，保留完全分裂恢复条件，并计算指数 5 的有限点数与挠阶上界 |
+| [正则奇字符的统一 Heisenberg 提升](research/ODD_REGULAR_HEISENBERG_LIFT.md) | 对全部 p≥5，两种情形都唯一提升到同一个 p 次有理覆盖，无须扭曲或辅助整数起点；独立证明几何连通与有理下降，非尖点全局排除仍缺 |
+| [正则符号的自适应选择与下降](research/ADAPTIVE_REGULAR_SYMBOL_SUPPORT_DESCENT.md) | 任意最高非零权重的四行保持、零均值指示函数消元与有限禁用集选择；全部 497 个小谱只需零个或一个零符号，并以 12323 完成指数 101 的两种情形 |
+| [高正则字符的整数起点](research/HIGH_REGULAR_CHARACTER_INTEGER_ENTRY.md) | 用一个非零高正则符号排除约化 Wendt 例外，不限制不规则指标个数；给出完整有限窗口，并穷尽证明 59 的两段零系数检测模式与 Wendt 条件无交 |
+| [本原支撑与辅助处分歧方向](research/INTRINSIC_SUPPORT_AND_TAME_AUXILIARY_RADICALS.md) | 证明显示支撑的任意补入会被本原规范化消去；在 Q(ζ₇) 构造七处可开根、29 处驯分歧的明确字符二根式，定位扩大状态时必须保留的新方向 |
+| [两段零系数的 Vandermonde 保持](research/SECOND_CASE_TWO_GAP_VANDERMONDE_RETENTION.md) | 只用偶部维数消去实际零分子补项；最大不规则指标满足 M+4r+9≤p 时，只需 2r+2 个零符号即可使保持与检测相容，整数起点仍须另证 |
+| [指数 59 的完整覆盖与根理想下降](research/EXPONENT_59_REGULAR_COVER_AND_IDEAL_DESCENT.md) | 单个辅助素数 709 闭合两种情形：字符二取得整数起点，字符 56 在一般状态中保持支撑，字符 44 检测全部残余并完成严格下降；不调用已有完整无解结论 |
+| [乘积覆盖、对称商与有理恢复](research/SYMMETRIC_PRODUCT_CHARACTER_COVER.md) | 将三根覆盖压为对称商上的单根覆盖，59 的亏格降为 15,341；保留完全分裂恢复条件，另以 709 完整排除两个第一情形模板并定位第二情形剩余尖点 |
+| [两种情形的显式扭曲与变量重排](research/ALL_CASE_REGULAR_TWISTS_AND_QUADRATIC_POINTS.md) | 将第一情形接入正则字符二的有理覆盖，给出完整 p 处模板及 S₃ 压缩；59 的两种情形只需三个覆盖代表，尚缺全局非尖点有理点排除 |
 | [三组因子的正则字符覆盖](research/THREE_PENCIL_REGULAR_CHARACTER_COVERS.md) | 保留原始费马曲线，以单个正则字符构造可降至 Q 的 p² 或 p³ 次无分歧覆盖，第二情形点唯一提升；全局点集仍待确定 |
 | [有理范数的饱和与剩余线性类](research/RATIONAL_NORM_SATURATION_AND_LINEAR_CLASS.md) | 精确识别有理范数点的商方程，重证正则字符二的全局限制；恢复 FLT 还须保留有理类 \([p(x+y)]\)，没有将目标替换成更强猜想 |
 | [范数覆盖与共同核扭曲](research/NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md) | 保留同一对坐标的加法实现条件，给出有限扭曲族及超椭圆商；保存 59 个亏格 58 的精确模型，并证明深 p 进局部条件不能单独排除残余 |

@@ -1,0 +1,453 @@
+{
+  "geometric_input_strict_weakening": {
+    "formal_strict_weakening_models": [
+      {
+        "p": 13,
+        "mixed_orbit_count": 12,
+        "geometric_log_divided_by_log_2": 2,
+        "arithmetic_log_divided_by_log_2_lower_bound": 9,
+        "actual_Hecke_moments": false
+      },
+      {
+        "p": 37,
+        "mixed_orbit_count": 36,
+        "geometric_log_divided_by_log_2": 2,
+        "arithmetic_log_divided_by_log_2_lower_bound": 31,
+        "actual_Hecke_moments": false
+      },
+      {
+        "p": 631,
+        "mixed_orbit_count": 630,
+        "geometric_log_divided_by_log_2": 2,
+        "arithmetic_log_divided_by_log_2_lower_bound": 621,
+        "actual_Hecke_moments": false
+      },
+      {
+        "p": 89209,
+        "mixed_orbit_count": 89208,
+        "geometric_log_divided_by_log_2": 2,
+        "arithmetic_log_divided_by_log_2_lower_bound": 89192,
+        "actual_Hecke_moments": false
+      }
+    ],
+    "singleton_axis_budget_not_diluted": true
+  },
+  "exact_support_orbits": [
+    {
+      "p": 7,
+      "j": 4,
+      "supports": [
+        {
+          "support_indices": [
+            0
+          ],
+          "stabilizer": 3,
+          "orbit_length": 2,
+          "orbits": 3
+        },
+        {
+          "support_indices": [
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 6,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 2,
+          "orbits": 3
+        },
+        {
+          "support_indices": [
+            0,
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 6,
+          "orbits": 6
+        },
+        {
+          "support_indices": [
+            0,
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 2,
+          "orbits": 18
+        },
+        {
+          "support_indices": [
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 6,
+          "orbits": 6
+        },
+        {
+          "support_indices": [
+            0,
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 6,
+          "orbits": 36
+        }
+      ],
+      "formal_action_model_identified_as_actual_radical": false
+    },
+    {
+      "p": 13,
+      "j": 6,
+      "supports": [
+        {
+          "support_indices": [
+            0
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 4,
+          "orbits": 3
+        },
+        {
+          "support_indices": [
+            0,
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 12
+        },
+        {
+          "support_indices": [
+            0,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 12
+        },
+        {
+          "support_indices": [
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 12
+        },
+        {
+          "support_indices": [
+            0,
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 12,
+          "orbits": 144
+        }
+      ],
+      "formal_action_model_identified_as_actual_radical": false
+    },
+    {
+      "p": 19,
+      "j": 10,
+      "supports": [
+        {
+          "support_indices": [
+            0
+          ],
+          "stabilizer": 9,
+          "orbit_length": 2,
+          "orbits": 9
+        },
+        {
+          "support_indices": [
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 18,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 6,
+          "orbits": 3
+        },
+        {
+          "support_indices": [
+            0,
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 18,
+          "orbits": 18
+        },
+        {
+          "support_indices": [
+            0,
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 6,
+          "orbits": 54
+        },
+        {
+          "support_indices": [
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 18,
+          "orbits": 18
+        },
+        {
+          "support_indices": [
+            0,
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 18,
+          "orbits": 324
+        }
+      ],
+      "formal_action_model_identified_as_actual_radical": false
+    },
+    {
+      "p": 37,
+      "j": 32,
+      "supports": [
+        {
+          "support_indices": [
+            0
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 1
+        },
+        {
+          "support_indices": [
+            2
+          ],
+          "stabilizer": 3,
+          "orbit_length": 12,
+          "orbits": 3
+        },
+        {
+          "support_indices": [
+            0,
+            1
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 36
+        },
+        {
+          "support_indices": [
+            0,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 36
+        },
+        {
+          "support_indices": [
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 36
+        },
+        {
+          "support_indices": [
+            0,
+            1,
+            2
+          ],
+          "stabilizer": 1,
+          "orbit_length": 36,
+          "orbits": 1296
+        }
+      ],
+      "formal_action_model_identified_as_actual_radical": false
+    }
+  ],
+  "canonical_unit_factor_character_and_conductor": [
+    {
+      "p": 5,
+      "affine_character_checks": 20,
+      "real_embeddings": 1,
+      "complex_pairs": 2,
+      "field_discriminant_absolute_p_exponent": 7,
+      "completed_quotient_root_number": 1,
+      "actual_number_field_constructed": false
+    },
+    {
+      "p": 7,
+      "affine_character_checks": 42,
+      "real_embeddings": 1,
+      "complex_pairs": 3,
+      "field_discriminant_absolute_p_exponent": 11,
+      "completed_quotient_root_number": 1,
+      "actual_number_field_constructed": false
+    },
+    {
+      "p": 13,
+      "affine_character_checks": 156,
+      "real_embeddings": 1,
+      "complex_pairs": 6,
+      "field_discriminant_absolute_p_exponent": 23,
+      "completed_quotient_root_number": 1,
+      "actual_number_field_constructed": false
+    },
+    {
+      "p": 37,
+      "affine_character_checks": 1332,
+      "real_embeddings": 1,
+      "complex_pairs": 18,
+      "field_discriminant_absolute_p_exponent": 71,
+      "completed_quotient_root_number": 1,
+      "actual_number_field_constructed": false
+    }
+  ],
+  "actual_finite_coefficient_correlations": {
+    "p": 37,
+    "j": 32,
+    "norm_bound": 100000,
+    "integral_ideals": 13447,
+    "rational_norm_blocks": 270,
+    "Arb_precision_bits": 160,
+    "independent_cyclotomic_covariances": [
+      {
+        "left_norm": 1,
+        "right_norm": 149,
+        "exact_covariance": "-71/108"
+      },
+      {
+        "left_norm": 149,
+        "right_norm": 223,
+        "exact_covariance": "17/54"
+      },
+      {
+        "left_norm": 22201,
+        "right_norm": 33227,
+        "exact_covariance": "851/27"
+      },
+      {
+        "left_norm": 49729,
+        "right_norm": 88357,
+        "exact_covariance": "37/6"
+      },
+      {
+        "left_norm": 2887,
+        "right_norm": 3257,
+        "exact_covariance": "1403/108"
+      }
+    ],
+    "all_faithful_axis_powers_have_equal_coefficients": true,
+    "Gaussian_truncations": [
+      {
+        "U": 2,
+        "finite_moment_interval": "[1.974322554859352182666847092845796021178588 +/- 4.55e-43]",
+        "diagonal_interval": "[1.978905828677633002790715316711060260973348621 +/- 7.74e-46]",
+        "offdiagonal_interval": "[-0.004583273818280820123868223865264239794760 +/- 3.44e-43]",
+        "offdiagonal_sign": "negative",
+        "target_axis_interval": "[1.845796048804119169371438809200751939085277 +/- 2.47e-43]",
+        "unit_2_axis_interval": "[1.814166298312199609050263689943034852692248 +/- 4.46e-43]",
+        "mixed_average_interval": "[2.2630053174617377695788387793936012717582403 +/- 8.91e-44]"
+      },
+      {
+        "U": 5,
+        "finite_moment_interval": "[1.972410575157274076400341777805375511162037 +/- 5.47e-43]",
+        "diagonal_interval": "[1.978905828677633002790715316711060260973348621 +/- 7.74e-46]",
+        "offdiagonal_interval": "[-0.006495253520358926390373538905684749811312 +/- 1.69e-43]",
+        "offdiagonal_sign": "negative",
+        "target_axis_interval": "[1.826671560232128401275317211869163314029583 +/- 2.99e-43]",
+        "unit_2_axis_interval": "[1.825360425487553934040340662317187458498699 +/- 3.23e-43]",
+        "mixed_average_interval": "[2.2651997397521398938853674592297757609578276 +/- 8.97e-44]"
+      },
+      {
+        "U": 10,
+        "finite_moment_interval": "[1.980010821782590068834077710945941140782200 +/- 5.51e-43]",
+        "diagonal_interval": "[1.978905828677633002790715316711060260973348621 +/- 7.74e-46]",
+        "offdiagonal_interval": "[0.001104993104957066043362394234880879808851 +/- 1.73e-43]",
+        "offdiagonal_sign": "positive",
+        "target_axis_interval": "[1.833665991985393886519255513211771439642216 +/- 2.74e-43]",
+        "unit_2_axis_interval": "[1.839390105176693255242051943956436399818067 +/- 5.34e-43]",
+        "mixed_average_interval": "[2.266976368185683064740925675669615582886316 +/- 3.26e-43]"
+      }
+    ],
+    "truncation_values_identified_as_actual_Hecke_values": false
+  },
+  "inherited_geometric_detection_budget": {
+    "theta_input": "7/8",
+    "kappa_unproved_moment_input": "1/3",
+    "B": "1",
+    "tau": "1/100",
+    "eta_conditional": "1/50",
+    "low_zero_gap": "23/200",
+    "Hecke_high_zero_gap": "13/600",
+    "Dirichlet_gap_before_mesh_loss": "193/2400",
+    "Dirichlet_grid_intervals": 2500,
+    "worst_Dirichlet_grid_exponent": "-1001/12500",
+    "Mellin_decay_order": 300,
+    "high_tail_gap": "199/100",
+    "generic_prime_power_gap": "1/2",
+    "faithful_prime_power_gap_in_small_window": "3/2",
+    "generic_convexity_proves_proposed_moment": false,
+    "short_Dirichlet_detector_assumed": false,
+    "conditional_bridge_is_unconditional_FLT": false
+  },
+  "geometric_Hecke_moment_growth_estimate_proved": false,
+  "actual_analytically_continued_Hecke_values_or_zeros_computed": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_unconditional_exponents_proved": [],
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "GEOMETRIC_HECKE_MOMENTS_AND_ORBIT_OBSTRUCTIONS.md": "aa9d6331b364081c65b2335e05d129442c07f640b982c01721070859efa429cb",
+    "verify_geometric_hecke_moments.py": "0c16ef434ba39af3d74c972cdb410f6ec46d35f88b47c5be0fe7f86975454adc",
+    "GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md": "34b2628c5dc660623d1e26647bfde6272c9736d2eb68933b5b18d268b1b4bd27",
+    "verify_gaussian_moment_detector.py": "0109f40bef971ff0aff3f49bc9f7c5dedbd5a339c8b8f069e8e2ef67cfb34856",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md": "851b13702680eacd3b29db7bb4586f4e16f79ac611a4176e40a947f88d648ff0",
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_reduced_wendt_seed.py": "af7a49c3b7f26c39302542b76a3ce7f70876bdc1d3510947123ab48641bf4110"
+  }
+}

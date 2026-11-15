@@ -1,0 +1,1497 @@
+{
+  "symbolic_controls": {
+    "generic_symmetric_numerator_identity": true,
+    "Newton_identities_checked_symbolically": 19,
+    "summed_twist_equals_35_minus_12_j": true,
+    "degree_six_invariant_fiber_identity": true,
+    "cubic_discriminant_identity": true,
+    "irreducible_square_discriminant_example_not_claimed_on_Fermat_quotient": true
+  },
+  "scalar_twist_families": [
+    {
+      "p": 7,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 0,
+          "t_representative": 3,
+          "orbit": [
+            3,
+            5
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": true,
+      "half_index_exact_descent_order": 6
+    },
+    {
+      "p": 11,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 10
+    },
+    {
+      "p": 13,
+      "scalar_twists": [
+        0,
+        9
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 9,
+          "t_representative": 4,
+          "orbit": [
+            4,
+            10
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 12
+    },
+    {
+      "p": 17,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 16
+    },
+    {
+      "p": 19,
+      "scalar_twists": [
+        0,
+        16
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 16,
+          "t_representative": 8,
+          "orbit": [
+            8,
+            12
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 18
+    },
+    {
+      "p": 23,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 22
+    },
+    {
+      "p": 29,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 28
+    },
+    {
+      "p": 31,
+      "scalar_twists": [
+        0,
+        4
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 4,
+          "t_representative": 6,
+          "orbit": [
+            6,
+            26
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 30
+    },
+    {
+      "p": 37,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 11,
+          "orbit": [
+            11,
+            27
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 36
+    },
+    {
+      "p": 41,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 40
+    },
+    {
+      "p": 43,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 7,
+          "orbit": [
+            7,
+            37
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 42
+    },
+    {
+      "p": 47,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 46
+    },
+    {
+      "p": 53,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 52
+    },
+    {
+      "p": 59,
+      "scalar_twists": [
+        0,
+        15,
+        24
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 15,
+          "t_representative": 5,
+          "orbit": [
+            5,
+            12,
+            16,
+            44,
+            48,
+            55
+          ]
+        },
+        {
+          "e": 24,
+          "t_representative": 4,
+          "orbit": [
+            4,
+            15,
+            21,
+            39,
+            45,
+            56
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 58
+    },
+    {
+      "p": 61,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 14,
+          "orbit": [
+            14,
+            48
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 60
+    },
+    {
+      "p": 67,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 30,
+          "orbit": [
+            30,
+            38
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 66
+    },
+    {
+      "p": 71,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 70
+    },
+    {
+      "p": 73,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 9,
+          "orbit": [
+            9,
+            65
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 72
+    },
+    {
+      "p": 79,
+      "scalar_twists": [
+        0,
+        16,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 16,
+          "t_representative": 12,
+          "orbit": [
+            12,
+            33,
+            37,
+            43,
+            47,
+            68
+          ]
+        },
+        {
+          "e": 35,
+          "t_representative": 24,
+          "orbit": [
+            24,
+            56
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 78
+    },
+    {
+      "p": 83,
+      "scalar_twists": [
+        0,
+        45
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 45,
+          "t_representative": 9,
+          "orbit": [
+            9,
+            31,
+            37,
+            47,
+            53,
+            75
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 82
+    },
+    {
+      "p": 89,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 88
+    },
+    {
+      "p": 97,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 36,
+          "orbit": [
+            36,
+            62
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 96
+    },
+    {
+      "p": 101,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 100
+    },
+    {
+      "p": 103,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 47,
+          "orbit": [
+            47,
+            57
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 102
+    },
+    {
+      "p": 107,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 106
+    },
+    {
+      "p": 109,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 46,
+          "orbit": [
+            46,
+            64
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 108
+    },
+    {
+      "p": 113,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 112
+    },
+    {
+      "p": 127,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 20,
+          "orbit": [
+            20,
+            108
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 126
+    },
+    {
+      "p": 131,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 130
+    },
+    {
+      "p": 137,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 136
+    },
+    {
+      "p": 139,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 43,
+          "orbit": [
+            43,
+            97
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 138
+    },
+    {
+      "p": 149,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 148
+    },
+    {
+      "p": 151,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 33,
+          "orbit": [
+            33,
+            119
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 150
+    },
+    {
+      "p": 157,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 13,
+          "orbit": [
+            13,
+            145
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 156
+    },
+    {
+      "p": 163,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 59,
+          "orbit": [
+            59,
+            105
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 162
+    },
+    {
+      "p": 167,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 166
+    },
+    {
+      "p": 173,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 172
+    },
+    {
+      "p": 179,
+      "scalar_twists": [
+        0,
+        40
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 40,
+          "t_representative": 3,
+          "orbit": [
+            3,
+            60,
+            89,
+            91,
+            120,
+            177
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 178
+    },
+    {
+      "p": 181,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 49,
+          "orbit": [
+            49,
+            133
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 180
+    },
+    {
+      "p": 191,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 190
+    },
+    {
+      "p": 193,
+      "scalar_twists": [
+        0,
+        35,
+        46
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 85,
+          "orbit": [
+            85,
+            109
+          ]
+        },
+        {
+          "e": 46,
+          "t_representative": 71,
+          "orbit": [
+            71,
+            87,
+            92,
+            102,
+            107,
+            123
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 192
+    },
+    {
+      "p": 197,
+      "scalar_twists": [
+        0
+      ],
+      "first_case_orbit_to_scalar_twist": [],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 196
+    },
+    {
+      "p": 199,
+      "scalar_twists": [
+        0,
+        35
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 35,
+          "t_representative": 93,
+          "orbit": [
+            93,
+            107
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 198
+    },
+    {
+      "p": 1093,
+      "scalar_twists": [
+        0,
+        29,
+        35,
+        224,
+        1047
+      ],
+      "first_case_orbit_to_scalar_twist": [
+        {
+          "e": 29,
+          "t_representative": 282,
+          "orbit": [
+            282,
+            530,
+            531,
+            563,
+            564,
+            812
+          ]
+        },
+        {
+          "e": 35,
+          "t_representative": 152,
+          "orbit": [
+            152,
+            942
+          ]
+        },
+        {
+          "e": 224,
+          "t_representative": 126,
+          "orbit": [
+            126,
+            374,
+            377,
+            717,
+            720,
+            968
+          ]
+        },
+        {
+          "e": 1047,
+          "t_representative": 2,
+          "orbit": [
+            2,
+            547,
+            1092
+          ]
+        }
+      ],
+      "zero_twist_shared_with_first_case": false,
+      "half_index_exact_descent_order": 1092
+    }
+  ],
+  "genus_and_invariant_differential_controls": [
+    {
+      "p": 7,
+      "Fermat_genus": 15,
+      "symmetric_quotient_genus": 1,
+      "invariant_differential_count": 1,
+      "single_root_pullback_genus": 99,
+      "symmetric_product_cover_degree": 7,
+      "symmetric_product_cover_genus": 1,
+      "three_root_cover_to_symmetric_product_degree": 294
+    },
+    {
+      "p": 11,
+      "Fermat_genus": 45,
+      "symmetric_quotient_genus": 5,
+      "invariant_differential_count": 5,
+      "single_root_pullback_genus": 485,
+      "symmetric_product_cover_degree": 11,
+      "symmetric_product_cover_genus": 45,
+      "three_root_cover_to_symmetric_product_degree": 726
+    },
+    {
+      "p": 13,
+      "Fermat_genus": 66,
+      "symmetric_quotient_genus": 8,
+      "invariant_differential_count": 8,
+      "single_root_pullback_genus": 846,
+      "symmetric_product_cover_degree": 13,
+      "symmetric_product_cover_genus": 92,
+      "three_root_cover_to_symmetric_product_degree": 1014
+    },
+    {
+      "p": 17,
+      "Fermat_genus": 120,
+      "symmetric_quotient_genus": 16,
+      "invariant_differential_count": 16,
+      "single_root_pullback_genus": 2024,
+      "symmetric_product_cover_degree": 17,
+      "symmetric_product_cover_genus": 256,
+      "three_root_cover_to_symmetric_product_degree": 1734
+    },
+    {
+      "p": 19,
+      "Fermat_genus": 153,
+      "symmetric_quotient_genus": 21,
+      "invariant_differential_count": 21,
+      "single_root_pullback_genus": 2889,
+      "symmetric_product_cover_degree": 19,
+      "symmetric_product_cover_genus": 381,
+      "three_root_cover_to_symmetric_product_degree": 2166
+    },
+    {
+      "p": 23,
+      "Fermat_genus": 231,
+      "symmetric_quotient_genus": 33,
+      "invariant_differential_count": 33,
+      "single_root_pullback_genus": 5291,
+      "symmetric_product_cover_degree": 23,
+      "symmetric_product_cover_genus": 737,
+      "three_root_cover_to_symmetric_product_degree": 3174
+    },
+    {
+      "p": 29,
+      "Fermat_genus": 378,
+      "symmetric_quotient_genus": 56,
+      "invariant_differential_count": 56,
+      "single_root_pullback_genus": 10934,
+      "symmetric_product_cover_degree": 29,
+      "symmetric_product_cover_genus": 1596,
+      "three_root_cover_to_symmetric_product_degree": 5046
+    },
+    {
+      "p": 31,
+      "Fermat_genus": 435,
+      "symmetric_quotient_genus": 65,
+      "invariant_differential_count": 65,
+      "single_root_pullback_genus": 13455,
+      "symmetric_product_cover_degree": 31,
+      "symmetric_product_cover_genus": 1985,
+      "three_root_cover_to_symmetric_product_degree": 5766
+    },
+    {
+      "p": 37,
+      "Fermat_genus": 630,
+      "symmetric_quotient_genus": 96,
+      "invariant_differential_count": 96,
+      "single_root_pullback_genus": 23274,
+      "symmetric_product_cover_degree": 37,
+      "symmetric_product_cover_genus": 3516,
+      "three_root_cover_to_symmetric_product_degree": 8214
+    },
+    {
+      "p": 41,
+      "Fermat_genus": 780,
+      "symmetric_quotient_genus": 120,
+      "invariant_differential_count": 120,
+      "single_root_pullback_genus": 31940,
+      "symmetric_product_cover_degree": 41,
+      "symmetric_product_cover_genus": 4880,
+      "three_root_cover_to_symmetric_product_degree": 10086
+    },
+    {
+      "p": 43,
+      "Fermat_genus": 861,
+      "symmetric_quotient_genus": 133,
+      "invariant_differential_count": 133,
+      "single_root_pullback_genus": 36981,
+      "symmetric_product_cover_degree": 43,
+      "symmetric_product_cover_genus": 5677,
+      "three_root_cover_to_symmetric_product_degree": 11094
+    },
+    {
+      "p": 47,
+      "Fermat_genus": 1035,
+      "symmetric_quotient_genus": 161,
+      "invariant_differential_count": 161,
+      "single_root_pullback_genus": 48599,
+      "symmetric_product_cover_degree": 47,
+      "symmetric_product_cover_genus": 7521,
+      "three_root_cover_to_symmetric_product_degree": 13254
+    },
+    {
+      "p": 53,
+      "Fermat_genus": 1326,
+      "symmetric_quotient_genus": 208,
+      "invariant_differential_count": 208,
+      "single_root_pullback_genus": 70226,
+      "symmetric_product_cover_degree": 53,
+      "symmetric_product_cover_genus": 10972,
+      "three_root_cover_to_symmetric_product_degree": 16854
+    },
+    {
+      "p": 59,
+      "Fermat_genus": 1653,
+      "symmetric_quotient_genus": 261,
+      "invariant_differential_count": 261,
+      "single_root_pullback_genus": 97469,
+      "symmetric_product_cover_degree": 59,
+      "symmetric_product_cover_genus": 15341,
+      "three_root_cover_to_symmetric_product_degree": 20886
+    },
+    {
+      "p": 61,
+      "Fermat_genus": 1770,
+      "symmetric_quotient_genus": 280,
+      "invariant_differential_count": 280,
+      "single_root_pullback_genus": 107910,
+      "symmetric_product_cover_degree": 61,
+      "symmetric_product_cover_genus": 17020,
+      "three_root_cover_to_symmetric_product_degree": 22326
+    },
+    {
+      "p": 67,
+      "Fermat_genus": 2145,
+      "symmetric_quotient_genus": 341,
+      "invariant_differential_count": 341,
+      "single_root_pullback_genus": 143649,
+      "symmetric_product_cover_degree": 67,
+      "symmetric_product_cover_genus": 22781,
+      "three_root_cover_to_symmetric_product_degree": 26934
+    },
+    {
+      "p": 71,
+      "Fermat_genus": 2415,
+      "symmetric_quotient_genus": 385,
+      "invariant_differential_count": 385,
+      "single_root_pullback_genus": 171395,
+      "symmetric_product_cover_degree": 71,
+      "symmetric_product_cover_genus": 27265,
+      "three_root_cover_to_symmetric_product_degree": 30246
+    },
+    {
+      "p": 73,
+      "Fermat_genus": 2556,
+      "symmetric_quotient_genus": 408,
+      "invariant_differential_count": 408,
+      "single_root_pullback_genus": 186516,
+      "symmetric_product_cover_degree": 73,
+      "symmetric_product_cover_genus": 29712,
+      "three_root_cover_to_symmetric_product_degree": 31974
+    },
+    {
+      "p": 79,
+      "Fermat_genus": 3003,
+      "symmetric_quotient_genus": 481,
+      "invariant_differential_count": 481,
+      "single_root_pullback_genus": 237159,
+      "symmetric_product_cover_degree": 79,
+      "symmetric_product_cover_genus": 37921,
+      "three_root_cover_to_symmetric_product_degree": 37446
+    },
+    {
+      "p": 83,
+      "Fermat_genus": 3321,
+      "symmetric_quotient_genus": 533,
+      "invariant_differential_count": 533,
+      "single_root_pullback_genus": 275561,
+      "symmetric_product_cover_degree": 83,
+      "symmetric_product_cover_genus": 44157,
+      "three_root_cover_to_symmetric_product_degree": 41334
+    },
+    {
+      "p": 89,
+      "Fermat_genus": 3828,
+      "symmetric_quotient_genus": 616,
+      "invariant_differential_count": 616,
+      "single_root_pullback_genus": 340604,
+      "symmetric_product_cover_degree": 89,
+      "symmetric_product_cover_genus": 54736,
+      "three_root_cover_to_symmetric_product_degree": 47526
+    },
+    {
+      "p": 97,
+      "Fermat_genus": 4560,
+      "symmetric_quotient_genus": 736,
+      "invariant_differential_count": 736,
+      "single_root_pullback_genus": 442224,
+      "symmetric_product_cover_degree": 97,
+      "symmetric_product_cover_genus": 71296,
+      "three_root_cover_to_symmetric_product_degree": 56454
+    },
+    {
+      "p": 101,
+      "Fermat_genus": 4950,
+      "symmetric_quotient_genus": 800,
+      "invariant_differential_count": 800,
+      "single_root_pullback_genus": 499850,
+      "symmetric_product_cover_degree": 101,
+      "symmetric_product_cover_genus": 80700,
+      "three_root_cover_to_symmetric_product_degree": 61206
+    },
+    {
+      "p": 103,
+      "Fermat_genus": 5151,
+      "symmetric_quotient_genus": 833,
+      "invariant_differential_count": 833,
+      "single_root_pullback_genus": 530451,
+      "symmetric_product_cover_degree": 103,
+      "symmetric_product_cover_genus": 85697,
+      "three_root_cover_to_symmetric_product_degree": 63654
+    },
+    {
+      "p": 107,
+      "Fermat_genus": 5565,
+      "symmetric_quotient_genus": 901,
+      "invariant_differential_count": 901,
+      "single_root_pullback_genus": 595349,
+      "symmetric_product_cover_degree": 107,
+      "symmetric_product_cover_genus": 96301,
+      "three_root_cover_to_symmetric_product_degree": 68694
+    },
+    {
+      "p": 109,
+      "Fermat_genus": 5778,
+      "symmetric_quotient_genus": 936,
+      "invariant_differential_count": 936,
+      "single_root_pullback_genus": 629694,
+      "symmetric_product_cover_degree": 109,
+      "symmetric_product_cover_genus": 101916,
+      "three_root_cover_to_symmetric_product_degree": 71286
+    },
+    {
+      "p": 113,
+      "Fermat_genus": 6216,
+      "symmetric_quotient_genus": 1008,
+      "invariant_differential_count": 1008,
+      "single_root_pullback_genus": 702296,
+      "symmetric_product_cover_degree": 113,
+      "symmetric_product_cover_genus": 113792,
+      "three_root_cover_to_symmetric_product_degree": 76614
+    },
+    {
+      "p": 127,
+      "Fermat_genus": 7875,
+      "symmetric_quotient_genus": 1281,
+      "invariant_differential_count": 1281,
+      "single_root_pullback_genus": 999999,
+      "symmetric_product_cover_degree": 127,
+      "symmetric_product_cover_genus": 162561,
+      "three_root_cover_to_symmetric_product_degree": 96774
+    },
+    {
+      "p": 131,
+      "Fermat_genus": 8385,
+      "symmetric_quotient_genus": 1365,
+      "invariant_differential_count": 1365,
+      "single_root_pullback_genus": 1098305,
+      "symmetric_product_cover_degree": 131,
+      "symmetric_product_cover_genus": 178685,
+      "three_root_cover_to_symmetric_product_degree": 102966
+    },
+    {
+      "p": 137,
+      "Fermat_genus": 9180,
+      "symmetric_quotient_genus": 1496,
+      "invariant_differential_count": 1496,
+      "single_root_pullback_genus": 1257524,
+      "symmetric_product_cover_degree": 137,
+      "symmetric_product_cover_genus": 204816,
+      "three_root_cover_to_symmetric_product_degree": 112614
+    },
+    {
+      "p": 139,
+      "Fermat_genus": 9453,
+      "symmetric_quotient_genus": 1541,
+      "invariant_differential_count": 1541,
+      "single_root_pullback_genus": 1313829,
+      "symmetric_product_cover_degree": 139,
+      "symmetric_product_cover_genus": 214061,
+      "three_root_cover_to_symmetric_product_degree": 115926
+    },
+    {
+      "p": 149,
+      "Fermat_genus": 10878,
+      "symmetric_quotient_genus": 1776,
+      "invariant_differential_count": 1776,
+      "single_root_pullback_genus": 1620674,
+      "symmetric_product_cover_degree": 149,
+      "symmetric_product_cover_genus": 264476,
+      "three_root_cover_to_symmetric_product_degree": 133206
+    },
+    {
+      "p": 151,
+      "Fermat_genus": 11175,
+      "symmetric_quotient_genus": 1825,
+      "invariant_differential_count": 1825,
+      "single_root_pullback_genus": 1687275,
+      "symmetric_product_cover_degree": 151,
+      "symmetric_product_cover_genus": 275425,
+      "three_root_cover_to_symmetric_product_degree": 136806
+    },
+    {
+      "p": 157,
+      "Fermat_genus": 12090,
+      "symmetric_quotient_genus": 1976,
+      "invariant_differential_count": 1976,
+      "single_root_pullback_genus": 1897974,
+      "symmetric_product_cover_degree": 157,
+      "symmetric_product_cover_genus": 310076,
+      "three_root_cover_to_symmetric_product_degree": 147894
+    },
+    {
+      "p": 163,
+      "Fermat_genus": 13041,
+      "symmetric_quotient_genus": 2133,
+      "invariant_differential_count": 2133,
+      "single_root_pullback_genus": 2125521,
+      "symmetric_product_cover_degree": 163,
+      "symmetric_product_cover_genus": 347517,
+      "three_root_cover_to_symmetric_product_degree": 159414
+    },
+    {
+      "p": 167,
+      "Fermat_genus": 13695,
+      "symmetric_quotient_genus": 2241,
+      "invariant_differential_count": 2241,
+      "single_root_pullback_genus": 2286899,
+      "symmetric_product_cover_degree": 167,
+      "symmetric_product_cover_genus": 374081,
+      "three_root_cover_to_symmetric_product_degree": 167334
+    },
+    {
+      "p": 173,
+      "Fermat_genus": 14706,
+      "symmetric_quotient_genus": 2408,
+      "invariant_differential_count": 2408,
+      "single_root_pullback_genus": 2543966,
+      "symmetric_product_cover_degree": 173,
+      "symmetric_product_cover_genus": 416412,
+      "three_root_cover_to_symmetric_product_degree": 179574
+    },
+    {
+      "p": 179,
+      "Fermat_genus": 15753,
+      "symmetric_quotient_genus": 2581,
+      "invariant_differential_count": 2581,
+      "single_root_pullback_genus": 2819609,
+      "symmetric_product_cover_degree": 179,
+      "symmetric_product_cover_genus": 461821,
+      "three_root_cover_to_symmetric_product_degree": 192246
+    },
+    {
+      "p": 181,
+      "Fermat_genus": 16110,
+      "symmetric_quotient_genus": 2640,
+      "invariant_differential_count": 2640,
+      "single_root_pullback_genus": 2915730,
+      "symmetric_product_cover_degree": 181,
+      "symmetric_product_cover_genus": 477660,
+      "three_root_cover_to_symmetric_product_degree": 196566
+    },
+    {
+      "p": 191,
+      "Fermat_genus": 17955,
+      "symmetric_quotient_genus": 2945,
+      "invariant_differential_count": 2945,
+      "single_root_pullback_genus": 3429215,
+      "symmetric_product_cover_degree": 191,
+      "symmetric_product_cover_genus": 562305,
+      "three_root_cover_to_symmetric_product_degree": 218886
+    },
+    {
+      "p": 193,
+      "Fermat_genus": 18336,
+      "symmetric_quotient_genus": 3008,
+      "invariant_differential_count": 3008,
+      "single_root_pullback_genus": 3538656,
+      "symmetric_product_cover_degree": 193,
+      "symmetric_product_cover_genus": 580352,
+      "three_root_cover_to_symmetric_product_degree": 223494
+    },
+    {
+      "p": 197,
+      "Fermat_genus": 19110,
+      "symmetric_quotient_genus": 3136,
+      "invariant_differential_count": 3136,
+      "single_root_pullback_genus": 3764474,
+      "symmetric_product_cover_degree": 197,
+      "symmetric_product_cover_genus": 617596,
+      "three_root_cover_to_symmetric_product_degree": 232854
+    },
+    {
+      "p": 199,
+      "Fermat_genus": 19503,
+      "symmetric_quotient_genus": 3201,
+      "invariant_differential_count": 3201,
+      "single_root_pullback_genus": 3880899,
+      "symmetric_product_cover_degree": 199,
+      "symmetric_product_cover_genus": 636801,
+      "three_root_cover_to_symmetric_product_degree": 237606
+    },
+    {
+      "p": 1093,
+      "Fermat_genus": 595686,
+      "symmetric_quotient_genus": 99008,
+      "invariant_differential_count": 99008,
+      "single_root_pullback_genus": 651083706,
+      "symmetric_product_cover_degree": 1093,
+      "symmetric_product_cover_genus": 108214652,
+      "three_root_cover_to_symmetric_product_degree": 7167894
+    }
+  ],
+  "exact_cyclotomic_product_controls": [
+    {
+      "p": 7,
+      "exact_actual_cyclotomic_product_identities": 4,
+      "three_geometric_classes_independent_relative_to_Rohrlich": true,
+      "samples_are_ambient_function_controls_not_rational_Fermat_points": true
+    },
+    {
+      "p": 11,
+      "exact_actual_cyclotomic_product_identities": 4,
+      "three_geometric_classes_independent_relative_to_Rohrlich": true,
+      "samples_are_ambient_function_controls_not_rational_Fermat_points": true
+    },
+    {
+      "p": 13,
+      "exact_actual_cyclotomic_product_identities": 4,
+      "three_geometric_classes_independent_relative_to_Rohrlich": true,
+      "samples_are_ambient_function_controls_not_rational_Fermat_points": true
+    }
+  ],
+  "quadratic_source_global_root_controls": [
+    {
+      "p": 7,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "d1879b8b19d79ab523c1470b7c21e7fc7432aecd893638f8879cec50f50d0f81"
+    },
+    {
+      "p": 11,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "05bcd09563c48c85581f4c0274a2fea297d3da0229caf2088f201e36e3225419"
+    },
+    {
+      "p": 13,
+      "Lambda_to_Xi_exact_pth_power": true,
+      "quadratic_point_A0_and_Ax_exact_global_roots_verified": true,
+      "S3_exchange_constant_exact_pth_power_verified": true,
+      "point_field": "Q(sqrt(-3))",
+      "point_degree": 2,
+      "rational_point_claimed": false,
+      "root_coefficient_sha256": "bff538fa7b4a32f29509e716c47af255979b5b0825d2ea3a54e207b322f81246"
+    }
+  ],
+  "finite_field_split_cubic_reconstruction": [
+    {
+      "p": 7,
+      "ell": 5,
+      "affine_quotient_points": 4,
+      "fully_split_cubic_fibers": 1,
+      "quotient_points_without_F_ell_source": 3,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 7,
+      "ell": 17,
+      "affine_quotient_points": 16,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 13,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 7,
+      "ell": 19,
+      "affine_quotient_points": 18,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 15,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 7,
+      "ell": 23,
+      "affine_quotient_points": 14,
+      "fully_split_cubic_fibers": 4,
+      "quotient_points_without_F_ell_source": 10,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 11,
+      "ell": 5,
+      "affine_quotient_points": 3,
+      "fully_split_cubic_fibers": 1,
+      "quotient_points_without_F_ell_source": 2,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 11,
+      "ell": 17,
+      "affine_quotient_points": 15,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 12,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 11,
+      "ell": 19,
+      "affine_quotient_points": 17,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 14,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 11,
+      "ell": 23,
+      "affine_quotient_points": 33,
+      "fully_split_cubic_fibers": 5,
+      "quotient_points_without_F_ell_source": 28,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 13,
+      "ell": 5,
+      "affine_quotient_points": 3,
+      "fully_split_cubic_fibers": 0,
+      "quotient_points_without_F_ell_source": 3,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 13,
+      "ell": 17,
+      "affine_quotient_points": 15,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 12,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 13,
+      "ell": 19,
+      "affine_quotient_points": 17,
+      "fully_split_cubic_fibers": 3,
+      "quotient_points_without_F_ell_source": 14,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    },
+    {
+      "p": 13,
+      "ell": 23,
+      "affine_quotient_points": 21,
+      "fully_split_cubic_fibers": 4,
+      "quotient_points_without_F_ell_source": 17,
+      "every_split_fiber_equals_all_coordinate_permutations": true
+    }
+  ],
+  "actual_59_summary": {
+    "p": 59,
+    "Fermat_genus": 1653,
+    "symmetric_quotient_genus": 261,
+    "invariant_differential_count": 261,
+    "single_root_pullback_genus": 97469,
+    "symmetric_product_cover_degree": 59,
+    "symmetric_product_cover_genus": 15341,
+    "three_root_cover_to_symmetric_product_degree": 20886
+  },
+  "first_case_59_local_exclusion": {
+    "p": 59,
+    "ell": 709,
+    "fixed_Kummer_log_root": 551,
+    "first_case_templates": [
+      [
+        32,
+        17,
+        34
+      ],
+      [
+        54,
+        9,
+        11
+      ]
+    ],
+    "embedding_controls": [
+      {
+        "zeta_embedding_power": 1,
+        "Xi_residue": 688,
+        "Xi_Kummer_log": 47,
+        "noncuspidal_source_points_enumerated": 6962,
+        "full_three_class_pass_counts": [
+          0,
+          0,
+          0
+        ],
+        "scalar_pass_counts": {
+          "0": 108,
+          "15": 96,
+          "24": 138
+        },
+        "all_three_cusp_families_excluded_for_both_first_case_twists": true,
+        "source_and_character_table_sha256": "3e76a77145a968e7be34b7376a19917c84c378bd641e6a4a0df6a555b75f8e31"
+      },
+      {
+        "zeta_embedding_power": 2,
+        "Xi_residue": 215,
+        "Xi_Kummer_log": 11,
+        "noncuspidal_source_points_enumerated": 6962,
+        "full_three_class_pass_counts": [
+          0,
+          0,
+          0
+        ],
+        "scalar_pass_counts": {
+          "0": 108,
+          "15": 96,
+          "24": 138
+        },
+        "all_three_cusp_families_excluded_for_both_first_case_twists": true,
+        "source_and_character_table_sha256": "487efee3d1ab6750be427c2349d33b4054416e1d2e0731b016e584919e34c618"
+      }
+    ],
+    "second_case_integer_start_refinement": {
+      "C_j_character_two_leading_logs": [
+        41,
+        34,
+        10,
+        31,
+        4,
+        20,
+        31,
+        36,
+        41,
+        34,
+        40,
+        23,
+        57,
+        39,
+        4,
+        21,
+        0,
+        17,
+        14,
+        27,
+        15,
+        53,
+        49,
+        28,
+        37,
+        36,
+        19,
+        21,
+        44,
+        44,
+        21,
+        19,
+        36,
+        37,
+        28,
+        49,
+        53,
+        15,
+        27,
+        14,
+        17,
+        0,
+        21,
+        4,
+        39,
+        57,
+        23,
+        40,
+        34,
+        41,
+        36,
+        31,
+        20,
+        4,
+        31,
+        10,
+        34,
+        41
+      ],
+      "nonzero_cusp_indices_after_character_two": [
+        17,
+        42
+      ],
+      "character_four_leading_logs_at_these_indices": [
+        3,
+        3
+      ],
+      "A_or_B_cusp_character_two_log": 12,
+      "only_C_0_survives_characters_two_and_four": true,
+      "integer_second_case_consequence": "709 divides x+y and z; v_709(x+y)=59*v_709(z)",
+      "iterated_support_preservation_or_contradiction_proved_by_this_check": false
+    },
+    "first_case_59_closed_relative_to_global_character_two_lemma": true,
+    "second_case_59_closed_by_this_local_test": false,
+    "new_exponent_range": false,
+    "geometric_Rohrlich_rank_theorem_needed_for_arithmetic_exclusion": false
+  },
+  "latest_related_source": {
+    "url": "https://arxiv.org/html/2611.08176v1#S2",
+    "submitted": "2026-11-05",
+    "global_point_exclusion_imported": false
+  },
+  "scope": "Lower-genus unramified product covers with explicit descent and necessary cubic splitting; global point exclusion still missing.",
+  "full_FLT_proved": false,
+  "new_continuous_exponent_range": false,
+  "source_sha256": {
+    "SYMMETRIC_PRODUCT_CHARACTER_COVER.md": "6fc532b8445a40821ca67f0075f26607c04c050b410cef4000e5f75f66299e2d",
+    "verify_symmetric_product_character_cover.py": "aef5ed227b78b36f4285bf95c2713a06cf062e83bc697f8373f7f2e52d00d913",
+    "symmetric_product_cover_59.json": "b00416be77d96af72c6aa12cd8d6528971d178c752ceaf2ff5bf8085d908ee55",
+    "ALL_CASE_REGULAR_TWISTS_AND_QUADRATIC_POINTS.md": "b54ccb362df8f4a9bd9cc77f04361d443fbd962aff902b637533f26dff0763b1",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "THREE_PENCIL_REGULAR_CHARACTER_COVERS.md": "f206a98fa1a5a291486c05990475a23b128b33d6c0147ad3e6295c3cc7523e1c",
+    "verify_three_pencil_character_covers.py": "3800b577ebf8ad9347407b8ca0423c0c24ed80c5c6454f1e18e69dfce62bc779",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45"
+  }
+}

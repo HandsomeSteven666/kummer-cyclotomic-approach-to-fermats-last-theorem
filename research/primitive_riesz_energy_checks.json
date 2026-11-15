@@ -1,0 +1,313 @@
+{
+  "fresh_actual_conjugate_ideal_factorizations": {
+    "p": 37,
+    "norm_limit": 100000,
+    "integral_ideals": 13447,
+    "independent_conjugate_factorizations_checked": 13447,
+    "primitive_ideals": 13393,
+    "nonprimitive_ideals": 54,
+    "removed_by_norm": {
+      "5329": 18,
+      "22201": 18,
+      "49729": 18
+    },
+    "actual_zero_Artin_ideals_before_after": [
+      91,
+      37
+    ],
+    "primitive_prime_norm_zero_class": {
+      "ell": 21017,
+      "prime_ideals": 36
+    },
+    "full_coefficient_convolution_independently_verified": true
+  },
+  "exact_causal_dilation_and_inverse_models": {
+    "models": [
+      {
+        "k": 1,
+        "H": 20,
+        "sigma": 1,
+        "exact_original_energy": "601643851/2743372800",
+        "exact_primitive_energy": "94020179/658560000",
+        "causal_inverse_and_both_augmented_bounds": true
+      },
+      {
+        "k": 1,
+        "H": 80,
+        "sigma": 1,
+        "exact_original_energy": "1085807616799/3901685760000",
+        "exact_primitive_energy": "24778820819/168591360000",
+        "causal_inverse_and_both_augmented_bounds": true
+      },
+      {
+        "k": 1,
+        "H": 300,
+        "sigma": 1,
+        "exact_original_energy": "1041892273440486414431/3583854437990400000000",
+        "exact_primitive_energy": "545503627771/3704400000000",
+        "causal_inverse_and_both_augmented_bounds": true
+      },
+      {
+        "k": 2,
+        "H": 20,
+        "sigma": 1,
+        "exact_original_energy": "630242169529993/8065516032000000",
+        "exact_primitive_energy": "48722475527/921984000000",
+        "causal_inverse_and_both_augmented_bounds": true
+      },
+      {
+        "k": 2,
+        "H": 80,
+        "sigma": 1,
+        "exact_original_energy": "30795483249655541/275302947225600000",
+        "exact_primitive_energy": "213992189336231/3776446464000000",
+        "causal_inverse_and_both_augmented_bounds": true
+      },
+      {
+        "k": 2,
+        "H": 300,
+        "sigma": 1,
+        "exact_original_energy": "19557354427430719893649272829/162563637307244544000000000000",
+        "exact_primitive_energy": "597986467159004999/10501974000000000000",
+        "causal_inverse_and_both_augmented_bounds": true
+      }
+    ],
+    "baseline_omission_negative_control": true,
+    "models_are_actual_cyclotomic_ideal_data": false
+  },
+  "actual_full_and_primitive_Riesz_energies": {
+    "nonzero_norm_blocks_before_after": [
+      269,
+      268
+    ],
+    "independent_primitive_cyclotomic_controls": [
+      {
+        "norms": [
+          149,
+          223
+        ],
+        "independent_cyclotomic_cross": "-1/36"
+      },
+      {
+        "norms": [
+          149,
+          22201
+        ],
+        "independent_cyclotomic_cross": "-39/4"
+      },
+      {
+        "norms": [
+          5329,
+          21017
+        ],
+        "independent_cyclotomic_cross": "0"
+      },
+      {
+        "norms": [
+          33227,
+          49729
+        ],
+        "independent_cyclotomic_cross": "-461/3"
+      }
+    ],
+    "all_norm_centered_Gram_entries_equal": true,
+    "energy_comparisons": [
+      {
+        "k": 1,
+        "norm_limit": 100000,
+        "full": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 1,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36315,
+          "full_finite_Riesz_energy_interval": "[0.0597681052469932764700489188512105801874568029165636698228 +/- 4.47e-59]",
+          "common_mean_energy_interval": "[0.00821774217404170309509405093634189232273090080461390013277 +/- 2.73e-60]",
+          "centered_variance_energy_interval": "[0.0515503630729515733749548679148686878647259021119497696901 +/- 4.56e-59]",
+          "norm_diagonal_energy_interval": "[0.0561781844548005323929401124559236566679034874366695140650 +/- 5.34e-59]",
+          "offdiagonal_energy_interval": "[0.00358992079219274407710880639528692351955331547989415575788 +/- 3.85e-60]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "primitive": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 1,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36046,
+          "full_finite_Riesz_energy_interval": "[0.0526450891018972447534244584816217166070954456816614767947 +/- 2.07e-59]",
+          "common_mean_energy_interval": "[0.00109472602894567137846959056675302874236954356971170710464 +/- 3.48e-60]",
+          "centered_variance_energy_interval": "[0.0515503630729515733749548679148686878647259021119497696901 +/- 4.56e-59]",
+          "norm_diagonal_energy_interval": "[0.0535761964601049581377657455876801663523618146639341868870 +/- 1.96e-59]",
+          "offdiagonal_energy_interval": "[-0.000931107358207713384341287106058449745266368982272710092305 +/- 2.39e-61]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "centered_variance_exactly_equal_from_integer_Gram": true,
+        "unconditional_global_energy_smallness_inferred": false
+      },
+      {
+        "k": 2,
+        "norm_limit": 100000,
+        "full": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 2,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36315,
+          "full_finite_Riesz_energy_interval": "[0.0309408971274127041324852738004991307258307393435329668682 +/- 3.32e-59]",
+          "common_mean_energy_interval": "[0.00358416819823436177299800275750870498157329925258689002488 +/- 2.54e-60]",
+          "centered_variance_energy_interval": "[0.0273567289291783423594872710429904257442574400909460768433 +/- 1.51e-59]",
+          "norm_diagonal_energy_interval": "[0.0294746290493567064393702358783056314618110329831110476140 +/- 4.58e-59]",
+          "offdiagonal_energy_interval": "[0.00146626807805599769311503792219349926401970636042191925413 +/- 3.16e-60]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "primitive": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 2,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36046,
+          "full_finite_Riesz_energy_interval": "[0.0277630503944943182693566899173786323169135943252604219137 +/- 2.53e-59]",
+          "common_mean_energy_interval": "[0.000406321465315975909869418874388206572656154234314345070393 +/- 2.42e-61]",
+          "centered_variance_energy_interval": "[0.0273567289291783423594872710429904257442574400909460768433 +/- 1.51e-59]",
+          "norm_diagonal_energy_interval": "[0.0282040014070703955679262919946553620576672567343553733404 +/- 4.53e-59]",
+          "offdiagonal_energy_interval": "[-0.000440951012576077298569602077276729740753662409094951426760 +/- 4.89e-61]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "centered_variance_exactly_equal_from_integer_Gram": true,
+        "unconditional_global_energy_smallness_inferred": false
+      },
+      {
+        "k": 37,
+        "norm_limit": 100000,
+        "full": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 37,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36315,
+          "full_finite_Riesz_energy_interval": "[0.000733609360809312980194591294248459747395129410335527115677 +/- 4.19e-61]",
+          "common_mean_energy_interval": "[1.89500745465344385701804818986953208873635339132152601388e-6 +/- 1.20e-63]",
+          "centered_variance_energy_interval": "[0.000731714353354659536337573246058590215306393056944205589663 +/- 3.40e-61]",
+          "norm_diagonal_energy_interval": "[0.000783315655344211518481639755565028010453273145761099105514 +/- 1.88e-61]",
+          "offdiagonal_energy_interval": "[-4.97062945348985382870484613165682630581437354255719898373e-5 +/- 2.56e-62]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "primitive": {
+          "p": 37,
+          "sigma": "3/5",
+          "smoothing_order": 37,
+          "finite_Y_interval": [
+            38,
+            100000
+          ],
+          "exact_ideal_norm_pairs": 36046,
+          "full_finite_Riesz_energy_interval": "[0.000731795373592818441384563144296982852946990903119006101876 +/- 5.11e-61]",
+          "common_mean_energy_interval": "[8.10202381589050469898982383926376405978461748005122135200e-8 +/- 4.29e-65]",
+          "centered_variance_energy_interval": "[0.000731714353354659536337573246058590215306393056944205589663 +/- 3.40e-61]",
+          "norm_diagonal_energy_interval": "[0.000781927917052104653110278519930719741256530341377980282897 +/- 3.49e-61]",
+          "offdiagonal_energy_interval": "[-5.01325434592862117257153756337368883095394382589741810208e-5 +/- 3.03e-62]",
+          "actual_infinite_energy_upper_bound_inferred": false
+        },
+        "centered_variance_exactly_equal_from_integer_Gram": true,
+        "unconditional_global_energy_smallness_inferred": false
+      }
+    ]
+  },
+  "complete_operator_constant_Euler_bounds": [
+    {
+      "p": 37,
+      "u": "6/5",
+      "rational_prime_prefix": 1000000,
+      "Euler_prefix_rational_primes": 78497,
+      "log_Z_prefix_lower_interval": "[0.3128616028065167925741070951692039051937712513097760 +/- 2.04e-53]",
+      "log_Z_complete_upper_interval": "[0.3870585010686376057865635728500686634569141252305733 +/- 1.99e-53]",
+      "log_M_prefix_lower_interval": "[0.31208109043350951364894785930760108988558277287023249 +/- 8.73e-54]",
+      "log_M_complete_upper_interval": "[0.3862779886956303268614043369884658481487256467910298 +/- 1.33e-53]",
+      "BT_degree_one_tail_upper": "[0.074196872669516412250003177325543713034014664800125177873 +/- 7.84e-58]",
+      "higher_residue_degree_tail_upper": "[2.5592604400962453300355321045229128209120672122636302950e-8 +/- 6.74e-64]",
+      "unit_Riesz_norm_interval": "[0.07179234458898630194286630884670379244426266463365292243 +/- 7.71e-57]",
+      "forward_log_energy_cost_upper": "[0.8196774108710661590326116733214127691545144974322240 +/- 4.41e-53]",
+      "backward_log_energy_cost_upper": "[0.8180419686701241704917925273846671699453431282181939 +/- 4.79e-53]",
+      "extra_p_local_target_log_cost_upper": "[0.24336855092820372193166142766846245022778432844908583379 +/- 1.04e-57]",
+      "is_a_critical_strip_Hecke_value": false
+    },
+    {
+      "p": 631,
+      "u": "6/5",
+      "rational_prime_prefix": 1000000,
+      "Euler_prefix_rational_primes": 78497,
+      "log_Z_prefix_lower_interval": "[0.05807133430931713836292019952787230853421686221201155 +/- 1.33e-54]",
+      "log_Z_complete_upper_interval": "[0.16083026846589553839455909627004245243199201315903250 +/- 4.09e-54]",
+      "log_M_prefix_lower_interval": "[0.058070770262348154713903711047419811927398506921002235 +/- 9.17e-55]",
+      "log_M_complete_upper_interval": "[0.16082970441892655474554260778958995582517365786802318 +/- 3.16e-54]",
+      "BT_degree_one_tail_upper": "[0.10275893415656825587489626188681383641248127674562119955 +/- 2.13e-57]",
+      "higher_residue_degree_tail_upper": "[1.0144156742634855356307485293874201399747687702727831419e-14 +/- 7.66e-70]",
+      "unit_Riesz_norm_interval": "[0.0132007502276759605522229277854572971750073153079083079 +/- 4.58e-56]",
+      "forward_log_energy_cost_upper": "[0.32557899319534000643757007427876005214250853882196464 +/- 6.44e-54]",
+      "backward_log_energy_cost_upper": "[0.32557785244688942508394782204603770909341525844876478 +/- 1.99e-54]",
+      "extra_p_local_target_log_cost_upper": "[0.042226884393082961010447348213584060403044749330174439449 +/- 4.93e-58]",
+      "is_a_critical_strip_Hecke_value": false
+    },
+    {
+      "p": 89209,
+      "u": "6/5",
+      "rational_prime_prefix": 1000000,
+      "Euler_prefix_rational_primes": 78497,
+      "log_Z_prefix_lower_interval": "[0.025494045590692218011190254719399642428072330435071832 +/- 4.57e-55]",
+      "log_Z_complete_upper_interval": "[0.338846611304116487698248716839348825003583312867741866 +/- 6.85e-55]",
+      "log_M_prefix_lower_interval": "[0.025494034241690922982528176180664558621458243710846961 +/- 6.22e-55]",
+      "log_M_complete_upper_interval": "[0.338846599955115192669586638300613741196969226143516995 +/- 5.20e-55]",
+      "BT_degree_one_tail_upper": "[0.31328914723971868468127190797878364039188789965801998484 +/- 4.38e-57]",
+      "higher_residue_degree_tail_upper": "[6.341847370558500578655414116554218362308277465004864492e-5 +/- 2.88e-60]",
+      "unit_Riesz_norm_interval": "[0.000677012122703548842798440213350508912741789964470165 +/- 6.92e-55]",
+      "forward_log_energy_cost_upper": "[0.678082342498855118242373798860862953483390155551384801 +/- 9.28e-55]",
+      "backward_log_energy_cost_upper": "[0.678082319789904387255879729905558950643016582530825339 +/- 8.72e-55]",
+      "extra_p_local_target_log_cost_upper": "[0.002142976669666348896141090699820321385473593246673051366 +/- 6.86e-58]",
+      "is_a_critical_strip_Hecke_value": false
+    }
+  ],
+  "proved_in_companion_manuscript": {
+    "all_length_causal_dilation_energy_bounds": true,
+    "uniform_augmented_log_energy_equivalence": true,
+    "sigma_three_fifths_cost_O_p_minus_one_fifth_plus_eta": true,
+    "p_local_pure_target_normalization_preserved": true,
+    "finite_primitive_energy_replaces_original_detection_input": true
+  },
+  "all_zero_Artin_ideals_assumed_nonprimitive": false,
+  "primitive_quotient_assigned_original_Hecke_FE": false,
+  "actual_full_H_primitive_energy_computed": false,
+  "required_uniform_small_primitive_energy_bound_proved": false,
+  "actual_detection_Hecke_values_or_zeros_computed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "PRIMITIVE_RIESZ_ENERGY_NEAR_IDENTITY.md": "683e96b2d27207d6c2a04a7de6532a49a84804ff87ad2d3e8a94af2f4111e540",
+    "verify_primitive_riesz_energy.py": "407d016a9ef57e7f4baccc113ace13ee727ea0377f226ab9a08b88f986d0bf52",
+    "MELLIN_UNITARITY_AND_FINITE_RIESZ_ENERGY.md": "d6623668cd304b6069026ff669d30baf0558ae3ee0665714f98512298e35088b",
+    "mellin_riesz_energy_checks.json": "8f6d1c59d8ebab615485fe03c4582c66106e20175075f8f6c31bf130d28bea94",
+    "verify_mellin_riesz_energy.py": "c2ab90ca46aef7bf410a9163be0edf62d22b79fb52a6a1756ac088178e603590",
+    "RIESZ_COUNTS_AND_SHARP_DUAL_OBSTRUCTIONS.md": "4667e2a2674ad04aceb9194a80f4d11e2b0257983cd1561bdda511786ca7be9c",
+    "riesz_counts_checks.json": "795d27d0dea34002d2ccbff6f74f458c140032eb1502a89606dbc2780b9bd098",
+    "PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md": "851b13702680eacd3b29db7bb4586f4e16f79ac611a4176e40a947f88d648ff0",
+    "primitive_ideal_unit_sieve_checks.json": "0844fd5c73fc785b3352f5c7f823f859b4db05be1a703345085c0d9a1b5870b5",
+    "verify_projected_ideal_counts.py": "6126d94f59708cabc8da2539f15928678628b42e56dbad89e92173e9eb50de72",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31"
+  }
+}

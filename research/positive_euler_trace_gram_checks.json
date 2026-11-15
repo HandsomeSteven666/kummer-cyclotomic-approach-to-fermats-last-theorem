@@ -1,0 +1,329 @@
+{
+  "Euler_local_factors": [
+    {
+      "p": 5,
+      "coefficients_checked_through": 13,
+      "nonnegative_integer_coefficients": true,
+      "log_derivative_coefficients_checked": true
+    },
+    {
+      "p": 7,
+      "coefficients_checked_through": 17,
+      "nonnegative_integer_coefficients": true,
+      "log_derivative_coefficients_checked": true
+    },
+    {
+      "p": 13,
+      "coefficients_checked_through": 29,
+      "nonnegative_integer_coefficients": true,
+      "log_derivative_coefficients_checked": true
+    },
+    {
+      "p": 37,
+      "coefficients_checked_through": 77,
+      "nonnegative_integer_coefficients": true,
+      "log_derivative_coefficients_checked": true
+    },
+    {
+      "p": 59,
+      "coefficients_checked_through": 121,
+      "nonnegative_integer_coefficients": true,
+      "log_derivative_coefficients_checked": true
+    }
+  ],
+  "all_prime_power_support": [
+    {
+      "p": 5,
+      "r": 3,
+      "nonfaithful_v_action": false,
+      "all_group_elements_checked": true,
+      "powers_per_element": 10,
+      "checks": 1000
+    },
+    {
+      "p": 7,
+      "r": 3,
+      "nonfaithful_v_action": true,
+      "all_group_elements_checked": true,
+      "powers_per_element": 14,
+      "checks": 4116
+    },
+    {
+      "p": 13,
+      "r": 3,
+      "nonfaithful_v_action": true,
+      "all_group_elements_checked": true,
+      "powers_per_element": 26,
+      "checks": 52728
+    },
+    {
+      "p": 13,
+      "r": 5,
+      "nonfaithful_v_action": false,
+      "all_group_elements_checked": true,
+      "powers_per_element": 26,
+      "checks": 52728
+    }
+  ],
+  "mixed_trace_Gram": {
+    "exact_cyclotomic_models": [
+      {
+        "p": 5,
+        "r": 1,
+        "whole_matrix_from_cyclotomic_traces": true
+      },
+      {
+        "p": 7,
+        "r": 3,
+        "whole_matrix_from_cyclotomic_traces": true
+      },
+      {
+        "p": 13,
+        "r": 3,
+        "whole_matrix_from_cyclotomic_traces": true
+      },
+      {
+        "p": 13,
+        "r": 5,
+        "whole_matrix_from_cyclotomic_traces": true
+      }
+    ],
+    "trace_pairs": 412,
+    "spectral_models": [
+      {
+        "p": 5,
+        "r": 1,
+        "d": 1,
+        "eigenvalue_multiplicities": [
+          1,
+          1,
+          3
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 7,
+        "r": 3,
+        "d": 3,
+        "eigenvalue_multiplicities": [
+          1,
+          3,
+          3
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 13,
+        "r": 3,
+        "d": 3,
+        "eigenvalue_multiplicities": [
+          1,
+          3,
+          9
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 37,
+        "r": 31,
+        "d": 1,
+        "eigenvalue_multiplicities": [
+          1,
+          1,
+          35
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 59,
+        "r": 43,
+        "d": 1,
+        "eigenvalue_multiplicities": [
+          1,
+          1,
+          57
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 67,
+        "r": 57,
+        "d": 3,
+        "eigenvalue_multiplicities": [
+          1,
+          3,
+          63
+        ],
+        "explicit_full_eigenbasis_checked": true
+      },
+      {
+        "p": 461,
+        "r": 195,
+        "d": 5,
+        "eigenvalue_multiplicities": [
+          1,
+          5,
+          455
+        ],
+        "explicit_full_eigenbasis_checked": true
+      }
+    ]
+  },
+  "axis_moments_and_virtual_character": [
+    {
+      "p": 5,
+      "r": 1,
+      "moments": [
+        [
+          0,
+          0,
+          "16"
+        ],
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "19/4"
+        ]
+      ],
+      "virtual_rho_u_multiplicity": -4,
+      "degree_and_discriminant_cancellation_checked": true
+    },
+    {
+      "p": 7,
+      "r": 3,
+      "moments": [
+        [
+          0,
+          0,
+          "36"
+        ],
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "15"
+        ],
+        [
+          1,
+          1,
+          "9/2"
+        ]
+      ],
+      "virtual_rho_u_multiplicity": -6,
+      "degree_and_discriminant_cancellation_checked": true
+    },
+    {
+      "p": 13,
+      "r": 3,
+      "moments": [
+        [
+          0,
+          0,
+          "144"
+        ],
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "27"
+        ],
+        [
+          1,
+          1,
+          "43/4"
+        ]
+      ],
+      "virtual_rho_u_multiplicity": -12,
+      "degree_and_discriminant_cancellation_checked": true
+    },
+    {
+      "p": 13,
+      "r": 5,
+      "moments": [
+        [
+          0,
+          0,
+          "144"
+        ],
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "155/12"
+        ]
+      ],
+      "virtual_rho_u_multiplicity": -12,
+      "degree_and_discriminant_cancellation_checked": true
+    }
+  ],
+  "actual_prime_collision": {
+    "p": 37,
+    "j": 32,
+    "primes": [
+      {
+        "ell": 2887,
+        "xi": 1136,
+        "D_j": 36,
+        "D_2": 28,
+        "I": 34,
+        "all_base_changes_checked": 36
+      },
+      {
+        "ell": 3257,
+        "xi": 765,
+        "D_j": 2,
+        "D_2": 5,
+        "I": 34,
+        "all_base_changes_checked": 36
+      }
+    ],
+    "all_nonzero_alpha_beta_trace_vectors_equal": 1296,
+    "complex_weight_grouped_Gram_identity_checked": true,
+    "actual_prime_orthogonality_inferred": false
+  },
+  "formal_group_models_identified_as_actual_global_extensions": false,
+  "actual_Hecke_zeros_computed": false,
+  "uniform_small_collision_occupancy_bound_proved": false,
+  "missing_weighted_Hecke_zero_density_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_unconditional_exponents_proved": [],
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b",
+    "verify_positive_euler_trace_gram.py": "6e687dd4197ed627d5c3478f20ec979ce15834baab6a239364868c0a5df00961",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "ODD_RESIDUE_GENERAL_IDEAL_DESCENT.md": "e6f26ac624f01c218ff7231558c05705e8b54f554143ed79f465060e09b11acb",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_reduced_wendt_seed.py": "af7a49c3b7f26c39302542b76a3ce7f70876bdc1d3510947123ab48641bf4110"
+  }
+}

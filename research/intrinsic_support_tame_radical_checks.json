@@ -1,0 +1,283 @@
+{
+  "primitive_support_normalization": {
+    "actual_rational_local_valuation_checks": 720,
+    "p_power_common_factor_models": [
+      {
+        "p": 5,
+        "v_U": 1,
+        "weak_J0_valuation": 1,
+        "all_weak_low_Ji_valuations": 2,
+        "weak_X_valuation": 5,
+        "formal_next_X_valuation": 2,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 5,
+        "v_U": 2,
+        "weak_J0_valuation": 2,
+        "all_weak_low_Ji_valuations": 4,
+        "weak_X_valuation": 10,
+        "formal_next_X_valuation": 4,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 5,
+        "v_U": 3,
+        "weak_J0_valuation": 3,
+        "all_weak_low_Ji_valuations": 6,
+        "weak_X_valuation": 15,
+        "formal_next_X_valuation": 6,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 5,
+        "v_U": 4,
+        "weak_J0_valuation": 4,
+        "all_weak_low_Ji_valuations": 8,
+        "weak_X_valuation": 20,
+        "formal_next_X_valuation": 8,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 7,
+        "v_U": 1,
+        "weak_J0_valuation": 1,
+        "all_weak_low_Ji_valuations": 2,
+        "weak_X_valuation": 7,
+        "formal_next_X_valuation": 2,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 7,
+        "v_U": 2,
+        "weak_J0_valuation": 2,
+        "all_weak_low_Ji_valuations": 4,
+        "weak_X_valuation": 14,
+        "formal_next_X_valuation": 4,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 7,
+        "v_U": 3,
+        "weak_J0_valuation": 3,
+        "all_weak_low_Ji_valuations": 6,
+        "weak_X_valuation": 21,
+        "formal_next_X_valuation": 6,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 7,
+        "v_U": 4,
+        "weak_J0_valuation": 4,
+        "all_weak_low_Ji_valuations": 8,
+        "weak_X_valuation": 28,
+        "formal_next_X_valuation": 8,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 11,
+        "v_U": 1,
+        "weak_J0_valuation": 1,
+        "all_weak_low_Ji_valuations": 2,
+        "weak_X_valuation": 11,
+        "formal_next_X_valuation": 2,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 11,
+        "v_U": 2,
+        "weak_J0_valuation": 2,
+        "all_weak_low_Ji_valuations": 4,
+        "weak_X_valuation": 22,
+        "formal_next_X_valuation": 4,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 11,
+        "v_U": 3,
+        "weak_J0_valuation": 3,
+        "all_weak_low_Ji_valuations": 6,
+        "weak_X_valuation": 33,
+        "formal_next_X_valuation": 6,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 11,
+        "v_U": 4,
+        "weak_J0_valuation": 4,
+        "all_weak_low_Ji_valuations": 8,
+        "weak_X_valuation": 44,
+        "formal_next_X_valuation": 8,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 13,
+        "v_U": 1,
+        "weak_J0_valuation": 1,
+        "all_weak_low_Ji_valuations": 2,
+        "weak_X_valuation": 13,
+        "formal_next_X_valuation": 2,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 13,
+        "v_U": 2,
+        "weak_J0_valuation": 2,
+        "all_weak_low_Ji_valuations": 4,
+        "weak_X_valuation": 26,
+        "formal_next_X_valuation": 4,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 13,
+        "v_U": 3,
+        "weak_J0_valuation": 3,
+        "all_weak_low_Ji_valuations": 6,
+        "weak_X_valuation": 39,
+        "formal_next_X_valuation": 6,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      },
+      {
+        "p": 13,
+        "v_U": 4,
+        "weak_J0_valuation": 4,
+        "all_weak_low_Ji_valuations": 8,
+        "weak_X_valuation": 52,
+        "formal_next_X_valuation": 8,
+        "distinguished_prime_still_present": true,
+        "pairwise_coprimality_fails": true
+      }
+    ],
+    "source_coordinates_are_only_local_models_not_global_Fermat_solutions": true,
+    "primitive_support_invariant_under_ideal_inflation": true
+  },
+  "actual_tame_auxiliary_radical": {
+    "p": 7,
+    "ell": 29,
+    "projection_second_digits": {
+      "P": 6,
+      "Xi": 2
+    },
+    "actual_alpha_local_root_depth": 8,
+    "actual_global_nonpower_valuations": [
+      6,
+      3,
+      5,
+      5,
+      3,
+      6
+    ],
+    "exact_cocycle_and_order_verified": true,
+    "original_radical_dimension": 0,
+    "new_character_two_dimension": 1,
+    "local_root_claim_uses_depth_8_convergent_log_not_just_second_digit": true
+  },
+  "actual_exceptional_unit_pairs": [
+    {
+      "p": 5,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 7,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 11,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 13,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 17,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 19,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 23,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 29,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 31,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 37,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 41,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    },
+    {
+      "p": 43,
+      "both_actual_norms": 1,
+      "unit_equation_T_plus_one_minus_T": true,
+      "recent_unit_theorem_coprimality_hypothesis_fails": true
+    }
+  ],
+  "recent_source_audit": {
+    "url": "https://arxiv.org/html/2605.20860v3#S2",
+    "version_date": "2026-11-06",
+    "unit_theorem_applied_to_real_p_cyclotomic_field": false,
+    "asymptotic_Fermat_or_modularity_conclusions_imported": false
+  },
+  "uniform_auxiliary_prime_entry_proved": false,
+  "full_FLT_proved": false,
+  "new_continuous_exponent_range": false,
+  "source_sha256": {
+    "INTRINSIC_SUPPORT_AND_TAME_AUXILIARY_RADICALS.md": "239086fd7df99ae8d213fec77a288e4e10e35711306dfda3e6d255d628432cd9",
+    "verify_intrinsic_support_tame_radicals.py": "42384f103c67ac5139e0a268bc6d84ced9c536a5ddceb06a5c160c0a72359392",
+    "tame_auxiliary_radical_7_29.json": "33f60ae15adb2230b0f59dc6463bd3efacfdd8e90275250b78b62de5d48184aa",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "GENERAL_ROOT_IDEAL_CUP_CORRECTION.md": "08fc72b37cc6b518d8308be8353c3c0abae532f6662fdcff86c1ace192eae28c",
+    "SECOND_CASE_TWO_GAP_VANDERMONDE_RETENTION.md": "7d7dd804941909667682150887fccdbf3e366a5b8ef4d11497fee8cc03cdc7c6"
+  }
+}

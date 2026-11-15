@@ -1,0 +1,381 @@
+{
+  "complete_fixed_exponent_examples": [
+    {
+      "arithmetic": {
+        "p": 67,
+        "ell": 29,
+        "residue_degree": 3,
+        "field_modulus": [
+          27,
+          2,
+          0,
+          1
+        ],
+        "xi": [
+          27,
+          26,
+          11
+        ],
+        "e": 364,
+        "irregular_indices": [
+          58
+        ],
+        "top_visible_even_weight": 64,
+        "actual_circle_polynomial_degree": 64,
+        "D_at_relevant_weights": {
+          "64": 60,
+          "58": 42
+        },
+        "source_C_symbol": 53,
+        "number_of_K_primes_above_ell": 22,
+        "number_of_real_primes_above_ell": 11
+      },
+      "universal_high_factor": {
+        "regular_k": 64,
+        "regular_coefficient_c_k": 18,
+        "actual_norm_ratio_symbol_checks_at_both_signs": 60,
+        "independent_double_Fourier_extraction": true,
+        "exhaustive_actual_prime_sign_choices": 2048,
+        "number_of_real_primes": 11,
+        "sign_choices_claimed_actual_global_ideal_states": false
+      },
+      "exact_class_valuation_and_full_unit_detection": {
+        "p": 67,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 31,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "57": 152626
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "localizer_gcd_degrees": [
+        366,
+        14,
+        4,
+        2
+      ],
+      "separate_integer_entry_sieve_required": false,
+      "Vandiver_assumed": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "arithmetic": {
+        "p": 307,
+        "ell": 17,
+        "residue_degree": 3,
+        "field_modulus": [
+          14,
+          1,
+          0,
+          1
+        ],
+        "xi": [
+          8,
+          13,
+          1
+        ],
+        "e": 16,
+        "irregular_indices": [
+          88
+        ],
+        "top_visible_even_weight": 304,
+        "actual_circle_polynomial_degree": 304,
+        "D_at_relevant_weights": {
+          "88": 257,
+          "304": 124
+        },
+        "source_C_symbol": 248,
+        "number_of_K_primes_above_ell": 102,
+        "number_of_real_primes_above_ell": 51
+      },
+      "universal_high_factor": {
+        "regular_k": 304,
+        "regular_coefficient_c_k": 254,
+        "actual_norm_ratio_symbol_checks_at_both_signs": 60,
+        "independent_double_Fourier_extraction": false,
+        "exhaustive_actual_prime_sign_choices": 0,
+        "number_of_real_primes": 51,
+        "sign_choices_claimed_actual_global_ideal_states": false
+      },
+      "exact_class_valuation_and_full_unit_detection": {
+        "p": 307,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 151,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "87": 10178892
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "localizer_gcd_degrees": [
+        18,
+        2
+      ],
+      "separate_integer_entry_sieve_required": false,
+      "Vandiver_assumed": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "arithmetic": {
+        "p": 757,
+        "ell": 3,
+        "residue_degree": 9,
+        "field_modulus": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "xi": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "e": 26,
+        "irregular_indices": [
+          514
+        ],
+        "top_visible_even_weight": 748,
+        "actual_circle_polynomial_degree": 748,
+        "D_at_relevant_weights": {
+          "514": 86,
+          "748": 394
+        },
+        "source_C_symbol": 31,
+        "number_of_K_primes_above_ell": 84,
+        "number_of_real_primes_above_ell": 42
+      },
+      "universal_high_factor": {
+        "regular_k": 748,
+        "regular_coefficient_c_k": 520,
+        "actual_norm_ratio_symbol_checks_at_both_signs": 60,
+        "independent_double_Fourier_extraction": false,
+        "exhaustive_actual_prime_sign_choices": 0,
+        "number_of_real_primes": 42,
+        "sign_choices_claimed_actual_global_ideal_states": false
+      },
+      "exact_class_valuation_and_full_unit_detection": {
+        "p": 757,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 376,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "513": 18910617
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "localizer_gcd_degrees": [
+        28,
+        2
+      ],
+      "separate_integer_entry_sieve_required": false,
+      "Vandiver_assumed": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "arithmetic": {
+        "p": 8011,
+        "ell": 89,
+        "residue_degree": 3,
+        "field_modulus": [
+          86,
+          3,
+          0,
+          1
+        ],
+        "xi": [
+          40,
+          37,
+          84
+        ],
+        "e": 88,
+        "irregular_indices": [
+          622
+        ],
+        "top_visible_even_weight": 8008,
+        "actual_circle_polynomial_degree": 8008,
+        "D_at_relevant_weights": {
+          "8008": 908,
+          "622": 7820
+        },
+        "source_C_symbol": 1816,
+        "number_of_K_primes_above_ell": 2670,
+        "number_of_real_primes_above_ell": 1335
+      },
+      "universal_high_factor": {
+        "regular_k": 8008,
+        "regular_coefficient_c_k": 6356,
+        "actual_norm_ratio_symbol_checks_at_both_signs": 60,
+        "independent_double_Fourier_extraction": false,
+        "exhaustive_actual_prime_sign_choices": 0,
+        "number_of_real_primes": 1335,
+        "sign_choices_claimed_actual_global_ideal_states": false
+      },
+      "exact_class_valuation_and_full_unit_detection": {
+        "p": 8011,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 4003,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "621": 9113009182
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "localizer_gcd_degrees": [
+        90,
+        2
+      ],
+      "separate_integer_entry_sieve_required": false,
+      "Vandiver_assumed": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    }
+  ],
+  "actual_partial_detection_boundary": {
+    "arithmetic": {
+      "p": 631,
+      "ell": 43,
+      "residue_degree": 3,
+      "field_modulus": [
+        40,
+        1,
+        0,
+        1
+      ],
+      "xi": [
+        13,
+        3,
+        42
+      ],
+      "e": 126,
+      "irregular_indices": [
+        80,
+        226
+      ],
+      "top_visible_even_weight": 628,
+      "actual_circle_polynomial_degree": 628,
+      "D_at_relevant_weights": {
+        "80": 0,
+        "226": 485,
+        "628": 99
+      },
+      "source_C_symbol": 198,
+      "number_of_K_primes_above_ell": 210,
+      "number_of_real_primes_above_ell": 105
+    },
+    "universal_high_factor": {
+      "regular_k": 628,
+      "regular_coefficient_c_k": 62,
+      "actual_norm_ratio_symbol_checks_at_both_signs": 60,
+      "independent_double_Fourier_extraction": false,
+      "exhaustive_actual_prime_sign_choices": 0,
+      "number_of_real_primes": 105,
+      "sign_choices_claimed_actual_global_ideal_states": false
+    },
+    "relative_class_valuation": {
+      "p": 631,
+      "odd_teichmueller_sum_counts_by_valuation": {
+        "1": 312,
+        "2": 2,
+        "0": 1
+      },
+      "irregular_odd_sums_mod_p_cubed": {
+        "79": 60520472,
+        "225": 106308987
+      },
+      "relative_class_number_p_valuation": 2,
+      "R_plus_dimension_from_detected_independent_units": 2,
+      "Vandiver_or_real_class_number_nondivisibility_assumed": false
+    },
+    "independent_full_split_witness": {
+      "ell": 6311,
+      "xi": 1200,
+      "D80": 562,
+      "D226": 554
+    },
+    "actual_common_kernel_character": 80,
+    "actual_common_kernel_dimension": 1,
+    "character_80_invisible_at_every_non_split_prime": true,
+    "initial_character_stabilizer_order_on_real_field": 5,
+    "odd_order_symmetry_proved_preserved_after_descent": false,
+    "this_partial_certificate_completes_exponent_631": false
+  },
+  "actual_local_negative_control": {
+    "p": 7,
+    "ell": 11,
+    "f": 3,
+    "extra_saturated_common_roots": [
+      5,
+      9
+    ],
+    "visible_regular_weight": 4,
+    "multiplier_2_to_k_minus_2": 0,
+    "r_b_equals_1_passes_all_odd_and_even_local_checks": true,
+    "actual_field_symbol_checks": 72,
+    "actual_global_Fermat_solution_claimed": false
+  },
+  "independent_witness_replay": {
+    "explicit_finite_fields_reconstructed": 6,
+    "exact_Bezout_identities_replayed": 12,
+    "search_or_root_enumeration_needed": false
+  },
+  "exact_nonprincipal_ideal_bookkeeping": {
+    "common_nonprincipal_ideal_cancels_exactly": true,
+    "new_relative_coordinate_ideals": [
+      "J_i",
+      "J_j"
+    ],
+    "new_common_ideal": "J_j^(-1)",
+    "new_right_ideal": "J_0^2",
+    "new_depth": "2*M-1",
+    "strict_support_uses_actual_nonunit_J_i_and_pairwise_coprimality": true,
+    "symbolic_ideal_identities_do_not_assert_arbitrary_ideal_patterns_realizable": true
+  },
+  "all_exponents_have_adequate_localizers": false,
+  "full_FLT_proved": false,
+  "new_continuous_exponent_range": false,
+  "only_local_files_written": true,
+  "source_sha256": {
+    "MOBIUS_LOCALIZATION_AND_INTRINSIC_DESCENT.md": "9acb119a96d282a9d8f28b7cf8d02e01ba1168a1e01b5a099ac2546693cedf93",
+    "verify_mobius_localization.py": "8882eb9a96022e0ae9c93d0bb1dae6681195e4a0ce19cd9bff60fd1264ef080b",
+    "mobius_localization_witnesses.json": "4a74d72b5f29f527fb42ec96b05e62c9f8308197dccb81bcf89651b6008840db",
+    "ODD_RESIDUE_GENERAL_IDEAL_DESCENT.md": "e6f26ac624f01c218ff7231558c05705e8b54f554143ed79f465060e09b11acb",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_exponent_59_cover_descent.py": "aeeb706df31cfa533adbf91774a47b859da9cc52e42b49303be38bc4d1eabacd",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "FIRST_CASE_PUBLISHED_FINITE_BOUNDS.md": "7e7eb0d35c851e10edcad8be3348425b272b5ade1f02e31b30685f5ddbd0b876",
+    "STABILIZER_SUBFIELD_NORMAL_FORM.md": "71853afd97d90353ce82ba59e375e24bf86673cef7ebb08aa7b078b923eb68e0"
+  }
+}

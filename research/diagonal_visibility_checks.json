@@ -1,0 +1,333 @@
+{
+  "local_coefficient_majorant_controls": {
+    "exact_local_composition_injection_checks": 1984,
+    "global_explicit_bound_controls": [
+      {
+        "p": 13,
+        "tau_p_minus_one": 6,
+        "explicit_global_log_square_coefficient_majorant": "[266.834661697890348433575043486635530191191814049161023194 +/- 8.10e-55]",
+        "uniform_asymptotic_exponent": "2/3+eta",
+        "required_one_third_budget_proved": false
+      },
+      {
+        "p": 37,
+        "tau_p_minus_one": 9,
+        "explicit_global_log_square_coefficient_majorant": "[541.88362096051311555711998597798222338253086019741351369 +/- 5.57e-54]",
+        "uniform_asymptotic_exponent": "2/3+eta",
+        "required_one_third_budget_proved": false
+      },
+      {
+        "p": 631,
+        "tau_p_minus_one": 24,
+        "explicit_global_log_square_coefficient_majorant": "[3776.9307888755261464330146086921217798909960188954866257 +/- 3.73e-53]",
+        "uniform_asymptotic_exponent": "2/3+eta",
+        "required_one_third_budget_proved": false
+      },
+      {
+        "p": 89209,
+        "tau_p_minus_one": 64,
+        "explicit_global_log_square_coefficient_majorant": "[92342.210627890626685626801653673992475159147188061012547 +/- 7.75e-52]",
+        "uniform_asymptotic_exponent": "2/3+eta",
+        "required_one_third_budget_proved": false
+      }
+    ],
+    "visible_fully_split_geometric_exponent": "-1/5",
+    "single_ideal_self_pair_energy_exponent": "-7/5+eta"
+  },
+  "finite_Fourier_trace_SOS_controls": {
+    "fiber_models": [
+      {
+        "p": 13,
+        "chosen_unit_action": 1,
+        "fiber_size": 1,
+        "raw_character_coefficients": 12,
+        "exact_nonnegative_square_pairs": 0,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      },
+      {
+        "p": 13,
+        "chosen_unit_action": 3,
+        "fiber_size": 3,
+        "raw_character_coefficients": 12,
+        "exact_nonnegative_square_pairs": 12,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      },
+      {
+        "p": 37,
+        "chosen_unit_action": 1,
+        "fiber_size": 1,
+        "raw_character_coefficients": 36,
+        "exact_nonnegative_square_pairs": 0,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      },
+      {
+        "p": 37,
+        "chosen_unit_action": 3,
+        "fiber_size": 3,
+        "raw_character_coefficients": 36,
+        "exact_nonnegative_square_pairs": 36,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      },
+      {
+        "p": 71,
+        "chosen_unit_action": 5,
+        "fiber_size": 5,
+        "raw_character_coefficients": 70,
+        "exact_nonnegative_square_pairs": 140,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      },
+      {
+        "p": 71,
+        "chosen_unit_action": 7,
+        "fiber_size": 7,
+        "raw_character_coefficients": 70,
+        "exact_nonnegative_square_pairs": 210,
+        "exact_Phi_p_orthogonality_and_SOS_identity": true,
+        "other_high_weight_is_an_actual_class_certificate": false
+      }
+    ],
+    "zero_Artin_trace_negative_control": {
+      "p": 37,
+      "actual_prime": 21017,
+      "mean_trace_square": 1296,
+      "incorrect_good_bound": 259,
+      "good_visibility_hypothesis_is_necessary": true
+    }
+  },
+  "actual_primitive_energy_pair_types": {
+    "fresh_ideal_factorization": {
+      "p": 37,
+      "norm_limit": 100000,
+      "integral_ideals": 13447,
+      "independent_conjugate_factorizations_checked": 13447,
+      "primitive_ideals": 13393,
+      "nonprimitive_ideals": 54,
+      "removed_by_norm": {
+        "5329": 18,
+        "22201": 18,
+        "49729": 18
+      },
+      "actual_zero_Artin_ideals_before_after": [
+        91,
+        37
+      ],
+      "primitive_prime_norm_zero_class": {
+        "ell": 21017,
+        "prime_ideals": 36
+      },
+      "full_coefficient_convolution_independently_verified": true
+    },
+    "primitive_nonbaseline_rational_norms": 268,
+    "nonvisible_supported_rational_norms_in_finite_data": [
+      21017
+    ],
+    "finite_pair_type_decompositions": [
+      {
+        "k": 1,
+        "finite_Y_range": [
+          38,
+          100000
+        ],
+        "individual_ideal_self_pair_energy": "[0.05454831816460751951711283308237002840025634688588928224497744971180775757 +/- 1.53e-75]",
+        "rational_norm_diagonal_energy": "[0.05357619646010495813776574558768016635236181466393418688701591628667759625 +/- 5.29e-75]",
+        "distinct_ideals_same_norm_energy": "[-0.00097212170450256137934708749468986204789453222195509535796153342513016132 +/- 6.82e-75]",
+        "distinct_rational_norm_energy": "[-0.0009311073582077133843412871060584497452663689822727100923 +/- 3.67e-59]",
+        "visible_prime_supported_norm_diagonal": "[0.05243214108660045348673182089258046397743374529217309785818177810267985500 +/- 5.41e-75]",
+        "primitive_zero_prime_norm_diagonal": "[0.0011440553735045046510339246950997023749280693717610890288341381839977412588 +/- 3.12e-77]",
+        "is_the_complete_infinite_energy": false
+      },
+      {
+        "k": 2,
+        "finite_Y_range": [
+          38,
+          100000
+        ],
+        "individual_ideal_self_pair_energy": "[0.02883180632085162736105303356174177384629469609114795727746013720428997669 +/- 4.03e-75]",
+        "rational_norm_diagonal_energy": "[0.02820400140707039556792629199465536205766725673435537334044423564795065321 +/- 3.13e-75]",
+        "distinct_ideals_same_norm_energy": "[-0.00062780491378123179312674156708641178862743935679258393701590155633932347 +/- 4.97e-75]",
+        "distinct_rational_norm_energy": "[-0.0004409510125760772985696020772767297407536624090949514267 +/- 6.96e-59]",
+        "visible_prime_supported_norm_diagonal": "[0.027789345111451684754480869634710470642871614222398731016908994887512333840 +/- 8.81e-76]",
+        "primitive_zero_prime_norm_diagonal": "[0.0004146562956187108134454223599448914147956425119566423235352407604383193730 +/- 5.19e-77]",
+        "is_the_complete_infinite_energy": false
+      },
+      {
+        "k": 37,
+        "finite_Y_range": [
+          38,
+          100000
+        ],
+        "individual_ideal_self_pair_energy": "[0.0008061891898196486463458804343331673072102205752085310063558377449172661716 +/- 9.47e-77]",
+        "rational_norm_diagonal_energy": "[0.000781927917052104653110278519930719741256530341377980282897201539142326276 +/- 4.20e-76]",
+        "distinct_ideals_same_norm_energy": "[-2.4261272767543993235601914402447565953690233830550723458636205774939895e-5 +/- 4.28e-76]",
+        "distinct_rational_norm_energy": "[-5.0132543459286211725715375633736888309539438258974181021e-5 +/- 7.13e-61]",
+        "visible_prime_supported_norm_diagonal": "[0.000781927915337691415619471014325330668314296101573160113046439201458481781 +/- 2.03e-76]",
+        "primitive_zero_prime_norm_diagonal": "[1.71441323749080750560538907294223423980482016985076233768384449521e-12 +/- 6.68e-78]",
+        "is_the_complete_infinite_energy": false
+      }
+    ],
+    "complete_p37_individual_self_pair_energy_upper": "[0.006023522363049483343161035259990578900980040284690129 +/- 8.56e-55]",
+    "full_H_remaining_correlations_bounded": false
+  },
+  "genuine_invisible_Mersenne_local_factor_controls": [
+    {
+      "p": 31,
+      "r": 5,
+      "deterministic_trial_primes": 3,
+      "residue_degree_of_two": 5,
+      "primitive_local_exponent": 3,
+      "norm_base": 32,
+      "common_primitive_local_factor": "((1+Q^-s)/(1-Q^-s))^b",
+      "selected_local_power": 1,
+      "exact_norm_coefficient": "6",
+      "b_times_Q_minus_sigma_interval": "[0.3750000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.06e-77]",
+      "log_one_plus_global_norm_diagonal_lower_interval": "[0.0035664613483846993741236134720585298120843198532053652667313515526487051348 +/- 6.82e-77]",
+      "local_factor_depends_on_dense_A_character": false,
+      "Mersenne_prime_infinitude_assumed": false
+    },
+    {
+      "p": 127,
+      "r": 7,
+      "deterministic_trial_primes": 5,
+      "residue_degree_of_two": 7,
+      "primitive_local_exponent": 9,
+      "norm_base": 128,
+      "common_primitive_local_factor": "((1+Q^-s)/(1-Q^-s))^b",
+      "selected_local_power": 1,
+      "exact_norm_coefficient": "18",
+      "b_times_Q_minus_sigma_interval": "[0.4896846918540698282641518848323571806757580511957517146360460072850468849858 +/- 7.48e-77]",
+      "log_one_plus_global_norm_diagonal_lower_interval": "[0.001138979210971001603651931094541999667845861119948480212265474702104967778 +/- 2.78e-76]",
+      "local_factor_depends_on_dense_A_character": false,
+      "Mersenne_prime_infinitude_assumed": false
+    },
+    {
+      "p": 8191,
+      "r": 13,
+      "deterministic_trial_primes": 24,
+      "residue_degree_of_two": 13,
+      "primitive_local_exponent": 315,
+      "norm_base": 8192,
+      "common_primitive_local_factor": "((1+Q^-s)/(1-Q^-s))^b",
+      "selected_local_power": 1,
+      "exact_norm_coefficient": "630",
+      "b_times_Q_minus_sigma_interval": "[1.413437429000257918521748000918153088573488398694555524362574227833925820195 +/- 4.88e-76]",
+      "log_one_plus_global_norm_diagonal_lower_interval": "[6.4305246606129314208365357896885030360382858566831162385794417427650730e-5 +/- 8.50e-76]",
+      "local_factor_depends_on_dense_A_character": false,
+      "Mersenne_prime_infinitude_assumed": false
+    },
+    {
+      "p": 131071,
+      "r": 17,
+      "deterministic_trial_primes": 72,
+      "residue_degree_of_two": 17,
+      "primitive_local_exponent": 3855,
+      "norm_base": 131072,
+      "common_primitive_local_factor": "((1+Q^-s)/(1-Q^-s))^b",
+      "selected_local_power": 1,
+      "exact_norm_coefficient": "7710",
+      "b_times_Q_minus_sigma_interval": "[3.27731681787749859020539152088322383941848487388823413180895374667336066254 +/- 5.52e-75]",
+      "log_one_plus_global_norm_diagonal_lower_interval": "[1.240996442347625186568963811752998642446223414268808724873174145826804e-5 +/- 5.49e-75]",
+      "local_factor_depends_on_dense_A_character": false,
+      "Mersenne_prime_infinitude_assumed": false
+    },
+    {
+      "p": 2147483647,
+      "r": 31,
+      "deterministic_trial_primes": 4792,
+      "residue_degree_of_two": 31,
+      "primitive_local_exponent": 34636833,
+      "norm_base": 2147483648,
+      "common_primitive_local_factor": "((1+Q^-s)/(1-Q^-s))^b",
+      "selected_local_power": 43,
+      "exact_norm_coefficient": "230825984721372091392800124409123120843716498693257059618339566263114476632223938025029120387425848517537320852761875360489676041890843577148194908154532541939735068306551827753188482630891768996037659755700660694637487386835980603720966462793382502886625475127194921261827004148833602",
+      "b_times_Q_minus_sigma_interval": "[87.1726515724556720516128364928280829200325958645920554550110877217786713042 +/- 9.49e-74]",
+      "log_one_plus_global_norm_diagonal_lower_interval": "[174.08086482918861944850139565735786572772170105582529463715045961571 +/- 6.05e-66]",
+      "local_factor_depends_on_dense_A_character": false,
+      "Mersenne_prime_infinitude_assumed": false
+    }
+  ],
+  "zero_preserving_Euler_sieve_controls": {
+    "uniform_large_prime_diagonal_controls": [
+      {
+        "p": 13,
+        "rational_prime_cutoff": 28561,
+        "log_norm_diagonal_square_sum_upper": "[2.4044165821487824590071340231806788379022537185260814878 +/- 2.29e-56]",
+        "simple_five_p_one_fifth_over_log_p_upper": "[3.25596614115578578596027793568734614674063471079021923457 +/- 8.16e-57]",
+        "right_half_plane_log_anchor_upper": "[0.253066779515111759457294641022465413725992292493353605805 +/- 5.43e-58]",
+        "right_strip_coarse_bound_allowed": "C*p^5*log(p*(3+abs(t)))",
+        "diagonal_asymptotic_budget_exponent": "1/5",
+        "actual_sieved_full_energy_bound_inferred": false
+      },
+      {
+        "p": 37,
+        "rational_prime_cutoff": 1874161,
+        "log_norm_diagonal_square_sum_upper": "[2.2191339112537201251847863788594133387968070462568902081 +/- 2.68e-56]",
+        "simple_five_p_one_fifth_over_log_p_upper": "[2.85097056522505664039261724097816315081034788234175730228 +/- 3.42e-57]",
+        "right_half_plane_log_anchor_upper": "[0.0889153549647689965660764954943797399577810757409080236614 +/- 7.70e-59]",
+        "right_strip_coarse_bound_allowed": "C*p^5*log(p*(3+abs(t)))",
+        "diagonal_asymptotic_budget_exponent": "1/5",
+        "actual_sieved_full_energy_bound_inferred": false
+      },
+      {
+        "p": 631,
+        "rational_prime_cutoff": 158532181921,
+        "log_norm_diagonal_square_sum_upper": "[2.2490482858216424212613881323777605383023932286581341496 +/- 7.57e-56]",
+        "simple_five_p_one_fifth_over_log_p_upper": "[2.81577275466945408398837246738760570960830528951786426478 +/- 9.23e-57]",
+        "right_half_plane_log_anchor_upper": "[0.00521373713739532943414394664547076129704896957593280011960 +/- 7.24e-60]",
+        "right_strip_coarse_bound_allowed": "C*p^5*log(p*(3+abs(t)))",
+        "diagonal_asymptotic_budget_exponent": "1/5",
+        "actual_sieved_full_energy_bound_inferred": false
+      },
+      {
+        "p": 89209,
+        "rational_prime_cutoff": 63333674319155153761,
+        "log_norm_diagonal_square_sum_upper": "[3.429889398256181401696103633741116807770791086834111431 +/- 4.09e-55]",
+        "simple_five_p_one_fifth_over_log_p_upper": "[4.2874098081034728760860458105160193087207756785480194308 +/- 5.07e-56]",
+        "right_half_plane_log_anchor_upper": "[3.68782088544480139105340305719383736891782197134100469176e-5 +/- 3.62e-62]",
+        "right_strip_coarse_bound_allowed": "C*p^5*log(p*(3+abs(t)))",
+        "diagonal_asymptotic_budget_exponent": "1/5",
+        "actual_sieved_full_energy_bound_inferred": false
+      }
+    ],
+    "universal_sieve_nonconstant_coefficients_through_100000_at_p37": 0,
+    "zero_free_conclusion_from_this_finite_vanishing": false,
+    "old_Hecke_FE_assigned_to_sieved_function": false,
+    "old_explicit_energy_cutoff_assigned_to_sieved_function": false
+  },
+  "proved_in_companion_manuscript": {
+    "complete_individual_ideal_self_pair_energy_decays_uniformly": true,
+    "complete_norm_diagonal_log_upper_O_p_two_thirds_plus_eta": true,
+    "visible_fully_split_geometric_diagonal_log_O_p_minus_one_fifth": true,
+    "right_half_plane_zeros_preserved_by_Euler_sieve": true,
+    "sieved_norm_diagonal_log_within_p_one_fifth_budget": true,
+    "zero_count_transferred_to_actual_sieved_log_mass": true,
+    "invisible_common_primitive_local_factors_retained": true,
+    "canonical_integrated_distinct_norm_limit_defined": true
+  },
+  "different_primes_assumed_statistically_independent": false,
+  "Mersenne_prime_infinitude_assumed": false,
+  "required_invisible_and_distinct_norm_energy_bound_proved": false,
+  "required_actual_sieved_positive_log_mass_bound_proved": false,
+  "actual_detection_Hecke_values_or_zeros_computed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "DIAGONAL_BOUNDS_AND_INVISIBLE_PRIME_FACTORS.md": "d8a28c073d982341ad96f35635976cef4473077e144a943ae443f352bb232b14",
+    "verify_diagonal_visibility.py": "040cfe4e0c20c0a650b5789c64c86f4b303203ce3893c799fb8e74f2b0f194af",
+    "PRIMITIVE_RIESZ_ENERGY_NEAR_IDENTITY.md": "683e96b2d27207d6c2a04a7de6532a49a84804ff87ad2d3e8a94af2f4111e540",
+    "primitive_riesz_energy_checks.json": "a9236e25baf30486d58bb3b9dad85895fdf6ad5cec39e91f7835954ae3472a40",
+    "verify_primitive_riesz_energy.py": "407d016a9ef57e7f4baccc113ace13ee727ea0377f226ab9a08b88f986d0bf52",
+    "MELLIN_UNITARITY_AND_FINITE_RIESZ_ENERGY.md": "d6623668cd304b6069026ff669d30baf0558ae3ee0665714f98512298e35088b",
+    "mellin_riesz_energy_checks.json": "8f6d1c59d8ebab615485fe03c4582c66106e20175075f8f6c31bf130d28bea94",
+    "verify_mellin_riesz_energy.py": "c2ab90ca46aef7bf410a9163be0edf62d22b79fb52a6a1756ac088178e603590",
+    "verify_projected_ideal_counts.py": "6126d94f59708cabc8da2539f15928678628b42e56dbad89e92173e9eb50de72",
+    "PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md": "851b13702680eacd3b29db7bb4586f4e16f79ac611a4176e40a947f88d648ff0",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31"
+  }
+}

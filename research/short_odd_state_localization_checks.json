@@ -1,0 +1,865 @@
+{
+  "minimum_active_dilation_controls": {
+    "finite_coordinate_and_sign_configurations": 8192,
+    "non_special_nonmonomial_and_nonzero_differential_checks": 7168,
+    "removable_T_equals_one_checks": 24576,
+    "distinct_positive_dilations_are_essential": true,
+    "actual_global_Fermat_states_claimed": false
+  },
+  "finite_gcd_point_models": {
+    "p_model": 631,
+    "ell_model": 6311,
+    "coordinate_pairs_checked": 49,
+    "annihilation_relation_for_actual_J_claimed": false,
+    "rows": [
+      {
+        "r": [
+          null,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          null,
+          0
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          null,
+          1
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          null,
+          6310
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          null,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          null,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          null,
+          5111
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          0,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          0,
+          0
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          0,
+          1
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          0,
+          6310
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          0,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          0,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          0,
+          5111
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          1,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          1,
+          0
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          1,
+          1
+        ],
+        "common_points": 631,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          1,
+          6310
+        ],
+        "common_points": 631,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          1,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          1,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          1,
+          5111
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          6310,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          6310,
+          0
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          6310,
+          1
+        ],
+        "common_points": 631,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          6310,
+          6310
+        ],
+        "common_points": 631,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": false
+      },
+      {
+        "r": [
+          6310,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          6310,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          6310,
+          5111
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          0
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          1
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          6310
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          2,
+          5111
+        ],
+        "common_points": 7,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          null
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          0
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          1
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          6310
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          2
+        ],
+        "common_points": 5,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 0,
+        "non_special": true
+      },
+      {
+        "r": [
+          3,
+          5111
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          null
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          0
+        ],
+        "common_points": 7,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          1
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          6310
+        ],
+        "common_points": 3,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          2
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          3
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 2,
+        "non_special": true
+      },
+      {
+        "r": [
+          5111,
+          5111
+        ],
+        "common_points": 1,
+        "deleted_zero_or_pole_points": 4,
+        "non_special": true
+      }
+    ]
+  },
+  "all_odd_transform_independent_controls": {
+    "primes_up_to": 157,
+    "all_direct_odd_sums_checked": 1272
+  },
+  "complete_fixed_exponents": [
+    {
+      "p": 2003,
+      "fresh_complete_J": [
+        60,
+        600
+      ],
+      "ell": 4007,
+      "E": 2,
+      "xi": 25,
+      "signed_dilations": [
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          -1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "s": 11,
+      "B0": 93,
+      "translate_annihilation_checks": 4004,
+      "first_strict_inequality": [
+        3741972552,
+        7774159141
+      ],
+      "second_strict_inequality": [
+        4470696,
+        7937867
+      ],
+      "regular_k": 2000,
+      "moment": 2,
+      "square_spectral_separation": true,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          2680,
+          1452
+        ],
+        [
+          3612,
+          729
+        ],
+        [
+          1139,
+          1931
+        ]
+      ],
+      "full_relative_class_certificate": {
+        "all_odd_sums_count": 1001,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 998,
+          "2": 2
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            59,
+            2,
+            3245715281
+          ],
+          [
+            599,
+            2,
+            469405053
+          ],
+          [
+            2001,
+            0,
+            7833190186
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 5,
+        "full_odd_vector_sha256": "dad6685876a65f43136b930b6e6f316fad771cb96255043cec77ef3fbb5db1b1",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 2,
+        "upper_bound_R_plus_dimension": 2,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "full_R_plus_detection_from_distinct_nonzero_unit_lines": true,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true,
+      "previous_complete_FLT_for_this_exponent_imported": false
+    },
+    {
+      "p": 4001,
+      "fresh_complete_J": [
+        534
+      ],
+      "ell": 24007,
+      "E": 6,
+      "xi": 10534,
+      "signed_dilations": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "s": 5,
+      "B0": 22,
+      "translate_annihilation_checks": 4000,
+      "first_strict_inequality": [
+        1254841632,
+        63568971271
+      ],
+      "second_strict_inequality": [
+        6337584,
+        95811937
+      ],
+      "regular_k": 3998,
+      "moment": 2,
+      "square_spectral_separation": true,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          19446,
+          677
+        ],
+        [
+          10384,
+          1981
+        ]
+      ],
+      "full_relative_class_certificate": {
+        "all_odd_sums_count": 2000,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 1998,
+          "2": 1
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            533,
+            2,
+            48888435054
+          ],
+          [
+            3999,
+            0,
+            18754963568
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 5,
+        "full_odd_vector_sha256": "c4d01ac2cc8b45c98a4d81f8ca8856d09776f0db89f257e10e0b67487c379f2e",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 1,
+        "upper_bound_R_plus_dimension": 1,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "full_R_plus_detection_from_distinct_nonzero_unit_lines": true,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true,
+      "previous_complete_FLT_for_this_exponent_imported": false
+    },
+    {
+      "p": 89209,
+      "fresh_complete_J": [
+        44606
+      ],
+      "ell": 892091,
+      "E": 10,
+      "xi": 1024,
+      "signed_dilations": [
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "s": 3,
+      "B0": 11,
+      "translate_annihilation_checks": 89208,
+      "first_strict_inequality": [
+        11657832120,
+        709803900168427
+      ],
+      "second_strict_inequality": [
+        117755880,
+        79577193473
+      ],
+      "regular_k": 89206,
+      "moment": 2,
+      "square_spectral_separation": true,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          641804,
+          81425
+        ],
+        [
+          76887,
+          83335
+        ]
+      ],
+      "full_relative_class_certificate": {
+        "all_odd_sums_count": 44604,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 44602,
+          "2": 1
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            44605,
+            2,
+            285342898892255
+          ],
+          [
+            89207,
+            0,
+            351210832924758
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 7,
+        "full_odd_vector_sha256": "f160d502a533397eb9eba95996f0850c9e040086a3ea0338e6c4a743048d25e1",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 1,
+        "upper_bound_R_plus_dimension": 1,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "full_R_plus_detection_from_distinct_nonzero_unit_lines": true,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true,
+      "previous_complete_FLT_for_this_exponent_imported": false
+    }
+  ],
+  "sparse_spectrum_conditional_detection": {
+    "D": "59/20",
+    "alpha_actual_odd_character_count_input": "1/100",
+    "theta_input": "7/8",
+    "actual_log_mass_bound_proved": false,
+    "kappa_input": "1/3",
+    "height_tau": "1/100",
+    "eta_conditional": "1/100",
+    "low_zero_gap": "77/800",
+    "Hecke_high_zero_gap": "37/2400",
+    "Dirichlet_gap_before_mesh": "89/1200",
+    "generic_prime_power_gap": "19/40",
+    "tail_gap_order_300": "199/100",
+    "short_relation_logarithmic_absorption_power": "1/100",
+    "Dirichlet_mesh_intervals": 2500,
+    "worst_mesh_exponent": "-7383/100000",
+    "odd_space_zero_assumed": false,
+    "odd_space_density_penalty_paid": false,
+    "whole_irregular_set_sparsity_needed_with_two_regular_units": false,
+    "Kummer_coordinates": 3,
+    "nonempty_support_total_weight": 7,
+    "odd_sparsity_bound_for_all_primes_proved": false
+  },
+  "two_fixed_regular_moment_controls": {
+    "integer_count_pairs_checked": 133042,
+    "only_solution_zero_for_each_prime": true,
+    "irregular_spectral_separation_assumed": false
+  },
+  "fixed_three_term_quadratic_twist_relation": {
+    "exact_rational_identity_checked": true,
+    "primes_1_mod_4_checked_up_to_10000": 608,
+    "automatic_second_bound_checks": 594,
+    "fixed_dilations": [
+      2,
+      3,
+      6
+    ],
+    "s": 3,
+    "B0": 11,
+    "first_window_constant_denominator": 13068,
+    "odd_spectrum_containment_required": "subset of {(p-3)/2}",
+    "odd_spectrum_containment_for_all_primes_proved": false,
+    "full_irregular_set_size_restricted": false
+  },
+  "actual_window_boundary": {
+    "p": 631,
+    "ell": 6311,
+    "J": [
+      80,
+      226
+    ],
+    "terms": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        -1
+      ],
+      [
+        8,
+        -1
+      ],
+      [
+        9,
+        -1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "B0": 48,
+    "s": 8,
+    "first_inequality_fails": [
+      1570129920,
+      232608375
+    ],
+    "nonexistence_of_better_relation_or_detector_claimed": false
+  },
+  "general_all_state_theorem_in_companion_manuscript": true,
+  "uniform_actual_Hecke_positive_log_mass_bound_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "SHORT_ODD_RELATIONS_AND_UNRESTRICTED_STATE_LOCALIZATION.md": "b517205f82d163dce2cba0cfa588751bea7c128d1e043fd3d0fba1d7f5122545",
+    "verify_short_odd_state_localization.py": "baeb8c36b297eba491e2f8d2448741eba9bd01c18387ae778560e69d87f725b7",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md": "b7d44f5ee9f2a1207d1c9f486a925c91243619abd1a8d4a586b8d7cc331c6d78",
+    "TARGET_ADAPTED_REGULAR_UNITS_AND_TAME_DESCENT.md": "7ed562a48f29ca257b517337fafc5505897d9ea413c8bba7f069c706233da65b",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md": "34b2628c5dc660623d1e26647bfde6272c9736d2eb68933b5b18d268b1b4bd27",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "FIRST_CASE_PUBLISHED_FINITE_BOUNDS.md": "7e7eb0d35c851e10edcad8be3348425b272b5ade1f02e31b30685f5ddbd0b876",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

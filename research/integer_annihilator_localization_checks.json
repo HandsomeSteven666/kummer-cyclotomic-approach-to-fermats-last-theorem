@@ -1,0 +1,584 @@
+{
+  "weighted_rational_function_controls": {
+    "weighted_coordinate_configurations": 1408,
+    "non_special_first_term_and_differential_checks": 1184,
+    "distinct_nonzero_root_bound_checks": 1408,
+    "characteristic_dividing_coefficient_negative_controls": 2,
+    "global_Fermat_states_claimed": false
+  },
+  "optimal_two_dilation_controls": {
+    "primes_1_mod_4_up_to_10000": 608,
+    "all_lower_cost_primitive_two_point_candidates_checked": 4864,
+    "minimum_cost": 15,
+    "new_cubic_window_denominator": 1620,
+    "old_three_sign_window_denominator": 13068,
+    "improvement_ratio": "121/15",
+    "two_eigenvalue_polynomial_models": [
+      {
+        "p": 31,
+        "odd_weights": [
+          9,
+          19,
+          29
+        ],
+        "actual_nonzero_radical_components_claimed": false
+      },
+      {
+        "p": 73,
+        "odd_weights": [
+          17,
+          35,
+          53,
+          71
+        ],
+        "actual_nonzero_radical_components_claimed": false
+      },
+      {
+        "p": 127,
+        "odd_weights": [
+          13,
+          27,
+          41,
+          55,
+          69,
+          83,
+          97,
+          111,
+          125
+        ],
+        "actual_nonzero_radical_components_claimed": false
+      },
+      {
+        "p": 631,
+        "odd_weights": [
+          89,
+          179,
+          269,
+          359,
+          449,
+          539,
+          629
+        ],
+        "actual_nonzero_radical_components_claimed": false
+      }
+    ]
+  },
+  "trivial_p_coefficient_negative_control": {
+    "p": 37,
+    "ell": 149,
+    "relation_c1": 37,
+    "non_special_r": 2,
+    "common_points_for_actual_weighted_function": 37,
+    "deleted_zero_pole_points": 0,
+    "correct_second_bound_fails": true,
+    "incorrectly_dropping_coefficient_cost_would_pass": true
+  },
+  "actual_weighted_localization_certificates": [
+    {
+      "p": 631,
+      "full_fresh_J": [
+        80,
+        226
+      ],
+      "ell": 6311,
+      "E": 10,
+      "xi": 1200,
+      "signed_integer_dilations": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          4,
+          -4
+        ]
+      ],
+      "s": 3,
+      "support_cost_S": 7,
+      "degree_cost_C": 41,
+      "mixed_cost_H": 287,
+      "modular_relation_integer_sums_and_quotients": [
+        [
+          -1262,
+          -2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "first_strict_inequality": [
+        195584760,
+        244140625
+      ],
+      "second_strict_inequality": [
+        3104520,
+        3944375
+      ],
+      "p_divides_E": false,
+      "regular_k": 628,
+      "moment": 2,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          4917,
+          83
+        ],
+        [
+          2463,
+          562
+        ],
+        [
+          4439,
+          554
+        ]
+      ],
+      "full_R_plus_class_certificate": {
+        "all_odd_sums_count": 315,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 312,
+          "2": 2
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            79,
+            2,
+            60520472
+          ],
+          [
+            225,
+            2,
+            106308987
+          ],
+          [
+            629,
+            0,
+            86411663
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 4,
+        "full_odd_vector_sha256": "6ee1fd83e3deee4d0010a4a7ad5b14eab34d32d38b03d9638766e5690ca09d8d",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 2,
+        "upper_bound_R_plus_dimension": 2,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "real_unit_full_rank_or_Vandiver_used": false,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "p": 2003,
+      "full_fresh_J": [
+        60,
+        600
+      ],
+      "ell": 4007,
+      "E": 2,
+      "xi": 25,
+      "signed_integer_dilations": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          11,
+          -1
+        ]
+      ],
+      "s": 5,
+      "support_cost_S": 30,
+      "degree_cost_C": 31,
+      "mixed_cost_H": 930,
+      "modular_relation_integer_sums_and_quotients": [
+        [
+          0,
+          0
+        ],
+        [
+          2003,
+          1
+        ]
+      ],
+      "first_strict_inequality": [
+        402362640,
+        7916293657
+      ],
+      "second_strict_inequality": [
+        1490232,
+        7985951
+      ],
+      "p_divides_E": false,
+      "regular_k": 2000,
+      "moment": 2,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          2680,
+          1452
+        ],
+        [
+          3612,
+          729
+        ],
+        [
+          1139,
+          1931
+        ]
+      ],
+      "full_R_plus_class_certificate": {
+        "all_odd_sums_count": 1001,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 998,
+          "2": 2
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            59,
+            2,
+            3245715281
+          ],
+          [
+            599,
+            2,
+            469405053
+          ],
+          [
+            2001,
+            0,
+            7833190186
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 5,
+        "full_odd_vector_sha256": "dad6685876a65f43136b930b6e6f316fad771cb96255043cec77ef3fbb5db1b1",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 2,
+        "upper_bound_R_plus_dimension": 2,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "real_unit_full_rank_or_Vandiver_used": false,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "p": 4001,
+      "full_fresh_J": [
+        534
+      ],
+      "ell": 24007,
+      "E": 6,
+      "xi": 10534,
+      "signed_integer_dilations": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "s": 3,
+      "support_cost_S": 6,
+      "degree_cost_C": 33,
+      "mixed_cost_H": 198,
+      "modular_relation_integer_sums_and_quotients": [
+        [
+          12003,
+          3
+        ]
+      ],
+      "first_strict_inequality": [
+        513344304,
+        63760299875
+      ],
+      "second_strict_inequality": [
+        9506376,
+        95907965
+      ],
+      "p_divides_E": false,
+      "regular_k": 3998,
+      "moment": 2,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          19446,
+          677
+        ],
+        [
+          10384,
+          1981
+        ]
+      ],
+      "full_R_plus_class_certificate": {
+        "all_odd_sums_count": 2000,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 1998,
+          "2": 1
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            533,
+            2,
+            48888435054
+          ],
+          [
+            3999,
+            0,
+            18754963568
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 5,
+        "full_odd_vector_sha256": "c4d01ac2cc8b45c98a4d81f8ca8856d09776f0db89f257e10e0b67487c379f2e",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 1,
+        "upper_bound_R_plus_dimension": 1,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "real_unit_full_rank_or_Vandiver_used": false,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "p": 89209,
+      "full_fresh_J": [
+        44606
+      ],
+      "ell": 892091,
+      "E": 10,
+      "xi": 1024,
+      "signed_integer_dilations": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -2
+        ]
+      ],
+      "s": 2,
+      "support_cost_S": 3,
+      "degree_cost_C": 5,
+      "mixed_cost_H": 15,
+      "modular_relation_integer_sums_and_quotients": [
+        [
+          -89209,
+          -1
+        ]
+      ],
+      "first_strict_inequality": [
+        1445185800,
+        709851644290125
+      ],
+      "second_strict_inequality": [
+        53525400,
+        79578977655
+      ],
+      "p_divides_E": false,
+      "regular_k": 89206,
+      "moment": 2,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          641804,
+          81425
+        ],
+        [
+          76887,
+          83335
+        ]
+      ],
+      "full_R_plus_class_certificate": {
+        "all_odd_sums_count": 44604,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 44602,
+          "2": 1
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            44605,
+            2,
+            285342898892255
+          ],
+          [
+            89207,
+            0,
+            351210832924758
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 7,
+        "full_odd_vector_sha256": "f160d502a533397eb9eba95996f0850c9e040086a3ea0338e6c4a743048d25e1",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 1,
+        "upper_bound_R_plus_dimension": 1,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "real_unit_full_rank_or_Vandiver_used": false,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    },
+    {
+      "p": 89209,
+      "full_fresh_J": [
+        44606
+      ],
+      "ell": 238747370431,
+      "E": 2676270,
+      "xi": 69856619807,
+      "signed_integer_dilations": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -2
+        ]
+      ],
+      "s": 2,
+      "support_cost_S": 3,
+      "degree_cost_C": 5,
+      "mixed_cost_H": 15,
+      "modular_relation_integer_sums_and_quotients": [
+        [
+          -89209,
+          -1
+        ]
+      ],
+      "first_strict_inequality": [
+        386770740096600,
+        709851644290125
+      ],
+      "second_strict_inequality": [
+        14324842225800,
+        21297459179297355
+      ],
+      "p_divides_E": true,
+      "regular_k": 89206,
+      "moment": 2,
+      "raw_symbols_and_digits_regular_then_J": [
+        [
+          72574791506,
+          1548
+        ],
+        [
+          193323935250,
+          79059
+        ]
+      ],
+      "full_R_plus_class_certificate": {
+        "all_odd_sums_count": 44604,
+        "counts_by_p_valuation": {
+          "0": 1,
+          "1": 44602,
+          "2": 1
+        },
+        "all_mod_p_cubed_sums_nonzero": true,
+        "exceptional_sums_exponent_valuation_value": [
+          [
+            44605,
+            2,
+            285342898892255
+          ],
+          [
+            89207,
+            0,
+            351210832924758
+          ]
+        ],
+        "full_odd_vector_little_endian_width_bytes": 7,
+        "full_odd_vector_sha256": "f160d502a533397eb9eba95996f0850c9e040086a3ea0338e6c4a743048d25e1",
+        "all_irregular_sums_independently_checked_by_two_formulas": true,
+        "relative_class_number_p_valuation": 1,
+        "upper_bound_R_plus_dimension": 1,
+        "real_class_number_or_full_unit_index_used": false
+      },
+      "real_unit_full_rank_or_Vandiver_used": false,
+      "odd_radical_space_assumed_zero": false,
+      "separate_integer_entry_used": false,
+      "both_cases_closed_relative_to_stated_foundations": true
+    }
+  ],
+  "inherited_fixed_cubic_conditional_budget": {
+    "theta_input": "7/8",
+    "kappa_unproved_moment_input": "1/3",
+    "B": "1",
+    "tau": "1/100",
+    "eta_conditional": "1/50",
+    "low_zero_gap": "23/200",
+    "Hecke_high_zero_gap": "13/600",
+    "Dirichlet_gap_before_mesh_loss": "193/2400",
+    "Dirichlet_grid_intervals": 2500,
+    "worst_Dirichlet_grid_exponent": "-1001/12500",
+    "Mellin_decay_order": 300,
+    "high_tail_gap": "199/100",
+    "generic_prime_power_gap": "1/2",
+    "faithful_prime_power_gap_in_small_window": "3/2",
+    "generic_convexity_proves_proposed_moment": false,
+    "short_Dirichlet_detector_assumed": false,
+    "conditional_bridge_is_unconditional_FLT": false
+  },
+  "recent_primary_source_scope": {
+    "url": "https://arxiv.org/abs/2609.13932",
+    "title": "Density of Vanishing of Certain Eigenspaces of Cyclotomic Class Groups",
+    "authors": [
+      "Xuejun Guo",
+      "Zhengyu Tao"
+    ],
+    "inspected": "primary abstract only, fixed-even-d blocks and relative-density-one scope",
+    "full_proof_reviewed": false,
+    "used_as_proof_input": false,
+    "used_to_infer_uniform_bounded_annihilator_cost": false
+  },
+  "LLL_candidates_claimed_globally_optimal": false,
+  "uniform_bounded_cost_annihilator_for_all_primes_proved": false,
+  "uniform_actual_Hecke_positive_log_mass_bound_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "INTEGER_ANNIHILATORS_AND_WEIGHTED_LOCALIZATION.md": "0202d55631dfe7732ef9d1df0b113dd2d7ac67decfe52b17692ecdd8cfa087da",
+    "verify_integer_annihilator_localization.py": "bc1385059bba80613f990b83a6c983801098aec1eb18d780bee977ec71c5e961",
+    "SHORT_ODD_RELATIONS_AND_UNRESTRICTED_STATE_LOCALIZATION.md": "b517205f82d163dce2cba0cfa588751bea7c128d1e043fd3d0fba1d7f5122545",
+    "verify_short_odd_state_localization.py": "baeb8c36b297eba491e2f8d2448741eba9bd01c18387ae778560e69d87f725b7",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md": "b7d44f5ee9f2a1207d1c9f486a925c91243619abd1a8d4a586b8d7cc331c6d78",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "FIRST_CASE_PUBLISHED_FINITE_BOUNDS.md": "7e7eb0d35c851e10edcad8be3348425b272b5ade1f02e31b30685f5ddbd0b876",
+    "GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md": "34b2628c5dc660623d1e26647bfde6272c9736d2eb68933b5b18d268b1b4bd27",
+    "verify_gaussian_moment_detector.py": "0109f40bef971ff0aff3f49bc9f7c5dedbd5a339c8b8f069e8e2ef67cfb34856",
+    "teichmuller_depth_scan.py": "21e1d8609192e8b59b476260839e0764a57efa7f861bbff24f71eb2c4bcb1276",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

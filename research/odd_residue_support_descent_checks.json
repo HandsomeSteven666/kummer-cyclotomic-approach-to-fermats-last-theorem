@@ -1,0 +1,366 @@
+{
+  "actual_complete_examples": [
+    {
+      "arithmetic": {
+        "p": 67,
+        "ell": 29,
+        "residue_degree": 3,
+        "field_modulus": [
+          27,
+          2,
+          0,
+          1
+        ],
+        "xi": [
+          27,
+          26,
+          11
+        ],
+        "e": 364,
+        "irregular_indices": [
+          58
+        ],
+        "top_visible_even_weight": 64,
+        "actual_circle_polynomial_degree": 64,
+        "D_at_relevant_weights": {
+          "64": 60,
+          "58": 42
+        },
+        "source_C_symbol": 53,
+        "number_of_K_primes_above_ell": 22,
+        "number_of_real_primes_above_ell": 11
+      },
+      "original_integer_entry": {
+        "noncuspidal_points": 27,
+        "coordinate_orbits": 5,
+        "two_root_zero_passes": [],
+        "full_second_case_template_passes": [],
+        "source_values_evaluated": 15,
+        "all_non_cuspidal_points_excluded": true,
+        "A0_B0_cusps_excluded_by_nonzero_unit_symbol": true,
+        "C0_cusp_remains": true,
+        "hypothetical_integer_z_divisible_by_ell": true
+      },
+      "general_state_retention_controls": {
+        "actual_circle_completed_rows": 45,
+        "actual_zero_numerator_correction_retained": true,
+        "two_odd_indices": [
+          65,
+          63
+        ],
+        "odd_radical_visible_characters": [],
+        "general_all_support_high_proof": "Odd coefficient above degree kills correction; next odd coefficient kills t.",
+        "synthetic_active_rows_claimed_actual_ideal_states": false
+      },
+      "full_R_plus_detection": {
+        "p": 67,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 31,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "57": 152626
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "first_case_excluded_by_proved_B_top_necessary_condition": true,
+      "second_case_closed_by_general_ideal_support_descent": true,
+      "exponent_proved_relative_to_stated_foundations": true
+    },
+    {
+      "arithmetic": {
+        "p": 461,
+        "ell": 829,
+        "residue_degree": 5,
+        "field_modulus": [
+          827,
+          7,
+          0,
+          0,
+          0,
+          1
+        ],
+        "xi": [
+          157,
+          81,
+          270,
+          692,
+          347
+        ],
+        "e": 849320735868,
+        "irregular_indices": [
+          196
+        ],
+        "top_visible_even_weight": 456,
+        "actual_circle_polynomial_degree": 456,
+        "D_at_relevant_weights": {
+          "456": 138,
+          "196": 114
+        },
+        "source_C_symbol": 276,
+        "number_of_K_primes_above_ell": 92,
+        "number_of_real_primes_above_ell": 46
+      },
+      "original_integer_entry": {
+        "noncuspidal_points": 827,
+        "coordinate_orbits": 139,
+        "two_root_zero_passes": [],
+        "full_second_case_template_passes": [],
+        "source_values_evaluated": 417,
+        "all_non_cuspidal_points_excluded": true,
+        "A0_B0_cusps_excluded_by_nonzero_unit_symbol": true,
+        "C0_cusp_remains": true,
+        "hypothetical_integer_z_divisible_by_ell": true
+      },
+      "general_state_retention_controls": {
+        "actual_circle_completed_rows": 45,
+        "actual_zero_numerator_correction_retained": true,
+        "two_odd_indices": [
+          457,
+          455
+        ],
+        "odd_radical_visible_characters": [],
+        "general_all_support_high_proof": "Odd coefficient above degree kills correction; next odd coefficient kills t.",
+        "synthetic_active_rows_claimed_actual_ideal_states": false
+      },
+      "full_R_plus_detection": {
+        "p": 461,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 228,
+          "2": 1,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "195": 2337731
+        },
+        "relative_class_number_p_valuation": 1,
+        "R_plus_dimension_from_detected_independent_units": 1,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "first_case_excluded_by_proved_B_top_necessary_condition": true,
+      "second_case_closed_by_general_ideal_support_descent": true,
+      "exponent_proved_relative_to_stated_foundations": true
+    },
+    {
+      "arithmetic": {
+        "p": 1297,
+        "ell": 8147,
+        "residue_degree": 3,
+        "field_modulus": [
+          8145,
+          2,
+          0,
+          1
+        ],
+        "xi": [
+          5533,
+          3413,
+          2156
+        ],
+        "e": 416920426,
+        "irregular_indices": [
+          202,
+          220
+        ],
+        "top_visible_even_weight": 1294,
+        "actual_circle_polynomial_degree": 1294,
+        "D_at_relevant_weights": {
+          "202": 373,
+          "220": 1121,
+          "1294": 424
+        },
+        "source_C_symbol": 848,
+        "number_of_K_primes_above_ell": 432,
+        "number_of_real_primes_above_ell": 216
+      },
+      "original_integer_entry": {
+        "noncuspidal_points": 8145,
+        "coordinate_orbits": 1358,
+        "two_root_zero_passes": [],
+        "full_second_case_template_passes": [],
+        "source_values_evaluated": 4075,
+        "all_non_cuspidal_points_excluded": true,
+        "A0_B0_cusps_excluded_by_nonzero_unit_symbol": true,
+        "C0_cusp_remains": true,
+        "hypothetical_integer_z_divisible_by_ell": true
+      },
+      "general_state_retention_controls": {
+        "actual_circle_completed_rows": 45,
+        "actual_zero_numerator_correction_retained": true,
+        "two_odd_indices": [
+          1295,
+          1293
+        ],
+        "odd_radical_visible_characters": [],
+        "general_all_support_high_proof": "Odd coefficient above degree kills correction; next odd coefficient kills t.",
+        "synthetic_active_rows_claimed_actual_ideal_states": false
+      },
+      "full_R_plus_detection": {
+        "p": 1297,
+        "odd_teichmueller_sum_counts_by_valuation": {
+          "1": 645,
+          "2": 2,
+          "0": 1
+        },
+        "irregular_odd_sums_mod_p_cubed": {
+          "201": 1335673946,
+          "219": 975681220
+        },
+        "relative_class_number_p_valuation": 2,
+        "R_plus_dimension_from_detected_independent_units": 2,
+        "Vandiver_or_real_class_number_nondivisibility_assumed": false
+      },
+      "first_case_excluded_by_proved_B_top_necessary_condition": true,
+      "second_case_closed_by_general_ideal_support_descent": true,
+      "exponent_proved_relative_to_stated_foundations": true
+    }
+  ],
+  "actual_detection_boundary": {
+    "arithmetic": {
+      "p": 37,
+      "ell": 47,
+      "residue_degree": 3,
+      "field_modulus": [
+        42,
+        3,
+        0,
+        1
+      ],
+      "xi": [
+        19,
+        10,
+        11
+      ],
+      "e": 2806,
+      "irregular_indices": [
+        32
+      ],
+      "top_visible_even_weight": 34,
+      "actual_circle_polynomial_degree": 34,
+      "D_at_relevant_weights": {
+        "32": 0,
+        "34": 9
+      },
+      "source_C_symbol": 18,
+      "number_of_K_primes_above_ell": 12,
+      "number_of_real_primes_above_ell": 6
+    },
+    "integer_entry": {
+      "noncuspidal_points": 45,
+      "coordinate_orbits": 8,
+      "two_root_zero_passes": [],
+      "full_second_case_template_passes": [],
+      "source_values_evaluated": 24,
+      "all_non_cuspidal_points_excluded": true,
+      "A0_B0_cusps_excluded_by_nonzero_unit_symbol": true,
+      "C0_cusp_remains": true,
+      "hypothetical_integer_z_divisible_by_ell": true
+    },
+    "support_retention": {
+      "actual_circle_completed_rows": 45,
+      "actual_zero_numerator_correction_retained": true,
+      "two_odd_indices": [
+        35,
+        33
+      ],
+      "odd_radical_visible_characters": [],
+      "general_all_support_high_proof": "Odd coefficient above degree kills correction; next odd coefficient kills t.",
+      "synthetic_active_rows_claimed_actual_ideal_states": false
+    },
+    "actual_class_dimension": {
+      "p": 37,
+      "odd_teichmueller_sum_counts_by_valuation": {
+        "1": 16,
+        "2": 1,
+        "0": 1
+      },
+      "irregular_odd_sums_mod_p_cubed": {
+        "31": 31487
+      },
+      "relative_class_number_p_valuation": 1,
+      "R_plus_dimension_from_detected_independent_units": 1,
+      "Vandiver_or_real_class_number_nondivisibility_assumed": false
+    },
+    "independent_full_split_unit_witness": {
+      "ell": 149,
+      "xi": 16,
+      "D32": 13,
+      "raw_symbol": 81
+    },
+    "class_32_invisible_at_every_cubic_prime": true,
+    "this_cubic_certificate_alone_proves_exponent_37": false
+  },
+  "exact_ideal_bookkeeping": {
+    "common_nonprincipal_ideal_cancels_exactly": true,
+    "new_relative_coordinate_ideals": [
+      "J_i",
+      "J_j"
+    ],
+    "new_common_ideal": "J_j^(-1)",
+    "new_right_ideal": "J_0^2",
+    "new_depth": "2*M-1",
+    "strict_support_uses_actual_nonunit_J_i_and_pairwise_coprimality": true,
+    "symbolic_ideal_identities_do_not_assert_arbitrary_ideal_patterns_realizable": true
+  },
+  "actual_lower_degree_retention_example": {
+    "arithmetic": {
+      "p": 13,
+      "ell": 373,
+      "residue_degree": 3,
+      "field_modulus": [
+        371,
+        5,
+        0,
+        1
+      ],
+      "xi": [
+        238,
+        216,
+        101
+      ],
+      "e": 3991932,
+      "irregular_indices": [],
+      "top_visible_even_weight": 10,
+      "actual_circle_polynomial_degree": 4,
+      "D_at_relevant_weights": {
+        "10": 0
+      },
+      "source_C_symbol": 0,
+      "number_of_K_primes_above_ell": 4,
+      "number_of_real_primes_above_ell": 2
+    },
+    "retention": {
+      "actual_circle_completed_rows": 45,
+      "actual_zero_numerator_correction_retained": true,
+      "two_odd_indices": [
+        5,
+        3
+      ],
+      "odd_radical_visible_characters": [],
+      "general_all_support_high_proof": "Odd coefficient above degree kills correction; next odd coefficient kills t.",
+      "synthetic_active_rows_claimed_actual_ideal_states": false
+    },
+    "top_weight_10_symbol_zero": true,
+    "lower_weight_4_D": 4,
+    "integer_entry_or_complete_FLT_claimed_from_this_example": false
+  },
+  "general_retention_requires_sparse_even_spectrum": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "ODD_RESIDUE_GENERAL_IDEAL_DESCENT.md": "e6f26ac624f01c218ff7231558c05705e8b54f554143ed79f465060e09b11acb",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392",
+    "SECOND_CASE_COMPLETED_SUPPORT_MATRIX.md": "acf9f81419596bfffbeea9ae4b33e12e13fc21f081e6daf31a693992757365ec",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "CANONICAL_THIRD_UNIT_AND_CUBIC_FROBENIUS.md": "3c230bc9fd6c5525b796ddbbc87b8609ea5ff181f6410c66bca31b465d2b9ddb",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_exponent_59_cover_descent.py": "aeeb706df31cfa533adbf91774a47b859da9cc52e42b49303be38bc4d1eabacd",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "FIRST_CASE_PUBLISHED_FINITE_BOUNDS.md": "7e7eb0d35c851e10edcad8be3348425b272b5ade1f02e31b30685f5ddbd0b876",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0"
+  }
+}

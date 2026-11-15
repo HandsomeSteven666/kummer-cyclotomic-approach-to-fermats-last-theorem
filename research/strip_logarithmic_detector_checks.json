@@ -1,0 +1,360 @@
+{
+  "strip_Poisson_kernel_controls": {
+    "symbolic_left_and_right_kernels_harmonic": true,
+    "exact_kernel_masses": [
+      {
+        "x_fraction": "1/3",
+        "left_mass": "2/3",
+        "right_mass": "1/3"
+      },
+      {
+        "x_fraction": "1/2",
+        "left_mass": "1/2",
+        "right_mass": "1/2"
+      },
+      {
+        "x_fraction": "2/3",
+        "left_mass": "1/3",
+        "right_mass": "2/3"
+      }
+    ],
+    "Arb_precision_bits": 160,
+    "pointwise_kernel_tail_checks": 190,
+    "integrated_time_kernel_checks": 90
+  },
+  "analytic_narrow_peak_comparison": {
+    "derivative_of_log_integral_checked_symbolically": true,
+    "analytic_rational_strip_models": [
+      {
+        "p_parameter": 13,
+        "full_positive_log_mass_interval": "[0.24166097335306101834328026025226945263055149226 +/- 1.11e-48]",
+        "Gaussian_log_moment_interval": "[4.3586383796858784592174489345871504022039765987 +/- 5.30e-47]",
+        "analytic_on_closed_strip": true,
+        "entire_Hecke_function": false,
+        "Euler_product_or_functional_equation_imposed": false
+      },
+      {
+        "p_parameter": 37,
+        "full_positive_log_mass_interval": "[0.084907909556480898336828199548094672545869443226 +/- 5.18e-49]",
+        "Gaussian_log_moment_interval": "[18.876192572492841579819246422477936776417707898 +/- 1.64e-46]",
+        "analytic_on_closed_strip": true,
+        "entire_Hecke_function": false,
+        "Euler_product_or_functional_equation_imposed": false
+      },
+      {
+        "p_parameter": 631,
+        "full_positive_log_mass_interval": "[0.0049787522243895296964542684362591170906452763857 +/- 1.56e-50]",
+        "Gaussian_log_moment_interval": "[424.93284191353251879244218780267310843165295499 +/- 3.86e-45]",
+        "analytic_on_closed_strip": true,
+        "entire_Hecke_function": false,
+        "Euler_product_or_functional_equation_imposed": false
+      },
+      {
+        "p_parameter": 89209,
+        "full_positive_log_mass_interval": "[3.5216095389364226013772639344455188200710347604e-5 +/- 4.58e-52]",
+        "Gaussian_log_moment_interval": "[61812.620938856771879924916176470327953376179930 +/- 4.56e-43]",
+        "analytic_on_closed_strip": true,
+        "entire_Hecke_function": false,
+        "Euler_product_or_functional_equation_imposed": false
+      }
+    ],
+    "models_inferred_to_be_actual_Hecke_functions": false
+  },
+  "effective_logarithmic_height_tail_controls": [
+    {
+      "p": 13,
+      "T": 2,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 10,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 100,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 2,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 10,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 100,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 2,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 10,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 100,
+      "A": 1,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 2,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 10,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 100,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 2,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 10,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 100,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 2,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 10,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 100,
+      "A": 2,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 2,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 10,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 13,
+      "T": 100,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 2,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 10,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 37,
+      "T": 100,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 2,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 10,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    },
+    {
+      "p": 631,
+      "T": 100,
+      "A": 5,
+      "unit_convexity_constant_tail_below_target": true
+    }
+  ],
+  "canonical_unit_local_Euler_controls": {
+    "affine_local_type_models": [
+      {
+        "p": 5,
+        "all_affine_elements": 20,
+        "roles": {
+          "nontrivial_multiplier": 15,
+          "identity": 1,
+          "nonzero_translation": 4
+        },
+        "Euler_coefficients_checked_through": 13
+      },
+      {
+        "p": 7,
+        "all_affine_elements": 42,
+        "roles": {
+          "nontrivial_multiplier": 35,
+          "identity": 1,
+          "nonzero_translation": 6
+        },
+        "Euler_coefficients_checked_through": 17
+      },
+      {
+        "p": 13,
+        "all_affine_elements": 156,
+        "roles": {
+          "nontrivial_multiplier": 143,
+          "identity": 1,
+          "nonzero_translation": 12
+        },
+        "Euler_coefficients_checked_through": 29
+      },
+      {
+        "p": 37,
+        "all_affine_elements": 1332,
+        "roles": {
+          "nontrivial_multiplier": 1295,
+          "identity": 1,
+          "nonzero_translation": 36
+        },
+        "Euler_coefficients_checked_through": 77
+      }
+    ],
+    "actual_split_symbols": [
+      {
+        "p": 37,
+        "ell": 149,
+        "xi": 16,
+        "D_2": 33,
+        "linear_Euler_coefficient": -1
+      },
+      {
+        "p": 37,
+        "ell": 21017,
+        "xi": 2389,
+        "D_2": 0,
+        "linear_Euler_coefficient": 36
+      }
+    ],
+    "actual_nonsplit_example": {
+      "p": 37,
+      "ell": 73,
+      "f": 2,
+      "local_factor": "(1-Z^2)^(-18)"
+    },
+    "unit_L_has_nonnegative_Dirichlet_coefficients": false
+  },
+  "root_number_and_central_positivity_logic": [
+    {
+      "beta": "2/3",
+      "functional_symmetry_sign": 1,
+      "central_value_positive": true,
+      "right_half_double_zero": true,
+      "actual_L_function": false
+    },
+    {
+      "beta": "4/5",
+      "functional_symmetry_sign": 1,
+      "central_value_positive": true,
+      "right_half_double_zero": true,
+      "actual_L_function": false
+    },
+    {
+      "beta": "9/10",
+      "functional_symmetry_sign": 1,
+      "central_value_positive": true,
+      "right_half_double_zero": true,
+      "actual_L_function": false
+    }
+  ],
+  "inherited_detection_budget": {
+    "theta_input": "7/8",
+    "kappa_unproved_moment_input": "1/3",
+    "B": "1",
+    "tau": "1/100",
+    "eta_conditional": "1/50",
+    "low_zero_gap": "23/200",
+    "Hecke_high_zero_gap": "13/600",
+    "Dirichlet_gap_before_mesh_loss": "193/2400",
+    "Dirichlet_grid_intervals": 2500,
+    "worst_Dirichlet_grid_exponent": "-1001/12500",
+    "Mellin_decay_order": 300,
+    "high_tail_gap": "199/100",
+    "generic_prime_power_gap": "1/2",
+    "faithful_prime_power_gap_in_small_window": "3/2",
+    "generic_convexity_proves_proposed_moment": false,
+    "short_Dirichlet_detector_assumed": false,
+    "conditional_bridge_is_unconditional_FLT": false
+  },
+  "primary_positivity_source_scope": {
+    "url": "https://people.math.wisc.edu/~tonghaiyang/center.pdf",
+    "checked": "Section 2 canonical character definition; Theorem 2.5 scope.",
+    "canonical_principal_ideal_values": "plus_or_minus alpha^Phi",
+    "applied_to_finite_order_unit_character": false,
+    "central_value_positivity_used_to_infer_vertical_growth": false
+  },
+  "uniform_actual_Hecke_positive_log_mass_bound_proved": false,
+  "actual_analytically_continued_Hecke_values_or_zeros_computed": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_unconditional_exponents_proved": [],
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516",
+    "verify_strip_logarithmic_detector.py": "cfc002cf3d9ac182c4b69f2eb3b83b80cdfe628732dabe720ee0f94d4c8f9b99",
+    "GEOMETRIC_HECKE_MOMENTS_AND_ORBIT_OBSTRUCTIONS.md": "aa9d6331b364081c65b2335e05d129442c07f640b982c01721070859efa429cb",
+    "GAUSSIAN_MOMENT_ZERO_COUNT_AND_CUBIC_DETECTION.md": "34b2628c5dc660623d1e26647bfde6272c9736d2eb68933b5b18d268b1b4bd27",
+    "verify_gaussian_moment_detector.py": "0109f40bef971ff0aff3f49bc9f7c5dedbd5a339c8b8f069e8e2ef67cfb34856",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_reduced_wendt_seed.py": "af7a49c3b7f26c39302542b76a3ce7f70876bdc1d3510947123ab48641bf4110"
+  }
+}

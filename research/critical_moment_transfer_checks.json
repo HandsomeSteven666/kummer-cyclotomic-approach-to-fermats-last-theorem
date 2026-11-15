@@ -1,0 +1,180 @@
+{
+  "uniform_zeta_preprocessing_prefix_controls": {
+    "Arb_precision_bits": 160,
+    "cyclotomic_prefixes": [
+      {
+        "p": 7,
+        "m": 3,
+        "L": 3,
+        "u": "4/3",
+        "R_interval": "[20.916196128464069375840034280085266239450811820 +/- 4.41e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 1215,
+        "prefix_log_interval": "[0.35620396767894544754757942087989976529588674 +/- 3.38e-45]",
+        "small_f_first_power_sum": "0",
+        "large_f_first_power_sum": "207250241566807/1211014621179000",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      },
+      {
+        "p": 13,
+        "m": 4,
+        "L": 2,
+        "u": "5/4",
+        "R_interval": "[20.725450628356114000570173538879450083361737281 +/- 1.29e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 1214,
+        "prefix_log_interval": "[0.30138083050069876850624784605472660872710817 +/- 3.40e-45]",
+        "small_f_first_power_sum": "0",
+        "large_f_first_power_sum": "3565897799518448488123/16540609910690443550400",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      },
+      {
+        "p": 37,
+        "m": 6,
+        "L": 3,
+        "u": "7/6",
+        "R_interval": "[21.270072648243447349607033581845464928690240788 +/- 1.75e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 1230,
+        "prefix_log_interval": "[0.32572782968876432320159322070932336847327252 +/- 2.00e-45]",
+        "small_f_first_power_sum": "25290/1776889",
+        "large_f_first_power_sum": "6/1331",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      },
+      {
+        "p": 67,
+        "m": 7,
+        "L": 4,
+        "u": "8/7",
+        "R_interval": "[22.089999997669639027022301355616497954694105247 +/- 1.98e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 1254,
+        "prefix_log_interval": "[0.195688535691953724031098586160973621989357673 +/- 9.12e-46]",
+        "small_f_first_power_sum": "0",
+        "large_f_first_power_sum": "0",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      },
+      {
+        "p": 631,
+        "m": 10,
+        "L": 4,
+        "u": "11/10",
+        "R_interval": "[23.767208482835201766396147361015288613664740803 +/- 6.06e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 630,
+        "prefix_log_interval": "[0.037833940592272764004720944100300494865127443 +/- 6.90e-46]",
+        "small_f_first_power_sum": "0",
+        "large_f_first_power_sum": "0",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      },
+      {
+        "p": 89209,
+        "m": 17,
+        "L": 5,
+        "u": "18/17",
+        "R_interval": "[27.327799902278230996745783615124521636813492880 +/- 5.34e-46]",
+        "complete_Euler_prefix_norm": 10000,
+        "prefix_prime_ideals": 0,
+        "prefix_log_interval": "0",
+        "small_f_first_power_sum": "0",
+        "large_f_first_power_sum": "0",
+        "all_prefix_bounds_passed": true,
+        "full_zeta_value_computed": false
+      }
+    ],
+    "rational_integral_comparisons": 95
+  },
+  "actual_ideal_inverse_and_transfer": {
+    "p": 37,
+    "norm_bound": 100000,
+    "prime_ideals": 9522,
+    "all_integral_ideals": 13447,
+    "ordinary_inverse_expansions_checked": 40341,
+    "actual_valid_k": [
+      3,
+      4,
+      5
+    ],
+    "generic_norm_gap_valid_k": 4,
+    "four_convolutions_pointwise_checks": 53788,
+    "extended_F_ideal_norm_multiplicities": {
+      "1": 1,
+      "73": 18,
+      "149": 18,
+      "223": 18
+    },
+    "complete_inverse_modification_norm_counts": {
+      "5329": 18,
+      "22201": 18,
+      "49729": 18
+    },
+    "exact_critical_transfer_weight": "3512465/2425571",
+    "critical_transfer_weight_below_three_halves": true,
+    "rational_profile_checks": [
+      {
+        "X": 1000,
+        "both_scaled_profile_transforms_exact": true,
+        "nonunit_norm_terms_retained": []
+      },
+      {
+        "X": 5328,
+        "both_scaled_profile_transforms_exact": true,
+        "nonunit_norm_terms_retained": []
+      },
+      {
+        "X": 5329,
+        "both_scaled_profile_transforms_exact": true,
+        "nonunit_norm_terms_retained": [
+          5329
+        ]
+      },
+      {
+        "X": 60000,
+        "both_scaled_profile_transforms_exact": true,
+        "nonunit_norm_terms_retained": [
+          5329,
+          22201,
+          49729
+        ]
+      },
+      {
+        "X": 100000,
+        "both_scaled_profile_transforms_exact": true,
+        "nonunit_norm_terms_retained": [
+          5329,
+          22201,
+          49729
+        ]
+      }
+    ],
+    "actual_extension_Hecke_characters_or_zeros_constructed": false,
+    "ideal_prime_labels": "Actual cyclotomic splitting; no new character values assigned."
+  },
+  "external_partial_theorem": {
+    "name": "Brun-Titchmarsh upper bound",
+    "original_DOI": "https://doi.org/10.1112/S0025579300004708",
+    "author_paper_formula_checked": "https://www.ford126.web.illinois.edu/wwwpapers/sigphi.pdf",
+    "scope_checked": "Introduction, first page; same interval bound.",
+    "whole_original_large_sieve_proof_reproved": false
+  },
+  "uniform_oscillatory_unit_twist_moment_proved": false,
+  "fixed_polynomial_length_zero_detector_proved": false,
+  "weighted_Hecke_zero_density_proved": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_unconditional_exponents_proved": [],
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "verify_critical_moment_transfer.py": "091f194185bd36cc869ba8c778e10af56ea614b6146bbf7e79c1c40d9d881aba",
+    "PRIMITIVE_IDEAL_FACTORIZATION_AND_UNIT_TWIST_SIEVE.md": "851b13702680eacd3b29db7bb4586f4e16f79ac611a4176e40a947f88d648ff0",
+    "verify_primitive_ideal_unit_sieve.py": "2d5763f5730df3ae83fff9bd37f282aca7edb1d7e0173236d21b70d76637f665",
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0"
+  }
+}

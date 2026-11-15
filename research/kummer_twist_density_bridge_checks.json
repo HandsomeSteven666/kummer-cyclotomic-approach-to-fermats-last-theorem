@@ -1,0 +1,541 @@
+{
+  "exact_multiradical_Frobenius_projection": {
+    "models": [
+      {
+        "p": 5,
+        "t": 2,
+        "action_weights": [
+          -3,
+          -1
+        ],
+        "coordinate_points_checked": 25,
+        "all_coordinates_exhausted": true,
+        "nonfaithful_action_present": false,
+        "density": [
+          4,
+          25
+        ]
+      },
+      {
+        "p": 7,
+        "t": 2,
+        "action_weights": [
+          -3,
+          -1
+        ],
+        "coordinate_points_checked": 49,
+        "all_coordinates_exhausted": true,
+        "nonfaithful_action_present": true,
+        "density": [
+          6,
+          49
+        ]
+      },
+      {
+        "p": 11,
+        "t": 2,
+        "action_weights": [
+          -7,
+          -1
+        ],
+        "coordinate_points_checked": 121,
+        "all_coordinates_exhausted": true,
+        "nonfaithful_action_present": false,
+        "density": [
+          10,
+          121
+        ]
+      },
+      {
+        "p": 7,
+        "t": 3,
+        "action_weights": [
+          -5,
+          -1,
+          -3
+        ],
+        "coordinate_points_checked": 343,
+        "all_coordinates_exhausted": true,
+        "nonfaithful_action_present": true,
+        "density": [
+          36,
+          343
+        ]
+      },
+      {
+        "p": 13,
+        "t": 3,
+        "action_weights": [
+          -5,
+          -1,
+          -3
+        ],
+        "coordinate_points_checked": 27,
+        "all_coordinates_exhausted": false,
+        "nonfaithful_action_present": true,
+        "density": [
+          144,
+          2197
+        ]
+      },
+      {
+        "p": 17,
+        "t": 3,
+        "action_weights": [
+          -7,
+          -1,
+          -3
+        ],
+        "coordinate_points_checked": 27,
+        "all_coordinates_exhausted": false,
+        "nonfaithful_action_present": false,
+        "density": [
+          256,
+          4913
+        ]
+      },
+      {
+        "p": 19,
+        "t": 3,
+        "action_weights": [
+          -9,
+          -1,
+          -3
+        ],
+        "coordinate_points_checked": 27,
+        "all_coordinates_exhausted": false,
+        "nonfaithful_action_present": true,
+        "density": [
+          324,
+          6859
+        ]
+      },
+      {
+        "p": 37,
+        "t": 2,
+        "action_weights": [
+          -31,
+          -1
+        ],
+        "coordinate_points_checked": 9,
+        "all_coordinates_exhausted": false,
+        "nonfaithful_action_present": false,
+        "density": [
+          36,
+          1369
+        ]
+      },
+      {
+        "p": 59,
+        "t": 2,
+        "action_weights": [
+          -43,
+          -1
+        ],
+        "coordinate_points_checked": 9,
+        "all_coordinates_exhausted": false,
+        "nonfaithful_action_present": false,
+        "density": [
+          58,
+          3481
+        ]
+      }
+    ],
+    "exact_cyclotomic_character_points": 637,
+    "individual_induced_root_of_unity_terms": 9291816,
+    "semidirect_prime_power_role_checks": 2940,
+    "formal_models_claimed_constructed_number_fields": false
+  },
+  "uniform_conductor_controls": {
+    "integer_uniformizer_and_conductor_controls": 535,
+    "selected_controls": [
+      [
+        13,
+        2,
+        11,
+        12,
+        23
+      ],
+      [
+        13,
+        4,
+        9,
+        10,
+        21
+      ],
+      [
+        59,
+        2,
+        57,
+        58,
+        115
+      ],
+      [
+        59,
+        4,
+        55,
+        56,
+        113
+      ],
+      [
+        101,
+        2,
+        99,
+        100,
+        199
+      ],
+      [
+        101,
+        4,
+        97,
+        98,
+        197
+      ]
+    ],
+    "p_local_projection_cancellation": true,
+    "local_extension_construction_replaced_by_finite_integer_checks": false
+  },
+  "recent_reported_algebraic_boundary": {
+    "primary_PDF_version": "2610.00655v3",
+    "polynomial_coefficients_descending": [
+      1473552,
+      30485106,
+      82242441,
+      -400709406,
+      471613016,
+      -221603468,
+      36759635
+    ],
+    "exact_real_root_count_in_stated_interval": 1,
+    "isolated_root_lower": [
+      19682047759885147399807,
+      22517998136852480000000
+    ],
+    "isolated_root_upper": [
+      24602559699856434249759,
+      28147497671065600000000
+    ],
+    "direct_detection_exponent_approximate": "7.940194694426",
+    "actual_analytic_zero_free_theorem_proved_by_this_root_check": false
+  },
+  "conditional_bridge_and_rank_budgets": {
+    "conditional_parameters": {
+      "A": {
+        "numerator": 7,
+        "denominator": 3
+      },
+      "theta_upper": {
+        "numerator": 87405851,
+        "denominator": 100000000
+      },
+      "D": 3,
+      "tau": {
+        "numerator": 1,
+        "denominator": 100
+      },
+      "sigma0": {
+        "numerator": 3,
+        "denominator": 5
+      },
+      "density_epsilon": {
+        "numerator": 1,
+        "denominator": 1000
+      },
+      "grid_max_step": {
+        "numerator": 1,
+        "denominator": 2000
+      }
+    },
+    "exact_error_exponents": {
+      "low_zeros": {
+        "numerator": -19,
+        "denominator": 100
+      },
+      "middle_zeros": {
+        "numerator": -2355370757,
+        "denominator": 30000000000
+      },
+      "high_tail": {
+        "numerator": -2,
+        "denominator": 1
+      },
+      "rational_prime_powers": {
+        "numerator": -1,
+        "denominator": 2
+      },
+      "explicit_formula_remainder": {
+        "numerator": -2,
+        "denominator": 1
+      }
+    },
+    "conditional_power_saving_eta": {
+      "numerator": 1,
+      "denominator": 20
+    },
+    "rank_sensitive_absolute_error_comparisons": [
+      {
+        "boundary_label": "Cureton_Thorner_reported",
+        "r_minus": 0,
+        "direct_detection_scale_exponent": {
+          "numerator": 32,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -29,
+          "denominator": 32
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Cureton_Thorner_reported",
+        "r_minus": 1,
+        "direct_detection_scale_exponent": {
+          "numerator": 64,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -61,
+          "denominator": 32
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Cureton_Thorner_reported",
+        "r_minus": 2,
+        "direct_detection_scale_exponent": {
+          "numerator": 96,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -93,
+          "denominator": 32
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Cureton_Thorner_reported",
+        "r_minus": 3,
+        "direct_detection_scale_exponent": {
+          "numerator": 128,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -125,
+          "denominator": 32
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Liu_PDF_v3_upper",
+        "r_minus": 0,
+        "direct_detection_scale_exponent": {
+          "numerator": 100000000,
+          "denominator": 12594149
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -62217553,
+          "denominator": 100000000
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Liu_PDF_v3_upper",
+        "r_minus": 1,
+        "direct_detection_scale_exponent": {
+          "numerator": 200000000,
+          "denominator": 12594149
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -162217553,
+          "denominator": 100000000
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Liu_PDF_v3_upper",
+        "r_minus": 2,
+        "direct_detection_scale_exponent": {
+          "numerator": 300000000,
+          "denominator": 12594149
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -262217553,
+          "denominator": 100000000
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "Liu_PDF_v3_upper",
+        "r_minus": 3,
+        "direct_detection_scale_exponent": {
+          "numerator": 400000000,
+          "denominator": 12594149
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -362217553,
+          "denominator": 100000000
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "GRH_comparison",
+        "r_minus": 0,
+        "direct_detection_scale_exponent": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "cubic_power_saving_certified_by_this_comparison": true
+      },
+      {
+        "boundary_label": "GRH_comparison",
+        "r_minus": 1,
+        "direct_detection_scale_exponent": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -1,
+          "denominator": 2
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "GRH_comparison",
+        "r_minus": 2,
+        "direct_detection_scale_exponent": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -3,
+          "denominator": 2
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      },
+      {
+        "boundary_label": "GRH_comparison",
+        "r_minus": 3,
+        "direct_detection_scale_exponent": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "cubic_absolute_error_exponent_margin": {
+          "numerator": -5,
+          "denominator": 2
+        },
+        "cubic_power_saving_certified_by_this_comparison": false
+      }
+    ],
+    "missing_weighted_Hecke_density_proved": false
+  },
+  "formal_zero_budget_limit": {
+    "rows": [
+      {
+        "p": 13,
+        "beta": [
+          437,
+          500
+        ],
+        "quartet_multiplicity": 3,
+        "normalized_absolute_zero_mass_to_power_500": {
+          "numerator": 36360291795869936842385267079543319118023385026001623040346035832580600191583895484198508262979388783308179702534403855752855931517013066142992430916562025780021771247847643450125342836565813209972590371590152578728008385990139795377610001,
+          "denominator": 3429995782141886510328250390070791794119929300484538470613771606731149782618863281738678301501392984016163439998299993349797366859383726501231006480270348787987928190041446049741596005680743268732780391003670973
+        }
+      },
+      {
+        "p": 37,
+        "beta": [
+          437,
+          500
+        ],
+        "quartet_multiplicity": 4,
+        "normalized_absolute_zero_mass_to_power_500": {
+          "numerator": 10715086071862673209484250490600018105614048117055336074437503883703510511249361224931983788156958581275946729175531468251871452856923140435984577574698574803934567774824230985421074605062371141877954182153046474983581941267398767559165543946077062914571196477686542167660429831652624386837205668069376,
+          "denominator": 245542033756403223447169987620179470826787888705623731319510411032758940642658411267206011504085352929909400633364130777878457424131223447624277310402356749338158828454609285969128281704089468855429909367488612669108659777981312546413246143217473176122929858036784106013014173444164442021897327477
+        }
+      },
+      {
+        "p": 59,
+        "beta": [
+          437,
+          500
+        ],
+        "quartet_multiplicity": 5,
+        "normalized_absolute_zero_mass_to_power_500": {
+          "numerator": 30549363634996046820519793932136176997894027405723266638936139092812916265247204577018572351080152282568751526935904671553178534278042839697351331142009178896307244205337728522220355888195318837008165086679301794879136633899370525163649789227021200352450820912190874482021196014946372110934030798550767828365183620409339937395998276770114898681640625,
+          "denominator": 49094201453858898563821909815715622898343840788307951790829058306066965277556690405198923330469181360047995792298590858320216851893709568850014603801957662304461999764512417471232096405932793406544518843353616811565660050247958484009364202138555194392211155816447162261055429393099785346263362040737435671744070513242674679684447717739
+        }
+      },
+      {
+        "p": 631,
+        "beta": [
+          437,
+          500
+        ],
+        "quartet_multiplicity": 12,
+        "normalized_absolute_zero_mass_to_power_500": {
+          "numerator": 389603656190788585208819078202587123583598084697960178960904726421588749828824010772174206168967805847801082755722143822729277795263868884771986162561594696076211274737145755399419302073556779662797992420062103401430599427539614112906477755255094157599915985892179084033077106170800061661588768163313200377742563735536918420527660514734762589048506740609183187131898562228659873144312053355810712390570241477803280884890540684640954687463734439654419580320282563360496758780910087771642231659941698520030983561129334639031617574802739429376,
+          "denominator": 16052729853333411534454687739580666849820539815142875494735408021392127812014683153320287342521284514590104871149950670924662007438430846605799654968498838301979514489952593840357576707443387376231866642500165684573349759497377964037938017962534479923293072789310042172682716642741864211926840277558571128620412524563267292210448727969397170373690727426243551359816267992963520023439412423790612330026818660004681116876026558851256611125730923261198736909332128363989203188359998996051836680563160946886552016126898016128863112471
+        }
+      },
+      {
+        "p": 89209,
+        "beta": [
+          437,
+          500
+        ],
+        "quartet_multiplicity": 75,
+        "normalized_absolute_zero_mass_to_power_500": {
+          "numerator": 33933737491246479992226189506504879077037356704319064353794376408772733363323199312609068433066413704330775676924454457157917339832710873208393150670807958898639604997840133950985185800966599811483605506274569032031489251691416586291813250610300058098464836036495621022094330845161664540890315892102281045011068611586977293642253068540050424879060201500011261269826247156646984189959020747768531861120143077320256631239638614439620436963225245603214364822553227661323988572304052680670009944327341324801254650235842302448496245851309300510595779520487666260601585919404830665375498588959617688587317767031542303599848339433462974665451722427543511490324449335078111526628472299250288788134291181777799288370985246562363573709722915667055589549705323224533943292591501451027741450507608170225927212592340222076261809552371321274908009259272806078294795829754053715862322973072076607693572242513608584746354068784057744778692722320556640625,
+          "denominator": 423876013166349743627172858489657709641975891522477233354258353871733073403883714331531519643603684081194173927098276877164829880693397780748106997631894129884386412212852139007069112851031918713113718053888419082506942723253042691774733640671506800060312317331472597611081095462790269185503993502782604987021597331703746226548477448998148498522388585341068012179932404610870774535449373633772028350150053322857273245283015636870825004929098503931529784011052124658513685439335368030976677513544347564009492187873194320538201968092836128624667239164523669902915806913429809392832757345643810904053969047007054541752907561069855610480055085732419069518558726598203113241216764114845046514919537227653564958207084463366581272181384865836856909965117618188386087446323143800588606290086738146149624568237211141566991358532197955493621965880259348764830265727138709563902369488360984676079594242728125178222064869258466017617685338043544089
+        }
+      }
+    ],
+    "Dirichlet_zeros_constrained_separately": true,
+    "zero_count_within_crude_degree_budget": true,
+    "normalized_absolute_mass_at_cubic_scale_at_least_one": true,
+    "formal_count_exponent_excess_over_missing_A_7_over_3_density": {
+      "numerator": 21,
+      "denominator": 250
+    },
+    "actual_Hecke_or_Dedekind_zeros_claimed": false
+  },
+  "primary_source_scope_audit": [
+    {
+      "url": "https://hexagonmath.org/2610.00200v2",
+      "scope_checked": "Universal reported Dedekind and finite-order Hecke boundary 31/32.",
+      "whole_proof_rechecked_or_formalization_locally_run": false
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2610.00655v3",
+      "scope_checked": "147-page PDF, Theorem 1.1 on page 4; sextic boundary.",
+      "landing_page_url": "https://hexagonmath.org/2610.00655v3",
+      "landing_abstract_still_displays_earlier_quartic_boundary": true,
+      "whole_proof_rechecked_or_formalization_locally_run": false
+    },
+    {
+      "url": "https://arxiv.org/html/2507.08296v2",
+      "scope_checked": "Theorem 1.2: Dirichlet characters modulo q, uniform density exponent 7/3.",
+      "Kummer_Hecke_density_concluded_from_this_Dirichlet_theorem": false
+    }
+  ],
+  "actual_L_function_zeros_computed": false,
+  "all_exponent_finite_window_detection_proved": false,
+  "new_unconditional_exponents_proved": [],
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "verify_kummer_twist_density_bridge.py": "ddab6983ce990b8170a5d5a554b2dabd5715ab585ad8eca99b84577a0d33f21a",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md": "b7d44f5ee9f2a1207d1c9f486a925c91243619abd1a8d4a586b8d7cc331c6d78",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "SECOND_CASE_TWIST_ZERO_DENSITY.md": "6f1285ff0d36212cf6ba58d0f1d2624e2a44f1c863675c035d71b7e8a2bfd41e",
+    "SECOND_CASE_FINITE_ZERO_WINDOW.md": "d561079f364d1d3f988fe327c945e15e88459d88995076a8f302183e46155955",
+    "SECOND_CASE_ACTION_KERNEL_DETECTION.md": "2268d233f5e54cff501f3593bc910071e35d5077eb6fa70e4aea0c536eeecd61",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6"
+  }
+}

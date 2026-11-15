@@ -1,0 +1,1669 @@
+{
+  "exact_root_construction": {
+    "p": 5,
+    "s": 6,
+    "homogeneous_degree": 18,
+    "normal_form_monomials": 85,
+    "K_linear_rows_with_normalization": 91,
+    "Q_linear_rows": 364,
+    "Q_unknowns": 340,
+    "Q_rank": 340,
+    "nonzero_H_monomials": 85,
+    "exact_coefficient_identity_H_p": true,
+    "normal_form_terms_after_power": 425,
+    "integer_weight_linear_multiplications": 90
+  },
+  "actual_finite_root_and_S3_controls": [
+    {
+      "p": 5,
+      "ell": 151,
+      "two_cyclotomic_embeddings": true,
+      "actual_non_cuspidal_geometric_base_models": 250,
+      "root_symmetry_descent_and_groupoid_checks": 2150,
+      "H_split_geometric_base_models": 150,
+      "actual_constants_asserted_pseudo_units_globally": false
+    },
+    {
+      "p": 5,
+      "ell": 251,
+      "two_cyclotomic_embeddings": true,
+      "actual_non_cuspidal_geometric_base_models": 450,
+      "root_symmetry_descent_and_groupoid_checks": 3150,
+      "H_split_geometric_base_models": 150,
+      "actual_constants_asserted_pseudo_units_globally": false
+    },
+    {
+      "p": 5,
+      "ell": 431,
+      "two_cyclotomic_embeddings": true,
+      "actual_non_cuspidal_geometric_base_models": 1050,
+      "root_symmetry_descent_and_groupoid_checks": 6150,
+      "H_split_geometric_base_models": 150,
+      "actual_constants_asserted_pseudo_units_globally": false
+    }
+  ],
+  "phase_trilog_and_twist_orbit_controls": {
+    "primes": [
+      {
+        "p": 5,
+        "B_p_minus_3_mod_p": 1,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 3,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 7,
+        "B_p_minus_3_mod_p": 3,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 3,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 11,
+        "B_p_minus_3_mod_p": 4,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 9,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 13,
+        "B_p_minus_3_mod_p": 5,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 9,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 17,
+        "B_p_minus_3_mod_p": 4,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 15,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 19,
+        "B_p_minus_3_mod_p": 15,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 15,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 23,
+        "B_p_minus_3_mod_p": 15,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 21,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 29,
+        "B_p_minus_3_mod_p": 27,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 27,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 31,
+        "B_p_minus_3_mod_p": 14,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 27,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 37,
+        "B_p_minus_3_mod_p": 2,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 33,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 41,
+        "B_p_minus_3_mod_p": 31,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 39,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 43,
+        "B_p_minus_3_mod_p": 15,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 39,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 47,
+        "B_p_minus_3_mod_p": 24,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 45,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 53,
+        "B_p_minus_3_mod_p": 49,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 51,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 59,
+        "B_p_minus_3_mod_p": 31,
+        "phase": 0,
+        "local_first_case_parameters": 12,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 45,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 61,
+        "B_p_minus_3_mod_p": 38,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 57,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 67,
+        "B_p_minus_3_mod_p": 31,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 63,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 71,
+        "B_p_minus_3_mod_p": 54,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 69,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 73,
+        "B_p_minus_3_mod_p": 53,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 69,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 79,
+        "B_p_minus_3_mod_p": 22,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 69,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 83,
+        "B_p_minus_3_mod_p": 7,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 75,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 89,
+        "B_p_minus_3_mod_p": 4,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 87,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 97,
+        "B_p_minus_3_mod_p": 50,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 93,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 101,
+        "B_p_minus_3_mod_p": 76,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 99,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 103,
+        "B_p_minus_3_mod_p": 100,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 99,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 107,
+        "B_p_minus_3_mod_p": 8,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 105,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 109,
+        "B_p_minus_3_mod_p": 59,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 105,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 113,
+        "B_p_minus_3_mod_p": 2,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 111,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 127,
+        "B_p_minus_3_mod_p": 112,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 123,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 131,
+        "B_p_minus_3_mod_p": 19,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 129,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 137,
+        "B_p_minus_3_mod_p": 125,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 135,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 139,
+        "B_p_minus_3_mod_p": 88,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 135,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 149,
+        "B_p_minus_3_mod_p": 62,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 147,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 151,
+        "B_p_minus_3_mod_p": 112,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 147,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 157,
+        "B_p_minus_3_mod_p": 118,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 153,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 163,
+        "B_p_minus_3_mod_p": 110,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 159,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 167,
+        "B_p_minus_3_mod_p": 109,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 165,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 173,
+        "B_p_minus_3_mod_p": 136,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 171,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 179,
+        "B_p_minus_3_mod_p": 18,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 171,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 181,
+        "B_p_minus_3_mod_p": 66,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 177,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 191,
+        "B_p_minus_3_mod_p": 49,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 189,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 193,
+        "B_p_minus_3_mod_p": 129,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 183,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 197,
+        "B_p_minus_3_mod_p": 80,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 195,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 199,
+        "B_p_minus_3_mod_p": 63,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 195,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 211,
+        "B_p_minus_3_mod_p": 104,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 223,
+        "B_p_minus_3_mod_p": 180,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 227,
+        "B_p_minus_3_mod_p": 93,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 229,
+        "B_p_minus_3_mod_p": 198,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 233,
+        "B_p_minus_3_mod_p": 183,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 239,
+        "B_p_minus_3_mod_p": 149,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 241,
+        "B_p_minus_3_mod_p": 188,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 251,
+        "B_p_minus_3_mod_p": 179,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 257,
+        "B_p_minus_3_mod_p": 240,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 263,
+        "B_p_minus_3_mod_p": 6,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 269,
+        "B_p_minus_3_mod_p": 171,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 271,
+        "B_p_minus_3_mod_p": 144,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 277,
+        "B_p_minus_3_mod_p": 188,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 281,
+        "B_p_minus_3_mod_p": 121,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 283,
+        "B_p_minus_3_mod_p": 21,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 293,
+        "B_p_minus_3_mod_p": 242,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 307,
+        "B_p_minus_3_mod_p": 31,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 311,
+        "B_p_minus_3_mod_p": 289,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 313,
+        "B_p_minus_3_mod_p": 232,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 317,
+        "B_p_minus_3_mod_p": 7,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 331,
+        "B_p_minus_3_mod_p": 270,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 337,
+        "B_p_minus_3_mod_p": 336,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 347,
+        "B_p_minus_3_mod_p": 99,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 349,
+        "B_p_minus_3_mod_p": 71,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 353,
+        "B_p_minus_3_mod_p": 138,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 359,
+        "B_p_minus_3_mod_p": 133,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 367,
+        "B_p_minus_3_mod_p": 40,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 373,
+        "B_p_minus_3_mod_p": 215,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 379,
+        "B_p_minus_3_mod_p": 306,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 383,
+        "B_p_minus_3_mod_p": 212,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 389,
+        "B_p_minus_3_mod_p": 343,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 397,
+        "B_p_minus_3_mod_p": 37,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 401,
+        "B_p_minus_3_mod_p": 376,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 409,
+        "B_p_minus_3_mod_p": 226,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 419,
+        "B_p_minus_3_mod_p": 106,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 421,
+        "B_p_minus_3_mod_p": 252,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 431,
+        "B_p_minus_3_mod_p": 259,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 433,
+        "B_p_minus_3_mod_p": 306,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 439,
+        "B_p_minus_3_mod_p": 307,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 443,
+        "B_p_minus_3_mod_p": 332,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 449,
+        "B_p_minus_3_mod_p": 359,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 457,
+        "B_p_minus_3_mod_p": 404,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 461,
+        "B_p_minus_3_mod_p": 89,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 463,
+        "B_p_minus_3_mod_p": 234,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 467,
+        "B_p_minus_3_mod_p": 284,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 479,
+        "B_p_minus_3_mod_p": 324,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 487,
+        "B_p_minus_3_mod_p": 424,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 491,
+        "B_p_minus_3_mod_p": 33,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 499,
+        "B_p_minus_3_mod_p": 280,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 503,
+        "B_p_minus_3_mod_p": 16,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 509,
+        "B_p_minus_3_mod_p": 434,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 521,
+        "B_p_minus_3_mod_p": 266,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 523,
+        "B_p_minus_3_mod_p": 373,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 541,
+        "B_p_minus_3_mod_p": 265,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 547,
+        "B_p_minus_3_mod_p": 540,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 557,
+        "B_p_minus_3_mod_p": 1,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 563,
+        "B_p_minus_3_mod_p": 307,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 569,
+        "B_p_minus_3_mod_p": 226,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 571,
+        "B_p_minus_3_mod_p": 445,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 577,
+        "B_p_minus_3_mod_p": 11,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 587,
+        "B_p_minus_3_mod_p": 216,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 593,
+        "B_p_minus_3_mod_p": 38,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 599,
+        "B_p_minus_3_mod_p": 397,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 601,
+        "B_p_minus_3_mod_p": 134,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 607,
+        "B_p_minus_3_mod_p": 270,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 613,
+        "B_p_minus_3_mod_p": 506,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 617,
+        "B_p_minus_3_mod_p": 478,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 619,
+        "B_p_minus_3_mod_p": 404,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 3,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 631,
+        "B_p_minus_3_mod_p": 436,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 641,
+        "B_p_minus_3_mod_p": 335,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 643,
+        "B_p_minus_3_mod_p": 505,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 647,
+        "B_p_minus_3_mod_p": 517,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 653,
+        "B_p_minus_3_mod_p": 217,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 659,
+        "B_p_minus_3_mod_p": 231,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 661,
+        "B_p_minus_3_mod_p": 579,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 673,
+        "B_p_minus_3_mod_p": 267,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 677,
+        "B_p_minus_3_mod_p": 75,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 683,
+        "B_p_minus_3_mod_p": 19,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 691,
+        "B_p_minus_3_mod_p": 675,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 701,
+        "B_p_minus_3_mod_p": 63,
+        "phase": 0,
+        "local_first_case_parameters": 12,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 709,
+        "B_p_minus_3_mod_p": 257,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 719,
+        "B_p_minus_3_mod_p": 46,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 727,
+        "B_p_minus_3_mod_p": 400,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 733,
+        "B_p_minus_3_mod_p": 448,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 739,
+        "B_p_minus_3_mod_p": 656,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 743,
+        "B_p_minus_3_mod_p": 137,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 751,
+        "B_p_minus_3_mod_p": 196,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 757,
+        "B_p_minus_3_mod_p": 679,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 761,
+        "B_p_minus_3_mod_p": 186,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 769,
+        "B_p_minus_3_mod_p": 485,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 773,
+        "B_p_minus_3_mod_p": 729,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 787,
+        "B_p_minus_3_mod_p": 453,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 797,
+        "B_p_minus_3_mod_p": 697,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 809,
+        "B_p_minus_3_mod_p": 10,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 811,
+        "B_p_minus_3_mod_p": 723,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 821,
+        "B_p_minus_3_mod_p": 152,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 823,
+        "B_p_minus_3_mod_p": 165,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 827,
+        "B_p_minus_3_mod_p": 146,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 829,
+        "B_p_minus_3_mod_p": 775,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 839,
+        "B_p_minus_3_mod_p": 631,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 853,
+        "B_p_minus_3_mod_p": 229,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 857,
+        "B_p_minus_3_mod_p": 647,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 859,
+        "B_p_minus_3_mod_p": 667,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 863,
+        "B_p_minus_3_mod_p": 513,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 877,
+        "B_p_minus_3_mod_p": 219,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 881,
+        "B_p_minus_3_mod_p": 705,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 883,
+        "B_p_minus_3_mod_p": 505,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 887,
+        "B_p_minus_3_mod_p": 365,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 907,
+        "B_p_minus_3_mod_p": 613,
+        "phase": 0,
+        "local_first_case_parameters": 8,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 2
+      },
+      {
+        "p": 911,
+        "B_p_minus_3_mod_p": 15,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 919,
+        "B_p_minus_3_mod_p": 136,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 929,
+        "B_p_minus_3_mod_p": 407,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 937,
+        "B_p_minus_3_mod_p": 27,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 941,
+        "B_p_minus_3_mod_p": 531,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 947,
+        "B_p_minus_3_mod_p": 170,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 953,
+        "B_p_minus_3_mod_p": 170,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 967,
+        "B_p_minus_3_mod_p": 472,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 971,
+        "B_p_minus_3_mod_p": 599,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 977,
+        "B_p_minus_3_mod_p": 797,
+        "phase": 0,
+        "local_first_case_parameters": 6,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 983,
+        "B_p_minus_3_mod_p": 383,
+        "phase": 0,
+        "local_first_case_parameters": 0,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 0
+      },
+      {
+        "p": 991,
+        "B_p_minus_3_mod_p": 969,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 997,
+        "B_p_minus_3_mod_p": 526,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": null,
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": 1
+      },
+      {
+        "p": 16843,
+        "B_p_minus_3_mod_p": 0,
+        "phase": 0,
+        "local_first_case_parameters": 2,
+        "actual_first_case_parameters_if_16843": [
+          6423,
+          10421
+        ],
+        "nonzero_cubic_defect_samples": 5,
+        "regular_local_first_case_triple_orbits": null
+      }
+    ],
+    "trilog_value_and_inversion_checks": 1296,
+    "general_parameter_cubic_defect_checks": 4993,
+    "full_finite_vector_space_orbit_enumerations": [
+      {
+        "p": 5,
+        "dimension": 1,
+        "number_of_classes": 5,
+        "S3_orbits": 7,
+        "orbits_by_size": {
+          "6": 2,
+          "3": 4,
+          "1": 1
+        }
+      },
+      {
+        "p": 7,
+        "dimension": 1,
+        "number_of_classes": 7,
+        "S3_orbits": 12,
+        "orbits_by_size": {
+          "3": 6,
+          "6": 5,
+          "1": 1
+        }
+      },
+      {
+        "p": 5,
+        "dimension": 2,
+        "number_of_classes": 25,
+        "S3_orbits": 117,
+        "orbits_by_size": {
+          "6": 92,
+          "3": 24,
+          "1": 1
+        }
+      }
+    ]
+  },
+  "actual_irregular_third_character_unit": {
+    "p": 16843,
+    "ell": 370547,
+    "xi": 118287,
+    "e": 22,
+    "primality_verified_by_complete_trial_division": true,
+    "irregular_indices_independently_recomputed": [
+      16840
+    ],
+    "unit_definition": "epsilon=C_p/(1-zeta)^(sum j^2); C_p=product((1-zeta^j)^(j^2))",
+    "C_p_lambda_valuation": 1592569569185,
+    "lambda_power_removed_is_actual_pth_power": true,
+    "local_Kummer_class_zero_reason": "Even character p-3 has one local unit line, detected injectively by its coefficient; that coefficient vanishes by the Bernoulli computation.",
+    "actual_finite_symbol_witnesses": [
+      {
+        "cyclotomic_embedding_exponent": 1,
+        "C_p_residue": 329538,
+        "actual_unit_residue": 265843,
+        "symbol": 168587,
+        "symbol_digit_fixed_base_xi": 5124,
+        "symbol_digit_own_base": 5124
+      },
+      {
+        "cyclotomic_embedding_exponent": 2,
+        "C_p_residue": 237157,
+        "actual_unit_residue": 121913,
+        "symbol": 150299,
+        "symbol_digit_fixed_base_xi": 1281,
+        "symbol_digit_own_base": 9062
+      },
+      {
+        "cyclotomic_embedding_exponent": 3,
+        "C_p_residue": 35399,
+        "actual_unit_residue": 318190,
+        "symbol": 128747,
+        "symbol_digit_fixed_base_xi": 11798,
+        "symbol_digit_own_base": 9547
+      }
+    ],
+    "nonzero_global_unit_line_detected_without_Vandiver": true,
+    "whole_W_p_basis_with_stated_K4_input": true,
+    "complete_scalar_twists": 283686649,
+    "coordinate_permutation_orbits": 47289530,
+    "everywhere_unramified_degree_p_Kummer_extension": true,
+    "entire_class_group_computed": false
+  },
+  "proved_literature_input_not_computer_verified": {
+    "source": "https://www.numdam.org/item/CM_1992__81_2_223_0.pdf",
+    "location": "Proposition 3.7, Corollary 3.8, Remark 3.10",
+    "statement": "Cl(Q(zeta_p)){p}^(p-3)=0 for every p>=5.",
+    "underlying_partial_theorems": [
+      "Lee-Szczarba: K4(Z) is finite 2,3-primary torsion",
+      "Soule: surjectivity of mod-p Chern map"
+    ],
+    "consequence": "dim W_p=1 for all p>=5; p^2 full twists, (p+1)(p+2)/6 coordinate orbits.",
+    "complete_FLT_proof_imported": false
+  },
+  "general_root_proof_uses_Rohrlich_classification": false,
+  "general_root_proof_foundation": "Free two-generator geometric pro-p fundamental group and universal class-three exponent-p quotient.",
+  "new_continuous_exponent_range": false,
+  "all_global_non_cuspidal_points_excluded": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "THIRD_COVER_SYMMETRY_AND_QUADRATIC_ROOT.md": "79e88d4c3c1bbf6d7819a2832ff71f4c8c8f4cd6db3f0a805f3484d11da41437",
+    "verify_third_cover_symmetry.py": "6f260dead894234b9d6cd6183cd247324bb3e09e69dc3d0c2d8548454f6502ce",
+    "quadratic_cusp_root_5.json": "5fb20aa3f90cc4b4e2b845e902993466ff92326c25e841b1208a310283ba1baa",
+    "EXPLICIT_THIRD_NILPOTENT_COVER_AND_TWISTS.md": "8b96539de870f64e429467912296358d10493336dd4e483767e1da2bbb04ebd8",
+    "verify_third_nilpotent_cover.py": "b0a15f312cb5cc0d153151b146dcd6abebd8210a009aa57e85670c0fc92c5346",
+    "verify_symmetric_heisenberg_quotient.py": "f53fea0c8a9e6e4129d8356f288f36162b8721ea88ac1a2f1f01a5e4d8b24876",
+    "SYMMETRIC_HEISENBERG_QUOTIENT.md": "b7a1a084b808aef17aa9998a9475af422938eeeaef0a9f3c3e9ef7c5fee81b6f",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "FIRST_CASE_PUBLISHED_FINITE_BOUNDS.md": "7e7eb0d35c851e10edcad8be3348425b272b5ade1f02e31b30685f5ddbd0b876",
+    "FIRST_CASE_PAIRED_SPECTRUM.md": "72f9f3d3ddf876f9f70fdc42fd367db83780fd2e53c352dac0f0ef91ab8ed1a7",
+    "FIRST_CASE_LOCAL_GLOBAL_PAIRING.md": "668e1bb7de73ae396a51ce3db8b81357f623968e375541ac6274f4347f553808"
+  }
+}

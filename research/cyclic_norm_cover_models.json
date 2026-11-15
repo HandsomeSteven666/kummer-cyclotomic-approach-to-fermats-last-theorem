@@ -1,0 +1,15 @@
+{
+  "all_primes_p_at_least": 5,
+  "base": [
+    "P_p(r,s)=0",
+    "d^2=r^2-4*r^3-4*s-27*s^2+18*r*s"
+  ],
+  "M_z": "1+z^3+(z+z^2)*(r-3*s)/(2*s)+(z^2-z)*d/(2*s)",
+  "root_equation_over_K": "T^p=product(M_(zeta^j)^j,j=1..p-1)",
+  "root_geometric_description": "T=V*C(V)*C^2(V)",
+  "Q_descent": "sigma(T)=product(E(u),E(1/v),E(-v/u))*T^q0; q0=g^(-1) mod p",
+  "all_Q_base_points_lift_uniquely": true,
+  "geometric_degree": "p",
+  "base_genus": "(p-1)*(p-2)/6",
+  "new_global_rational_point_exclusion_claimed": false
+}

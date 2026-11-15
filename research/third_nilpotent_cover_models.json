@@ -1,0 +1,124 @@
+{
+  "all_primes_p_at_least": 5,
+  "base": "u^p+v^p=1",
+  "f_r": "product((1-zeta^j*z)^(j^r),j=1..p-1)",
+  "root_equations": [
+    "V^p=f_1(u)",
+    "A^p=f_2(u)/alpha",
+    "B^p=f_2(v)/beta"
+  ],
+  "twist_space": "(V_K^(p-3))^2",
+  "twist_space_dimension": "2+2*dim(Cl(K)[p]^(p-3))",
+  "number_of_Q_models": "p^(2+2*dim(Cl(K)[p]^(p-3)))",
+  "geometric_degree_over_F": "p^3",
+  "geometric_degree_over_H": "p^2",
+  "genus": "1+p^4*(p-3)/2",
+  "geometric_group_over_three_punctured_line": "free two-generator class-three exponent-p group",
+  "group_order": "p^5",
+  "lower_central_ranks": [
+    2,
+    1,
+    2
+  ],
+  "Q_deck_arithmetic_multipliers": [
+    "g^2",
+    "g^3",
+    "g^3"
+  ],
+  "when_B_p_minus_3_regular": {
+    "actual_basis": "C_p=f_2(1); unit representative C_p/(1-zeta)^(sum j^2)",
+    "theta": "3*li_(3,p)(t)/(B_(p-3)*(1-t))",
+    "templates": "{(0,0),(1,0),(0,1)} union {(theta(t),theta(1-t)):t in T_p}",
+    "number_of_models_at_most": "p+1",
+    "irregular_boundary_uses_full_family": true
+  },
+  "noncuspidal_Q_points_partitioned_by_twists": true,
+  "all_nontrivial_twists_discarded": false,
+  "source_theorem_proves_global_point_exclusion": false,
+  "regular_example_59": {
+    "p": 59,
+    "k": 56,
+    "B_k_mod_p": 31,
+    "actual_unit_log_nonzero_coefficient": 1,
+    "direct_product_log_coefficient_checks": 3364,
+    "finite_trilog_formula_checks": 58,
+    "first_case_local_parameters": [
+      4,
+      5,
+      12,
+      15,
+      16,
+      21,
+      39,
+      44,
+      45,
+      48,
+      55,
+      56
+    ],
+    "complete_regular_template_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        42
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        42
+      ],
+      [
+        29,
+        35
+      ],
+      [
+        29,
+        55
+      ],
+      [
+        35,
+        29
+      ],
+      [
+        35,
+        55
+      ],
+      [
+        42,
+        5
+      ],
+      [
+        42,
+        13
+      ],
+      [
+        55,
+        29
+      ],
+      [
+        55,
+        35
+      ]
+    ],
+    "number_of_templates": 15,
+    "full_unpruned_family_size": 3481
+  }
+}

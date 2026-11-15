@@ -1,0 +1,2791 @@
+{
+  "phase_data": [
+    {
+      "p": 5,
+      "g": 2,
+      "q": 3,
+      "c_S": 4,
+      "c_R": 2,
+      "a_S": 4,
+      "a_R": 2,
+      "deck_arithmetic_multiplier": 4
+    },
+    {
+      "p": 7,
+      "g": 3,
+      "q": 5,
+      "c_S": 6,
+      "c_R": 1,
+      "a_S": 3,
+      "a_R": 4,
+      "deck_arithmetic_multiplier": 2
+    },
+    {
+      "p": 11,
+      "g": 2,
+      "q": 6,
+      "c_S": 8,
+      "c_R": 7,
+      "a_S": 2,
+      "a_R": 10,
+      "deck_arithmetic_multiplier": 4
+    },
+    {
+      "p": 13,
+      "g": 2,
+      "q": 7,
+      "c_S": 7,
+      "c_R": 5,
+      "a_S": 4,
+      "a_R": 1,
+      "deck_arithmetic_multiplier": 4
+    },
+    {
+      "p": 19,
+      "g": 2,
+      "q": 10,
+      "c_S": 9,
+      "c_R": 12,
+      "a_S": 13,
+      "a_R": 11,
+      "deck_arithmetic_multiplier": 4
+    },
+    {
+      "p": 59,
+      "g": 2,
+      "q": 30,
+      "c_S": 13,
+      "c_R": 37,
+      "a_S": 11,
+      "a_R": 54,
+      "deck_arithmetic_multiplier": 4
+    }
+  ],
+  "symmetric_polynomial": [
+    {
+      "p": 5,
+      "triangular_coefficients": 15,
+      "symmetry_and_all_cusp_vanishing_conditions": true
+    },
+    {
+      "p": 7,
+      "triangular_coefficients": 28,
+      "symmetry_and_all_cusp_vanishing_conditions": true
+    },
+    {
+      "p": 11,
+      "triangular_coefficients": 66,
+      "symmetry_and_all_cusp_vanishing_conditions": true
+    },
+    {
+      "p": 13,
+      "triangular_coefficients": 91,
+      "symmetry_and_all_cusp_vanishing_conditions": true
+    },
+    {
+      "p": 19,
+      "triangular_coefficients": 190,
+      "symmetry_and_all_cusp_vanishing_conditions": true
+    }
+  ],
+  "finite_S3_lift_controls": [
+    {
+      "p": 5,
+      "ell": 31,
+      "two_embeddings_function_models": 20
+    },
+    {
+      "p": 7,
+      "ell": 43,
+      "two_embeddings_function_models": 28
+    },
+    {
+      "p": 11,
+      "ell": 67,
+      "two_embeddings_function_models": 32
+    },
+    {
+      "p": 13,
+      "ell": 79,
+      "two_embeddings_function_models": 32
+    },
+    {
+      "p": 19,
+      "ell": 229,
+      "two_embeddings_function_models": 32
+    },
+    {
+      "p": 59,
+      "ell": 709,
+      "two_embeddings_function_models": 32
+    }
+  ],
+  "quotient_geometry": [
+    {
+      "p": 5,
+      "g_F": 6,
+      "g_H": 26,
+      "g_D": 0,
+      "g_B": 2,
+      "g_U": 6,
+      "g_Z": 2,
+      "cusp_ramified_residue_degrees": [
+        1,
+        1
+      ],
+      "geometric_cusps": 13,
+      "rational_cusps": 3
+    },
+    {
+      "p": 7,
+      "g_F": 15,
+      "g_H": 99,
+      "g_D": 1,
+      "g_B": 5,
+      "g_U": 29,
+      "g_Z": 13,
+      "cusp_ramified_residue_degrees": [
+        3
+      ],
+      "geometric_cusps": 25,
+      "rational_cusps": 1
+    },
+    {
+      "p": 11,
+      "g_F": 45,
+      "g_H": 485,
+      "g_D": 5,
+      "g_B": 15,
+      "g_U": 155,
+      "g_Z": 75,
+      "cusp_ramified_residue_degrees": [
+        5
+      ],
+      "geometric_cusps": 61,
+      "rational_cusps": 1
+    },
+    {
+      "p": 13,
+      "g_F": 66,
+      "g_H": 846,
+      "g_D": 8,
+      "g_B": 22,
+      "g_U": 274,
+      "g_Z": 134,
+      "cusp_ramified_residue_degrees": [
+        3,
+        3
+      ],
+      "geometric_cusps": 85,
+      "rational_cusps": 1
+    },
+    {
+      "p": 17,
+      "g_F": 120,
+      "g_H": 2024,
+      "g_D": 16,
+      "g_B": 40,
+      "g_U": 664,
+      "g_Z": 328,
+      "cusp_ramified_residue_degrees": [
+        4,
+        4
+      ],
+      "geometric_cusps": 145,
+      "rational_cusps": 1
+    },
+    {
+      "p": 19,
+      "g_F": 153,
+      "g_H": 2889,
+      "g_D": 21,
+      "g_B": 51,
+      "g_U": 951,
+      "g_Z": 471,
+      "cusp_ramified_residue_degrees": [
+        9
+      ],
+      "geometric_cusps": 181,
+      "rational_cusps": 1
+    },
+    {
+      "p": 23,
+      "g_F": 231,
+      "g_H": 5291,
+      "g_D": 33,
+      "g_B": 77,
+      "g_U": 1749,
+      "g_Z": 869,
+      "cusp_ramified_residue_degrees": [
+        11
+      ],
+      "geometric_cusps": 265,
+      "rational_cusps": 1
+    },
+    {
+      "p": 29,
+      "g_F": 378,
+      "g_H": 10934,
+      "g_D": 56,
+      "g_B": 126,
+      "g_U": 3626,
+      "g_Z": 1806,
+      "cusp_ramified_residue_degrees": [
+        7,
+        7
+      ],
+      "geometric_cusps": 421,
+      "rational_cusps": 1
+    },
+    {
+      "p": 31,
+      "g_F": 435,
+      "g_H": 13455,
+      "g_D": 65,
+      "g_B": 145,
+      "g_U": 4465,
+      "g_Z": 2225,
+      "cusp_ramified_residue_degrees": [
+        15
+      ],
+      "geometric_cusps": 481,
+      "rational_cusps": 1
+    },
+    {
+      "p": 37,
+      "g_F": 630,
+      "g_H": 23274,
+      "g_D": 96,
+      "g_B": 210,
+      "g_U": 7734,
+      "g_Z": 3858,
+      "cusp_ramified_residue_degrees": [
+        9,
+        9
+      ],
+      "geometric_cusps": 685,
+      "rational_cusps": 1
+    },
+    {
+      "p": 41,
+      "g_F": 780,
+      "g_H": 31940,
+      "g_D": 120,
+      "g_B": 260,
+      "g_U": 10620,
+      "g_Z": 5300,
+      "cusp_ramified_residue_degrees": [
+        10,
+        10
+      ],
+      "geometric_cusps": 841,
+      "rational_cusps": 1
+    },
+    {
+      "p": 43,
+      "g_F": 861,
+      "g_H": 36981,
+      "g_D": 133,
+      "g_B": 287,
+      "g_U": 12299,
+      "g_Z": 6139,
+      "cusp_ramified_residue_degrees": [
+        21
+      ],
+      "geometric_cusps": 925,
+      "rational_cusps": 1
+    },
+    {
+      "p": 47,
+      "g_F": 1035,
+      "g_H": 48599,
+      "g_D": 161,
+      "g_B": 345,
+      "g_U": 16169,
+      "g_Z": 8073,
+      "cusp_ramified_residue_degrees": [
+        23
+      ],
+      "geometric_cusps": 1105,
+      "rational_cusps": 1
+    },
+    {
+      "p": 53,
+      "g_F": 1326,
+      "g_H": 70226,
+      "g_D": 208,
+      "g_B": 442,
+      "g_U": 23374,
+      "g_Z": 11674,
+      "cusp_ramified_residue_degrees": [
+        13,
+        13
+      ],
+      "geometric_cusps": 1405,
+      "rational_cusps": 1
+    },
+    {
+      "p": 59,
+      "g_F": 1653,
+      "g_H": 97469,
+      "g_D": 261,
+      "g_B": 551,
+      "g_U": 32451,
+      "g_Z": 16211,
+      "cusp_ramified_residue_degrees": [
+        29
+      ],
+      "geometric_cusps": 1741,
+      "rational_cusps": 1
+    },
+    {
+      "p": 61,
+      "g_F": 1770,
+      "g_H": 107910,
+      "g_D": 280,
+      "g_B": 590,
+      "g_U": 35930,
+      "g_Z": 17950,
+      "cusp_ramified_residue_degrees": [
+        15,
+        15
+      ],
+      "geometric_cusps": 1861,
+      "rational_cusps": 1
+    },
+    {
+      "p": 67,
+      "g_F": 2145,
+      "g_H": 143649,
+      "g_D": 341,
+      "g_B": 715,
+      "g_U": 47839,
+      "g_Z": 23903,
+      "cusp_ramified_residue_degrees": [
+        33
+      ],
+      "geometric_cusps": 2245,
+      "rational_cusps": 1
+    },
+    {
+      "p": 71,
+      "g_F": 2415,
+      "g_H": 171395,
+      "g_D": 385,
+      "g_B": 805,
+      "g_U": 57085,
+      "g_Z": 28525,
+      "cusp_ramified_residue_degrees": [
+        35
+      ],
+      "geometric_cusps": 2521,
+      "rational_cusps": 1
+    },
+    {
+      "p": 73,
+      "g_F": 2556,
+      "g_H": 186516,
+      "g_D": 408,
+      "g_B": 852,
+      "g_U": 62124,
+      "g_Z": 31044,
+      "cusp_ramified_residue_degrees": [
+        18,
+        18
+      ],
+      "geometric_cusps": 2665,
+      "rational_cusps": 1
+    },
+    {
+      "p": 79,
+      "g_F": 3003,
+      "g_H": 237159,
+      "g_D": 481,
+      "g_B": 1001,
+      "g_U": 79001,
+      "g_Z": 39481,
+      "cusp_ramified_residue_degrees": [
+        39
+      ],
+      "geometric_cusps": 3121,
+      "rational_cusps": 1
+    },
+    {
+      "p": 83,
+      "g_F": 3321,
+      "g_H": 275561,
+      "g_D": 533,
+      "g_B": 1107,
+      "g_U": 91799,
+      "g_Z": 45879,
+      "cusp_ramified_residue_degrees": [
+        41
+      ],
+      "geometric_cusps": 3445,
+      "rational_cusps": 1
+    },
+    {
+      "p": 89,
+      "g_F": 3828,
+      "g_H": 340604,
+      "g_D": 616,
+      "g_B": 1276,
+      "g_U": 113476,
+      "g_Z": 56716,
+      "cusp_ramified_residue_degrees": [
+        22,
+        22
+      ],
+      "geometric_cusps": 3961,
+      "rational_cusps": 1
+    },
+    {
+      "p": 97,
+      "g_F": 4560,
+      "g_H": 442224,
+      "g_D": 736,
+      "g_B": 1520,
+      "g_U": 147344,
+      "g_Z": 73648,
+      "cusp_ramified_residue_degrees": [
+        24,
+        24
+      ],
+      "geometric_cusps": 4705,
+      "rational_cusps": 1
+    },
+    {
+      "p": 101,
+      "g_F": 4950,
+      "g_H": 499850,
+      "g_D": 800,
+      "g_B": 1650,
+      "g_U": 166550,
+      "g_Z": 83250,
+      "cusp_ramified_residue_degrees": [
+        25,
+        25
+      ],
+      "geometric_cusps": 5101,
+      "rational_cusps": 1
+    },
+    {
+      "p": 103,
+      "g_F": 5151,
+      "g_H": 530451,
+      "g_D": 833,
+      "g_B": 1717,
+      "g_U": 176749,
+      "g_Z": 88349,
+      "cusp_ramified_residue_degrees": [
+        51
+      ],
+      "geometric_cusps": 5305,
+      "rational_cusps": 1
+    },
+    {
+      "p": 107,
+      "g_F": 5565,
+      "g_H": 595349,
+      "g_D": 901,
+      "g_B": 1855,
+      "g_U": 198379,
+      "g_Z": 99163,
+      "cusp_ramified_residue_degrees": [
+        53
+      ],
+      "geometric_cusps": 5725,
+      "rational_cusps": 1
+    },
+    {
+      "p": 109,
+      "g_F": 5778,
+      "g_H": 629694,
+      "g_D": 936,
+      "g_B": 1926,
+      "g_U": 209826,
+      "g_Z": 104886,
+      "cusp_ramified_residue_degrees": [
+        27,
+        27
+      ],
+      "geometric_cusps": 5941,
+      "rational_cusps": 1
+    },
+    {
+      "p": 113,
+      "g_F": 6216,
+      "g_H": 702296,
+      "g_D": 1008,
+      "g_B": 2072,
+      "g_U": 234024,
+      "g_Z": 116984,
+      "cusp_ramified_residue_degrees": [
+        28,
+        28
+      ],
+      "geometric_cusps": 6385,
+      "rational_cusps": 1
+    },
+    {
+      "p": 127,
+      "g_F": 7875,
+      "g_H": 999999,
+      "g_D": 1281,
+      "g_B": 2625,
+      "g_U": 333249,
+      "g_Z": 166593,
+      "cusp_ramified_residue_degrees": [
+        63
+      ],
+      "geometric_cusps": 8065,
+      "rational_cusps": 1
+    },
+    {
+      "p": 131,
+      "g_F": 8385,
+      "g_H": 1098305,
+      "g_D": 1365,
+      "g_B": 2795,
+      "g_U": 366015,
+      "g_Z": 182975,
+      "cusp_ramified_residue_degrees": [
+        65
+      ],
+      "geometric_cusps": 8581,
+      "rational_cusps": 1
+    },
+    {
+      "p": 137,
+      "g_F": 9180,
+      "g_H": 1257524,
+      "g_D": 1496,
+      "g_B": 3060,
+      "g_U": 419084,
+      "g_Z": 209508,
+      "cusp_ramified_residue_degrees": [
+        34,
+        34
+      ],
+      "geometric_cusps": 9385,
+      "rational_cusps": 1
+    },
+    {
+      "p": 139,
+      "g_F": 9453,
+      "g_H": 1313829,
+      "g_D": 1541,
+      "g_B": 3151,
+      "g_U": 437851,
+      "g_Z": 218891,
+      "cusp_ramified_residue_degrees": [
+        69
+      ],
+      "geometric_cusps": 9661,
+      "rational_cusps": 1
+    },
+    {
+      "p": 149,
+      "g_F": 10878,
+      "g_H": 1620674,
+      "g_D": 1776,
+      "g_B": 3626,
+      "g_U": 540126,
+      "g_Z": 270026,
+      "cusp_ramified_residue_degrees": [
+        37,
+        37
+      ],
+      "geometric_cusps": 11101,
+      "rational_cusps": 1
+    },
+    {
+      "p": 151,
+      "g_F": 11175,
+      "g_H": 1687275,
+      "g_D": 1825,
+      "g_B": 3725,
+      "g_U": 562325,
+      "g_Z": 281125,
+      "cusp_ramified_residue_degrees": [
+        75
+      ],
+      "geometric_cusps": 11401,
+      "rational_cusps": 1
+    },
+    {
+      "p": 157,
+      "g_F": 12090,
+      "g_H": 1897974,
+      "g_D": 1976,
+      "g_B": 4030,
+      "g_U": 632554,
+      "g_Z": 316238,
+      "cusp_ramified_residue_degrees": [
+        39,
+        39
+      ],
+      "geometric_cusps": 12325,
+      "rational_cusps": 1
+    },
+    {
+      "p": 163,
+      "g_F": 13041,
+      "g_H": 2125521,
+      "g_D": 2133,
+      "g_B": 4347,
+      "g_U": 708399,
+      "g_Z": 354159,
+      "cusp_ramified_residue_degrees": [
+        81
+      ],
+      "geometric_cusps": 13285,
+      "rational_cusps": 1
+    },
+    {
+      "p": 167,
+      "g_F": 13695,
+      "g_H": 2286899,
+      "g_D": 2241,
+      "g_B": 4565,
+      "g_U": 762189,
+      "g_Z": 381053,
+      "cusp_ramified_residue_degrees": [
+        83
+      ],
+      "geometric_cusps": 13945,
+      "rational_cusps": 1
+    },
+    {
+      "p": 173,
+      "g_F": 14706,
+      "g_H": 2543966,
+      "g_D": 2408,
+      "g_B": 4902,
+      "g_U": 847874,
+      "g_Z": 423894,
+      "cusp_ramified_residue_degrees": [
+        43,
+        43
+      ],
+      "geometric_cusps": 14965,
+      "rational_cusps": 1
+    },
+    {
+      "p": 179,
+      "g_F": 15753,
+      "g_H": 2819609,
+      "g_D": 2581,
+      "g_B": 5251,
+      "g_U": 939751,
+      "g_Z": 469831,
+      "cusp_ramified_residue_degrees": [
+        89
+      ],
+      "geometric_cusps": 16021,
+      "rational_cusps": 1
+    },
+    {
+      "p": 181,
+      "g_F": 16110,
+      "g_H": 2915730,
+      "g_D": 2640,
+      "g_B": 5370,
+      "g_U": 971790,
+      "g_Z": 485850,
+      "cusp_ramified_residue_degrees": [
+        45,
+        45
+      ],
+      "geometric_cusps": 16381,
+      "rational_cusps": 1
+    },
+    {
+      "p": 191,
+      "g_F": 17955,
+      "g_H": 3429215,
+      "g_D": 2945,
+      "g_B": 5985,
+      "g_U": 1142945,
+      "g_Z": 571425,
+      "cusp_ramified_residue_degrees": [
+        95
+      ],
+      "geometric_cusps": 18241,
+      "rational_cusps": 1
+    },
+    {
+      "p": 193,
+      "g_F": 18336,
+      "g_H": 3538656,
+      "g_D": 3008,
+      "g_B": 6112,
+      "g_U": 1179424,
+      "g_Z": 589664,
+      "cusp_ramified_residue_degrees": [
+        48,
+        48
+      ],
+      "geometric_cusps": 18625,
+      "rational_cusps": 1
+    },
+    {
+      "p": 197,
+      "g_F": 19110,
+      "g_H": 3764474,
+      "g_D": 3136,
+      "g_B": 6370,
+      "g_U": 1254694,
+      "g_Z": 627298,
+      "cusp_ramified_residue_degrees": [
+        49,
+        49
+      ],
+      "geometric_cusps": 19405,
+      "rational_cusps": 1
+    },
+    {
+      "p": 199,
+      "g_F": 19503,
+      "g_H": 3880899,
+      "g_D": 3201,
+      "g_B": 6501,
+      "g_U": 1293501,
+      "g_Z": 646701,
+      "cusp_ramified_residue_degrees": [
+        99
+      ],
+      "geometric_cusps": 19801,
+      "rational_cusps": 1
+    },
+    {
+      "p": 211,
+      "g_F": 21945,
+      "g_H": 4630185,
+      "g_D": 3605,
+      "g_B": 7315,
+      "g_U": 1543255,
+      "g_Z": 771575,
+      "cusp_ramified_residue_degrees": [
+        105
+      ],
+      "geometric_cusps": 22261,
+      "rational_cusps": 1
+    },
+    {
+      "p": 223,
+      "g_F": 24531,
+      "g_H": 5470191,
+      "g_D": 4033,
+      "g_B": 8177,
+      "g_U": 1823249,
+      "g_Z": 911569,
+      "cusp_ramified_residue_degrees": [
+        111
+      ],
+      "geometric_cusps": 24865,
+      "rational_cusps": 1
+    },
+    {
+      "p": 227,
+      "g_F": 25425,
+      "g_H": 5771249,
+      "g_D": 4181,
+      "g_B": 8475,
+      "g_U": 1923599,
+      "g_Z": 961743,
+      "cusp_ramified_residue_degrees": [
+        113
+      ],
+      "geometric_cusps": 25765,
+      "rational_cusps": 1
+    },
+    {
+      "p": 229,
+      "g_F": 25878,
+      "g_H": 5925834,
+      "g_D": 4256,
+      "g_B": 8626,
+      "g_U": 1975126,
+      "g_Z": 987506,
+      "cusp_ramified_residue_degrees": [
+        57,
+        57
+      ],
+      "geometric_cusps": 26221,
+      "rational_cusps": 1
+    },
+    {
+      "p": 233,
+      "g_F": 26796,
+      "g_H": 6243236,
+      "g_D": 4408,
+      "g_B": 8932,
+      "g_U": 2080924,
+      "g_Z": 1040404,
+      "cusp_ramified_residue_degrees": [
+        58,
+        58
+      ],
+      "geometric_cusps": 27145,
+      "rational_cusps": 1
+    },
+    {
+      "p": 239,
+      "g_F": 28203,
+      "g_H": 6740279,
+      "g_D": 4641,
+      "g_B": 9401,
+      "g_U": 2246601,
+      "g_Z": 1123241,
+      "cusp_ramified_residue_degrees": [
+        119
+      ],
+      "geometric_cusps": 28561,
+      "rational_cusps": 1
+    },
+    {
+      "p": 241,
+      "g_F": 28680,
+      "g_H": 6911640,
+      "g_D": 4720,
+      "g_B": 9560,
+      "g_U": 2303720,
+      "g_Z": 1151800,
+      "cusp_ramified_residue_degrees": [
+        60,
+        60
+      ],
+      "geometric_cusps": 29041,
+      "rational_cusps": 1
+    },
+    {
+      "p": 251,
+      "g_F": 31125,
+      "g_H": 7812125,
+      "g_D": 5125,
+      "g_B": 10375,
+      "g_U": 2603875,
+      "g_Z": 1301875,
+      "cusp_ramified_residue_degrees": [
+        125
+      ],
+      "geometric_cusps": 31501,
+      "rational_cusps": 1
+    },
+    {
+      "p": 257,
+      "g_F": 32640,
+      "g_H": 8388224,
+      "g_D": 5376,
+      "g_B": 10880,
+      "g_U": 2795904,
+      "g_Z": 1397888,
+      "cusp_ramified_residue_degrees": [
+        64,
+        64
+      ],
+      "geometric_cusps": 33025,
+      "rational_cusps": 1
+    },
+    {
+      "p": 263,
+      "g_F": 34191,
+      "g_H": 8991971,
+      "g_D": 5633,
+      "g_B": 11397,
+      "g_U": 2997149,
+      "g_Z": 1498509,
+      "cusp_ramified_residue_degrees": [
+        131
+      ],
+      "geometric_cusps": 34585,
+      "rational_cusps": 1
+    },
+    {
+      "p": 269,
+      "g_F": 35778,
+      "g_H": 9624014,
+      "g_D": 5896,
+      "g_B": 11926,
+      "g_U": 3207826,
+      "g_Z": 1603846,
+      "cusp_ramified_residue_degrees": [
+        67,
+        67
+      ],
+      "geometric_cusps": 36181,
+      "rational_cusps": 1
+    },
+    {
+      "p": 271,
+      "g_F": 36315,
+      "g_H": 9841095,
+      "g_D": 5985,
+      "g_B": 12105,
+      "g_U": 3280185,
+      "g_Z": 1640025,
+      "cusp_ramified_residue_degrees": [
+        135
+      ],
+      "geometric_cusps": 36721,
+      "rational_cusps": 1
+    },
+    {
+      "p": 277,
+      "g_F": 37950,
+      "g_H": 10511874,
+      "g_D": 6256,
+      "g_B": 12650,
+      "g_U": 3503774,
+      "g_Z": 1751818,
+      "cusp_ramified_residue_degrees": [
+        69,
+        69
+      ],
+      "geometric_cusps": 38365,
+      "rational_cusps": 1
+    },
+    {
+      "p": 281,
+      "g_F": 39060,
+      "g_H": 10975580,
+      "g_D": 6440,
+      "g_B": 13020,
+      "g_U": 3658340,
+      "g_Z": 1829100,
+      "cusp_ramified_residue_degrees": [
+        70,
+        70
+      ],
+      "geometric_cusps": 39481,
+      "rational_cusps": 1
+    },
+    {
+      "p": 283,
+      "g_F": 39621,
+      "g_H": 11212461,
+      "g_D": 6533,
+      "g_B": 13207,
+      "g_U": 3737299,
+      "g_Z": 1868579,
+      "cusp_ramified_residue_degrees": [
+        141
+      ],
+      "geometric_cusps": 40045,
+      "rational_cusps": 1
+    },
+    {
+      "p": 293,
+      "g_F": 42486,
+      "g_H": 12448106,
+      "g_D": 7008,
+      "g_B": 14162,
+      "g_U": 4149174,
+      "g_Z": 2074514,
+      "cusp_ramified_residue_degrees": [
+        73,
+        73
+      ],
+      "geometric_cusps": 42925,
+      "rational_cusps": 1
+    },
+    {
+      "p": 307,
+      "g_F": 46665,
+      "g_H": 14325849,
+      "g_D": 7701,
+      "g_B": 15555,
+      "g_U": 4775079,
+      "g_Z": 2387463,
+      "cusp_ramified_residue_degrees": [
+        153
+      ],
+      "geometric_cusps": 47125,
+      "rational_cusps": 1
+    },
+    {
+      "p": 311,
+      "g_F": 47895,
+      "g_H": 14895035,
+      "g_D": 7905,
+      "g_B": 15965,
+      "g_U": 4964805,
+      "g_Z": 2482325,
+      "cusp_ramified_residue_degrees": [
+        155
+      ],
+      "geometric_cusps": 48361,
+      "rational_cusps": 1
+    },
+    {
+      "p": 313,
+      "g_F": 48516,
+      "g_H": 15185196,
+      "g_D": 8008,
+      "g_B": 16172,
+      "g_U": 5061524,
+      "g_Z": 2530684,
+      "cusp_ramified_residue_degrees": [
+        78,
+        78
+      ],
+      "geometric_cusps": 48985,
+      "rational_cusps": 1
+    },
+    {
+      "p": 317,
+      "g_F": 49770,
+      "g_H": 15776774,
+      "g_D": 8216,
+      "g_B": 16590,
+      "g_U": 5258714,
+      "g_Z": 2629278,
+      "cusp_ramified_residue_degrees": [
+        79,
+        79
+      ],
+      "geometric_cusps": 50245,
+      "rational_cusps": 1
+    },
+    {
+      "p": 331,
+      "g_F": 54285,
+      "g_H": 17968005,
+      "g_D": 8965,
+      "g_B": 18095,
+      "g_U": 5989115,
+      "g_Z": 2994475,
+      "cusp_ramified_residue_degrees": [
+        165
+      ],
+      "geometric_cusps": 54781,
+      "rational_cusps": 1
+    },
+    {
+      "p": 337,
+      "g_F": 56280,
+      "g_H": 18966024,
+      "g_D": 9296,
+      "g_B": 18760,
+      "g_U": 6321784,
+      "g_Z": 3160808,
+      "cusp_ramified_residue_degrees": [
+        84,
+        84
+      ],
+      "geometric_cusps": 56785,
+      "rational_cusps": 1
+    },
+    {
+      "p": 347,
+      "g_F": 59685,
+      "g_H": 20710349,
+      "g_D": 9861,
+      "g_B": 19895,
+      "g_U": 6903219,
+      "g_Z": 3451523,
+      "cusp_ramified_residue_degrees": [
+        173
+      ],
+      "geometric_cusps": 60205,
+      "rational_cusps": 1
+    },
+    {
+      "p": 349,
+      "g_F": 60378,
+      "g_H": 21071574,
+      "g_D": 9976,
+      "g_B": 20126,
+      "g_U": 7023626,
+      "g_Z": 3511726,
+      "cusp_ramified_residue_degrees": [
+        87,
+        87
+      ],
+      "geometric_cusps": 60901,
+      "rational_cusps": 1
+    },
+    {
+      "p": 353,
+      "g_F": 61776,
+      "g_H": 21806576,
+      "g_D": 10208,
+      "g_B": 20592,
+      "g_U": 7268624,
+      "g_Z": 3634224,
+      "cusp_ramified_residue_degrees": [
+        88,
+        88
+      ],
+      "geometric_cusps": 62305,
+      "rational_cusps": 1
+    },
+    {
+      "p": 359,
+      "g_F": 63903,
+      "g_H": 22940819,
+      "g_D": 10561,
+      "g_B": 21301,
+      "g_U": 7646701,
+      "g_Z": 3823261,
+      "cusp_ramified_residue_degrees": [
+        179
+      ],
+      "geometric_cusps": 64441,
+      "rational_cusps": 1
+    },
+    {
+      "p": 367,
+      "g_F": 66795,
+      "g_H": 24513399,
+      "g_D": 11041,
+      "g_B": 22265,
+      "g_U": 8170889,
+      "g_Z": 4085353,
+      "cusp_ramified_residue_degrees": [
+        183
+      ],
+      "geometric_cusps": 67345,
+      "rational_cusps": 1
+    },
+    {
+      "p": 373,
+      "g_F": 69006,
+      "g_H": 25738866,
+      "g_D": 11408,
+      "g_B": 23002,
+      "g_U": 8579374,
+      "g_Z": 4289594,
+      "cusp_ramified_residue_degrees": [
+        93,
+        93
+      ],
+      "geometric_cusps": 69565,
+      "rational_cusps": 1
+    },
+    {
+      "p": 379,
+      "g_F": 71253,
+      "g_H": 27004509,
+      "g_D": 11781,
+      "g_B": 23751,
+      "g_U": 9001251,
+      "g_Z": 4500531,
+      "cusp_ramified_residue_degrees": [
+        189
+      ],
+      "geometric_cusps": 71821,
+      "rational_cusps": 1
+    },
+    {
+      "p": 383,
+      "g_F": 72771,
+      "g_H": 27870911,
+      "g_D": 12033,
+      "g_B": 24257,
+      "g_U": 9290049,
+      "g_Z": 4644929,
+      "cusp_ramified_residue_degrees": [
+        191
+      ],
+      "geometric_cusps": 73345,
+      "rational_cusps": 1
+    },
+    {
+      "p": 389,
+      "g_F": 75078,
+      "g_H": 29204954,
+      "g_D": 12416,
+      "g_B": 25026,
+      "g_U": 9734726,
+      "g_Z": 4867266,
+      "cusp_ramified_residue_degrees": [
+        97,
+        97
+      ],
+      "geometric_cusps": 75661,
+      "rational_cusps": 1
+    },
+    {
+      "p": 397,
+      "g_F": 78210,
+      "g_H": 31048974,
+      "g_D": 12936,
+      "g_B": 26070,
+      "g_U": 10349394,
+      "g_Z": 5174598,
+      "cusp_ramified_residue_degrees": [
+        99,
+        99
+      ],
+      "geometric_cusps": 78805,
+      "rational_cusps": 1
+    },
+    {
+      "p": 401,
+      "g_F": 79800,
+      "g_H": 31999400,
+      "g_D": 13200,
+      "g_B": 26600,
+      "g_U": 10666200,
+      "g_Z": 5333000,
+      "cusp_ramified_residue_degrees": [
+        100,
+        100
+      ],
+      "geometric_cusps": 80401,
+      "rational_cusps": 1
+    },
+    {
+      "p": 409,
+      "g_F": 83028,
+      "g_H": 33958044,
+      "g_D": 13736,
+      "g_B": 27676,
+      "g_U": 11319076,
+      "g_Z": 5659436,
+      "cusp_ramified_residue_degrees": [
+        102,
+        102
+      ],
+      "geometric_cusps": 83641,
+      "rational_cusps": 1
+    },
+    {
+      "p": 419,
+      "g_F": 87153,
+      "g_H": 36516689,
+      "g_D": 14421,
+      "g_B": 29051,
+      "g_U": 12171951,
+      "g_Z": 6085871,
+      "cusp_ramified_residue_degrees": [
+        209
+      ],
+      "geometric_cusps": 87781,
+      "rational_cusps": 1
+    },
+    {
+      "p": 421,
+      "g_F": 87990,
+      "g_H": 37043370,
+      "g_D": 14560,
+      "g_B": 29330,
+      "g_U": 12347510,
+      "g_Z": 6173650,
+      "cusp_ramified_residue_degrees": [
+        105,
+        105
+      ],
+      "geometric_cusps": 88621,
+      "rational_cusps": 1
+    },
+    {
+      "p": 431,
+      "g_F": 92235,
+      "g_H": 39752855,
+      "g_D": 15265,
+      "g_B": 30745,
+      "g_U": 13250665,
+      "g_Z": 6625225,
+      "cusp_ramified_residue_degrees": [
+        215
+      ],
+      "geometric_cusps": 92881,
+      "rational_cusps": 1
+    },
+    {
+      "p": 433,
+      "g_F": 93096,
+      "g_H": 40310136,
+      "g_D": 15408,
+      "g_B": 31032,
+      "g_U": 13436424,
+      "g_Z": 6718104,
+      "cusp_ramified_residue_degrees": [
+        108,
+        108
+      ],
+      "geometric_cusps": 93745,
+      "rational_cusps": 1
+    },
+    {
+      "p": 439,
+      "g_F": 95703,
+      "g_H": 42013179,
+      "g_D": 15841,
+      "g_B": 31901,
+      "g_U": 14004101,
+      "g_Z": 7001941,
+      "cusp_ramified_residue_degrees": [
+        219
+      ],
+      "geometric_cusps": 96361,
+      "rational_cusps": 1
+    },
+    {
+      "p": 443,
+      "g_F": 97461,
+      "g_H": 43174781,
+      "g_D": 16133,
+      "g_B": 32487,
+      "g_U": 14391299,
+      "g_Z": 7195539,
+      "cusp_ramified_residue_degrees": [
+        221
+      ],
+      "geometric_cusps": 98125,
+      "rational_cusps": 1
+    },
+    {
+      "p": 449,
+      "g_F": 100128,
+      "g_H": 44957024,
+      "g_D": 16576,
+      "g_B": 33376,
+      "g_U": 14985376,
+      "g_Z": 7492576,
+      "cusp_ramified_residue_degrees": [
+        112,
+        112
+      ],
+      "geometric_cusps": 100801,
+      "rational_cusps": 1
+    },
+    {
+      "p": 457,
+      "g_F": 103740,
+      "g_H": 47408724,
+      "g_D": 17176,
+      "g_B": 34580,
+      "g_U": 15802604,
+      "g_Z": 7901188,
+      "cusp_ramified_residue_degrees": [
+        114,
+        114
+      ],
+      "geometric_cusps": 104425,
+      "rational_cusps": 1
+    },
+    {
+      "p": 461,
+      "g_F": 105570,
+      "g_H": 48667310,
+      "g_D": 17480,
+      "g_B": 35190,
+      "g_U": 16222130,
+      "g_Z": 8110950,
+      "cusp_ramified_residue_degrees": [
+        115,
+        115
+      ],
+      "geometric_cusps": 106261,
+      "rational_cusps": 1
+    },
+    {
+      "p": 463,
+      "g_F": 106491,
+      "g_H": 49304871,
+      "g_D": 17633,
+      "g_B": 35497,
+      "g_U": 16434649,
+      "g_Z": 8217209,
+      "cusp_ramified_residue_degrees": [
+        231
+      ],
+      "geometric_cusps": 107185,
+      "rational_cusps": 1
+    },
+    {
+      "p": 467,
+      "g_F": 108345,
+      "g_H": 50596649,
+      "g_D": 17941,
+      "g_B": 36115,
+      "g_U": 16865239,
+      "g_Z": 8432503,
+      "cusp_ramified_residue_degrees": [
+        233
+      ],
+      "geometric_cusps": 109045,
+      "rational_cusps": 1
+    },
+    {
+      "p": 479,
+      "g_F": 114003,
+      "g_H": 54606959,
+      "g_D": 18881,
+      "g_B": 38001,
+      "g_U": 18202001,
+      "g_Z": 9100881,
+      "cusp_ramified_residue_degrees": [
+        239
+      ],
+      "geometric_cusps": 114721,
+      "rational_cusps": 1
+    },
+    {
+      "p": 487,
+      "g_F": 117855,
+      "g_H": 57394899,
+      "g_D": 19521,
+      "g_B": 39285,
+      "g_U": 19131309,
+      "g_Z": 9565533,
+      "cusp_ramified_residue_degrees": [
+        243
+      ],
+      "geometric_cusps": 118585,
+      "rational_cusps": 1
+    },
+    {
+      "p": 491,
+      "g_F": 119805,
+      "g_H": 58823765,
+      "g_D": 19845,
+      "g_B": 39935,
+      "g_U": 19607595,
+      "g_Z": 9803675,
+      "cusp_ramified_residue_degrees": [
+        245
+      ],
+      "geometric_cusps": 120541,
+      "rational_cusps": 1
+    },
+    {
+      "p": 499,
+      "g_F": 123753,
+      "g_H": 61752249,
+      "g_D": 20501,
+      "g_B": 41251,
+      "g_U": 20583751,
+      "g_Z": 10291751,
+      "cusp_ramified_residue_degrees": [
+        249
+      ],
+      "geometric_cusps": 124501,
+      "rational_cusps": 1
+    },
+    {
+      "p": 503,
+      "g_F": 125751,
+      "g_H": 63252251,
+      "g_D": 20833,
+      "g_B": 41917,
+      "g_U": 21083749,
+      "g_Z": 10541749,
+      "cusp_ramified_residue_degrees": [
+        251
+      ],
+      "geometric_cusps": 126505,
+      "rational_cusps": 1
+    },
+    {
+      "p": 509,
+      "g_F": 128778,
+      "g_H": 65547494,
+      "g_D": 21336,
+      "g_B": 42926,
+      "g_U": 21848826,
+      "g_Z": 10924286,
+      "cusp_ramified_residue_degrees": [
+        127,
+        127
+      ],
+      "geometric_cusps": 129541,
+      "rational_cusps": 1
+    },
+    {
+      "p": 521,
+      "g_F": 134940,
+      "g_H": 70303220,
+      "g_D": 22360,
+      "g_B": 44980,
+      "g_U": 23434060,
+      "g_Z": 11716900,
+      "cusp_ramified_residue_degrees": [
+        130,
+        130
+      ],
+      "geometric_cusps": 135721,
+      "rational_cusps": 1
+    },
+    {
+      "p": 523,
+      "g_F": 135981,
+      "g_H": 71117541,
+      "g_D": 22533,
+      "g_B": 45327,
+      "g_U": 23705499,
+      "g_Z": 11852619,
+      "cusp_ramified_residue_degrees": [
+        261
+      ],
+      "geometric_cusps": 136765,
+      "rational_cusps": 1
+    },
+    {
+      "p": 541,
+      "g_F": 145530,
+      "g_H": 78731190,
+      "g_D": 24120,
+      "g_B": 48510,
+      "g_U": 26243370,
+      "g_Z": 13121550,
+      "cusp_ramified_residue_degrees": [
+        135,
+        135
+      ],
+      "geometric_cusps": 146341,
+      "rational_cusps": 1
+    },
+    {
+      "p": 547,
+      "g_F": 148785,
+      "g_H": 81384849,
+      "g_D": 24661,
+      "g_B": 49595,
+      "g_U": 27127919,
+      "g_Z": 13563823,
+      "cusp_ramified_residue_degrees": [
+        273
+      ],
+      "geometric_cusps": 149605,
+      "rational_cusps": 1
+    },
+    {
+      "p": 557,
+      "g_F": 154290,
+      "g_H": 85938974,
+      "g_D": 25576,
+      "g_B": 51430,
+      "g_U": 28645954,
+      "g_Z": 14322838,
+      "cusp_ramified_residue_degrees": [
+        139,
+        139
+      ],
+      "geometric_cusps": 155125,
+      "rational_cusps": 1
+    },
+    {
+      "p": 563,
+      "g_F": 157641,
+      "g_H": 88751321,
+      "g_D": 26133,
+      "g_B": 52547,
+      "g_U": 29583399,
+      "g_Z": 14791559,
+      "cusp_ramified_residue_degrees": [
+        281
+      ],
+      "geometric_cusps": 158485,
+      "rational_cusps": 1
+    },
+    {
+      "p": 569,
+      "g_F": 161028,
+      "g_H": 91624364,
+      "g_D": 26696,
+      "g_B": 53676,
+      "g_U": 30541076,
+      "g_Z": 15270396,
+      "cusp_ramified_residue_degrees": [
+        142,
+        142
+      ],
+      "geometric_cusps": 161881,
+      "rational_cusps": 1
+    },
+    {
+      "p": 571,
+      "g_F": 162165,
+      "g_H": 92595645,
+      "g_D": 26885,
+      "g_B": 54055,
+      "g_U": 30864835,
+      "g_Z": 15432275,
+      "cusp_ramified_residue_degrees": [
+        285
+      ],
+      "geometric_cusps": 163021,
+      "rational_cusps": 1
+    },
+    {
+      "p": 577,
+      "g_F": 165600,
+      "g_H": 95550624,
+      "g_D": 27456,
+      "g_B": 55200,
+      "g_U": 31849824,
+      "g_Z": 15924768,
+      "cusp_ramified_residue_degrees": [
+        144,
+        144
+      ],
+      "geometric_cusps": 166465,
+      "rational_cusps": 1
+    },
+    {
+      "p": 587,
+      "g_F": 171405,
+      "g_H": 100614149,
+      "g_D": 28421,
+      "g_B": 57135,
+      "g_U": 33537659,
+      "g_Z": 16768683,
+      "cusp_ramified_residue_degrees": [
+        293
+      ],
+      "geometric_cusps": 172285,
+      "rational_cusps": 1
+    },
+    {
+      "p": 593,
+      "g_F": 174936,
+      "g_H": 103736456,
+      "g_D": 29008,
+      "g_B": 58312,
+      "g_U": 34578424,
+      "g_Z": 17289064,
+      "cusp_ramified_residue_degrees": [
+        148,
+        148
+      ],
+      "geometric_cusps": 175825,
+      "rational_cusps": 1
+    },
+    {
+      "p": 599,
+      "g_F": 178503,
+      "g_H": 106922699,
+      "g_D": 29601,
+      "g_B": 59501,
+      "g_U": 35640501,
+      "g_Z": 17820101,
+      "cusp_ramified_residue_degrees": [
+        299
+      ],
+      "geometric_cusps": 179401,
+      "rational_cusps": 1
+    },
+    {
+      "p": 601,
+      "g_F": 179700,
+      "g_H": 107999100,
+      "g_D": 29800,
+      "g_B": 59900,
+      "g_U": 35999300,
+      "g_Z": 17999500,
+      "cusp_ramified_residue_degrees": [
+        150,
+        150
+      ],
+      "geometric_cusps": 180601,
+      "rational_cusps": 1
+    },
+    {
+      "p": 607,
+      "g_F": 183315,
+      "g_H": 111271599,
+      "g_D": 30401,
+      "g_B": 61105,
+      "g_U": 37090129,
+      "g_Z": 18544913,
+      "cusp_ramified_residue_degrees": [
+        303
+      ],
+      "geometric_cusps": 184225,
+      "rational_cusps": 1
+    },
+    {
+      "p": 613,
+      "g_F": 186966,
+      "g_H": 114609546,
+      "g_D": 31008,
+      "g_B": 62322,
+      "g_U": 38202774,
+      "g_Z": 19101234,
+      "cusp_ramified_residue_degrees": [
+        153,
+        153
+      ],
+      "geometric_cusps": 187885,
+      "rational_cusps": 1
+    },
+    {
+      "p": 617,
+      "g_F": 189420,
+      "g_H": 116871524,
+      "g_D": 31416,
+      "g_B": 63140,
+      "g_U": 38956764,
+      "g_Z": 19478228,
+      "cusp_ramified_residue_degrees": [
+        154,
+        154
+      ],
+      "geometric_cusps": 190345,
+      "rational_cusps": 1
+    },
+    {
+      "p": 619,
+      "g_F": 190653,
+      "g_H": 118013589,
+      "g_D": 31621,
+      "g_B": 63551,
+      "g_U": 39337451,
+      "g_Z": 19668571,
+      "cusp_ramified_residue_degrees": [
+        309
+      ],
+      "geometric_cusps": 191581,
+      "rational_cusps": 1
+    },
+    {
+      "p": 631,
+      "g_F": 198135,
+      "g_H": 125022555,
+      "g_D": 32865,
+      "g_B": 66045,
+      "g_U": 41673765,
+      "g_Z": 20836725,
+      "cusp_ramified_residue_degrees": [
+        315
+      ],
+      "geometric_cusps": 199081,
+      "rational_cusps": 1
+    },
+    {
+      "p": 641,
+      "g_F": 204480,
+      "g_H": 131071040,
+      "g_D": 33920,
+      "g_B": 68160,
+      "g_U": 43689920,
+      "g_Z": 21844800,
+      "cusp_ramified_residue_degrees": [
+        160,
+        160
+      ],
+      "geometric_cusps": 205441,
+      "rational_cusps": 1
+    },
+    {
+      "p": 643,
+      "g_F": 205761,
+      "g_H": 132303681,
+      "g_D": 34133,
+      "g_B": 68587,
+      "g_U": 44100799,
+      "g_Z": 22050239,
+      "cusp_ramified_residue_degrees": [
+        321
+      ],
+      "geometric_cusps": 206725,
+      "rational_cusps": 1
+    },
+    {
+      "p": 647,
+      "g_F": 208335,
+      "g_H": 134792099,
+      "g_D": 34561,
+      "g_B": 69445,
+      "g_U": 44930269,
+      "g_Z": 22464973,
+      "cusp_ramified_residue_degrees": [
+        323
+      ],
+      "geometric_cusps": 209305,
+      "rational_cusps": 1
+    },
+    {
+      "p": 653,
+      "g_F": 212226,
+      "g_H": 138582926,
+      "g_D": 35208,
+      "g_B": 70742,
+      "g_U": 46193874,
+      "g_Z": 23096774,
+      "cusp_ramified_residue_degrees": [
+        163,
+        163
+      ],
+      "geometric_cusps": 213205,
+      "rational_cusps": 1
+    },
+    {
+      "p": 659,
+      "g_F": 216153,
+      "g_H": 142444169,
+      "g_D": 35861,
+      "g_B": 72051,
+      "g_U": 47480951,
+      "g_Z": 23740311,
+      "cusp_ramified_residue_degrees": [
+        329
+      ],
+      "geometric_cusps": 217141,
+      "rational_cusps": 1
+    },
+    {
+      "p": 661,
+      "g_F": 217470,
+      "g_H": 143747010,
+      "g_D": 36080,
+      "g_B": 72490,
+      "g_U": 47915230,
+      "g_Z": 23957450,
+      "cusp_ramified_residue_degrees": [
+        165,
+        165
+      ],
+      "geometric_cusps": 218461,
+      "rational_cusps": 1
+    },
+    {
+      "p": 673,
+      "g_F": 225456,
+      "g_H": 151731216,
+      "g_D": 37408,
+      "g_B": 75152,
+      "g_U": 50576624,
+      "g_Z": 25288144,
+      "cusp_ramified_residue_degrees": [
+        168,
+        168
+      ],
+      "geometric_cusps": 226465,
+      "rational_cusps": 1
+    },
+    {
+      "p": 677,
+      "g_F": 228150,
+      "g_H": 154456874,
+      "g_D": 37856,
+      "g_B": 76050,
+      "g_U": 51485174,
+      "g_Z": 25742418,
+      "cusp_ramified_residue_degrees": [
+        169,
+        169
+      ],
+      "geometric_cusps": 229165,
+      "rational_cusps": 1
+    },
+    {
+      "p": 683,
+      "g_F": 232221,
+      "g_H": 158606261,
+      "g_D": 38533,
+      "g_B": 77407,
+      "g_U": 52868299,
+      "g_Z": 26433979,
+      "cusp_ramified_residue_degrees": [
+        341
+      ],
+      "geometric_cusps": 233245,
+      "rational_cusps": 1
+    },
+    {
+      "p": 691,
+      "g_F": 237705,
+      "g_H": 164253465,
+      "g_D": 39445,
+      "g_B": 79235,
+      "g_U": 54750695,
+      "g_Z": 27375175,
+      "cusp_ramified_residue_degrees": [
+        345
+      ],
+      "geometric_cusps": 238741,
+      "rational_cusps": 1
+    },
+    {
+      "p": 701,
+      "g_F": 244650,
+      "g_H": 171498950,
+      "g_D": 40600,
+      "g_B": 81550,
+      "g_U": 57165850,
+      "g_Z": 28582750,
+      "cusp_ramified_residue_degrees": [
+        175,
+        175
+      ],
+      "geometric_cusps": 245701,
+      "rational_cusps": 1
+    },
+    {
+      "p": 709,
+      "g_F": 250278,
+      "g_H": 177446394,
+      "g_D": 41536,
+      "g_B": 83426,
+      "g_U": 59148326,
+      "g_Z": 29573986,
+      "cusp_ramified_residue_degrees": [
+        177,
+        177
+      ],
+      "geometric_cusps": 251341,
+      "rational_cusps": 1
+    },
+    {
+      "p": 719,
+      "g_F": 257403,
+      "g_H": 185072039,
+      "g_D": 42721,
+      "g_B": 85801,
+      "g_U": 61690201,
+      "g_Z": 30844921,
+      "cusp_ramified_residue_degrees": [
+        359
+      ],
+      "geometric_cusps": 258481,
+      "rational_cusps": 1
+    },
+    {
+      "p": 727,
+      "g_F": 263175,
+      "g_H": 191327499,
+      "g_D": 43681,
+      "g_B": 87725,
+      "g_U": 63775349,
+      "g_Z": 31887493,
+      "cusp_ramified_residue_degrees": [
+        363
+      ],
+      "geometric_cusps": 264265,
+      "rational_cusps": 1
+    },
+    {
+      "p": 733,
+      "g_F": 267546,
+      "g_H": 196110486,
+      "g_D": 44408,
+      "g_B": 89182,
+      "g_U": 65369674,
+      "g_Z": 32684654,
+      "cusp_ramified_residue_degrees": [
+        183,
+        183
+      ],
+      "geometric_cusps": 268645,
+      "rational_cusps": 1
+    },
+    {
+      "p": 739,
+      "g_F": 271953,
+      "g_H": 200972529,
+      "g_D": 45141,
+      "g_B": 90651,
+      "g_U": 66990351,
+      "g_Z": 33494991,
+      "cusp_ramified_residue_degrees": [
+        369
+      ],
+      "geometric_cusps": 273061,
+      "rational_cusps": 1
+    },
+    {
+      "p": 743,
+      "g_F": 274911,
+      "g_H": 204258131,
+      "g_D": 45633,
+      "g_B": 91637,
+      "g_U": 68085549,
+      "g_Z": 34042589,
+      "cusp_ramified_residue_degrees": [
+        371
+      ],
+      "geometric_cusps": 276025,
+      "rational_cusps": 1
+    },
+    {
+      "p": 751,
+      "g_F": 280875,
+      "g_H": 210936375,
+      "g_D": 46625,
+      "g_B": 93625,
+      "g_U": 70311625,
+      "g_Z": 35155625,
+      "cusp_ramified_residue_degrees": [
+        375
+      ],
+      "geometric_cusps": 282001,
+      "rational_cusps": 1
+    },
+    {
+      "p": 757,
+      "g_F": 285390,
+      "g_H": 216039474,
+      "g_D": 47376,
+      "g_B": 95130,
+      "g_U": 72012654,
+      "g_Z": 36006138,
+      "cusp_ramified_residue_degrees": [
+        189,
+        189
+      ],
+      "geometric_cusps": 286525,
+      "rational_cusps": 1
+    },
+    {
+      "p": 761,
+      "g_F": 288420,
+      "g_H": 219486860,
+      "g_D": 47880,
+      "g_B": 96140,
+      "g_U": 73161780,
+      "g_Z": 36580700,
+      "cusp_ramified_residue_degrees": [
+        190,
+        190
+      ],
+      "geometric_cusps": 289561,
+      "rational_cusps": 1
+    },
+    {
+      "p": 769,
+      "g_F": 294528,
+      "g_H": 226491264,
+      "g_D": 48896,
+      "g_B": 98176,
+      "g_U": 75496576,
+      "g_Z": 37748096,
+      "cusp_ramified_residue_degrees": [
+        192,
+        192
+      ],
+      "geometric_cusps": 295681,
+      "rational_cusps": 1
+    },
+    {
+      "p": 773,
+      "g_F": 297606,
+      "g_H": 230048666,
+      "g_D": 49408,
+      "g_B": 99202,
+      "g_U": 76682374,
+      "g_Z": 38340994,
+      "cusp_ramified_residue_degrees": [
+        193,
+        193
+      ],
+      "geometric_cusps": 298765,
+      "rational_cusps": 1
+    },
+    {
+      "p": 787,
+      "g_F": 308505,
+      "g_H": 242792649,
+      "g_D": 51221,
+      "g_B": 102835,
+      "g_U": 80930359,
+      "g_Z": 40464983,
+      "cusp_ramified_residue_degrees": [
+        393
+      ],
+      "geometric_cusps": 309685,
+      "rational_cusps": 1
+    },
+    {
+      "p": 797,
+      "g_F": 316410,
+      "g_H": 252177974,
+      "g_D": 52536,
+      "g_B": 105470,
+      "g_U": 84058794,
+      "g_Z": 42029198,
+      "cusp_ramified_residue_degrees": [
+        199,
+        199
+      ],
+      "geometric_cusps": 317605,
+      "rational_cusps": 1
+    },
+    {
+      "p": 809,
+      "g_F": 326028,
+      "g_H": 263755844,
+      "g_D": 54136,
+      "g_B": 108676,
+      "g_U": 87918076,
+      "g_Z": 43958836,
+      "cusp_ramified_residue_degrees": [
+        202,
+        202
+      ],
+      "geometric_cusps": 327241,
+      "rational_cusps": 1
+    },
+    {
+      "p": 811,
+      "g_F": 327645,
+      "g_H": 265719285,
+      "g_D": 54405,
+      "g_B": 109215,
+      "g_U": 88572555,
+      "g_Z": 44286075,
+      "cusp_ramified_residue_degrees": [
+        405
+      ],
+      "geometric_cusps": 328861,
+      "rational_cusps": 1
+    },
+    {
+      "p": 821,
+      "g_F": 335790,
+      "g_H": 275682770,
+      "g_D": 55760,
+      "g_B": 111930,
+      "g_U": 91893710,
+      "g_Z": 45946650,
+      "cusp_ramified_residue_degrees": [
+        205,
+        205
+      ],
+      "geometric_cusps": 337021,
+      "rational_cusps": 1
+    },
+    {
+      "p": 823,
+      "g_F": 337431,
+      "g_H": 277704891,
+      "g_D": 56033,
+      "g_B": 112477,
+      "g_U": 92567749,
+      "g_Z": 46283669,
+      "cusp_ramified_residue_degrees": [
+        411
+      ],
+      "geometric_cusps": 338665,
+      "rational_cusps": 1
+    },
+    {
+      "p": 827,
+      "g_F": 340725,
+      "g_H": 281778749,
+      "g_D": 56581,
+      "g_B": 113575,
+      "g_U": 93925699,
+      "g_Z": 46962643,
+      "cusp_ramified_residue_degrees": [
+        413
+      ],
+      "geometric_cusps": 341965,
+      "rational_cusps": 1
+    },
+    {
+      "p": 829,
+      "g_F": 342378,
+      "g_H": 283830534,
+      "g_D": 56856,
+      "g_B": 114126,
+      "g_U": 94609626,
+      "g_Z": 47304606,
+      "cusp_ramified_residue_degrees": [
+        207,
+        207
+      ],
+      "geometric_cusps": 343621,
+      "rational_cusps": 1
+    },
+    {
+      "p": 839,
+      "g_F": 350703,
+      "g_H": 294238979,
+      "g_D": 58241,
+      "g_B": 116901,
+      "g_U": 98079101,
+      "g_Z": 49039341,
+      "cusp_ramified_residue_degrees": [
+        419
+      ],
+      "geometric_cusps": 351961,
+      "rational_cusps": 1
+    },
+    {
+      "p": 853,
+      "g_F": 362526,
+      "g_H": 309233826,
+      "g_D": 60208,
+      "g_B": 120842,
+      "g_U": 103077374,
+      "g_Z": 51538474,
+      "cusp_ramified_residue_degrees": [
+        213,
+        213
+      ],
+      "geometric_cusps": 363805,
+      "rational_cusps": 1
+    },
+    {
+      "p": 857,
+      "g_F": 365940,
+      "g_H": 313609724,
+      "g_D": 60776,
+      "g_B": 121980,
+      "g_U": 104536004,
+      "g_Z": 52267788,
+      "cusp_ramified_residue_degrees": [
+        214,
+        214
+      ],
+      "geometric_cusps": 367225,
+      "rational_cusps": 1
+    },
+    {
+      "p": 859,
+      "g_F": 367653,
+      "g_H": 315813069,
+      "g_D": 61061,
+      "g_B": 122551,
+      "g_U": 105270451,
+      "g_Z": 52635011,
+      "cusp_ramified_residue_degrees": [
+        429
+      ],
+      "geometric_cusps": 368941,
+      "rational_cusps": 1
+    },
+    {
+      "p": 863,
+      "g_F": 371091,
+      "g_H": 320250671,
+      "g_D": 61633,
+      "g_B": 123697,
+      "g_U": 106749649,
+      "g_Z": 53374609,
+      "cusp_ramified_residue_degrees": [
+        431
+      ],
+      "geometric_cusps": 372385,
+      "rational_cusps": 1
+    },
+    {
+      "p": 877,
+      "g_F": 383250,
+      "g_H": 336109374,
+      "g_D": 63656,
+      "g_B": 127750,
+      "g_U": 112035874,
+      "g_Z": 56017718,
+      "cusp_ramified_residue_degrees": [
+        219,
+        219
+      ],
+      "geometric_cusps": 384565,
+      "rational_cusps": 1
+    },
+    {
+      "p": 881,
+      "g_F": 386760,
+      "g_H": 340734680,
+      "g_D": 64240,
+      "g_B": 128920,
+      "g_U": 113577640,
+      "g_Z": 56788600,
+      "cusp_ramified_residue_degrees": [
+        220,
+        220
+      ],
+      "geometric_cusps": 388081,
+      "rational_cusps": 1
+    },
+    {
+      "p": 883,
+      "g_F": 388521,
+      "g_H": 343063161,
+      "g_D": 64533,
+      "g_B": 129507,
+      "g_U": 114353799,
+      "g_Z": 57176679,
+      "cusp_ramified_residue_degrees": [
+        441
+      ],
+      "geometric_cusps": 389845,
+      "rational_cusps": 1
+    },
+    {
+      "p": 887,
+      "g_F": 392055,
+      "g_H": 347751899,
+      "g_D": 65121,
+      "g_B": 130685,
+      "g_U": 115916709,
+      "g_Z": 57958133,
+      "cusp_ramified_residue_degrees": [
+        443
+      ],
+      "geometric_cusps": 393385,
+      "rational_cusps": 1
+    },
+    {
+      "p": 907,
+      "g_F": 409965,
+      "g_H": 371837349,
+      "g_D": 68101,
+      "g_B": 136655,
+      "g_U": 123945179,
+      "g_Z": 61972363,
+      "cusp_ramified_residue_degrees": [
+        453
+      ],
+      "geometric_cusps": 411325,
+      "rational_cusps": 1
+    },
+    {
+      "p": 911,
+      "g_F": 413595,
+      "g_H": 376784135,
+      "g_D": 68705,
+      "g_B": 137865,
+      "g_U": 125594105,
+      "g_Z": 62796825,
+      "cusp_ramified_residue_degrees": [
+        455
+      ],
+      "geometric_cusps": 414961,
+      "rational_cusps": 1
+    },
+    {
+      "p": 919,
+      "g_F": 420903,
+      "g_H": 386808939,
+      "g_D": 69921,
+      "g_B": 140301,
+      "g_U": 128935701,
+      "g_Z": 64467621,
+      "cusp_ramified_residue_degrees": [
+        459
+      ],
+      "geometric_cusps": 422281,
+      "rational_cusps": 1
+    },
+    {
+      "p": 929,
+      "g_F": 430128,
+      "g_H": 399587984,
+      "g_D": 71456,
+      "g_B": 143376,
+      "g_U": 133195376,
+      "g_Z": 66597456,
+      "cusp_ramified_residue_degrees": [
+        232,
+        232
+      ],
+      "geometric_cusps": 431521,
+      "rational_cusps": 1
+    },
+    {
+      "p": 937,
+      "g_F": 437580,
+      "g_H": 410011524,
+      "g_D": 72696,
+      "g_B": 145860,
+      "g_U": 136669884,
+      "g_Z": 68334708,
+      "cusp_ramified_residue_degrees": [
+        234,
+        234
+      ],
+      "geometric_cusps": 438985,
+      "rational_cusps": 1
+    },
+    {
+      "p": 941,
+      "g_F": 441330,
+      "g_H": 415290590,
+      "g_D": 73320,
+      "g_B": 147110,
+      "g_U": 138429570,
+      "g_Z": 69214550,
+      "cusp_ramified_residue_degrees": [
+        235,
+        235
+      ],
+      "geometric_cusps": 442741,
+      "rational_cusps": 1
+    },
+    {
+      "p": 947,
+      "g_F": 446985,
+      "g_H": 423293849,
+      "g_D": 74261,
+      "g_B": 148995,
+      "g_U": 141097319,
+      "g_Z": 70548423,
+      "cusp_ramified_residue_degrees": [
+        473
+      ],
+      "geometric_cusps": 448405,
+      "rational_cusps": 1
+    },
+    {
+      "p": 953,
+      "g_F": 452676,
+      "g_H": 431399276,
+      "g_D": 75208,
+      "g_B": 150892,
+      "g_U": 143799124,
+      "g_Z": 71899324,
+      "cusp_ramified_residue_degrees": [
+        238,
+        238
+      ],
+      "geometric_cusps": 454105,
+      "rational_cusps": 1
+    },
+    {
+      "p": 967,
+      "g_F": 466095,
+      "g_H": 450712899,
+      "g_D": 77441,
+      "g_B": 155365,
+      "g_U": 150236989,
+      "g_Z": 75118253,
+      "cusp_ramified_residue_degrees": [
+        483
+      ],
+      "geometric_cusps": 467545,
+      "rational_cusps": 1
+    },
+    {
+      "p": 971,
+      "g_F": 469965,
+      "g_H": 456335045,
+      "g_D": 78085,
+      "g_B": 156655,
+      "g_U": 152111035,
+      "g_Z": 76055275,
+      "cusp_ramified_residue_degrees": [
+        485
+      ],
+      "geometric_cusps": 471421,
+      "rational_cusps": 1
+    },
+    {
+      "p": 977,
+      "g_F": 475800,
+      "g_H": 464855624,
+      "g_D": 79056,
+      "g_B": 158600,
+      "g_U": 154951224,
+      "g_Z": 77475368,
+      "cusp_ramified_residue_degrees": [
+        244,
+        244
+      ],
+      "geometric_cusps": 477265,
+      "rational_cusps": 1
+    },
+    {
+      "p": 983,
+      "g_F": 481671,
+      "g_H": 473481611,
+      "g_D": 80033,
+      "g_B": 160557,
+      "g_U": 157826549,
+      "g_Z": 78913029,
+      "cusp_ramified_residue_degrees": [
+        491
+      ],
+      "geometric_cusps": 483145,
+      "rational_cusps": 1
+    },
+    {
+      "p": 991,
+      "g_F": 489555,
+      "g_H": 485148015,
+      "g_D": 81345,
+      "g_B": 163185,
+      "g_U": 161715345,
+      "g_Z": 80857425,
+      "cusp_ramified_residue_degrees": [
+        495
+      ],
+      "geometric_cusps": 491041,
+      "rational_cusps": 1
+    },
+    {
+      "p": 997,
+      "g_F": 495510,
+      "g_H": 494022474,
+      "g_D": 82336,
+      "g_B": 165170,
+      "g_U": 164673494,
+      "g_Z": 82336498,
+      "cusp_ramified_residue_degrees": [
+        249,
+        249
+      ],
+      "geometric_cusps": 497005,
+      "rational_cusps": 1
+    }
+  ],
+  "Z5_point_counts": [
+    {
+      "ell": 11,
+      "degree": 1,
+      "q": 11,
+      "N_Z": 18,
+      "N_U": 25,
+      "N_B_direct_hyperelliptic": 13,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 0,
+        "transposition": 4,
+        "irreducible": 4,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 0,
+        "irreducible_pass": 0
+      }
+    },
+    {
+      "ell": 11,
+      "degree": 2,
+      "q": 121,
+      "N_Z": 148,
+      "N_U": 155,
+      "N_B_direct_hyperelliptic": 103,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 8,
+        "transposition": 70,
+        "irreducible": 40,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 8,
+        "irreducible_pass": 4
+      }
+    },
+    {
+      "ell": 31,
+      "degree": 1,
+      "q": 31,
+      "N_Z": 33,
+      "N_U": 45,
+      "N_B_direct_hyperelliptic": 43,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 8,
+        "transposition": 10,
+        "irreducible": 10,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 0,
+        "irreducible_pass": 2
+      }
+    },
+    {
+      "ell": 31,
+      "degree": 2,
+      "q": 961,
+      "N_Z": 1023,
+      "N_U": 1085,
+      "N_B_direct_hyperelliptic": 963,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 158,
+        "transposition": 480,
+        "irreducible": 320,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 50,
+        "irreducible_pass": 56
+      }
+    },
+    {
+      "ell": 41,
+      "degree": 1,
+      "q": 41,
+      "N_Z": 48,
+      "N_U": 45,
+      "N_B_direct_hyperelliptic": 33,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 0,
+        "transposition": 24,
+        "irreducible": 14,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 0,
+        "irreducible_pass": 2
+      }
+    },
+    {
+      "ell": 41,
+      "degree": 2,
+      "q": 1681,
+      "N_Z": 1828,
+      "N_U": 2035,
+      "N_B_direct_hyperelliptic": 1743,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 308,
+        "transposition": 810,
+        "irreducible": 560,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 108,
+        "irreducible_pass": 92
+      }
+    },
+    {
+      "ell": 61,
+      "degree": 1,
+      "q": 61,
+      "N_Z": 63,
+      "N_U": 65,
+      "N_B_direct_hyperelliptic": 63,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 8,
+        "transposition": 30,
+        "irreducible": 20,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 0,
+        "irreducible_pass": 4
+      }
+    },
+    {
+      "ell": 61,
+      "degree": 2,
+      "q": 3721,
+      "N_Z": 3903,
+      "N_U": 4265,
+      "N_B_direct_hyperelliptic": 3903,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 708,
+        "transposition": 1770,
+        "irreducible": 1240,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 200,
+        "irreducible_pass": 224
+      }
+    },
+    {
+      "ell": 71,
+      "degree": 1,
+      "q": 71,
+      "N_Z": 78,
+      "N_U": 65,
+      "N_B_direct_hyperelliptic": 53,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 0,
+        "transposition": 44,
+        "irreducible": 24,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 0,
+        "irreducible_pass": 4
+      }
+    },
+    {
+      "ell": 71,
+      "degree": 2,
+      "q": 5041,
+      "N_Z": 5308,
+      "N_U": 5615,
+      "N_B_direct_hyperelliptic": 5083,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 858,
+        "transposition": 2500,
+        "irreducible": 1680,
+        "repeated": 0,
+        "finite_cusp": 2,
+        "split_pass": 258,
+        "irreducible_pass": 300
+      }
+    },
+    {
+      "ell": 151,
+      "degree": 1,
+      "q": 151,
+      "N_Z": 183,
+      "N_U": 210,
+      "N_B_direct_hyperelliptic": 148,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 18,
+        "transposition": 75,
+        "irreducible": 50,
+        "repeated": 5,
+        "finite_cusp": 2,
+        "split_pass": 10,
+        "irreducible_pass": 6
+      }
+    },
+    {
+      "ell": 151,
+      "degree": 2,
+      "q": 22801,
+      "N_Z": 22863,
+      "N_U": 22520,
+      "N_B_direct_hyperelliptic": 22398,
+      "dihedral_point_count_identity_checked": true,
+      "finite_fibre_types": {
+        "split": 3593,
+        "transposition": 11600,
+        "irreducible": 7600,
+        "repeated": 5,
+        "finite_cusp": 2,
+        "split_pass": 735,
+        "irreducible_pass": 1512
+      }
+    }
+  ],
+  "Jac_Z5_orders": [
+    {
+      "ell": 11,
+      "Jac_Z5_order": 225
+    },
+    {
+      "ell": 31,
+      "Jac_Z5_order": 1025
+    },
+    {
+      "ell": 41,
+      "Jac_Z5_order": 2025
+    },
+    {
+      "ell": 61,
+      "Jac_Z5_order": 3875
+    },
+    {
+      "ell": 71,
+      "Jac_Z5_order": 5625
+    },
+    {
+      "ell": 151,
+      "Jac_Z5_order": 28025
+    }
+  ],
+  "Jac_Z5_torsion_gcd_bound": 25,
+  "B5_exact_hyperelliptic_discriminant": "500000000",
+  "isogeny_field_is_K_not_asserted_Q": true,
+  "Mordell_Weil_rank_computed": false,
+  "Jac_Z5_torsion_order_proved_equal_25": false,
+  "all_rational_points_computed": false,
+  "full_FLT_proved": false,
+  "new_continuous_exponent_range": false,
+  "source_sha256": {
+    "SYMMETRIC_HEISENBERG_QUOTIENT.md": "b7a1a084b808aef17aa9998a9475af422938eeeaef0a9f3c3e9ef7c5fee81b6f",
+    "verify_symmetric_heisenberg_quotient.py": "f53fea0c8a9e6e4129d8356f288f36162b8721ea88ac1a2f1f01a5e4d8b24876",
+    "symmetric_heisenberg_quotient_59.json": "822ca2ce57117ca9cd4b2e43d0441b8ea13cf111e9ffcbfe03690d3a866ccb7a",
+    "ODD_REGULAR_HEISENBERG_LIFT.md": "f3ca09f8f2fcf2125994204aac0f9a71fc835bd6042388162a907fd5fd441db8",
+    "verify_odd_regular_heisenberg_lift.py": "2d8755c83403c1103e6d1cd442e8d98838ea2d42fd8916f516809b10ead7ceea",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_all_case_regular_twists.py": "a4f0283cbb3f3688377d2d1914f2ca09490df4f2baf5f34472918658b3692b9e",
+    "SYMMETRIC_PRODUCT_CHARACTER_COVER.md": "6fc532b8445a40821ca67f0075f26607c04c050b410cef4000e5f75f66299e2d"
+  }
+}

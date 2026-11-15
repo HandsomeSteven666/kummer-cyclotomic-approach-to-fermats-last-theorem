@@ -1,0 +1,82 @@
+{
+  "p": 7,
+  "auxiliary_prime": 29,
+  "zeta_residue_at_base_prime": 7,
+  "pi_coefficients": [
+    "-1",
+    "-1",
+    "-1",
+    "-1",
+    "1"
+  ],
+  "norm_pi": 29,
+  "integer_projection_weights": [
+    6,
+    5,
+    3,
+    3,
+    5,
+    6
+  ],
+  "P_coefficients": [
+    "32705649",
+    "0",
+    "19852646",
+    "2682790",
+    "2682790",
+    "19852646"
+  ],
+  "Xi_eta_exponents": [
+    -2,
+    -4,
+    -8
+  ],
+  "local_normalization_exponent": 3,
+  "alpha_coefficients": [
+    "658483291096449249",
+    "0",
+    "-1479598524482473010",
+    "-2666144415106126962",
+    "-2666144415106126962",
+    "-1479598524482473010"
+  ],
+  "alpha_norm": "88540901833145211536614766025207452637361",
+  "actual_auxiliary_valuations": [
+    6,
+    3,
+    5,
+    5,
+    3,
+    6
+  ],
+  "lambda_valuation_alpha_minus_4_pow_7": 8,
+  "local_root_formula": "4*exp(log(alpha/4^7)/7) in Q_7(zeta_7)",
+  "global_seventh_root_exists": false,
+  "sigma_generator": 3,
+  "root_lift_power": 2,
+  "root_lift_constant_H": [
+    "3631/29",
+    "0",
+    "-2004/29",
+    "2510/29",
+    "2510/29",
+    "-2004/29"
+  ],
+  "integer_projection_correction_exponents": [
+    -1,
+    -1,
+    0,
+    0,
+    -1,
+    -1
+  ],
+  "Galois_lift_order_verified": 6,
+  "deck_character_multiplier": 5,
+  "only_relative_finite_ramification_rational_prime": 29,
+  "tame_conductor_exponent_one_follows_from_nonzero_valuations": true,
+  "class_number_one_Minkowski_rational_upper_bound": "31360/6561",
+  "original_everywhere_unramified_radical_dimension": 0,
+  "marked_auxiliary_character_two_radical_dimension": 1,
+  "full_ray_class_group_computed": false,
+  "Fermat_point_constructed": false
+}

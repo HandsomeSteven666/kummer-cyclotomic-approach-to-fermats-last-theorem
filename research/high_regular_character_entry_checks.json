@@ -1,0 +1,337 @@
+{
+  "polynomial_degree_controls": {
+    "high_coefficient_kernel_eliminations": 204,
+    "models_with_more_than_ten_allowed_even_weights": 236,
+    "dense_synthetic_examples_not_asserted_actual_Bernoulli_spectra": [
+      {
+        "p": 29,
+        "E": [
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24
+        ],
+        "M": 24
+      },
+      {
+        "p": 29,
+        "E": [
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24
+        ],
+        "M": 24
+      },
+      {
+        "p": 29,
+        "E": [
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24
+        ],
+        "M": 24
+      },
+      {
+        "p": 31,
+        "E": [
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26
+        ],
+        "M": 26
+      }
+    ]
+  },
+  "finite_function_coefficient_identities": [
+    {
+      "p": 7,
+      "ell": 43,
+      "e": 6,
+      "xi": 21,
+      "rho": 6,
+      "all_finite_function_relations_checked": true,
+      "V_top": 5,
+      "F_1_top": 5,
+      "H_top": 4,
+      "even_character_coefficients_checked": 2
+    },
+    {
+      "p": 13,
+      "ell": 79,
+      "e": 6,
+      "xi": 64,
+      "rho": 23,
+      "all_finite_function_relations_checked": true,
+      "V_top": 4,
+      "F_1_top": 10,
+      "H_top": 10,
+      "even_character_coefficients_checked": 5
+    },
+    {
+      "p": 19,
+      "ell": 229,
+      "e": 12,
+      "xi": 203,
+      "rho": 94,
+      "all_finite_function_relations_checked": true,
+      "V_top": 15,
+      "F_1_top": 3,
+      "H_top": 5,
+      "even_character_coefficients_checked": 8
+    },
+    {
+      "p": 59,
+      "ell": 709,
+      "e": 12,
+      "xi": 551,
+      "rho": 227,
+      "all_finite_function_relations_checked": true,
+      "V_top": 32,
+      "F_1_top": 35,
+      "H_top": 50,
+      "even_character_coefficients_checked": 28
+    }
+  ],
+  "exact_reduced_resultants": [
+    {
+      "e": 2,
+      "degree": 1,
+      "resultant": -1,
+      "prime_factors": {}
+    },
+    {
+      "e": 4,
+      "degree": 3,
+      "resultant": -5,
+      "prime_factors": {
+        "5": 1
+      }
+    },
+    {
+      "e": 6,
+      "degree": 3,
+      "resultant": -28,
+      "prime_factors": {
+        "2": 2,
+        "7": 1
+      }
+    },
+    {
+      "e": 8,
+      "degree": 7,
+      "resultant": -61965,
+      "prime_factors": {
+        "3": 6,
+        "5": 1,
+        "17": 1
+      }
+    },
+    {
+      "e": 10,
+      "degree": 9,
+      "resultant": -604102301,
+      "prime_factors": {
+        "11": 7,
+        "31": 1
+      }
+    },
+    {
+      "e": 12,
+      "degree": 9,
+      "resultant": -2248906849280,
+      "prime_factors": {
+        "2": 10,
+        "5": 1,
+        "7": 1,
+        "13": 7
+      }
+    },
+    {
+      "e": 18,
+      "degree": 15,
+      "resultant": -4340895596926694391602107736890812,
+      "prime_factors": {
+        "2": 2,
+        "3": 9,
+        "7": 1,
+        "19": 13,
+        "37": 6,
+        "73": 1
+      }
+    },
+    {
+      "e": 24,
+      "degree": 21,
+      "resultant": -135101591427077193255060020160308727163429416960000000000000000000,
+      "prime_factors": {
+        "2": 30,
+        "3": 30,
+        "5": 19,
+        "7": 7,
+        "13": 7,
+        "17": 1,
+        "73": 6,
+        "241": 1
+      }
+    }
+  ],
+  "finite_Wendt_window": {
+    "threshold": "ell >= ((p-1)*(p-2)+8)^2",
+    "exceptional_source_points_upper_bound": "4*p^2+3*p",
+    "strict_excess_at_threshold": "4*p^2-27*p+81",
+    "quadratic_strict_excess_positive_for_all_real_p": true
+  },
+  "complete_two_gap_Wendt_intersection_59": {
+    "p": 59,
+    "Hasse_Weil_cutoff": 10982596,
+    "all_even_progression_candidates_checked": 93072,
+    "independently_certified_progression_primes": 12436,
+    "first_prime": 709,
+    "last_prime": 10982497,
+    "prime_list_sha256": "859b65d3ca678c0cb002e8f868fb76bf2cbd82097ede4326ab541fe0297de6bb",
+    "common_zero_filter_survivors": {
+      "48": 195,
+      "54": 4,
+      "56": 1
+    },
+    "double_formula_symbol_evaluations": 12635,
+    "three_common_zero_survivors": [
+      {
+        "ell": 5055593,
+        "xi": 1475776,
+        "actual_D_by_weight": {
+          "44": 36,
+          "46": 0,
+          "48": 0,
+          "50": 54,
+          "52": 28,
+          "54": 0,
+          "56": 0
+        },
+        "failed_zero_weights_by_pattern": [
+          {
+            "L": 44,
+            "S": 50,
+            "nonzero_required_zero_weights": [
+              52
+            ]
+          },
+          {
+            "L": 44,
+            "S": 52,
+            "nonzero_required_zero_weights": [
+              50
+            ]
+          },
+          {
+            "L": 46,
+            "S": 52,
+            "nonzero_required_zero_weights": [
+              50
+            ]
+          }
+        ],
+        "nonexceptional_Wendt_common_root_witness": {
+          "a": 1110,
+          "b": 5054484,
+          "a_plus_b": 1,
+          "ab": 3824603
+        }
+      }
+    ],
+    "full_two_gap_zero_pattern_survivors": [],
+    "all_eligible_detecting_two_gap_patterns": [
+      {
+        "L": 44,
+        "S": 50,
+        "zero_weights": [
+          46,
+          48,
+          52,
+          54,
+          56
+        ]
+      },
+      {
+        "L": 44,
+        "S": 52,
+        "zero_weights": [
+          46,
+          48,
+          50,
+          54,
+          56
+        ]
+      },
+      {
+        "L": 46,
+        "S": 52,
+        "zero_weights": [
+          48,
+          50,
+          54,
+          56
+        ]
+      }
+    ],
+    "no_prime_satisfies_two_gap_detection_pattern_and_reduced_Wendt_condition": true,
+    "all_larger_primes_fail_reduced_Wendt_by_Hasse_Weil": true,
+    "other_auxiliary_patterns_or_other_proofs_excluded": false
+  },
+  "high_weight_census": {
+    "source": "Fresh Bernoulli census of the two-gap certificate; not recomputed in this subcheck.",
+    "two_gap_families": 493,
+    "multiplier_exceptions": [],
+    "actual_boundary_16843_indices": [
+      16840
+    ],
+    "highest_irregular_boundary_16843_not_covered_by_high_weight_theorem": true
+  },
+  "universal_auxiliary_prime_intersection_exists": false,
+  "uniform_second_case_proof_completed": false,
+  "full_FLT_proved": false,
+  "new_continuous_exponent_range": false,
+  "source_sha256": {
+    "HIGH_REGULAR_CHARACTER_INTEGER_ENTRY.md": "3d27363b901480fcb1a1e00746f029877813521be7897d50d3f4c455f20fc9fe",
+    "verify_high_regular_character_entry.py": "62e5d6fffbcee096d9516eb689c4d4e8a094b62da32ff33df259f09691614e64",
+    "SECOND_CASE_WENDT_TRANSLATION.md": "f8c58c4cb98be4a17600d5edbffa50f2368718a2246d492bc3725d0db7ac40fc",
+    "SECOND_CASE_REDUCED_WENDT_SEED.md": "96361bd77d460b7f80ff84bc39f0f713420cb19eda9fd9c15e358075d2069f6e",
+    "THREE_PENCIL_REGULAR_CHARACTER_COVERS.md": "f206a98fa1a5a291486c05990475a23b128b33d6c0147ad3e6295c3cc7523e1c",
+    "SECOND_CASE_TWO_GAP_VANDERMONDE_RETENTION.md": "7d7dd804941909667682150887fccdbf3e366a5b8ef4d11497fee8cc03cdc7c6",
+    "second_case_two_gap_vandermonde_checks.json": "45091ce0d7dc6126205b5052a3f3df87c4d87942fadca52325326d7d698f72fd",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}
