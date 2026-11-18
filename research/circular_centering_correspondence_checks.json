@@ -1,0 +1,1514 @@
+{
+  "symbolic_identities": {
+    "quadratic_norm_triangle_exact": true,
+    "Q4": "12*(i - j)*(i + j)*(s - t)*(s + t)",
+    "T4": "12*(-i + s)*(i + s)*(-j + t)*(j + t)",
+    "weight_4_6_determinant": "0",
+    "weight_4_8_determinant": "1008*(-i + s)*(-i + t)*(i - j)*(i + j)*(i + s)*(i + t)*(-j + s)*(-j + t)*(j + s)*(j + t)*(s - t)*(s + t)"
+  },
+  "actual_circle_cross_ratios": [
+    {
+      "p": 11,
+      "exact_four_point_circle_identities": 15
+    },
+    {
+      "p": 13,
+      "exact_four_point_circle_identities": 35
+    },
+    {
+      "p": 17,
+      "exact_four_point_circle_identities": 126
+    },
+    {
+      "p": 37,
+      "exact_four_point_circle_identities": 14
+    }
+  ],
+  "actual_four_point_local_logs": {
+    "records": [
+      {
+        "p": 11,
+        "all_unordered_four_square_sets": 15,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 13,
+        "all_unordered_four_square_sets": 35,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 17,
+        "all_unordered_four_square_sets": 126,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 19,
+        "all_unordered_four_square_sets": 210,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 23,
+        "all_unordered_four_square_sets": 495,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 29,
+        "all_unordered_four_square_sets": 1365,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 37,
+        "all_unordered_four_square_sets": 3876,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 43,
+        "all_unordered_four_square_sets": 7315,
+        "all_actual_local_ranks_two": true
+      },
+      {
+        "p": 59,
+        "all_unordered_four_square_sets": 27405,
+        "all_actual_local_ranks_two": true
+      }
+    ],
+    "four_square_sets_checked": 40842,
+    "actual_37_centered_witnesses": [
+      {
+        "p": 37,
+        "i": 1,
+        "j": 2,
+        "s": 0,
+        "t": 3,
+        "finite_log_rows_weights_4_8": [
+          [
+            20,
+            10
+          ],
+          [
+            26,
+            0
+          ]
+        ],
+        "determinant": 36
+      },
+      {
+        "p": 37,
+        "i": 1,
+        "j": 2,
+        "s": 4,
+        "t": 3,
+        "finite_log_rows_weights_4_8": [
+          [
+            5,
+            35
+          ],
+          [
+            23,
+            20
+          ]
+        ],
+        "determinant": 35
+      },
+      {
+        "p": 37,
+        "i": 1,
+        "j": 2,
+        "s": 5,
+        "t": 3,
+        "finite_log_rows_weights_4_8": [
+          [
+            22,
+            19
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "determinant": 2
+      }
+    ]
+  },
+  "all_branch_depths": {
+    "records": [
+      {
+        "p": 11,
+        "D": 13,
+        "source_pth_power_depth": 23,
+        "target_pth_power_cusp_depth": 12,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 5,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              12,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              12
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              12,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              12,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              12
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              12,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      },
+      {
+        "p": 11,
+        "D": 56,
+        "source_pth_power_depth": 66,
+        "target_pth_power_cusp_depth": 55,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 5,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              55,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              55,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              55,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              55
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              55,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      },
+      {
+        "p": 13,
+        "D": 15,
+        "source_pth_power_depth": 27,
+        "target_pth_power_cusp_depth": 14,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 7,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              14,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              14,
+              0
+            ]
+          },
+          {
+            "s": 11,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "s": 12,
+            "pth_power_normalized_coordinate_valuations": [
+              14,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      },
+      {
+        "p": 13,
+        "D": 66,
+        "source_pth_power_depth": 78,
+        "target_pth_power_cusp_depth": 65,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 7,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              65,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              65
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              65,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              65,
+              0
+            ]
+          },
+          {
+            "s": 11,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              65
+            ]
+          },
+          {
+            "s": 12,
+            "pth_power_normalized_coordinate_valuations": [
+              65,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      },
+      {
+        "p": 37,
+        "D": 39,
+        "source_pth_power_depth": 75,
+        "target_pth_power_cusp_depth": 38,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 31,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              38,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              38
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              38,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 11,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 12,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 13,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 14,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 15,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 16,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 17,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 18,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 19,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 20,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 21,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 22,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 23,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 24,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 25,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 26,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 27,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 28,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 29,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 30,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 31,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 32,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 33,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 34,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              38,
+              0
+            ]
+          },
+          {
+            "s": 35,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              38
+            ]
+          },
+          {
+            "s": 36,
+            "pth_power_normalized_coordinate_valuations": [
+              38,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      },
+      {
+        "p": 37,
+        "D": 186,
+        "source_pth_power_depth": 222,
+        "target_pth_power_cusp_depth": 185,
+        "cuspidal_branches": 6,
+        "ordinary_branches": 31,
+        "branches": [
+          {
+            "s": 0,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 1,
+            "pth_power_normalized_coordinate_valuations": [
+              185,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 2,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              185
+            ]
+          },
+          {
+            "s": 3,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              185,
+              0
+            ]
+          },
+          {
+            "s": 4,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 5,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 6,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 7,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 8,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 9,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 10,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 11,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 12,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 13,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 14,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 15,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 16,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 17,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 18,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 19,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 20,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 21,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 22,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 23,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 24,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 25,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 26,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 27,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 28,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 29,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 30,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 31,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 32,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 33,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": 34,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              185,
+              0
+            ]
+          },
+          {
+            "s": 35,
+            "pth_power_normalized_coordinate_valuations": [
+              0,
+              0,
+              185
+            ]
+          },
+          {
+            "s": 36,
+            "pth_power_normalized_coordinate_valuations": [
+              185,
+              0,
+              0
+            ]
+          }
+        ],
+        "constructed_a_is_not_claimed_a_legal_Fermat_state": true
+      }
+    ],
+    "exact_cyclotomic_branches_checked": 122
+  },
+  "outside_p_support_transport": [
+    {
+      "p": 11,
+      "ell": 23,
+      "all_affine_residues": 23,
+      "retained_labels": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "infinity_deleted": true,
+      "three_depth_lifts_checked": 33
+    },
+    {
+      "p": 13,
+      "ell": 53,
+      "all_affine_residues": 53,
+      "retained_labels": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "infinity_deleted": true,
+      "three_depth_lifts_checked": 39
+    },
+    {
+      "p": 17,
+      "ell": 103,
+      "all_affine_residues": 103,
+      "retained_labels": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        16
+      ],
+      "infinity_deleted": true,
+      "three_depth_lifts_checked": 51
+    },
+    {
+      "p": 37,
+      "ell": 149,
+      "all_affine_residues": 149,
+      "retained_labels": [
+        1,
+        2,
+        3,
+        34,
+        35,
+        36
+      ],
+      "infinity_deleted": true,
+      "three_depth_lifts_checked": 111
+    },
+    {
+      "p": 59,
+      "ell": 709,
+      "all_affine_residues": 709,
+      "retained_labels": [
+        1,
+        2,
+        3,
+        56,
+        57,
+        58
+      ],
+      "infinity_deleted": true,
+      "three_depth_lifts_checked": 177
+    }
+  ],
+  "non_well_ordered_actual_fermat_support_family": {
+    "direct_discriminant_checks": [
+      {
+        "degree": 3,
+        "absolute_discriminant": "108",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 5,
+        "absolute_discriminant": "50000",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 7,
+        "absolute_discriminant": "52706752",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 9,
+        "absolute_discriminant": "99179645184",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 11,
+        "absolute_discriminant": "292159150705664",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 25,
+        "absolute_discriminant": "1490116119384765625000000000000000000000000",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 27,
+        "absolute_discriminant": "29757847893499620650320371499270765951731105792",
+        "norm_of_a_minus_one_absolute": 1
+      },
+      {
+        "degree": 49,
+        "absolute_discriminant": "18580085718730462511090509257815491294459418117864066480359674181960545322983738374331607803756544",
+        "norm_of_a_minus_one_absolute": 1
+      }
+    ],
+    "actual_point_family": [
+      {
+        "p": 7,
+        "n": 0,
+        "degree_of_a_by_Eisenstein": 1,
+        "normalized_B_over_log_2": "1/7",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          7
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "degree_of_a_by_Eisenstein": 7,
+        "normalized_B_over_log_2": "1/49",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          7
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 7,
+        "n": 2,
+        "degree_of_a_by_Eisenstein": 49,
+        "normalized_B_over_log_2": "1/343",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          7
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 7,
+        "n": 3,
+        "degree_of_a_by_Eisenstein": 343,
+        "normalized_B_over_log_2": "1/2401",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          7
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "degree_of_a_by_Eisenstein": 1,
+        "normalized_B_over_log_2": "1/11",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          11
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "degree_of_a_by_Eisenstein": 11,
+        "normalized_B_over_log_2": "1/121",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          11
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 11,
+        "n": 2,
+        "degree_of_a_by_Eisenstein": 121,
+        "normalized_B_over_log_2": "1/1331",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          11
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 11,
+        "n": 3,
+        "degree_of_a_by_Eisenstein": 1331,
+        "normalized_B_over_log_2": "1/14641",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          11
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 37,
+        "n": 0,
+        "degree_of_a_by_Eisenstein": 1,
+        "normalized_B_over_log_2": "1/37",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          37
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 37,
+        "n": 1,
+        "degree_of_a_by_Eisenstein": 37,
+        "normalized_B_over_log_2": "1/1369",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          37
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 37,
+        "n": 2,
+        "degree_of_a_by_Eisenstein": 1369,
+        "normalized_B_over_log_2": "1/50653",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          37
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 37,
+        "n": 3,
+        "degree_of_a_by_Eisenstein": 50653,
+        "normalized_B_over_log_2": "1/1874161",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          37
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 59,
+        "n": 0,
+        "degree_of_a_by_Eisenstein": 1,
+        "normalized_B_over_log_2": "1/59",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          59
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 59,
+        "n": 1,
+        "degree_of_a_by_Eisenstein": 59,
+        "normalized_B_over_log_2": "1/3481",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          59
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 59,
+        "n": 2,
+        "degree_of_a_by_Eisenstein": 3481,
+        "normalized_B_over_log_2": "1/205379",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          59
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      },
+      {
+        "p": 59,
+        "n": 3,
+        "degree_of_a_by_Eisenstein": 205379,
+        "normalized_B_over_log_2": "1/12117361",
+        "only_finite_bad_rational_prime": 2,
+        "ramification_primes_contained_in": [
+          2,
+          59
+        ],
+        "obtained_by_iterating_this_correspondence_claimed": false
+      }
+    ],
+    "all_n_norm_formula_and_no_least_positive_B_proved_in_manuscript": true
+  },
+  "geometric_correspondence_genus_formula": "(2*p-1)*(p-1)",
+  "geometric_degree_over_Fermat": 2,
+  "ordinary_branch_no_root_and_exact_group_proved_in_manuscript": true,
+  "old_norm_triangle_claimed_new": false,
+  "strict_well_ordered_global_descent_proved": false,
+  "nonempty_global_unit_locus_preservation_proved_in_manuscript": true,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "CIRCULAR_CENTERING_FERMAT_CORRESPONDENCE.md": "2567a1f9e38eee119a1aa80ea9f54ca8649c588f7e07763340c160f58f3a7aa8",
+    "verify_circular_centering_correspondence.py": "9ffeb80cce938d87f3131e37bdb05b515404d1e2fc4db803c53bcfe08443ad5f",
+    "NORM_ORBIT_NORMAL_CLOSURE_AND_MAXIMAL_CLASS.md": "c0531fa02a6a4c16a1ce64250bfab4ccdb5a3dca69b037031e4aa6e268d10fac",
+    "SECOND_STEP_NONABELIAN_OBSTRUCTION.md": "02eac9e8d9a21e4322a95505261fb1ec460428fa00b72268389595954a80e712",
+    "NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md": "4bb0ccbbd45b7fc9925f36f1f65feac6a59558269cb5253a1f1a965781b8425d",
+    "FIXED_CIRCULAR_SATURATION_AND_FIRST_SUCCESSOR.md": "1fadb36d3e024e9fdbbaa6065597a333b22042063388c7b23a73eb0f3211b68e",
+    "verify_successor_norm_wild_ramification.py": "6b0c3fe74c3b1e8c1a4e2925551fe6210db160a405df156f721362a42c34d2d3",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45"
+  }
+}

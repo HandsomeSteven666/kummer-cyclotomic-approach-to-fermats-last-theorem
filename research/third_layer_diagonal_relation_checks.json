@@ -1,0 +1,518 @@
+{
+  "scope": "Finite checks of the p>=11 actual-arithmetic theorem proved in the manuscript. No actual diagonal class computation or new FLT coverage.",
+  "exterior_and_socle_checks": {
+    "triples": 1041,
+    "records": [
+      {
+        "p": 7,
+        "triples": 6,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 4,
+        "relation_dimension": 3,
+        "relation_basis_as_coefficients_in_s": [
+          "1",
+          "s",
+          "s^2"
+        ],
+        "last_moment_certificate": null,
+        "third_layer_unique_relation_theorem_applied": false
+      },
+      {
+        "p": 11,
+        "triples": 60,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 10,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 9,
+          "leading_coefficient": 4,
+          "second_socle_layer_constraint_rank": 13
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 13,
+        "triples": 120,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 12,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 11,
+          "leading_coefficient": 12,
+          "second_socle_layer_constraint_rank": 15
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 17,
+        "triples": 336,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 16,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 15,
+          "leading_coefficient": 3,
+          "second_socle_layer_constraint_rank": 19
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 19,
+        "triples": 504,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 18,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 17,
+          "leading_coefficient": 16,
+          "second_socle_layer_constraint_rank": 21
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 23,
+        "triples": 3,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 22,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 21,
+          "leading_coefficient": 10,
+          "second_socle_layer_constraint_rank": 25
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 29,
+        "triples": 3,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 28,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 27,
+          "leading_coefficient": 18,
+          "second_socle_layer_constraint_rank": 31
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 37,
+        "triples": 3,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 36,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 35,
+          "leading_coefficient": 25,
+          "second_socle_layer_constraint_rank": 39
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 59,
+        "triples": 3,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 58,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 57,
+          "leading_coefficient": 37,
+          "second_socle_layer_constraint_rank": 61
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      },
+      {
+        "p": 101,
+        "triples": 3,
+        "epsilon_values": [
+          0,
+          1
+        ],
+        "exterior_rank": 100,
+        "relation_dimension": 1,
+        "relation_basis_as_coefficients_in_s": [
+          "1"
+        ],
+        "last_moment_certificate": {
+          "degree": 99,
+          "leading_coefficient": 3,
+          "second_socle_layer_constraint_rank": 103
+        },
+        "third_layer_unique_relation_theorem_applied": true
+      }
+    ]
+  },
+  "heisenberg_group_checks": [
+    {
+      "p": 7,
+      "explicit_group_checks": 26,
+      "commutator_is_exterior_pairing": true,
+      "diagonal_central_commutator_sum": 0,
+      "group_exponent": 7
+    },
+    {
+      "p": 11,
+      "explicit_group_checks": 26,
+      "commutator_is_exterior_pairing": true,
+      "diagonal_central_commutator_sum": 0,
+      "group_exponent": 11
+    },
+    {
+      "p": 13,
+      "explicit_group_checks": 26,
+      "commutator_is_exterior_pairing": true,
+      "diagonal_central_commutator_sum": 0,
+      "group_exponent": 13
+    },
+    {
+      "p": 19,
+      "explicit_group_checks": 26,
+      "commutator_is_exterior_pairing": true,
+      "diagonal_central_commutator_sum": 0,
+      "group_exponent": 19
+    },
+    {
+      "p": 37,
+      "explicit_group_checks": 26,
+      "commutator_is_exterior_pairing": true,
+      "diagonal_central_commutator_sum": 0,
+      "group_exponent": 37
+    }
+  ],
+  "symbolic_and_degree_consequences": {
+    "highest_coefficient_after_factoring_d_e": "-120*I + 120*T",
+    "degree_candidates_from_proved_theorem": [
+      {
+        "p": 11,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 87,
+        "third_relative_degree_exponent": 87,
+        "third_degree_over_original_base_exponent": 97,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 11,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 87,
+        "third_relative_degree_exponent": 87,
+        "third_degree_over_original_base_exponent": 98,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 11,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 87,
+        "third_relative_degree_exponent": 88,
+        "third_degree_over_original_base_exponent": 98,
+        "abelian_intersection_relative_degree": 11,
+        "maximal_original_base_abelian_field_growth_bound": 11,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 11,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 87,
+        "third_relative_degree_exponent": 88,
+        "third_degree_over_original_base_exponent": 99,
+        "abelian_intersection_relative_degree": 11,
+        "maximal_original_base_abelian_field_growth_bound": 11,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 13,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 129,
+        "third_relative_degree_exponent": 129,
+        "third_degree_over_original_base_exponent": 141,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 13,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 129,
+        "third_relative_degree_exponent": 129,
+        "third_degree_over_original_base_exponent": 142,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 13,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 129,
+        "third_relative_degree_exponent": 130,
+        "third_degree_over_original_base_exponent": 142,
+        "abelian_intersection_relative_degree": 13,
+        "maximal_original_base_abelian_field_growth_bound": 13,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 13,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 129,
+        "third_relative_degree_exponent": 130,
+        "third_degree_over_original_base_exponent": 143,
+        "abelian_intersection_relative_degree": 13,
+        "maximal_original_base_abelian_field_growth_bound": 13,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 19,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 303,
+        "third_relative_degree_exponent": 303,
+        "third_degree_over_original_base_exponent": 321,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 19,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 303,
+        "third_relative_degree_exponent": 303,
+        "third_degree_over_original_base_exponent": 322,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 19,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 303,
+        "third_relative_degree_exponent": 304,
+        "third_degree_over_original_base_exponent": 322,
+        "abelian_intersection_relative_degree": 19,
+        "maximal_original_base_abelian_field_growth_bound": 19,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 19,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 303,
+        "third_relative_degree_exponent": 304,
+        "third_degree_over_original_base_exponent": 323,
+        "abelian_intersection_relative_degree": 19,
+        "maximal_original_base_abelian_field_growth_bound": 19,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 37,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 1257,
+        "third_relative_degree_exponent": 1257,
+        "third_degree_over_original_base_exponent": 1293,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 37,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 1257,
+        "third_relative_degree_exponent": 1257,
+        "third_degree_over_original_base_exponent": 1294,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 37,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 1257,
+        "third_relative_degree_exponent": 1258,
+        "third_degree_over_original_base_exponent": 1294,
+        "abelian_intersection_relative_degree": 37,
+        "maximal_original_base_abelian_field_growth_bound": 37,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 37,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 1257,
+        "third_relative_degree_exponent": 1258,
+        "third_degree_over_original_base_exponent": 1295,
+        "abelian_intersection_relative_degree": 37,
+        "maximal_original_base_abelian_field_growth_bound": 37,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 59,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 3303,
+        "third_relative_degree_exponent": 3303,
+        "third_degree_over_original_base_exponent": 3361,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 59,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 3303,
+        "third_relative_degree_exponent": 3303,
+        "third_degree_over_original_base_exponent": 3362,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 59,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 3303,
+        "third_relative_degree_exponent": 3304,
+        "third_degree_over_original_base_exponent": 3362,
+        "abelian_intersection_relative_degree": 59,
+        "maximal_original_base_abelian_field_growth_bound": 59,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 59,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 3303,
+        "third_relative_degree_exponent": 3304,
+        "third_degree_over_original_base_exponent": 3363,
+        "abelian_intersection_relative_degree": 59,
+        "maximal_original_base_abelian_field_growth_bound": 59,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 101,
+        "epsilon": 0,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 9897,
+        "third_relative_degree_exponent": 9897,
+        "third_degree_over_original_base_exponent": 9997,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 101,
+        "epsilon": 1,
+        "eta": 0,
+        "rank_after_first_point_abelian_closure": 9897,
+        "third_relative_degree_exponent": 9897,
+        "third_degree_over_original_base_exponent": 9998,
+        "abelian_intersection_relative_degree": 1,
+        "maximal_original_base_abelian_field_growth_bound": 1,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 101,
+        "epsilon": 0,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 9897,
+        "third_relative_degree_exponent": 9898,
+        "third_degree_over_original_base_exponent": 9998,
+        "abelian_intersection_relative_degree": 101,
+        "maximal_original_base_abelian_field_growth_bound": 101,
+        "candidate_only_actual_eta_not_computed": true
+      },
+      {
+        "p": 101,
+        "epsilon": 1,
+        "eta": 1,
+        "rank_after_first_point_abelian_closure": 9897,
+        "third_relative_degree_exponent": 9898,
+        "third_degree_over_original_base_exponent": 9999,
+        "abelian_intersection_relative_degree": 101,
+        "maximal_original_base_abelian_field_growth_bound": 101,
+        "candidate_only_actual_eta_not_computed": true
+      }
+    ],
+    "actual_D_class_computed": false,
+    "actual_eta_computed": false,
+    "third_layer_rational_kernel_zero_proved": false,
+    "maximal_abelian_field_over_original_K_identified": false,
+    "high_degree_number_fields_enumerated": false,
+    "full_FLT_proved": false
+  },
+  "source_sha256": {
+    "verify_third_layer_diagonal_relation.py": "8a5655968ecf804041064132866c7a61490403733c1eedd418753a299db3de22",
+    "THIRD_LAYER_DIAGONAL_RELATION_AND_ABELIAN_INTERSECTION.md": "028c8e6b607a5523b1dee774d7f07c12c56d69b87e3fc6deb43a450bcabc1d7f",
+    "verify_single_circular_unit_correction.py": "19e81d8f2bdda10864e771593cfac83b983129a77aaaec5abbc70ba7892de3cb",
+    "SINGLE_CIRCULAR_UNIT_CORRECTION_AND_SECOND_LAYER_ABELIANIZATION.md": "92db10d76c1f7257cfe06a78e44fc805a14c13a202c1b312f6c2874c718c72fd",
+    "JOINT_NORM_INDEPENDENCE_AND_ITERATED_SUPPORT.md": "069fa622416408c108226fe873e1dc1e925f74fea0a59c7822c4dcbe0ff31fe3",
+    "NORM_ORBIT_NORMAL_CLOSURE_AND_MAXIMAL_CLASS.md": "c0531fa02a6a4c16a1ce64250bfab4ccdb5a3dca69b037031e4aa6e268d10fac",
+    "FIRST_LAYER_RAMIFICATION_AND_RATIONAL_RADICAL_KERNEL.md": "82ef322425906916f55e50559486d35285618bddc801020497d8c4aa6b24f147",
+    "ODD_DEGREE_ANCESTOR_RECOVERY_AND_POINT_FIELDS.md": "15f6b437db7a654df8784ccf1508e998d74b84f2f8933d292659491a10a5648f"
+  }
+}

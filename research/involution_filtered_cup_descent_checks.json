@@ -1,0 +1,6377 @@
+{
+  "actual_filtered_controls": [
+    {
+      "p": 157,
+      "weights": [
+        62,
+        110
+      ],
+      "anti_involution_coordinates": [
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 353,
+      "weights": [
+        186,
+        300
+      ],
+      "anti_involution_coordinates": [
+        0
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 1,
+          "augmented_rank": 1,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 156,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 160,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 164,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 168,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 172,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 176,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 180,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 184,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 188,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 192,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 196,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 200,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 204,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 208,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 212,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 216,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 220,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 224,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 228,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 232,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 236,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 240,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 244,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 248,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 252,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 256,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 260,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 264,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 268,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 272,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 276,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 280,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 284,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 288,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 292,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 296,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 300,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 304,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 308,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 312,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 316,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 320,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 324,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 328,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 332,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 336,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 340,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 344,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 348,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 617,
+      "weights": [
+        20,
+        174,
+        338
+      ],
+      "anti_involution_coordinates": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 156,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 160,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 164,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 168,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 172,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 176,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 180,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 184,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 188,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 192,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 196,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 200,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 204,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 208,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 212,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 216,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 220,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 224,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 228,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 232,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 236,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 240,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 244,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 248,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 252,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 256,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 260,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 264,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 268,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 272,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 276,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 280,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 284,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 288,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 292,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 296,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 300,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 304,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 308,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 312,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 316,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 320,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 324,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 328,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 332,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 336,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 340,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 344,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 348,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 352,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 356,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 360,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 364,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 368,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 372,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 376,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 380,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 384,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 388,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 392,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 396,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 400,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 404,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 408,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 412,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 416,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 420,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 424,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 428,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 432,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 436,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 440,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 444,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 448,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 452,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 456,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 460,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 464,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 468,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 472,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 476,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 480,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 484,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 488,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 492,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 496,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 500,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 504,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 508,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 512,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 516,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 520,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 524,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 528,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 532,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 536,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 540,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 544,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 548,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 552,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 556,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 560,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 564,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 568,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 572,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 576,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 580,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 584,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 588,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 592,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 596,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 600,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 604,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 608,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 612,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 673,
+      "weights": [
+        408,
+        502
+      ],
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 156,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 160,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 164,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 168,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 172,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 176,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 180,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 184,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 188,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 192,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 196,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 200,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 204,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 208,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 212,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 216,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 220,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 224,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 228,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 232,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 236,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 240,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 244,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 248,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 252,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 256,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 260,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 264,
+          "rank": 1,
+          "augmented_rank": 1,
+          "passes": true
+        },
+        {
+          "u": 268,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 272,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 276,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 280,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 284,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 288,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 292,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 296,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 300,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 304,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 308,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 312,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 316,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 320,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 324,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 328,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 332,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 336,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 340,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 344,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 348,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 352,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 356,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 360,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 364,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 368,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 372,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 376,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 380,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 384,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 388,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 392,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 396,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 400,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 404,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 408,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 412,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 416,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 420,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 424,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 428,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 432,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 436,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 440,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 444,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 448,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 452,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 456,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 460,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 464,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 468,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 472,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 476,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 480,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 484,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 488,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 492,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 496,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 500,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 504,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 508,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 512,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 516,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 520,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 524,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 528,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 532,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 536,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 540,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 544,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 548,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 552,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 556,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 560,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 564,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 568,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 572,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 576,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 580,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 584,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 588,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 592,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 596,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 600,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 604,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 608,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 612,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 616,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 620,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 624,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 628,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 632,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 636,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 640,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 644,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 648,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 652,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 656,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 660,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 664,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 668,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 809,
+      "weights": [
+        330,
+        628
+      ],
+      "anti_involution_coordinates": [
+        0
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 156,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 160,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 164,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 168,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 172,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 176,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 180,
+          "rank": 1,
+          "augmented_rank": 1,
+          "passes": true
+        },
+        {
+          "u": 184,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 188,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 192,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 196,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 200,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 204,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 208,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 212,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 216,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 220,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 224,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 228,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 232,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 236,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 240,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 244,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 248,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 252,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 256,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 260,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 264,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 268,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 272,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 276,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 280,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 284,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 288,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 292,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 296,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 300,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 304,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 308,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 312,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 316,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 320,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 324,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 328,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 332,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 336,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 340,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 344,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 348,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 352,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 356,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 360,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 364,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 368,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 372,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 376,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 380,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 384,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 388,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 392,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 396,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 400,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 404,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 408,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 412,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 416,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 420,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 424,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 428,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 432,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 436,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 440,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 444,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 448,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 452,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 456,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 460,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 464,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 468,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 472,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 476,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 480,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 484,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 488,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 492,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 496,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 500,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 504,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 508,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 512,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 516,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 520,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 524,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 528,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 532,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 536,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 540,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 544,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 548,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 552,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 556,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 560,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 564,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 568,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 572,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 576,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 580,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 584,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 588,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 592,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 596,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 600,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 604,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 608,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 612,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 616,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 620,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 624,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 628,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 632,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 636,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 640,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 644,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 648,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 652,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 656,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 660,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 664,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 668,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 672,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 676,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 680,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 684,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 688,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 692,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 696,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 700,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 704,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 708,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 712,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 716,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 720,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 724,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 728,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 732,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 736,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 740,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 744,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 748,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 752,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 756,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 760,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 764,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 768,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 772,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 776,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 780,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 784,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 788,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 792,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 796,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 800,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 804,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 929,
+      "weights": [
+        520,
+        820
+      ],
+      "anti_involution_coordinates": [],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 96,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 100,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 104,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 108,
+          "rank": 1,
+          "augmented_rank": 1,
+          "passes": true
+        },
+        {
+          "u": 112,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 116,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 120,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 124,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 128,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 132,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 136,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 140,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 144,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 148,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 152,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 156,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 160,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 164,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 168,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 172,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 176,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 180,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 184,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 188,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 192,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 196,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 200,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 204,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 208,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 212,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 216,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 220,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 224,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 228,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 232,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 236,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 240,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 244,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 248,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 252,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 256,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 260,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 264,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 268,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 272,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 276,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 280,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 284,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 288,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 292,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 296,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 300,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 304,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 308,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 312,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 316,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 320,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 324,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 328,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 332,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 336,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 340,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 344,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 348,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 352,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 356,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 360,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 364,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 368,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 372,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 376,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 380,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 384,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 388,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 392,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 396,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 400,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 404,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 408,
+          "rank": 1,
+          "augmented_rank": 1,
+          "passes": true
+        },
+        {
+          "u": 412,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 416,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 420,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 424,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 428,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 432,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 436,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 440,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 444,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 448,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 452,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 456,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 460,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 464,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 468,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 472,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 476,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 480,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 484,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 488,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 492,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 496,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 500,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 504,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 508,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 512,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 516,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 520,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 524,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 528,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 532,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 536,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 540,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 544,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 548,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 552,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 556,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 560,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 564,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 568,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 572,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 576,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 580,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 584,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 588,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 592,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 596,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 600,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 604,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 608,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 612,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 616,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 620,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 624,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 628,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 632,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 636,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 640,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 644,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 648,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 652,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 656,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 660,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 664,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 668,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 672,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 676,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 680,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 684,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 688,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 692,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 696,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 700,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 704,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 708,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 712,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 716,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 720,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 724,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 728,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 732,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 736,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 740,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 744,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 748,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 752,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 756,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 760,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 764,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 768,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 772,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 776,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 780,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 784,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 788,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 792,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 796,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 800,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 804,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 808,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 812,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 816,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 820,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 824,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 828,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 832,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 836,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 840,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 844,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 848,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 852,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 856,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 860,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 864,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 868,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 872,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 876,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 880,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 884,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 888,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 892,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 896,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 900,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 904,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 908,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 912,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 916,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 920,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 924,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    }
+  ],
+  "formal_resonance_controls": [
+    {
+      "p": 13,
+      "formal_weights": [
+        4,
+        6,
+        8
+      ],
+      "resonance_mode": 8,
+      "resonance_vector": [
+        0,
+        1,
+        7
+      ],
+      "relative_Galois_compatibility": true,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 1,
+          "augmented_rank": 2,
+          "passes": false
+        }
+      ],
+      "passes_all": false
+    },
+    {
+      "p": 17,
+      "formal_weights": [
+        6,
+        8,
+        10
+      ],
+      "resonance_mode": 10,
+      "resonance_vector": [
+        0,
+        1,
+        6
+      ],
+      "relative_Galois_compatibility": false,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        0,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 29,
+      "formal_weights": [
+        12,
+        14,
+        16
+      ],
+      "resonance_mode": 16,
+      "resonance_vector": [
+        0,
+        1,
+        5
+      ],
+      "relative_Galois_compatibility": true,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 1,
+          "augmented_rank": 2,
+          "passes": false
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": false
+    },
+    {
+      "p": 37,
+      "formal_weights": [
+        16,
+        18,
+        20
+      ],
+      "resonance_mode": 20,
+      "resonance_vector": [
+        0,
+        1,
+        14
+      ],
+      "relative_Galois_compatibility": true,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 1,
+          "augmented_rank": 2,
+          "passes": false
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": false
+    },
+    {
+      "p": 41,
+      "formal_weights": [
+        18,
+        20,
+        22
+      ],
+      "resonance_mode": 22,
+      "resonance_vector": [
+        0,
+        1,
+        32
+      ],
+      "relative_Galois_compatibility": false,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        0,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 53,
+      "formal_weights": [
+        24,
+        26,
+        28
+      ],
+      "resonance_mode": 28,
+      "resonance_vector": [
+        0,
+        1,
+        31
+      ],
+      "relative_Galois_compatibility": true,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 1,
+          "augmented_rank": 2,
+          "passes": false
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": false
+    },
+    {
+      "p": 61,
+      "formal_weights": [
+        28,
+        30,
+        32
+      ],
+      "resonance_mode": 32,
+      "resonance_vector": [
+        0,
+        1,
+        48
+      ],
+      "relative_Galois_compatibility": true,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        1
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 1,
+          "augmented_rank": 2,
+          "passes": false
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": false
+    },
+    {
+      "p": 73,
+      "formal_weights": [
+        34,
+        36,
+        38
+      ],
+      "resonance_mode": 38,
+      "resonance_vector": [
+        0,
+        1,
+        43
+      ],
+      "relative_Galois_compatibility": false,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        0,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 89,
+      "formal_weights": [
+        42,
+        44,
+        46
+      ],
+      "resonance_mode": 46,
+      "resonance_vector": [
+        0,
+        1,
+        17
+      ],
+      "relative_Galois_compatibility": false,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        0,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    },
+    {
+      "p": 97,
+      "formal_weights": [
+        46,
+        48,
+        50
+      ],
+      "resonance_mode": 50,
+      "resonance_vector": [
+        0,
+        1,
+        38
+      ],
+      "relative_Galois_compatibility": false,
+      "actual_arithmetic_realization_claimed": false,
+      "anti_involution_coordinates": [
+        0,
+        2
+      ],
+      "blocks": [
+        {
+          "u": 0,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 4,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 8,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 12,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 16,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 20,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 24,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 28,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 32,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 36,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 40,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 44,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 48,
+          "rank": 2,
+          "augmented_rank": 2,
+          "passes": true
+        },
+        {
+          "u": 52,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 56,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 60,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 64,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 68,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 72,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 76,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 80,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 84,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 88,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        },
+        {
+          "u": 92,
+          "rank": 3,
+          "augmented_rank": 3,
+          "passes": true
+        }
+      ],
+      "passes_all": true
+    }
+  ],
+  "relative_Galois_evaluation_points": 500,
+  "filtered_general_descent_criterion_proved_in_manuscript": true,
+  "full_formal_resonance_kernel_classification_proved_in_manuscript": true,
+  "coordinate_involution_preserved_in_descent": true,
+  "full_Galois_symmetry_claimed_preserved": false,
+  "formal_spectra_claimed_actual": false,
+  "universal_cup_arithmetic_inputs_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "INVOLUTION_FILTERED_CUP_DESCENT.md": "c15ccbd4225b6d9ab0d9b8cd27e3be056e79c9b2e6868fdd03ab846ab7005b1e",
+    "verify_involution_filtered_cup_descent.py": "6a7f1cc36965ff7a3a730891e08422ae17ae39475eff52381de0edc3b1578f1d",
+    "FOURIER_BLOCKS_AND_CONNECTED_CUP_RESONANCE.md": "393885220f0343e690c7f329cb41762c08ce2351fe89fd324c2c1114b5547dee",
+    "fourier_cup_resonance_checks.json": "75610ab4e1b2c78d3338d24c42930edc7d43b00977112b94e67f0d6ded04f449",
+    "finite_anchor_cup_reconstruction_checks.json": "d3133b3806cb5191c41a875b6a29fea657d9a7eaf08aca8a7707ed89558b9bf6",
+    "verify_fourier_cup_resonance.py": "d326811506be1b73ba9e674bcf612e45ab133b7f57c028075b33522067762e89",
+    "SECOND_CASE_INVOLUTION_DESCENT.md": "6f1fc4a94cb35d52147db9564152034b360af626c53c5e9b8ebeb4e6260ab1cf",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6"
+  }
+}

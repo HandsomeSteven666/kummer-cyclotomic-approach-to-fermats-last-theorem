@@ -1,0 +1,3137 @@
+{
+  "scope": "Exact finite witnesses for decomposition and persistence theorems. Does not rule out all Kummer routes or assert FLT.",
+  "decomposition_order_models": [
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 121
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 11
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 11,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "8",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "95",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1052",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "11579",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "127376",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "1401143",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 169
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 13
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 13,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "10",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "139",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "1816",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "23617",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "307030",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "3991399",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 0,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 2,
+          "decomposition_field_degree": 1369
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 0,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": null,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 3,
+      "candidate_jump_local": 3,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 4,
+      "candidate_jump_local": 4,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": null,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 1,
+          "decomposition_field_degree": 37
+        }
+      ],
+      "candidate_sequences_only": true
+    },
+    {
+      "p": 37,
+      "epsilon_global": 1,
+      "epsilon_local": 1,
+      "candidate_jump_global": 6,
+      "candidate_jump_local": 6,
+      "rows": [
+        {
+          "n": 2,
+          "derived_order_exponent": "34",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 3,
+          "derived_order_exponent": "1291",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 4,
+          "derived_order_exponent": "47800",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 5,
+          "derived_order_exponent": "1768633",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 6,
+          "derived_order_exponent": "65439454",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        },
+        {
+          "n": 7,
+          "derived_order_exponent": "2421259831",
+          "decomposition_index_exponent": 0,
+          "decomposition_field_degree": 1
+        }
+      ],
+      "candidate_sequences_only": true
+    }
+  ],
+  "conditional_graph_space_models": [
+    {
+      "p": 11,
+      "unramified_rank": 0,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 4,
+      "intersection_rank": 4,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 1
+    },
+    {
+      "p": 11,
+      "unramified_rank": 1,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 5,
+      "intersection_rank": 3,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 11
+    },
+    {
+      "p": 11,
+      "unramified_rank": 2,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 6,
+      "intersection_rank": 2,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 121
+    },
+    {
+      "p": 19,
+      "unramified_rank": 0,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 4,
+      "intersection_rank": 4,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 1
+    },
+    {
+      "p": 19,
+      "unramified_rank": 1,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 5,
+      "intersection_rank": 3,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 19
+    },
+    {
+      "p": 19,
+      "unramified_rank": 2,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 6,
+      "intersection_rank": 2,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 361
+    },
+    {
+      "p": 37,
+      "unramified_rank": 0,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 4,
+      "intersection_rank": 4,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 1
+    },
+    {
+      "p": 37,
+      "unramified_rank": 1,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 5,
+      "intersection_rank": 3,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 37
+    },
+    {
+      "p": 37,
+      "unramified_rank": 2,
+      "constant_rank": 4,
+      "graph_rank": 4,
+      "joint_rank": 6,
+      "intersection_rank": 2,
+      "local_rank_both": 4,
+      "number_of_p_primes_after_compositum": 1369
+    }
+  ],
+  "explicit_unramified_unit_37": {
+    "p": 37,
+    "exponents_u0": [
+      34,
+      1,
+      26,
+      10,
+      16,
+      10,
+      9,
+      7,
+      12,
+      9,
+      34,
+      26,
+      12,
+      33,
+      33,
+      7,
+      1
+    ],
+    "u0_mod_37": [
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "lambda_basis_u_minus_one_div_37_mod_37": [
+      0,
+      0,
+      25,
+      25,
+      14,
+      3,
+      20,
+      28,
+      28,
+      21,
+      0,
+      24,
+      14,
+      30,
+      36,
+      4,
+      16,
+      23,
+      14,
+      0,
+      9,
+      36,
+      7,
+      6,
+      0,
+      29,
+      27,
+      27,
+      0,
+      8,
+      14,
+      31,
+      0,
+      22,
+      18,
+      18
+    ],
+    "exact_lambda_valuation_u_minus_one": 38,
+    "local_pth_power_threshold": 38,
+    "residue_witness": {
+      "ell": 149,
+      "zeta": 16,
+      "u0": 57,
+      "u": 6,
+      "power_four": 104
+    },
+    "constant_four_class_local_determinant_mod_37": 34,
+    "field_degrees_deduced_from_proved_Kummer_independence": {
+      "T_over_K": 1874161,
+      "Tprime_over_K": 1874161,
+      "compositum_over_K": 69343957,
+      "intersection_over_K": 50653,
+      "p_primes_in_T": 1,
+      "p_primes_in_Tprime": 1,
+      "p_primes_in_compositum": 37
+    },
+    "actual_high_degree_fields_enumerated": false,
+    "u_or_Tprime_claimed_from_nontrivial_rational_Fermat_state": false,
+    "old_unit_new_tower_consequence": "u has no 37th root in any near-one tower layer or after adjoining P_AB"
+  },
+  "proved_in_manuscript": {
+    "decomposition_and_global_derived_groups_equal": true,
+    "p_decomposition_groups_normal": true,
+    "unramified_part_equals_decomposition_field_when_only_p_ramifies": true,
+    "near_one_tower_disjoint_from_Hilbert_p_class_field": true,
+    "all_K_lambda_pth_classes_preserved_globally_in_near_one_tower": true,
+    "nonprincipal_ideals_claimed_never_to_capitulate": false,
+    "all_possible_extension_methods_claimed_impossible": false,
+    "full_FLT_proved": false
+  },
+  "source_sha256": {
+    "verify_decomposition_unramified_obstruction.py": "dc5f700dea9ca091b6d0dfc9203ae310fd04e52ca3e2b490ce574c85cd7a9a0d",
+    "DECOMPOSITION_GROUPS_AND_UNRAMIFIED_FACTOR_OBSTRUCTION.md": "b247378899c6d06f5201e7650ac2dec74543858c5722f546abd151da95669283",
+    "UNIFORM_RATIONAL_SEED_INDEPENDENCE_AND_LOCAL_CONDUCTORS.md": "5ebdc8e2b59ffad8aa24ec7a660370ceca01689902afea2860cd4eff02295c0f",
+    "verify_uniform_rational_seed_independence.py": "87f83858f5beb9300f2aa941ba5d437c0f19888300353adc7118e0d592a82f17",
+    "ITERATED_BLOCK_RELATIONS_AND_UNIFORM_RATIONAL_RADICAL_RETENTION.md": "6dbf128c80bb41cc295be4b52da4189677a09432279421c0b0f1703a88c4b803",
+    "RATIONAL_NORM_SATURATION_AND_LINEAR_CLASS.md": "d34a4af9a61a1885768aa752bc83d0d9c2e2b7e3b93c76a9da8ed912a223e6f8",
+    "UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f",
+    "unit37_counterexample.json": "adc9e51f4f1ddc9fc677982be220ab2ddf34c684c7fcd9a75201fa1725675ec9",
+    "verify_single_circular_unit_correction.py": "19e81d8f2bdda10864e771593cfac83b983129a77aaaec5abbc70ba7892de3cb",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45"
+  }
+}

@@ -1,0 +1,1064 @@
+{
+  "annihilator_logic_controls": {
+    "models": 84,
+    "records": [
+      {
+        "p": 5,
+        "unit_index_power": 0,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 5,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 0,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 7,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 0,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 11,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 0,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 1,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 2,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 3,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          1
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          1,
+          2
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      },
+      {
+        "p": 37,
+        "unit_index_power": 4,
+        "real_class_exponent_powers": [
+          2,
+          3
+        ],
+        "nonzero_real_component_implies_circular_generator_zero_mod_p": true
+      }
+    ],
+    "Thaine_theorem_not_claimed_proved_by_models": true
+  },
+  "factor_orthogonality_controls": {
+    "models": 30,
+    "records": [
+      {
+        "p": 3,
+        "real_class_p_rank": 1,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 3,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 3,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 4,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 4,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 1,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 3,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 5,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 4,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 4,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 1,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 2,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 3,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 1,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 1,
+        "principal_total_factor_span_rank": 3,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 2,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 2,
+        "principal_total_factor_span_rank": 2,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 3,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 3,
+        "principal_total_factor_span_rank": 1,
+        "formal_models_not_number_fields": true
+      },
+      {
+        "p": 7,
+        "real_class_p_rank": 4,
+        "state_odd_span_rank": 4,
+        "nonprincipal_total_can_have_nonzero_diagonal_count": 4,
+        "principal_total_factor_span_rank": 0,
+        "formal_models_not_number_fields": true
+      }
+    ]
+  },
+  "actual_biquadratic_unit_detector": {
+    "imaginary_discriminant": -643,
+    "p": 3,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        161
+      ],
+      [
+        7,
+        -1,
+        23
+      ],
+      [
+        7,
+        1,
+        23
+      ]
+    ],
+    "imaginary_class_number": 3,
+    "prime_ideal_basis": [
+      [
+        1,
+        6
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "alpha_coefficients_in_omega_basis": [
+      13,
+      1
+    ],
+    "alpha_norm": 343,
+    "q_cubed_and_principal_alpha_HNF": [
+      [
+        1,
+        132
+      ],
+      [
+        0,
+        343
+      ]
+    ],
+    "C_definition": "q/bar(q)",
+    "torsion_ray_representative": "C^8",
+    "local_Gamma_to_8_congruences": [
+      {
+        "modulus": 9,
+        "Gamma_to_8_coefficients": [
+          1,
+          0
+        ]
+      },
+      {
+        "modulus": 27,
+        "Gamma_to_8_coefficients": [
+          1,
+          0
+        ]
+      },
+      {
+        "modulus": 81,
+        "Gamma_to_8_coefficients": [
+          28,
+          27
+        ]
+      }
+    ],
+    "odd_ray_groups_at_local_length_q": "C_(3^q) x C_3",
+    "finite_odd_torsion_order": 3,
+    "biquadratic_field": "Q(sqrt(-643),zeta_3)",
+    "mirror_real_field": "Q(sqrt(1929))",
+    "explicit_real_unit_coefficients": [
+      126794455,
+      2886916
+    ],
+    "explicit_real_unit_norm": 1,
+    "unit_not_claimed_fundamental_or_circular": true,
+    "four_primes_above_7": [
+      {
+        "sqrt_D": 1,
+        "zeta_3": 2,
+        "epsilon_residue": 3,
+        "cubic_Artin_digit": 1
+      },
+      {
+        "sqrt_D": 1,
+        "zeta_3": 4,
+        "epsilon_residue": 5,
+        "cubic_Artin_digit": 1
+      },
+      {
+        "sqrt_D": 6,
+        "zeta_3": 2,
+        "epsilon_residue": 5,
+        "cubic_Artin_digit": 2
+      },
+      {
+        "sqrt_D": 6,
+        "zeta_3": 4,
+        "epsilon_residue": 3,
+        "cubic_Artin_digit": 2
+      }
+    ],
+    "Artin_of_extended_q": 2,
+    "Artin_of_extended_bar_q": 1,
+    "Artin_of_extended_C": 1,
+    "Artin_on_actual_torsion_representative": 2,
+    "cube_of_unit_character_on_torsion": 0,
+    "prime_cyclotomic_field_claimed": false,
+    "Vandiver_counterexample_claimed": false,
+    "Fermat_state_claimed": false
+  },
+  "standard_Thaine_annihilation_theorem_imported": true,
+  "Thaine_theorem_reproved_in_project": false,
+  "primary_source_Thaine": {
+    "doi": "10.2307/1971460",
+    "publisher": "https://annals.math.princeton.edu/1988/128-1/p01",
+    "primary_text": "https://www.academia.edu/101515546/On_the_Ideal_Class_Groups_of_Real_Abelian_Number_Fields",
+    "result_used": "Theorem 3 (factor 2 harmless for odd p); character Theorem 2",
+    "accessed": "2026-11-16"
+  },
+  "all_circular_order_p_characters_kill_persistent_odd_torsion": true,
+  "preceding_circular_visibility_hypothesis_arithmetically_impossible": true,
+  "off_diagonal_factor_Artin_values_zero": true,
+  "all_diagonal_values_zero_when_total_root_ideal_principal": true,
+  "primewise_splitting_claimed": false,
+  "all_global_units_claimed_blind": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "CIRCULAR_UNIT_BLINDNESS_AND_FACTOR_ORTHOGONALITY.md": "5fb8bc6e6729a9700ee45628e654e36ebeb3caf29a9448fb39c2dac6bd49a458",
+    "verify_circular_unit_torsion_blindness.py": "664b746f354b00660f93eb72fec027f7e8b91774a5ac1ce6d7facdadd84737d1",
+    "FACTOR_ARTIN_COUPLING_AND_RANK_ONE_TORSION.md": "c8fbf7be406eeeda3b0cd652fc008fbb48c6794ff5f166c1df618ed64188f433",
+    "factor_artin_coupling_checks.json": "9caa22ed7ce13d3739b639f8d1a217e401b642aa04890cf771b6844302844aa1",
+    "IRREGULAR_RAY_TORSION_AND_FINITE_STABILIZATION.md": "1cb43abab52a621b3d17837de14d665c2038816dba650b1fc9db3bd607545e64",
+    "irregular_ray_stabilization_checks.json": "36251cb06ac09c0f9242cc807cf13b8fc342d56dff1d8ce2852fc23252bc168a",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "verify_factor_artin_coupling.py": "af24f575999d6078a2187f5ab8b6ff7792314c7273092016e59721c1d1d21c6d"
+  }
+}

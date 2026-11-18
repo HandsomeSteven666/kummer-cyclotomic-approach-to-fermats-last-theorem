@@ -1,0 +1,1813 @@
+{
+  "exact_nonzero_zero_search_67": {
+    "order_classes": [
+      {
+        "order_of_minus_r": 4,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2274,
+        "bounded_height_candidates": 18,
+        "positive_boundary_cases": 6,
+        "direct_polynomial_checks": 18,
+        "search_digest": "e7f7ffc2c8483cf4ad844953e2d3495a7dc1f8a3954eeeb7b018dac27c9c7da4",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 7,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 9642,
+        "bounded_height_candidates": 18,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 18,
+        "search_digest": "0ae40ddc8df5aa71a216135922d96c5ae653406403c81704042a875ddbc3baae",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 13,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 11262,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "d46840e4d5a627a3b0b75791ae76eee21ea7572b02cec8383f739deef0fc2ccf",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 14,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1974,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "2011b2ab3f44455c2bf79f768a6a63ba68dc5ea874d314628cd12f802b71f767",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 26,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2250,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "d7b8e8d8efda8472df2c6104f4e1923086719cb8429d7f5883afce96af1f6203",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 28,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1974,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "2fb0eae8c1aad126cc096331ec8dc800d251cf84edad7e5965de1617552f0674",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 52,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2250,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "d7b8e8d8efda8472df2c6104f4e1923086719cb8429d7f5883afce96af1f6203",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 67,
+        "minimum_nonzero_zero_budget": 30,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 8478,
+        "bounded_height_candidates": 18,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 18,
+        "search_digest": "895e4f57dfb48699ed401313a6ead157664871f14723233d5a96e2549ade323b",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 30,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 30
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 91,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 9534,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "e0c32947718ce9c9398306ab686297ab9d02fe9c1ec9940029b8a1d0f9a3e39c",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 134,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2274,
+        "bounded_height_candidates": 24,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 24,
+        "search_digest": "7f601d5ae830457868218d98a7e6b3e14a9e89cff11359e98c4795fbcfc844cf",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 182,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1950,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "98d7c12913af8d16c0ed3bc71aba92d7759435a4fb7da13401e8e71c88bedd18",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 268,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2274,
+        "bounded_height_candidates": 18,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 18,
+        "search_digest": "4ddfeba63e2c469b66bfb8b36e363911652ab547a9f928cef66bc7e970dfd4ac",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 364,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1950,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "98d7c12913af8d16c0ed3bc71aba92d7759435a4fb7da13401e8e71c88bedd18",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 469,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 9642,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "e0e9aeffeab204459295d7f17f4d667f2cfa08c0106eb666d74cad4dcd0a702d",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 871,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 11262,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "843f3748e907fecc6c93ec0fd5726935bd39fc2f3ea79ceec6073099b0bf69fb",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 938,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1974,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "2011b2ab3f44455c2bf79f768a6a63ba68dc5ea874d314628cd12f802b71f767",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 1742,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2250,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "d6d2789e9ddc939ac0de16924183e87c05ffff45492420c6ee436a42394da2de",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 1876,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1974,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "2fb0eae8c1aad126cc096331ec8dc800d251cf84edad7e5965de1617552f0674",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 3484,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 2250,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "d6d2789e9ddc939ac0de16924183e87c05ffff45492420c6ee436a42394da2de",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 6097,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 9534,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "e0c32947718ce9c9398306ab686297ab9d02fe9c1ec9940029b8a1d0f9a3e39c",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 12194,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1950,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "98d7c12913af8d16c0ed3bc71aba92d7759435a4fb7da13401e8e71c88bedd18",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      },
+      {
+        "order_of_minus_r": 24388,
+        "minimum_nonzero_zero_budget": 38,
+        "unbounded_integer_exponent_model_with_centered_lifts": true,
+        "recursive_candidates": 1950,
+        "bounded_height_candidates": 12,
+        "positive_boundary_cases": 0,
+        "direct_polynomial_checks": 12,
+        "search_digest": "98d7c12913af8d16c0ed3bc71aba92d7759435a4fb7da13401e8e71c88bedd18",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "height": 38,
+            "boundary_order": 0,
+            "nonzero_zero_budget": 38
+          }
+        ]
+      }
+    ],
+    "all_recursive_candidates": 100872,
+    "bounded_height_candidates": 300,
+    "direct_polynomial_checks": 300,
+    "positive_boundary_cases": 6,
+    "strict_boundary_saving_control": {
+      "height": 47,
+      "numerator_degree": 45,
+      "zero_order": 2,
+      "infinity_order": 2,
+      "nonzero_zero_budget": 43
+    },
+    "boundary_reduction_changes_previous_optimum": false
+  },
+  "characteristic_two": {
+    "p": 31,
+    "ell": 2,
+    "f": 5,
+    "exact_reciprocal_and_boundary_checks": 25,
+    "characteristic_two_signs_treated_as_equal": true
+  },
+  "strict_root_count_improvement": {
+    "p": 31,
+    "ell": 5,
+    "f": 3,
+    "parameter_in_prime_field": 2,
+    "n": 8,
+    "digits": [
+      4,
+      0,
+      0
+    ],
+    "character_multiplier": 1,
+    "height": 32,
+    "nonzero_zero_budget": 16,
+    "root_threshold": 29,
+    "exact_numerator": "T^24-T^8",
+    "mu_p_zeros": 1,
+    "new_exponent_coverage_claimed": false
+  },
+  "high_order_nonzero_zero_bounds": [
+    {
+      "p": 11743,
+      "ell": 11,
+      "f": 309,
+      "primitive_minus_r_parameter_class": true,
+      "height_lower_bound": 48575,
+      "nonzero_finite_zero_budget_lower_bound": 36833,
+      "root_count_threshold": 11741,
+      "all_characteristic_primitive_integer_exponents_covered": true,
+      "common_characteristic_powers_only_increase_zero_budget": true
+    },
+    {
+      "p": 357787,
+      "ell": 23,
+      "f": 16263,
+      "primitive_minus_r_parameter_class": true,
+      "height_lower_bound": 5292631,
+      "nonzero_finite_zero_budget_lower_bound": 4934845,
+      "root_count_threshold": 357785,
+      "all_characteristic_primitive_integer_exponents_covered": true,
+      "common_characteristic_powers_only_increase_zero_budget": true
+    },
+    {
+      "p": 3664249,
+      "ell": 2,
+      "f": 152677,
+      "primitive_minus_r_parameter_class": true,
+      "height_lower_bound": 24085270,
+      "nonzero_finite_zero_budget_lower_bound": 20421022,
+      "root_count_threshold": 3664247,
+      "all_characteristic_primitive_integer_exponents_covered": true,
+      "common_characteristic_powers_only_increase_zero_budget": true
+    }
+  ],
+  "zero_and_infinity_orders_proved_equal_and_computed": true,
+  "all_integer_exponent_search_finite_after_common_characteristic_power_removed": true,
+  "noncentered_lifts_or_multiple_parameters_claimed_covered": false,
+  "high_lower_zero_budget_claimed_to_count_actual_mu_p_roots": false,
+  "new_uniform_admissible_auxiliary_prime_theorem_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "RECIPROCAL_NUMERATORS_AND_BOUNDARY_ZERO_BUDGETS.md": "6c6dd02b5aa7522a76e435dad263bed187c68562a82672bb5ef2d5ea0c3b4850",
+    "verify_reciprocal_numerator_bounds.py": "73695aab4f061be2ba3dbaeb97e6dcb2250d886c615a04461e14f5a5ba783933",
+    "FROBENIUS_DIVISOR_GEOMETRY_AND_EXACT_HEIGHTS.md": "2918088e88b93fdd258f1489fd037412c6000d4ac819e55f5884a2279b9e3db6",
+    "frobenius_divisor_geometry_checks.json": "32fbb548a6d944d1bb9e86469c6a408d30d9ce13b2f342a4ee8e697cd5be5039",
+    "verify_frobenius_divisor_geometry.py": "2fd616128a7eeca958a90ba662e26d9662f80f4d43dc00a7754f2f1d77a1a5c1",
+    "FROBENIUS_EXPONENT_LATTICE_AND_CARRY_BOUNDS.md": "a920bc7e5608189ff36426a63d018dcca11d7d470502761c573b71a44b61fc80",
+    "verify_frobenius_exponent_lattice.py": "bc09db1d76cde3c385dcd2bf17774c4568f345847700f3a2d7cdeab710bcd4cb",
+    "frobenius_exponent_lattice_checks.json": "bf7b9fd42ea158ff7a43f472d8ad9bc685984124a94ac2a782d0aecdd3673f95",
+    "UNRESTRICTED_FROBENIUS_COMPRESSION_AND_CHARACTERISTIC_BARRIER.md": "6cfc0c2b114fc6735ef85ddb51bae43fe496b4799479f845d1a8807670b079a4",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392"
+  }
+}

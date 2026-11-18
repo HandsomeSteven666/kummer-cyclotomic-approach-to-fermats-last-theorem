@@ -1,0 +1,302 @@
+{
+  "group_and_field_invariant_controls": {
+    "models": 12,
+    "element_points": 34944,
+    "bad_power_points": 3364640,
+    "records": [
+      {
+        "p": 5,
+        "n": 0,
+        "target_weight": 1,
+        "degrees": [
+          4,
+          20,
+          20,
+          100
+        ],
+        "discriminant_exponents": [
+          3,
+          15,
+          31,
+          155
+        ],
+        "joint_density": "4/25",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 5,
+        "n": 0,
+        "target_weight": 3,
+        "degrees": [
+          4,
+          20,
+          20,
+          100
+        ],
+        "discriminant_exponents": [
+          3,
+          15,
+          31,
+          155
+        ],
+        "joint_density": "4/25",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "target_weight": 1,
+        "degrees": [
+          20,
+          100,
+          100,
+          500
+        ],
+        "discriminant_exponents": [
+          35,
+          175,
+          191,
+          955
+        ],
+        "joint_density": "4/125",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "target_weight": 3,
+        "degrees": [
+          20,
+          100,
+          100,
+          500
+        ],
+        "discriminant_exponents": [
+          35,
+          175,
+          191,
+          955
+        ],
+        "joint_density": "4/125",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "target_weight": 1,
+        "degrees": [
+          6,
+          42,
+          42,
+          294
+        ],
+        "discriminant_exponents": [
+          5,
+          35,
+          71,
+          497
+        ],
+        "joint_density": "6/49",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "target_weight": 3,
+        "degrees": [
+          6,
+          42,
+          42,
+          294
+        ],
+        "discriminant_exponents": [
+          5,
+          35,
+          71,
+          497
+        ],
+        "joint_density": "6/49",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "target_weight": 1,
+        "degrees": [
+          42,
+          294,
+          294,
+          2058
+        ],
+        "discriminant_exponents": [
+          77,
+          539,
+          575,
+          4025
+        ],
+        "joint_density": "6/343",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "target_weight": 3,
+        "degrees": [
+          42,
+          294,
+          294,
+          2058
+        ],
+        "discriminant_exponents": [
+          77,
+          539,
+          575,
+          4025
+        ],
+        "joint_density": "6/343",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "target_weight": 1,
+        "degrees": [
+          10,
+          110,
+          110,
+          1210
+        ],
+        "discriminant_exponents": [
+          9,
+          99,
+          199,
+          2189
+        ],
+        "joint_density": "10/121",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "target_weight": 3,
+        "degrees": [
+          10,
+          110,
+          110,
+          1210
+        ],
+        "discriminant_exponents": [
+          9,
+          99,
+          199,
+          2189
+        ],
+        "joint_density": "10/121",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "target_weight": 1,
+        "degrees": [
+          110,
+          1210,
+          1210,
+          13310
+        ],
+        "discriminant_exponents": [
+          209,
+          2299,
+          2399,
+          26389
+        ],
+        "joint_density": "10/1331",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "target_weight": 3,
+        "degrees": [
+          110,
+          1210,
+          1210,
+          13310
+        ],
+        "discriminant_exponents": [
+          209,
+          2299,
+          2399,
+          26389
+        ],
+        "joint_density": "10/1331",
+        "net_zero_count_main_term": 0,
+        "group_models_not_all_asserted_actual_fields": true
+      }
+    ]
+  },
+  "actual_cyclotomic_controls": {
+    "p": 67,
+    "target_weight": 58,
+    "unit_weight": 2,
+    "least_joint_detecting_primes": [
+      {
+        "n": 0,
+        "ell": 269,
+        "xi": 16,
+        "target_and_unit_digits": [
+          40,
+          55
+        ],
+        "all_smaller_candidates_checked": 1
+      },
+      {
+        "n": 1,
+        "ell": 17957,
+        "xi": 14921,
+        "target_and_unit_digits": [
+          39,
+          58
+        ],
+        "all_smaller_candidates_checked": 1
+      }
+    ],
+    "actual_missed_target": {
+      "ell": 57487,
+      "xi": 34015,
+      "target_and_unit_digits": [
+        0,
+        53
+      ]
+    },
+    "full_orbit_unit_symbol_independently_checked": true,
+    "Vandiver_counterexample_claimed": false,
+    "Fermat_state_claimed": false
+  },
+  "joint_weighted_identity_proved_in_manuscript": true,
+  "single_unit_detector_claimed_to_imply_target_detection": false,
+  "single_unit_linear_pole_excess_transferred_to_joint_quotient": false,
+  "uniform_joint_spectral_margin_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "JOINT_HIGH_CONGRUENCE_QUOTIENT_AND_TARGET_GAP.md": "b9871f1a70c462d7445eefaa05cbb768660916e3876a92fa15a3cf74b3156c18",
+    "verify_joint_high_congruence_target_gap.py": "244309d283034e5ad68ef65223921d46f61c368f1c2bb7f38cfcb5593745eb93",
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b",
+    "WEIGHTED_DIVISOR_IDENTITY_AND_DETECTION.md": "1d869308229864b8561175309678c0a03af82bc9e98445d2808c9d0615cac3e9",
+    "ABSOLUTE_SPECTRAL_BOUNDS_AND_SATURATION_WINDOW.md": "d73487a09bc85b10fb03e547a234bb2c3d5dab5fc38613a1e5cae90f0df34bc4",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

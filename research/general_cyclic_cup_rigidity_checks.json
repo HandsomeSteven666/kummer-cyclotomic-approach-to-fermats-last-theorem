@@ -1,0 +1,1266 @@
+{
+  "symbolic_cyclic_checks": {
+    "full_exterior_cyclic_identity": true,
+    "even_and_odd_quadratic_terms_not_identically_zero": true,
+    "path_cyclic_residual_factorization": "6*a*(s - t)*(s - u)*(t - u)"
+  },
+  "single_row_profiles": [
+    {
+      "p": 31,
+      "blocks": [
+        {
+          "q": 0,
+          "odd_rank": 7,
+          "joint_rank": 14
+        },
+        {
+          "q": 2,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 4,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 6,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 8,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 10,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 12,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 14,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 16,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 18,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 20,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 22,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 24,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 26,
+          "odd_rank": 7,
+          "joint_rank": 13
+        },
+        {
+          "q": 28,
+          "odd_rank": 7,
+          "joint_rank": 13
+        }
+      ],
+      "reflection_identities": 189000
+    },
+    {
+      "p": 41,
+      "blocks": [
+        {
+          "q": 0,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 2,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 4,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 6,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 8,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 10,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 12,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 14,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 16,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 18,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 20,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 22,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 24,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 26,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 28,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 30,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 32,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 34,
+          "odd_rank": 9,
+          "joint_rank": 18
+        },
+        {
+          "q": 36,
+          "odd_rank": 10,
+          "joint_rank": 18
+        },
+        {
+          "q": 38,
+          "odd_rank": 9,
+          "joint_rank": 18
+        }
+      ],
+      "reflection_identities": 608000
+    },
+    {
+      "p": 43,
+      "blocks": [
+        {
+          "q": 0,
+          "odd_rank": 10,
+          "joint_rank": 20
+        },
+        {
+          "q": 2,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 4,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 6,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 8,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 10,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 12,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 14,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 16,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 18,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 20,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 22,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 24,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 26,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 28,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 30,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 32,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 34,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 36,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 38,
+          "odd_rank": 10,
+          "joint_rank": 19
+        },
+        {
+          "q": 40,
+          "odd_rank": 10,
+          "joint_rank": 19
+        }
+      ],
+      "reflection_identities": 740880
+    }
+  ],
+  "multiplicity_controls": [
+    {
+      "p": 17,
+      "weights_with_multiplicity": [
+        4,
+        4,
+        8
+      ],
+      "columns": 21,
+      "difference_rank": 14,
+      "joint_rank": 14,
+      "detector_rank": 2,
+      "blind_dimension": 1,
+      "anchored_kernel_dimension": 7,
+      "synthetic_not_actual_arithmetic": true,
+      "blind_vector": [
+        15,
+        1,
+        0
+      ],
+      "all_coordinate_vertices_nonisolated": true,
+      "injective_blind_configuration_satisfies_full_centered_cup_relations": true,
+      "common_Fermat_factors_or_integer_Galois_covariance_claimed": false
+    },
+    {
+      "p": 29,
+      "weights_with_multiplicity": [
+        4,
+        4,
+        8,
+        12
+      ],
+      "columns": 52,
+      "difference_rank": 52,
+      "joint_rank": 52,
+      "detector_rank": 4,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true
+    }
+  ],
+  "formal_path_controls": [
+    {
+      "p": 13,
+      "weights_with_multiplicity": [
+        4,
+        6,
+        8
+      ],
+      "columns": 15,
+      "difference_rank": 14,
+      "joint_rank": 15,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 3,
+      "three_distinct_character_sum_mod_p_minus_1": 6,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 17,
+      "weights_with_multiplicity": [
+        6,
+        8,
+        10
+      ],
+      "columns": 21,
+      "difference_rank": 20,
+      "joint_rank": 21,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 5,
+      "three_distinct_character_sum_mod_p_minus_1": 8,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 29,
+      "weights_with_multiplicity": [
+        12,
+        14,
+        16
+      ],
+      "columns": 39,
+      "difference_rank": 38,
+      "joint_rank": 39,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 10,
+      "three_distinct_character_sum_mod_p_minus_1": 14,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 37,
+      "weights_with_multiplicity": [
+        16,
+        18,
+        20
+      ],
+      "columns": 51,
+      "difference_rank": 50,
+      "joint_rank": 51,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 3,
+      "three_distinct_character_sum_mod_p_minus_1": 18,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 41,
+      "weights_with_multiplicity": [
+        18,
+        20,
+        22
+      ],
+      "columns": 57,
+      "difference_rank": 56,
+      "joint_rank": 57,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 36,
+      "three_distinct_character_sum_mod_p_minus_1": 20,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 53,
+      "weights_with_multiplicity": [
+        24,
+        26,
+        28
+      ],
+      "columns": 75,
+      "difference_rank": 74,
+      "joint_rank": 75,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 44,
+      "three_distinct_character_sum_mod_p_minus_1": 26,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 61,
+      "weights_with_multiplicity": [
+        28,
+        30,
+        32
+      ],
+      "columns": 87,
+      "difference_rank": 86,
+      "joint_rank": 87,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 24,
+      "three_distinct_character_sum_mod_p_minus_1": 30,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 73,
+      "weights_with_multiplicity": [
+        34,
+        36,
+        38
+      ],
+      "columns": 105,
+      "difference_rank": 104,
+      "joint_rank": 105,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 20,
+      "three_distinct_character_sum_mod_p_minus_1": 36,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 89,
+      "weights_with_multiplicity": [
+        42,
+        44,
+        46
+      ],
+      "columns": 129,
+      "difference_rank": 128,
+      "joint_rank": 129,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 73,
+      "three_distinct_character_sum_mod_p_minus_1": 44,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    },
+    {
+      "p": 97,
+      "weights_with_multiplicity": [
+        46,
+        48,
+        50
+      ],
+      "columns": 141,
+      "difference_rank": 140,
+      "joint_rank": 141,
+      "detector_rank": 3,
+      "blind_dimension": 0,
+      "anchored_kernel_dimension": 0,
+      "synthetic_not_actual_arithmetic": true,
+      "triangle_1_2_3_residual": 15,
+      "three_distinct_character_sum_mod_p_minus_1": 48,
+      "cyclic_exclusion_for_both_mod_8_classes": true
+    }
+  ],
+  "nonisotropic_failure_control": {
+    "p": 37,
+    "weights": [
+      4,
+      12,
+      22
+    ],
+    "N_dimension": 0,
+    "Z_U_dimension": 0,
+    "peeling_stalls_in_dimension": 3,
+    "fully_alternating": true,
+    "arithmetic_realization_claimed": false,
+    "full_Fermat_configuration_claimed": false
+  },
+  "nonisotropic_peeling_success_control": {
+    "p": 37,
+    "weights": [
+      4,
+      12,
+      22,
+      24
+    ],
+    "W_dimensions": [
+      4,
+      3,
+      1,
+      0
+    ],
+    "Z_dimensions": [
+      1,
+      3,
+      4
+    ],
+    "nonzero_U_cup_U_retained": true,
+    "N_dimension": 0,
+    "exact_basis_witnesses": [
+      {
+        "W_basis": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Z_basis": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "next_W_basis": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "W_basis": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Z_basis": [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "next_W_basis": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "W_basis": [
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "Z_basis": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "next_W_basis": []
+      }
+    ],
+    "arithmetic_realization_claimed": false
+  },
+  "actual_arithmetic_controls": [
+    {
+      "p": 157,
+      "weights": [
+        62,
+        110
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          142,
+          0
+        ],
+        [
+          142,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 36,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 154,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 353,
+      "weights": [
+        186,
+        300
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          220,
+          0
+        ],
+        [
+          220,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 18,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 350,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 379,
+      "weights": [
+        100,
+        174
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          106,
+          0
+        ],
+        [
+          106,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 169,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 376,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 467,
+      "weights": [
+        94,
+        194
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 214,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 464,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 491,
+      "weights": [
+        292,
+        336,
+        338
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          308,
+          0
+        ],
+        [
+          308,
+          1
+        ],
+        [
+          308,
+          2
+        ],
+        [
+          352,
+          0
+        ],
+        [
+          352,
+          1
+        ],
+        [
+          352,
+          2
+        ],
+        [
+          354,
+          0
+        ],
+        [
+          354,
+          1
+        ],
+        [
+          354,
+          2
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          1,
+          2,
+          5
+        ],
+        "minor_determinant": 140,
+        "rank": 3
+      },
+      "anchored_joint_rank_from_theorem": 732,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 547,
+      "weights": [
+        270,
+        486
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          338,
+          0
+        ],
+        [
+          338,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 44,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 544,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 587,
+      "weights": [
+        90,
+        92
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          406,
+          0
+        ],
+        [
+          406,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 493,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 584,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 617,
+      "weights": [
+        20,
+        174,
+        338
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          106,
+          0
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          106,
+          2
+        ],
+        [
+          260,
+          0
+        ],
+        [
+          260,
+          1
+        ],
+        [
+          260,
+          2
+        ],
+        [
+          424,
+          0
+        ],
+        [
+          424,
+          1
+        ],
+        [
+          424,
+          2
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          1,
+          2,
+          5
+        ],
+        "minor_determinant": 505,
+        "rank": 3
+      },
+      "anchored_joint_rank_from_theorem": 921,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 631,
+      "weights": [
+        80,
+        226
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          326,
+          0
+        ],
+        [
+          326,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 194,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 628,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 647,
+      "weights": [
+        236,
+        242,
+        554
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          170,
+          0
+        ],
+        [
+          170,
+          1
+        ],
+        [
+          170,
+          2
+        ],
+        [
+          498,
+          0
+        ],
+        [
+          498,
+          1
+        ],
+        [
+          498,
+          2
+        ],
+        [
+          504,
+          0
+        ],
+        [
+          504,
+          1
+        ],
+        [
+          504,
+          2
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1,
+          4
+        ],
+        "minor_determinant": 452,
+        "rank": 3
+      },
+      "anchored_joint_rank_from_theorem": 966,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 673,
+      "weights": [
+        408,
+        502
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          436,
+          0
+        ],
+        [
+          436,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 159,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 670,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 691,
+      "weights": [
+        12,
+        200
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          480,
+          0
+        ],
+        [
+          480,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 100,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 688,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 809,
+      "weights": [
+        330,
+        628
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          660,
+          0
+        ],
+        [
+          660,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 712,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 806,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    },
+    {
+      "p": 929,
+      "weights": [
+        520,
+        820
+      ],
+      "odd_cup_spectral_condition": true,
+      "even_cup_spectral_condition_including_repetitions": true,
+      "N_dimension": 0,
+      "detector_row_labels": [
+        [
+          518,
+          0
+        ],
+        [
+          518,
+          1
+        ]
+      ],
+      "detector_full_rank_minor": {
+        "selected_rows": [
+          0,
+          1
+        ],
+        "minor_determinant": 429,
+        "rank": 2
+      },
+      "anchored_joint_rank_from_theorem": 926,
+      "actual_cup_values_imported_from_prior_certificate": true,
+      "new_coverage": false
+    }
+  ],
+  "general_nonprincipal_cyclic_identity_proved_in_manuscript": true,
+  "exact_linear_kernel_U_mod_N_proved_in_manuscript": true,
+  "nonprincipal_subspace_peeling_proved_in_manuscript": true,
+  "proof_requires_P_plus_or_unit_basis_for_U": false,
+  "all_arithmetic_blind_spaces_claimed_zero": false,
+  "formal_controls_claimed_actual": false,
+  "prior_Fourier_and_path_results_identified_as_preexisting": true,
+  "exact_kernel_and_complete_cup_boundary_previously_proved_2026_11_13": true,
+  "this_report_claimed_a_new_exact_kernel_theorem": false,
+  "external_global_cup_ideal_formula_imported": true,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "GENERAL_CYCLIC_CUP_RIGIDITY_AND_BLIND_SUBSPACE.md": "bdc66055ddf3f96b71589d8eb9755468082bfb86e174aac3501bce7fe2391277",
+    "verify_general_cyclic_cup_rigidity.py": "bcd182d8447e6d3cdaa77314fc49a642840ec829e51665cc609eae0f1d671706",
+    "GENERAL_ROOT_IDEAL_CUP_CORRECTION.md": "08fc72b37cc6b518d8308be8353c3c0abae532f6662fdcff86c1ace192eae28c",
+    "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
+    "STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md": "018cc6b7e65c4a976e0338e2bc6cb47c02317dc35b8e712fbf9761c4ff52ba52",
+    "FINITE_FIELD_CUP_ROW_RIGIDITY.md": "cf599cbb09bbb3e3452918b63f572afe90620374bcd24f25dc5b819d4660c46d",
+    "finite_field_cup_row_checks.py": "e942d1b5d47f3b3ab771a089f729969a62058012d45243e79107bf08c5581286",
+    "CYCLIC_CUP_ELIMINATION_AND_ISOTROPIC_DEEP_SPACE.md": "f36e386608b8354d460061dc6d2a780e819a92426add286c4d14b1711affb880",
+    "QUADRATIC_CUP_ROW_PEELING.md": "6648b67828e5c29a16573a937096427545eaacefbb4d905f8eaeb875016b741c",
+    "JOINT_CUP_CONFIGURATION_AND_FOURIER_BLOCKS.md": "d436eede6e36c251437b15a4595eff26f2c8ff651df43aca257041d418d5e06a",
+    "finite_anchor_cup_reconstruction_checks.json": "d3133b3806cb5191c41a875b6a29fea657d9a7eaf08aca8a7707ed89558b9bf6",
+    "verify_finite_anchor_cup_reconstruction.py": "322468b0b4ed5274fbccbe31d829638caa02a097b132df68c7a1d6bd5a0398f8",
+    "FOURIER_BLOCKS_AND_CONNECTED_CUP_RESONANCE.md": "393885220f0343e690c7f329cb41762c08ce2351fe89fd324c2c1114b5547dee",
+    "INVOLUTION_FILTERED_CUP_DESCENT.md": "c15ccbd4225b6d9ab0d9b8cd27e3be056e79c9b2e6868fdd03ab846ab7005b1e"
+  }
+}

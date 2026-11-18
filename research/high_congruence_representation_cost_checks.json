@@ -1,0 +1,281 @@
+{
+  "finite_controls": {
+    "models": 9,
+    "element_points": 17644,
+    "bad_element_power_points": 3150516,
+    "records": [
+      {
+        "p": 5,
+        "n": 0,
+        "group_order": 20,
+        "minimal_dimension_each_side": 4,
+        "plus_conductor_exponent": 3,
+        "nonzero_trace_on_event": 5,
+        "rational_prime_density": "1/5",
+        "K_prime_density": "4/5",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 5,
+            "half_exponent": "5/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 7,
+            "half_exponent": "7/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "group_order": 100,
+        "minimal_dimension_each_side": 20,
+        "plus_conductor_exponent": 35,
+        "nonzero_trace_on_event": 25,
+        "rational_prime_density": "1/25",
+        "K_prime_density": "4/25",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 37,
+            "half_exponent": "37/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 39,
+            "half_exponent": "39/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 5,
+        "n": 2,
+        "group_order": 500,
+        "minimal_dimension_each_side": 100,
+        "plus_conductor_exponent": 275,
+        "nonzero_trace_on_event": 125,
+        "rational_prime_density": "1/125",
+        "K_prime_density": "4/125",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 277,
+            "half_exponent": "277/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 279,
+            "half_exponent": "279/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "group_order": 42,
+        "minimal_dimension_each_side": 6,
+        "plus_conductor_exponent": 5,
+        "nonzero_trace_on_event": 7,
+        "rational_prime_density": "1/7",
+        "K_prime_density": "6/7",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 7,
+            "half_exponent": "7/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 5,
+            "minus_conductor_exponent": 11,
+            "half_exponent": "11/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "group_order": 294,
+        "minimal_dimension_each_side": 42,
+        "plus_conductor_exponent": 77,
+        "nonzero_trace_on_event": 49,
+        "rational_prime_density": "1/49",
+        "K_prime_density": "6/49",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 79,
+            "half_exponent": "79/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 5,
+            "minus_conductor_exponent": 83,
+            "half_exponent": "83/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 7,
+        "n": 2,
+        "group_order": 2058,
+        "minimal_dimension_each_side": 294,
+        "plus_conductor_exponent": 833,
+        "nonzero_trace_on_event": 343,
+        "rational_prime_density": "1/343",
+        "K_prime_density": "6/343",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 835,
+            "half_exponent": "835/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 5,
+            "minus_conductor_exponent": 839,
+            "half_exponent": "839/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "group_order": 110,
+        "minimal_dimension_each_side": 10,
+        "plus_conductor_exponent": 9,
+        "nonzero_trace_on_event": 11,
+        "rational_prime_density": "1/11",
+        "K_prime_density": "10/11",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 11,
+            "half_exponent": "11/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 13,
+            "half_exponent": "13/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 7,
+            "minus_conductor_exponent": 17,
+            "half_exponent": "17/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 9,
+            "minus_conductor_exponent": 19,
+            "half_exponent": "19/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "group_order": 1210,
+        "minimal_dimension_each_side": 110,
+        "plus_conductor_exponent": 209,
+        "nonzero_trace_on_event": 121,
+        "rational_prime_density": "1/121",
+        "K_prime_density": "10/121",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 211,
+            "half_exponent": "211/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 213,
+            "half_exponent": "213/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 7,
+            "minus_conductor_exponent": 217,
+            "half_exponent": "217/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 9,
+            "minus_conductor_exponent": 219,
+            "half_exponent": "219/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      },
+      {
+        "p": 11,
+        "n": 2,
+        "group_order": 13310,
+        "minimal_dimension_each_side": 1210,
+        "plus_conductor_exponent": 3509,
+        "nonzero_trace_on_event": 1331,
+        "rational_prime_density": "1/1331",
+        "K_prime_density": "10/1331",
+        "conditional_conductors": [
+          {
+            "t": 1,
+            "minus_conductor_exponent": 3511,
+            "half_exponent": "3511/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 3,
+            "minus_conductor_exponent": 3513,
+            "half_exponent": "3513/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 7,
+            "minus_conductor_exponent": 3517,
+            "half_exponent": "3517/2",
+            "actual_unit_not_claimed": true
+          },
+          {
+            "t": 9,
+            "minus_conductor_exponent": 3519,
+            "half_exponent": "3519/2",
+            "actual_unit_not_claimed": true
+          }
+        ]
+      }
+    ]
+  },
+  "unique_virtual_character_proved_in_manuscript": true,
+  "minimality_only_with_exact_event_support_and_pole_normalization": true,
+  "faithful_action_and_local_conductor_are_explicit_hypotheses": true,
+  "all_saturated_units_claimed_to_satisfy_hypotheses": false,
+  "p_Euler_factor_correction_included": true,
+  "uniform_convexity_constants_proved": false,
+  "actual_least_prime_lower_bound_claimed": false,
+  "uniform_descent_window_detection_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "standard_source": "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
+  "standard_result": "V.3.27 conductor-discriminant formula",
+  "accessed": "2026-11-16",
+  "source_sha256": {
+    "HIGH_CONGRUENCE_DETECTORS_AND_REPRESENTATION_COST.md": "14ec7a4750272ee4ff4c583438e1fa267b31d22c71cf29b952e985c59703d56b",
+    "verify_high_congruence_representation_cost.py": "205533a84c75bf5f21c2b8b644a79e18297c6e0701cff0b314e0558a9ad6f565",
+    "CYCLOTOMIC_BASE_CHANGE_AND_PHASE_PRESERVATION.md": "acfdd499a41e9a4e3d9adbc3b9004948307dee149a4739dff92b0585b134776b",
+    "cyclotomic_phase_base_change_checks.json": "079452a6629962ecd76b1dc4e126b47b8e98f2d11bf17b1e8bc08b6c6c3f04d7",
+    "JOINT_ARTIN_CHARACTERS_AND_CONDUCTOR_COST.md": "e3281eb8bf803c89c34d39e9b9724f6dc06b1029f3f3e2d84ce536fff7ab219f"
+  }
+}

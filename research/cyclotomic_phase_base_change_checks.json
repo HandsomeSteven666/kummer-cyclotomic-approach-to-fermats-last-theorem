@@ -1,0 +1,599 @@
+{
+  "local_base_change_controls": {
+    "models": 48,
+    "element_points": 21992,
+    "records": [
+      {
+        "p": 3,
+        "Q": 7,
+        "a": 1,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 1,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 7,
+        "a": 1,
+        "n": 1,
+        "residue_degree": 3,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 3,
+        "Q": 7,
+        "a": 1,
+        "n": 2,
+        "residue_degree": 9,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 3,
+        "Q": 7,
+        "a": 1,
+        "n": 3,
+        "residue_degree": 27,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 3,
+        "Q": 19,
+        "a": 2,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 19,
+        "a": 2,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 19,
+        "a": 2,
+        "n": 2,
+        "residue_degree": 3,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 3,
+        "Q": 19,
+        "a": 2,
+        "n": 3,
+        "residue_degree": 9,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 3,
+        "Q": 109,
+        "a": 3,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 109,
+        "a": 3,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 109,
+        "a": 3,
+        "n": 2,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 3,
+        "Q": 109,
+        "a": 3,
+        "n": 3,
+        "residue_degree": 3,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 11,
+        "a": 1,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 1,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 11,
+        "a": 1,
+        "n": 1,
+        "residue_degree": 5,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 11,
+        "a": 1,
+        "n": 2,
+        "residue_degree": 25,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 11,
+        "a": 1,
+        "n": 3,
+        "residue_degree": 125,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 101,
+        "a": 2,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 101,
+        "a": 2,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 101,
+        "a": 2,
+        "n": 2,
+        "residue_degree": 5,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 101,
+        "a": 2,
+        "n": 3,
+        "residue_degree": 25,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 5,
+        "Q": 251,
+        "a": 3,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 251,
+        "a": 3,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 251,
+        "a": 3,
+        "n": 2,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 5,
+        "Q": 251,
+        "a": 3,
+        "n": 3,
+        "residue_degree": 5,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 29,
+        "a": 1,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 1,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 29,
+        "a": 1,
+        "n": 1,
+        "residue_degree": 7,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 29,
+        "a": 1,
+        "n": 2,
+        "residue_degree": 49,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 29,
+        "a": 1,
+        "n": 3,
+        "residue_degree": 343,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 197,
+        "a": 2,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 197,
+        "a": 2,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 197,
+        "a": 2,
+        "n": 2,
+        "residue_degree": 7,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 197,
+        "a": 2,
+        "n": 3,
+        "residue_degree": 49,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 7,
+        "Q": 1373,
+        "a": 3,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 1373,
+        "a": 3,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 1373,
+        "a": 3,
+        "n": 2,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 7,
+        "Q": 1373,
+        "a": 3,
+        "n": 3,
+        "residue_degree": 7,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 23,
+        "a": 1,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 1,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 23,
+        "a": 1,
+        "n": 1,
+        "residue_degree": 11,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 23,
+        "a": 1,
+        "n": 2,
+        "residue_degree": 121,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 23,
+        "a": 1,
+        "n": 3,
+        "residue_degree": 1331,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 727,
+        "a": 2,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 727,
+        "a": 2,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 2,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 727,
+        "a": 2,
+        "n": 2,
+        "residue_degree": 11,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 727,
+        "a": 2,
+        "n": 3,
+        "residue_degree": 121,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      },
+      {
+        "p": 11,
+        "Q": 2663,
+        "a": 3,
+        "n": 0,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 2663,
+        "a": 3,
+        "n": 1,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 2663,
+        "a": 3,
+        "n": 2,
+        "residue_degree": 1,
+        "upper_norm_minus_one_valuation": 3,
+        "order_p_symbols_preserved": true
+      },
+      {
+        "p": 11,
+        "Q": 2663,
+        "a": 3,
+        "n": 3,
+        "residue_degree": 11,
+        "upper_norm_minus_one_valuation": 4,
+        "order_p_symbols_preserved": false
+      }
+    ]
+  },
+  "actual_finite_field": {
+    "p": 3,
+    "Q": 7,
+    "field_modulus_coefficients": [
+      4,
+      0,
+      0,
+      1
+    ],
+    "all_field_elements_checked": 343,
+    "u_cubed": [
+      3,
+      0,
+      0
+    ],
+    "u_to_7": [
+      0,
+      2,
+      0
+    ],
+    "u_to_343": [
+      0,
+      1,
+      0
+    ],
+    "mu_9_generator_u_squared": [
+      0,
+      0,
+      1
+    ],
+    "lower_symbol_digit": 1,
+    "upper_symbol_digit": 0,
+    "higher_recovery_of_cube": 1,
+    "Fermat_state_claimed": false
+  },
+  "product_group_controls": {
+    "models": 12,
+    "records": [
+      {
+        "p": 3,
+        "n": 1,
+        "product_group_order": 9,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/9",
+        "all_nonzero_digits_density": "2/9",
+        "lost_digit_fiber_size": 3
+      },
+      {
+        "p": 3,
+        "n": 2,
+        "product_group_order": 27,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/27",
+        "all_nonzero_digits_density": "2/27",
+        "lost_digit_fiber_size": 3
+      },
+      {
+        "p": 3,
+        "n": 3,
+        "product_group_order": 81,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/81",
+        "all_nonzero_digits_density": "2/81",
+        "lost_digit_fiber_size": 3
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "product_group_order": 25,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/25",
+        "all_nonzero_digits_density": "4/25",
+        "lost_digit_fiber_size": 5
+      },
+      {
+        "p": 5,
+        "n": 2,
+        "product_group_order": 125,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/125",
+        "all_nonzero_digits_density": "4/125",
+        "lost_digit_fiber_size": 5
+      },
+      {
+        "p": 5,
+        "n": 3,
+        "product_group_order": 625,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/625",
+        "all_nonzero_digits_density": "4/625",
+        "lost_digit_fiber_size": 5
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "product_group_order": 49,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/49",
+        "all_nonzero_digits_density": "6/49",
+        "lost_digit_fiber_size": 7
+      },
+      {
+        "p": 7,
+        "n": 2,
+        "product_group_order": 343,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/343",
+        "all_nonzero_digits_density": "6/343",
+        "lost_digit_fiber_size": 7
+      },
+      {
+        "p": 7,
+        "n": 3,
+        "product_group_order": 2401,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/2401",
+        "all_nonzero_digits_density": "6/2401",
+        "lost_digit_fiber_size": 7
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "product_group_order": 121,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/121",
+        "all_nonzero_digits_density": "10/121",
+        "lost_digit_fiber_size": 11
+      },
+      {
+        "p": 11,
+        "n": 2,
+        "product_group_order": 1331,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/1331",
+        "all_nonzero_digits_density": "10/1331",
+        "lost_digit_fiber_size": 11
+      },
+      {
+        "p": 11,
+        "n": 3,
+        "product_group_order": 14641,
+        "fixed_nonzero_digit_and_cyclotomic_identity_density": "1/14641",
+        "all_nonzero_digits_density": "10/14641",
+        "lost_digit_fiber_size": 11
+      }
+    ],
+    "Chebotarev_not_proved_by_enumeration": true
+  },
+  "local_degree_and_symbol_formulas_proved_in_manuscript": true,
+  "nontrivial_character_disjointness_proved_in_manuscript": true,
+  "standard_Chebotarev_imported": true,
+  "standard_sources": [
+    "https://kskedlaya.org/cft/sec_Kummer_theory.html",
+    "https://www.jmilne.org/math/CourseNotes/CFT.pdf"
+  ],
+  "accessed": "2026-11-16",
+  "bad_support_base_change_recovers_original_symbol": false,
+  "uniform_small_detecting_prime_proved": false,
+  "auxiliary_primes_automatically_in_Fermat_support": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "CYCLOTOMIC_BASE_CHANGE_AND_PHASE_PRESERVATION.md": "acfdd499a41e9a4e3d9adbc3b9004948307dee149a4739dff92b0585b134776b",
+    "verify_cyclotomic_phase_base_change.py": "066455c1611bcea6d31def2e4727e277cc81915f1120bf1ef3347d88c2e5e788",
+    "SATURATED_UNITS_AND_RESIDUE_PHASE_THRESHOLD.md": "1617f5e23a2c13e0a17b502db52d466d82a7dfd148c24b797bf8dbbbe5b90b0a",
+    "saturated_unit_phase_threshold_checks.json": "35dbb8fab524acfed75cf15d935daba43756fa29d673dfa4319e892cec6b4888",
+    "circular_unit_torsion_blindness_checks.json": "41964d03f072684ddd51a5f5a043ecfc2d1c8495f386c6dafb301ec83553d6f9",
+    "FIRST_CASE_HIGHER_ARTIN_CORRECTION.md": "cbe2ac266d77e4892d7253716f544a4f23e340cd9f69a70e31641785057ddeb1",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6"
+  }
+}

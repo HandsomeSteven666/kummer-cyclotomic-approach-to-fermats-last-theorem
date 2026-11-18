@@ -1,0 +1,775 @@
+{
+  "Kummer_cover_rank_and_genus": {
+    "exact_divisor_rank_and_genus_models": 16,
+    "records": [
+      {
+        "p": 5,
+        "odd_functions": 2,
+        "norm_ratio_functions": 1,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 4,
+        "cover_degree": 625,
+        "branch_points": 5,
+        "inertia_order_at_each": 5,
+        "genus": 626,
+        "excluded_fiber_upper_bound": 2500
+      },
+      {
+        "p": 7,
+        "odd_functions": 3,
+        "norm_ratio_functions": 2,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 6,
+        "cover_degree": 117649,
+        "branch_points": 7,
+        "inertia_order_at_each": 7,
+        "genus": 235299,
+        "excluded_fiber_upper_bound": 470596
+      },
+      {
+        "p": 11,
+        "odd_functions": 5,
+        "norm_ratio_functions": 4,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 10,
+        "cover_degree": 25937424601,
+        "branch_points": 11,
+        "inertia_order_at_each": 11,
+        "genus": 103749698405,
+        "excluded_fiber_upper_bound": 103749698404
+      },
+      {
+        "p": 13,
+        "odd_functions": 6,
+        "norm_ratio_functions": 5,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 12,
+        "cover_degree": 23298085122481,
+        "branch_points": 13,
+        "inertia_order_at_each": 13,
+        "genus": 116490425612406,
+        "excluded_fiber_upper_bound": 93192340489924
+      },
+      {
+        "p": 17,
+        "odd_functions": 8,
+        "norm_ratio_functions": 7,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 16,
+        "cover_degree": 48661191875666868481,
+        "branch_points": 17,
+        "inertia_order_at_each": 17,
+        "genus": 340628343129668079368,
+        "excluded_fiber_upper_bound": 194644767502667473924
+      },
+      {
+        "p": 19,
+        "odd_functions": 9,
+        "norm_ratio_functions": 8,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 18,
+        "cover_degree": 104127350297911241532841,
+        "branch_points": 19,
+        "inertia_order_at_each": 19,
+        "genus": 833018802383289932262729,
+        "excluded_fiber_upper_bound": 416509401191644966131364
+      },
+      {
+        "p": 23,
+        "odd_functions": 11,
+        "norm_ratio_functions": 10,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 22,
+        "cover_degree": 907846434775996175406740561329,
+        "branch_points": 23,
+        "inertia_order_at_each": 23,
+        "genus": 9078464347759961754067405613291,
+        "excluded_fiber_upper_bound": 3631385739103984701626962245316
+      },
+      {
+        "p": 29,
+        "odd_functions": 14,
+        "norm_ratio_functions": 13,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 28,
+        "cover_degree": 88540901833145211536614766025207452637361,
+        "branch_points": 29,
+        "inertia_order_at_each": 29,
+        "genus": 1151031723830887749975991958327696884285694,
+        "excluded_fiber_upper_bound": 354163607332580846146459064100829810549444
+      },
+      {
+        "p": 31,
+        "odd_functions": 15,
+        "norm_ratio_functions": 14,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 30,
+        "cover_degree": 550618520345910837374536871905139185678862401,
+        "branch_points": 31,
+        "inertia_order_at_each": 31,
+        "genus": 7708659284842751723243516206671948599504073615,
+        "excluded_fiber_upper_bound": 2202474081383643349498147487620556742715449604
+      },
+      {
+        "p": 37,
+        "odd_functions": 18,
+        "norm_ratio_functions": 17,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 36,
+        "cover_degree": 285273917723723876056171083405292782327767461712708093041,
+        "branch_points": 37,
+        "inertia_order_at_each": 37,
+        "genus": 4849656601303305892954908417889977299572046849116037581698,
+        "excluded_fiber_upper_bound": 1141095670894895504224684333621171129311069846850832372164
+      },
+      {
+        "p": 41,
+        "odd_functions": 20,
+        "norm_ratio_functions": 19,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 40,
+        "cover_degree": 32460430015431999968619493682032835511850959272235390105491169601,
+        "branch_points": 41,
+        "inertia_order_at_each": 41,
+        "genus": 616748170293207999403770379958623874725168226172472412004332222420,
+        "excluded_fiber_upper_bound": 129841720061727999874477974728131342047403837088941560421964678404
+      },
+      {
+        "p": 43,
+        "odd_functions": 21,
+        "norm_ratio_functions": 20,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 42,
+        "cover_degree": 403343566675122500462878634623535631588559593930513766350645748813849,
+        "branch_points": 43,
+        "inertia_order_at_each": 43,
+        "genus": 8066871333502450009257572692470712631771191878610275327012914976276981,
+        "excluded_fiber_upper_bound": 1613374266700490001851514538494142526354238375722055065402582995255396
+      },
+      {
+        "p": 47,
+        "odd_functions": 23,
+        "norm_ratio_functions": 22,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 46,
+        "cover_degree": 82509026882222311120566982684134696912730742581791615268985651657159497554529,
+        "branch_points": 47,
+        "inertia_order_at_each": 47,
+        "genus": 1815198591408890844652473619050963332080076336799415535917684336457508946199639,
+        "excluded_fiber_upper_bound": 330036107528889244482267930736538787650922970327166461075942606628637990218116
+      },
+      {
+        "p": 53,
+        "odd_functions": 26,
+        "norm_ratio_functions": 25,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 52,
+        "cover_degree": 459563172924956832688256726794428783368555719409163034801983601501447558663211760401059441,
+        "branch_points": 53,
+        "inertia_order_at_each": 53,
+        "genus": 11489079323123920817206418169860719584213892985229075870049590037536188966580294010026486026,
+        "excluded_fiber_upper_bound": 1838252691699827330753026907177715133474222877636652139207934406005790234652847041604237764
+      },
+      {
+        "p": 59,
+        "odd_functions": 29,
+        "norm_ratio_functions": 28,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 58,
+        "cover_degree": 5121729941278512807029401717515246177106490009021741095849803062098908784137906101639906158615246651321,
+        "branch_points": 59,
+        "inertia_order_at_each": 59,
+        "genus": 143408438355798358596823248090426892958981720252608750683794485738769445955861370845917372441226906236989,
+        "excluded_fiber_upper_bound": 20486919765114051228117606870060984708425960036086964383399212248395635136551624406559624634460986605284
+      },
+      {
+        "p": 61,
+        "odd_functions": 30,
+        "norm_ratio_functions": 29,
+        "Fermat_function_added": true,
+        "geometric_Kummer_rank": 60,
+        "cover_degree": 131761976435179406132196092433364887532027760376902021502793108974253317853960174265517563410623294238695601,
+        "branch_points": 61,
+        "inertia_order_at_each": 61,
+        "genus": 3821097316620202777833686680567581738428805050930158623581000160253346217764845053700009338908075532922172430,
+        "excluded_fiber_upper_bound": 527047905740717624528784369733459550128111041507608086011172435897013271415840697062070253642493176954782404
+      }
+    ]
+  },
+  "fully_split_local_model": {
+    "p": 5,
+    "ell": 25111,
+    "f": 1,
+    "xi": 22381,
+    "r": 320,
+    "function_values": [
+      4579,
+      25029,
+      15210,
+      12716
+    ],
+    "explicit_fifth_roots": [
+      9801,
+      24194,
+      16304,
+      7789
+    ],
+    "odd_and_norm_cover": {
+      "rank": 3,
+      "cover_degree": 125,
+      "genus": 76,
+      "nonspecial_admissible_parameters": [
+        84,
+        114,
+        320,
+        366,
+        392,
+        495,
+        502,
+        739,
+        853,
+        972,
+        1001,
+        1086,
+        1089,
+        1180,
+        1188,
+        1299,
+        1476,
+        1577,
+        1630,
+        1868,
+        1874,
+        2080,
+        2423,
+        2471,
+        2472,
+        2705,
+        2715,
+        2793,
+        2897,
+        3020,
+        3098,
+        3357,
+        3429,
+        3591,
+        3624,
+        3699,
+        3827,
+        3893,
+        3916,
+        3964,
+        3984,
+        4212,
+        4569,
+        4577,
+        4579,
+        4629,
+        4721,
+        5082,
+        5450,
+        5747,
+        5752,
+        5766,
+        5780,
+        5910,
+        5977,
+        6110,
+        6226,
+        6367,
+        6387,
+        6391,
+        6424,
+        6481,
+        6492,
+        6496,
+        6716,
+        6742,
+        6761,
+        6833,
+        6898,
+        6984,
+        7234,
+        7314,
+        7389,
+        7643,
+        7735,
+        7907,
+        7918,
+        8003,
+        8285,
+        8738,
+        8805,
+        8906,
+        9088,
+        9596,
+        9979,
+        10233,
+        10240,
+        10242,
+        10335,
+        10420,
+        10824,
+        10833,
+        11012,
+        11105,
+        11352,
+        11418,
+        11442,
+        11607,
+        11677,
+        11683,
+        11812,
+        11926,
+        12004,
+        12005,
+        12261,
+        12303,
+        13080,
+        13285,
+        13660,
+        13957,
+        14040,
+        14050,
+        14188,
+        14271,
+        14341,
+        14650,
+        14751,
+        14982,
+        15183,
+        15221,
+        15228,
+        15333,
+        15616,
+        15885,
+        15929,
+        16300,
+        16325,
+        16415,
+        16419,
+        16466,
+        16600,
+        16763,
+        16828,
+        16834,
+        17021,
+        17100,
+        17156,
+        17234,
+        17425,
+        17427,
+        17455,
+        17696,
+        17767,
+        17781,
+        17811,
+        17855,
+        18038,
+        18188,
+        18258,
+        18290,
+        18351,
+        18417,
+        18459,
+        18482,
+        18626,
+        18638,
+        18853,
+        19013,
+        19200,
+        19248,
+        19698,
+        19792,
+        19888,
+        19933,
+        20276,
+        20391,
+        20441,
+        20543,
+        20568,
+        20630,
+        20661,
+        20825,
+        20900,
+        21072,
+        21332,
+        21587,
+        21735,
+        21837,
+        22061,
+        22199,
+        22225,
+        22344,
+        22553,
+        22794,
+        22846,
+        22858,
+        23012,
+        23027,
+        23060,
+        23088,
+        23128,
+        23313,
+        23958,
+        23978,
+        24032,
+        24330,
+        24364,
+        24563
+      ],
+      "finite_special_parameters": [
+        25110
+      ],
+      "branch_fibers": [
+        {
+          "parameter": 2730,
+          "valuation_vector": [
+            1,
+            0,
+            -1
+          ],
+          "unramified_unit_values": [
+            16794,
+            8478
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 3251,
+          "valuation_vector": [
+            0,
+            -1,
+            1
+          ],
+          "unramified_unit_values": [
+            8318,
+            16633
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 5067,
+          "valuation_vector": [
+            0,
+            1,
+            1
+          ],
+          "unramified_unit_values": [
+            8317,
+            16633
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 14064,
+          "valuation_vector": [
+            -1,
+            0,
+            -1
+          ],
+          "unramified_unit_values": [
+            16793,
+            8478
+          ],
+          "rational_points": 0
+        }
+      ],
+      "infinity_points": 0,
+      "exact_normalized_projective_curve_points": 24875
+    },
+    "odd_norm_and_Fermat_cover": {
+      "rank": 4,
+      "cover_degree": 625,
+      "genus": 626,
+      "nonspecial_admissible_parameters": [
+        320,
+        1001,
+        1180,
+        1299,
+        2471,
+        3591,
+        4721,
+        6110,
+        6984,
+        10833,
+        11683,
+        11926,
+        13957,
+        15616,
+        16419,
+        17021,
+        17234,
+        17425,
+        17811,
+        18038,
+        19792,
+        20825,
+        21332,
+        22061,
+        22199,
+        22794
+      ],
+      "finite_special_parameters": [],
+      "branch_fibers": [
+        {
+          "parameter": 2730,
+          "valuation_vector": [
+            1,
+            0,
+            -1,
+            1
+          ],
+          "unramified_unit_values": [
+            16794,
+            8478,
+            18663
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 3251,
+          "valuation_vector": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "unramified_unit_values": [
+            8318,
+            16633,
+            16031
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 5067,
+          "valuation_vector": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "unramified_unit_values": [
+            8317,
+            16633,
+            9080
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 14064,
+          "valuation_vector": [
+            -1,
+            0,
+            -1,
+            1
+          ],
+          "unramified_unit_values": [
+            16793,
+            8478,
+            6448
+          ],
+          "rational_points": 0
+        },
+        {
+          "parameter": 25110,
+          "valuation_vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "unramified_unit_values": [
+            25110,
+            25110,
+            1
+          ],
+          "rational_points": 125
+        }
+      ],
+      "infinity_points": 0,
+      "exact_normalized_projective_curve_points": 16375
+    },
+    "regular_unit_weight": 2,
+    "nonzero_regular_unit_symbol": 1,
+    "nondegenerate_moment_multiplier": 2
+  },
+  "actual_nonsplit_local_model": {
+    "p": 7,
+    "ell": 6073,
+    "f": 3,
+    "q": 223980311017,
+    "field_modulus": [
+      6063,
+      4,
+      0,
+      1
+    ],
+    "xi": [
+      4629,
+      2789,
+      3492
+    ],
+    "r": [
+      1287,
+      5653,
+      2536
+    ],
+    "function_values": [
+      [
+        1013,
+        4908,
+        2226
+      ],
+      [
+        5762,
+        2440,
+        1945
+      ],
+      [
+        3012,
+        3492,
+        1755
+      ],
+      [
+        3241,
+        1252,
+        4270
+      ],
+      [
+        4351,
+        3695,
+        337
+      ],
+      [
+        3731,
+        1801,
+        3800
+      ]
+    ],
+    "explicit_seventh_roots": [
+      [
+        2883,
+        3168,
+        4808
+      ],
+      [
+        671,
+        4357,
+        5357
+      ],
+      [
+        5336,
+        321,
+        2713
+      ],
+      [
+        1365,
+        2622,
+        1520
+      ],
+      [
+        4240,
+        5314,
+        4633
+      ],
+      [
+        261,
+        427,
+        2502
+      ]
+    ],
+    "full_odd_and_norm_rows_replayed": 12,
+    "cover": {
+      "p": 7,
+      "odd_functions": 3,
+      "norm_ratio_functions": 2,
+      "Fermat_function_added": true,
+      "geometric_Kummer_rank": 6,
+      "cover_degree": 117649,
+      "branch_points": 7,
+      "inertia_order_at_each": 7,
+      "genus": 235299,
+      "excluded_fiber_upper_bound": 470596
+    },
+    "integer_Weil_margin": 223979840422,
+    "rigorous_nonspecial_parameter_count_lower_bound": 10726,
+    "real_generator": [
+      4050,
+      4579,
+      2278
+    ],
+    "r_in_real_generator_basis": [
+      5833,
+      3698,
+      1242
+    ],
+    "z_in_real_generator_basis": [
+      3538,
+      4919,
+      2302
+    ]
+  },
+  "global_real_field_lift": {
+    "field_minimal_polynomial_ascending": [
+      -1,
+      -2,
+      1,
+      1
+    ],
+    "theta": "zeta_7+zeta_7^(-1)",
+    "p_adic_precision": 12,
+    "p_adic_A_residue": 117648,
+    "p_adic_Z_residue": 7,
+    "A_coefficients_in_1_theta_theta_squared": [
+      2131558346602,
+      81746642209106,
+      64278937761444
+    ],
+    "Z_coefficients_in_1_theta_theta_squared": [
+      25592540034656,
+      20678883078294,
+      78936860907303
+    ],
+    "exact_Fermat_difference_coefficients": [
+      "8566459457821174829928019478016099748642325704848668945052478488193492511917217989552599775607980270",
+      "14458735514606387546521387250886286323284955651334085957957416314800514730716108049636089156691614610",
+      "-10763047074150732618965398928876265190756197692019739617211479594471146475437965087453027377714225446"
+    ],
+    "absolute_norm_A_to_7_plus_1": "131431340393054614033260283433845632777101242571986467571127684305151095755354372420830113545890239706179061509486628017586970001240356594138274752960830182418507569317408202788012609444619688898000285744560310495067272167561345581389462574351523107576537042104928169309933122241515104138367",
+    "norm_prime_13_valuation": 2,
+    "norm_prime_7_valuation": 21,
+    "compatible_state_depth_M_at_p": 3,
+    "kappa_norm": 7,
+    "lambda_depth_bounds": {
+      "A_plus_1": 36,
+      "odd_quotient_minus_1": 35,
+      "norm_ratio_minus_1_at_least": 70
+    },
+    "p_adic_root_precision_controls": [
+      6,
+      8,
+      12,
+      18,
+      30
+    ],
+    "all_local_tests_do_not_imply_global_ideal_power_state": true,
+    "actual_Fermat_solution_claimed": false
+  },
+  "large_field_local_model_existence_proved_using_Hasse_Weil": true,
+  "local_models_claimed_as_global_ideal_states": false,
+  "new_uniform_admissible_auxiliary_prime_theorem_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "KUMMER_COVERS_AND_LOCALLY_ADMISSIBLE_PARAMETERS.md": "a25ca6df2ad3cec8b66d7dd776dec7ae20f54315e1769247a07ac5d91947e8eb",
+    "verify_kummer_cover_local_models.py": "4f528cc64175e59f97cc3876d1870216a3c831a31021801873eb42f1e26bc192",
+    "MOBIUS_LOCALIZATION_AND_INTRINSIC_DESCENT.md": "9acb119a96d282a9d8f28b7cf8d02e01ba1168a1e01b5a099ac2546693cedf93",
+    "RECIPROCAL_NUMERATORS_AND_BOUNDARY_ZERO_BUDGETS.md": "6c6dd02b5aa7522a76e435dad263bed187c68562a82672bb5ef2d5ea0c3b4850",
+    "FROBENIUS_DIVISOR_GEOMETRY_AND_EXACT_HEIGHTS.md": "2918088e88b93fdd258f1489fd037412c6000d4ac819e55f5884a2279b9e3db6",
+    "FIRST_CASE_SHORT_SUPPORT_AND_GEOMETRIC_SPECTRA.md": "451a30852d528a4d3a22e2e44bb8124ac36f4f2b399216bbbec0ef51d68006ac",
+    "SECOND_CASE_LARGE_RESIDUE_SEEDS.md": "31b3c59008bc4bbfe169a94ec46983c7498178bba36a6c9393378b1e9fcff71f",
+    "SPLIT_AUXILIARY_CUBIC_WINDOW_AND_TWO_MOMENTS.md": "b7d44f5ee9f2a1207d1c9f486a925c91243619abd1a8d4a586b8d7cc331c6d78",
+    "AUXILIARY_CHARACTER_COVERAGE.md": "ff2549ed6330ebaafa64ec9ec7da3c3ae3a8de65639abf1642d03b8870275dc0"
+  }
+}

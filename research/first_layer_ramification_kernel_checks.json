@@ -1,0 +1,1307 @@
+{
+  "scope": "Exact finite witnesses; universal kernel and tame inertia proofs in manuscript. No FLT exponent coverage added.",
+  "exact_norm_checks": [
+    {
+      "p": 7,
+      "r": "2",
+      "norm_alpha": 1,
+      "norm_beta": 1,
+      "norm_C_D_zeta": [
+        1,
+        1,
+        1
+      ],
+      "circular_factor_norm": 7,
+      "circular_product": 7
+    },
+    {
+      "p": 11,
+      "r": "2",
+      "norm_alpha": 1,
+      "norm_beta": 1,
+      "norm_C_D_zeta": [
+        1,
+        1,
+        1
+      ],
+      "circular_factor_norm": 11,
+      "circular_product": 11
+    },
+    {
+      "p": 13,
+      "r": "2",
+      "norm_alpha": 1,
+      "norm_beta": 1,
+      "norm_C_D_zeta": [
+        1,
+        1,
+        1
+      ],
+      "circular_factor_norm": 13,
+      "circular_product": 13
+    },
+    {
+      "p": 37,
+      "r": "2",
+      "norm_alpha": 1,
+      "norm_beta": 1,
+      "norm_C_D_zeta": [
+        1,
+        1,
+        1
+      ],
+      "circular_factor_norm": 37,
+      "circular_product": 37
+    }
+  ],
+  "rational_parameter_ramification": [
+    {
+      "p": 7,
+      "a": 2,
+      "b": 1,
+      "phi": "127",
+      "factorization": {
+        "127": 1
+      },
+      "primes": [
+        {
+          "ell": 127,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "a": 3,
+      "b": 1,
+      "phi": "1093",
+      "factorization": {
+        "1093": 1
+      },
+      "primes": [
+        {
+          "ell": 1093,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "a": 3,
+      "b": 2,
+      "phi": "2059",
+      "factorization": {
+        "29": 1,
+        "71": 1
+      },
+      "primes": [
+        {
+          "ell": 29,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        },
+        {
+          "ell": 71,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "a": 8,
+      "b": 1,
+      "phi": "299593",
+      "factorization": {
+        "7": 1,
+        "127": 1,
+        "337": 1
+      },
+      "primes": [
+        {
+          "ell": 127,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        },
+        {
+          "ell": 337,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "a": -2,
+      "b": 1,
+      "phi": "43",
+      "factorization": {
+        "43": 1
+      },
+      "primes": [
+        {
+          "ell": 43,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 0,
+              "tower_rational_kernel_witness_available": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "a": 2,
+      "b": 1,
+      "phi": "2047",
+      "factorization": {
+        "23": 1,
+        "89": 1
+      },
+      "primes": [
+        {
+          "ell": 23,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(1, 0)": 2,
+                "(0, 0)": 4,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 4,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 4,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 4,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        },
+        {
+          "ell": 89,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(0, 0)": 4
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 4,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(1, 0)": 2,
+                "(0, 0)": 4,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 4,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "a": 2,
+      "b": 1,
+      "phi": "8191",
+      "factorization": {
+        "8191": 1
+      },
+      "primes": [
+        {
+          "ell": 8191,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 6,
+                "(-1, -1)": 2,
+                "(0, 1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 6,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 0)": 6,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 6,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "a": 2,
+      "b": 1,
+      "phi": "131071",
+      "factorization": {
+        "131071": 1
+      },
+      "primes": [
+        {
+          "ell": 131071,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 10,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 10,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 10,
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 10,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 19,
+      "a": 2,
+      "b": 1,
+      "phi": "524287",
+      "factorization": {
+        "524287": 1
+      },
+      "primes": [
+        {
+          "ell": 524287,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 12,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 12,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 12,
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 12,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 23,
+      "a": 2,
+      "b": 1,
+      "phi": "8388607",
+      "factorization": {
+        "47": 1,
+        "178481": 1
+      },
+      "primes": [
+        {
+          "ell": 47,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 16,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 16,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 16,
+                "(1, 0)": 2,
+                "(-1, -1)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 16,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        },
+        {
+          "ell": 178481,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(1, 0)": 2,
+                "(0, 0)": 16,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 16,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 16,
+                "(-1, -1)": 2,
+                "(0, 1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 16,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 29,
+      "a": 2,
+      "b": 1,
+      "phi": "536870911",
+      "factorization": {
+        "233": 1,
+        "1103": 1,
+        "2089": 1
+      },
+      "primes": [
+        {
+          "ell": 233,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 22,
+                "(0, 1)": 2,
+                "(1, 0)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 22,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        },
+        {
+          "ell": 1103,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 22,
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 1)": 2,
+                "(0, 0)": 22,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        },
+        {
+          "ell": 2089,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 22,
+                "(1, 0)": 2,
+                "(-1, -1)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 22,
+                "(-1, -1)": 2,
+                "(1, 0)": 2,
+                "(0, 1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 22,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "p": 37,
+      "a": 2,
+      "b": 1,
+      "phi": "137438953471",
+      "factorization": {
+        "223": 1,
+        "616318177": 1
+      },
+      "primes": [
+        {
+          "ell": 223,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 30,
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 30,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 0)": 30,
+                "(0, 1)": 2,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 30,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        },
+        {
+          "ell": 616318177,
+          "v_phi": 1,
+          "label_checks": [
+            {
+              "labels": [
+                1,
+                2,
+                3
+              ],
+              "valuation_rows": {
+                "(0, 0)": 30,
+                "(1, 0)": 2,
+                "(0, 1)": 2,
+                "(-1, -1)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 30,
+              "tower_rational_kernel_witness_available": true
+            },
+            {
+              "labels": [
+                2,
+                4,
+                5
+              ],
+              "valuation_rows": {
+                "(0, 1)": 2,
+                "(0, 0)": 30,
+                "(-1, -1)": 2,
+                "(1, 0)": 2
+              },
+              "ramified_scalar_primes": 4,
+              "ramified_point_primes": 6,
+              "ordinary_unit_primes_preserved_through_tower": 30,
+              "tower_rational_kernel_witness_available": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "valuation_divisible_by_p_local_controls": [
+    {
+      "p": 7,
+      "ell": 29,
+      "local_controls_only": true,
+      "precision": 8,
+      "examples": {
+        "unramified_degree_p": {
+          "a_mod_ell_power": "115475136730",
+          "k": 1,
+          "v_alpha": 7,
+          "unit_residue": 22
+        },
+        "split": {
+          "a_mod_ell_power": "167224765657",
+          "k": 4,
+          "v_alpha": 7,
+          "unit_residue": 1
+        }
+      }
+    },
+    {
+      "p": 11,
+      "ell": 23,
+      "local_controls_only": true,
+      "precision": 12,
+      "examples": {
+        "unramified_degree_p": {
+          "a_mod_ell_power": "11052541426050916",
+          "k": 1,
+          "v_alpha": 11,
+          "unit_residue": 10
+        },
+        "split": {
+          "a_mod_ell_power": "16769399973534478",
+          "k": 7,
+          "v_alpha": 11,
+          "unit_residue": 1
+        }
+      }
+    },
+    {
+      "p": 13,
+      "ell": 53,
+      "local_controls_only": true,
+      "precision": 14,
+      "examples": {
+        "unramified_degree_p": {
+          "a_mod_ell_power": "1241416482430008450960422",
+          "k": 1,
+          "v_alpha": 13,
+          "unit_residue": 27
+        },
+        "split": {
+          "a_mod_ell_power": "1267453204355614937156395",
+          "k": 2,
+          "v_alpha": 13,
+          "unit_residue": 1
+        }
+      }
+    },
+    {
+      "p": 37,
+      "ell": 149,
+      "local_controls_only": true,
+      "precision": 38,
+      "examples": {
+        "unramified_degree_p": {
+          "a_mod_ell_power": "2064461514697149899963858189854023812900712193034929461598494614440127296362894320",
+          "k": 1,
+          "v_alpha": 37,
+          "unit_residue": 30
+        },
+        "split": {
+          "a_mod_ell_power": "3087641232313257935627651661676558732402930528646556095917757331731501373822976516",
+          "k": 5,
+          "v_alpha": 37,
+          "unit_residue": 1
+        }
+      }
+    }
+  ],
+  "actual_127_second_layer": {
+    "p": 7,
+    "ell": 127,
+    "precision": 4,
+    "zeta_residue": 32,
+    "c1": "199742426",
+    "x1_root": "89645110",
+    "second_layer_valuation_rows": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "second_layer_parameter_counts": {
+      "moved": 28,
+      "active": 14,
+      "ordinary": 7
+    },
+    "rational_127_independence_determinant": 3,
+    "source_q0": 127,
+    "source_q0_rational_pth_power": false
+  },
+  "inertia_permutation_models": [
+    {
+      "p": 7,
+      "n": 1,
+      "counts": {
+        "active": 7
+      },
+      "parameter_cycles": {
+        "1": 7
+      },
+      "point_cycles": {
+        "7": 7
+      },
+      "t_prime_parameter_discriminant_exponent": 0,
+      "t_prime_point_discriminant_exponent": 42,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "4/7",
+        "point": "6/7",
+        "history": "6/7",
+        "limit": "4/5"
+      }
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "counts": {
+        "ordinary": 7,
+        "moved": 28,
+        "active": 14
+      },
+      "parameter_cycles": {
+        "1": 21,
+        "7": 4
+      },
+      "point_cycles": {
+        "1": 49,
+        "7": 42
+      },
+      "t_prime_parameter_discriminant_exponent": 24,
+      "t_prime_point_discriminant_exponent": 252,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "36/49",
+        "point": "40/49",
+        "history": "6/7",
+        "limit": "4/5"
+      }
+    },
+    {
+      "p": 7,
+      "n": 3,
+      "counts": {
+        "ordinary": 63,
+        "moved": 252,
+        "active": 28
+      },
+      "parameter_cycles": {
+        "1": 91,
+        "7": 36
+      },
+      "point_cycles": {
+        "1": 441,
+        "7": 280
+      },
+      "t_prime_parameter_discriminant_exponent": 216,
+      "t_prime_point_discriminant_exponent": 1680,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "268/343",
+        "point": "276/343",
+        "history": "6/7",
+        "limit": "4/5"
+      }
+    },
+    {
+      "p": 7,
+      "n": 4,
+      "counts": {
+        "ordinary": 469,
+        "moved": 1876,
+        "active": 56
+      },
+      "parameter_cycles": {
+        "1": 525,
+        "7": 268
+      },
+      "point_cycles": {
+        "1": 3283,
+        "7": 1932
+      },
+      "t_prime_parameter_discriminant_exponent": 1608,
+      "t_prime_point_discriminant_exponent": 11592,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "1908/2401",
+        "point": "1924/2401",
+        "history": "6/7",
+        "limit": "4/5"
+      }
+    },
+    {
+      "p": 7,
+      "n": 5,
+      "counts": {
+        "ordinary": 3339,
+        "moved": 13356,
+        "active": 112
+      },
+      "parameter_cycles": {
+        "1": 3451,
+        "7": 1908
+      },
+      "point_cycles": {
+        "1": 23373,
+        "7": 13468
+      },
+      "t_prime_parameter_discriminant_exponent": 11448,
+      "t_prime_point_discriminant_exponent": 80808,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "13420/16807",
+        "point": "13452/16807",
+        "history": "6/7",
+        "limit": "4/5"
+      }
+    },
+    {
+      "p": 11,
+      "n": 1,
+      "counts": {
+        "active": 11
+      },
+      "parameter_cycles": {
+        "1": 11
+      },
+      "point_cycles": {
+        "11": 11
+      },
+      "t_prime_parameter_discriminant_exponent": 0,
+      "t_prime_point_discriminant_exponent": 110,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "4/11",
+        "point": "6/11",
+        "history": "6/11",
+        "limit": "4/9"
+      }
+    },
+    {
+      "p": 11,
+      "n": 2,
+      "counts": {
+        "ordinary": 55,
+        "moved": 44,
+        "active": 22
+      },
+      "parameter_cycles": {
+        "1": 77,
+        "11": 4
+      },
+      "point_cycles": {
+        "1": 605,
+        "11": 66
+      },
+      "t_prime_parameter_discriminant_exponent": 40,
+      "t_prime_point_discriminant_exponent": 660,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "52/121",
+        "point": "56/121",
+        "history": "6/11",
+        "limit": "4/9"
+      }
+    },
+    {
+      "p": 11,
+      "n": 3,
+      "counts": {
+        "ordinary": 715,
+        "moved": 572,
+        "active": 44
+      },
+      "parameter_cycles": {
+        "1": 759,
+        "11": 52
+      },
+      "point_cycles": {
+        "1": 7865,
+        "11": 616
+      },
+      "t_prime_parameter_discriminant_exponent": 520,
+      "t_prime_point_discriminant_exponent": 6160,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "588/1331",
+        "point": "596/1331",
+        "history": "6/11",
+        "limit": "4/9"
+      }
+    },
+    {
+      "p": 11,
+      "n": 4,
+      "counts": {
+        "ordinary": 8085,
+        "moved": 6468,
+        "active": 88
+      },
+      "parameter_cycles": {
+        "1": 8173,
+        "11": 588
+      },
+      "point_cycles": {
+        "1": 88935,
+        "11": 6556
+      },
+      "t_prime_parameter_discriminant_exponent": 5880,
+      "t_prime_point_discriminant_exponent": 65560,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "6500/14641",
+        "point": "6516/14641",
+        "history": "6/11",
+        "limit": "4/9"
+      }
+    },
+    {
+      "p": 13,
+      "n": 1,
+      "counts": {
+        "active": 13
+      },
+      "parameter_cycles": {
+        "1": 13
+      },
+      "point_cycles": {
+        "13": 13
+      },
+      "t_prime_parameter_discriminant_exponent": 0,
+      "t_prime_point_discriminant_exponent": 156,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "4/13",
+        "point": "6/13",
+        "history": "6/13",
+        "limit": "4/11"
+      }
+    },
+    {
+      "p": 13,
+      "n": 2,
+      "counts": {
+        "ordinary": 91,
+        "moved": 52,
+        "active": 26
+      },
+      "parameter_cycles": {
+        "1": 117,
+        "13": 4
+      },
+      "point_cycles": {
+        "1": 1183,
+        "13": 78
+      },
+      "t_prime_parameter_discriminant_exponent": 48,
+      "t_prime_point_discriminant_exponent": 936,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "60/169",
+        "point": "64/169",
+        "history": "6/13",
+        "limit": "4/11"
+      }
+    },
+    {
+      "p": 13,
+      "n": 3,
+      "counts": {
+        "ordinary": 1365,
+        "moved": 780,
+        "active": 52
+      },
+      "parameter_cycles": {
+        "1": 1417,
+        "13": 60
+      },
+      "point_cycles": {
+        "1": 17745,
+        "13": 832
+      },
+      "t_prime_parameter_discriminant_exponent": 720,
+      "t_prime_point_discriminant_exponent": 9984,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "796/2197",
+        "point": "804/2197",
+        "history": "6/13",
+        "limit": "4/11"
+      }
+    },
+    {
+      "p": 37,
+      "n": 1,
+      "counts": {
+        "active": 37
+      },
+      "parameter_cycles": {
+        "1": 37
+      },
+      "point_cycles": {
+        "37": 37
+      },
+      "t_prime_parameter_discriminant_exponent": 0,
+      "t_prime_point_discriminant_exponent": 1332,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "4/37",
+        "point": "6/37",
+        "history": "6/37",
+        "limit": "4/35"
+      }
+    },
+    {
+      "p": 37,
+      "n": 2,
+      "counts": {
+        "ordinary": 1147,
+        "moved": 148,
+        "active": 74
+      },
+      "parameter_cycles": {
+        "1": 1221,
+        "37": 4
+      },
+      "point_cycles": {
+        "1": 42439,
+        "37": 222
+      },
+      "t_prime_parameter_discriminant_exponent": 144,
+      "t_prime_point_discriminant_exponent": 7992,
+      "outside_p_root_discriminant_exponents": {
+        "parameter": "156/1369",
+        "point": "160/1369",
+        "history": "6/37",
+        "limit": "4/35"
+      }
+    }
+  ],
+  "source_sha256": {
+    "FIRST_LAYER_RAMIFICATION_AND_RATIONAL_RADICAL_KERNEL.md": "82ef322425906916f55e50559486d35285618bddc801020497d8c4aa6b24f147",
+    "verify_first_layer_ramification_kernel.py": "89dab8586ffa400fa19da5b5be905e6070bbafaba1fe8fe513cc18157e15726d",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "ODD_DEGREE_ANCESTOR_RECOVERY_AND_POINT_FIELDS.md": "15f6b437db7a654df8784ccf1508e998d74b84f2f8933d292659491a10a5648f",
+    "BASE_IDEAL_TRANSPORT_AND_NORMAL_TOWER_FROBENIUS.md": "1a2bbf118d07a1db77ac8413c7f69be7f4f75bb7f1e03ef74b3421d8aa80e8ed",
+    "JOINT_NORM_INDEPENDENCE_AND_ITERATED_SUPPORT.md": "069fa622416408c108226fe873e1dc1e925f74fea0a59c7822c4dcbe0ff31fe3",
+    "CIRCULAR_CENTERING_FERMAT_CORRESPONDENCE.md": "2567a1f9e38eee119a1aa80ea9f54ca8649c588f7e07763340c160f58f3a7aa8",
+    "RATIONAL_NORM_SATURATION_AND_LINEAR_CLASS.md": "d34a4af9a61a1885768aa752bc83d0d9c2e2b7e3b93c76a9da8ed912a223e6f8"
+  }
+}

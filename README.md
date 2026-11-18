@@ -4,8 +4,62 @@
 
 | 从这里读起 | 内容 |
 | --- | --- |
+| [研究交接](HANDOFF.md) | 最终目标、当前边界、接手顺序、核验方式及原仓库协作约定 |
+| [当前未完成事项](OPEN_PROBLEMS.md) | 汇总两种情形及各条候选路线的真实缺口，区分已解决的旧接口 |
+| [全部手稿目录](MANUSCRIPT_INDEX.md) | 按原文件名索引全部专题，保持原路径与证书引用 |
 | [主手稿](KUMMER_PROOF_WORKING.md) | 指数约化、指数 4 的下降、圆分因子分解和正则素数路线 |
 | [研究状态](RESEARCH_STATUS.md) | 各个结论的证明范围、所用基础与待解决的问题 |
+| [分解群与原不分歧障碍的精确分离](research/DECOMPOSITION_GROUPS_AND_UNRAMIFIED_FACTOR_OBSTRUCTION.md) | p处分解群导群等于全局导群；仅p分歧时分解域就是所含Hilbert p类域；r≡1时原局部可开而全局不可开的根式始终留在塔外，给37的实际同完备域、合成后出现不分歧差额的见证 |
+| [全部有理起点独立性与p处分歧](research/UNIFORM_RATIONAL_SEED_INDEPENDENCE_AND_LOCAL_CONDUCTORS.md) | 固定下标1、2、3，以二/四及四/八阶行列式证明全部Q_p参数首对独立，去掉整塔定理的独立性前提；算出首层导子并证明各正规层局部完全分歧、全局p上素数≤p²，r≡1时唯一 |
+| [任意层分块关系与统一有理根式保持](research/ITERATED_BLOCK_RELATIONS_AND_UNIFORM_RATIONAL_RADICAL_RETENTION.md) | p≥11且首对类独立时，完整正规塔的阿贝尔部分固定于次数≤p⁴的域；有理起点整塔及并域零核；给所有层的次数公式，整塔至多一次吸收固定常数，无需把第三层逐轮类推 |
+| [对角常数下降与第三层有理根式保持](research/DIAGONAL_CONSTANT_DESCENT_AND_THIRD_LAYER_RATIONAL_KERNEL.md) | 通用函数域反演与0纤维把对角根式限制为A、A−1的根，所有允许专门化均成立；闭合p≥11且首对类独立的有理起点第三层零核，无需计算巨大第二层数域中的实际对角类 |
+| [第三层唯一对角关系与阿贝尔交](research/THIRD_LAYER_DIAGONAL_RELATION_AND_ABELIAN_INTERSECTION.md) | p≥11时跨分支外积秩精确p−1，底端控制证明全部第三层输入在第一点域阿贝尔闭包中恰有一条关系；给精确交域及次数候选，将新开有理根归约到第二层中的显式对角Kummer线 |
+| [单个圆分单位修正与第二层阿贝尔化](research/SINGLE_CIRCULAR_UNIT_CORRECTION_AND_SECOND_LAYER_ABELIANIZATION.md) | 第二层点域正规闭包只比参数闭包多至多一个明确圆分单位根，第三层起自动相同，无需大常数饱和；求出第二层最大阿贝尔子域，并证明其保留全部有理开根障碍 |
+| [首层分歧、反向纤维与有理根式核](research/FIRST_LAYER_RAMIFICATION_AND_RATIONAL_RADICAL_KERNEL.md) | 首层保留全部有理开根障碍，固定常数饱和恰抹去[p]；p≥11时该核在整塔及K上正规闭包保持；精确计算六素处分歧、三种域的驯根判别式及实际127处提升 |
+| [祖先恢复、当前点域与高度](research/ODD_DEGREE_ANCESTOR_RECOVERY_AND_POINT_FIELDS.md) | 奇数次数消去参数的互反二次歧义；参数域p^n、当前点域p^(n+1)、全历史域p^(2n)，补常数后正规闭包相同；给实际有理参数2的准确49次模型与统一高度界 |
+| [原域理想运输与正规塔的Frobenius](research/BASE_IDEAL_TRANSPORT_AND_NORMAL_TOWER_FROBENIUS.md) | 完整理想范数每步升为2p次幂，支撑推回原域后不减；保留源坐标得到次数p²、2p的对应，证明全分支正规塔每个p外剩余次数无界，并给显式增长下界 |
+| [全组范数独立性与实际迭代支撑](research/JOINT_NORM_INDEPENDENCE_AND_ITERATED_SUPPORT.md) | 实际线性因子在阿贝尔闭包中满秩p−1，固定组h−1个范数比全部独立，使归一化可逐层次数p²迭代；实际塔的归一化支撑乘2/p、素理想数乘2p，区分相邻层p外不分歧与整塔仅p分歧 |
+| [圆分常数归一化与精确费马对应](research/CIRCULAR_CENTERING_FERMAT_CORRESPONDENCE.md) | 保留 w/C 的实际偏差并构造新费马点；六个分支尖点深度降低 1，其余 p−6 个仍强制非阿贝尔下一步；给 p 外支撑运输、无最小正支撑量的实际点族及保持的全局单位终点 |
+| [下一组范数的精确正规闭包与中心塔](research/NORM_ORBIT_NORMAL_CLOSURE_AND_MAXIMAL_CLASS.md) | 实际 Kummer 轨道秩恰为 p−3，正规闭包群阶 p^(p−1)、幂零类 p−2、导出长度 2；给明确逐层次数 p 根式及全分歧证明，并证明扩域本身不能恢复普通分支上的高因子 |
+| [固定饱和后的第二步非阿贝尔障碍](research/SECOND_STEP_NONABELIAN_OBSTRUCTION.md) | 四次、八次字符证明互补局部类独立；以交换子和四次共轭轨道证明任意一对下一范数比在原局部域阿贝尔闭包中不可开根，固定阿贝尔饱和不能迭代 |
+| [固定圆分单位扩张与第一步恢复](research/FIXED_CIRCULAR_SATURATION_AND_FIRST_SUCCESSOR.md) | 补齐特殊分支，整数起点自动满足固定饱和判据，使第一次后继重新定义不分歧且 p 处分裂的扩张；第二步的阿贝尔迭代已由后续范围定理排除 |
+| [下一组实范数的强制分歧与范数消去](research/SUCCESSOR_NORM_RAMIFICATION_AND_NORM_COLLAPSE.md) | 对任意不同下标，开根后下一组范数比在大多数 p 分支上导子恰为 p−3；全部开根需分歧指数 p^(h−2−i(p))，取范数回原域则变成明确的圆分单位 p 次方 |
+| [开实根式后的域结构与下降深度](research/REAL_RADICAL_BASE_CHANGE_AND_CUSP_DEPTH.md) | 证明 CM 扩张不能直接开非平凡实根式；实际开根后仅 1/p 的分支接近 1，计算实根域签名、素分解、判别式及 37 的五个精确归一化，定位扩域下降的保持性障碍 |
+| [循环杯积与不可见空间复核](research/GENERAL_CYCLIC_CUP_RIGIDITY_AND_BLIND_SUBSPACE.md) | 汇编已有无主化精确核及完整杯积边界，以子空间表达二次消元；这些主要结论原见 11 月 13 日联合杯积与状态乘积稿，不重复计作突破 |
+| [保持对合的杯积过滤下降](research/INVOLUTION_FILTERED_CUP_DESCENT.md) | 相对 Galois 对称性与可保持的过滤下降；模 8 分界仅针对弱系统，所列路径已在明确条件下由完整循环式排除 |
+| [杯积系统的字符分块与连通共振](research/FOURIER_BLOCKS_AND_CONNECTED_CUP_RESONANCE.md) | 将全部下标的相减系统拆为二项式小矩阵；其连通路径共振可由额外循环式排除，不能当作完整杯积系统的障碍 |
+| [杯积相对重建与一般有限锚点](research/FINITE_ANCHOR_CUP_RECONSTRUCTION.md) | 用反对称性重建不同靶投影的相对标量，给任意维锚点充分判据；在明确外部部分定理下，完成全部 p<1000、多不规则方向素数的这条第二情形分支 |
+| [491 的实际杯积认证与下降闭合](research/ACTUAL_CUP_CERTIFICATION_FOR_491.md) | 重建两个秩 244 的配对关系矩阵，并以明确引用的 Sharifi 满射部分定理认证三个实际交叉值非零，闭合三锚点第二情形下降；未重证该外部定理，也不新增指数覆盖 |
+| [多因子杯积的三锚点刚性](research/THREE_ANCHOR_CUP_RIGIDITY.md) | 联立多张奇数维反对称矩阵，使全部状态差同时消失；491 所需的指定杯积非零性已由后续实际认证稿在明确部分定理下落实 |
+| [共同高同余检测与实际漏靶](research/JOINT_HIGH_CONGRUENCE_QUOTIENT_AND_TARGET_GAP.md) | 将单单位判据补到不分歧靶同时非零的真实事件，构造四域正 Euler 商及带权、尾界接口；用指数 67 的真实素理想证明单单位非零并不蕴含靶非零 |
+| [绝对谱估计与饱和窗口](research/ABSOLUTE_SPECTRAL_BOUNDS_AND_SATURATION_WINDOW.md) | 从零点计数推出带全部常数的条件检测界，量化首次饱和在立方窗口内需要的谱抵消；即使假设 GRH，当前绝对估计仍不足以接回该窗口 |
+| [带权零极点与有限高度检测](research/WEIGHTED_DIVISOR_IDENTITY_AND_DETECTION.md) | 精确给出检测素数存在的带符号谱差额阈值及无隐含常数的截断尾界；以真实五次数域双重认证四层最小检测素数，统一谱下界仍未证明 |
+| [次数零检测商与必然极点](research/DEGREE_ZERO_QUOTIENT_AND_COMPULSORY_POLES.md) | 将高同余检测改写为三个实际数域的 ζ 商，精确约去高层导子与无穷因子；利用明确引用的零点计数界证明临界带极点必然无穷，并给真实五次数域的有限高度证书 |
+| [高同余检测与表示成本](research/HIGH_CONGRUENCE_DETECTORS_AND_REPRESENTATION_COST.md) | 在忠实作用及明确局部导子假设下，构造高同余且非零检测的唯一虚字符，证明真实表示的最小维数并计算导子；普通凸性仍不足以进入下降窗口 |
+| [圆分基变换与相位保留](research/CYCLOTOMIC_BASE_CHANGE_AND_PHASE_PRESERVATION.md) | 精确证明高圆分层使原坏支撑的阶 p 检测消失；在底域非平凡特征线上证明高同余且非零检测素理想的密度，保留统一大小界及费马支持强制缺口 |
+| [饱和单位的剩余相位与精确门槛](research/SATURATED_UNITS_AND_RESIDUE_PHASE_THRESHOLD.md) | 尝试将饱和实单位接入费马因子公式；证明开 p^s 次根后的符号恰在 v_p(Nq−1)>s 时能由原剩余恢复，否则各阶 p 相位全可能，定位需要新全局约束的环节 |
+| [圆分单位不可见性与因子正交](research/CIRCULAR_UNIT_BLINDNESS_AND_FACTOR_ORTHOGONALITY.md) | 用明确导入的 Thaine 部分定理更正上一轮非零分支；推出全部跨因子整体配对零及整数起点的完整正交、类群秩约束，并给真实实单位检测非零挠群的对照 |
+| [费马因子的整体 Artin 耦合及条件代数引理](research/FACTOR_ARTIN_COUPLING_AND_RANK_ONE_TORSION.md) | 保留跨因子圆分单位公式及一维有限域引理；后续审计证明非零检测前提在本底域不可能成立，条件分支不计为实际费马状态排除 |
+| [不规则射线挠群与相邻层提取](research/IRREGULAR_RAY_TORSION_AND_FINITE_STABILIZATION.md) | 证明任意相邻两层可提取持续 p 挠群，明确其与实类群的反射障碍；以实际 Jacobi 和、全局理想 67 次根和局部系数 24，认证指数 67 不规则第 9 分量的完整循环射线塔 |
+| [根理想的深正则射线约束](research/ROOT_IDEALS_AND_DEEP_REGULAR_RAY_CONSTRAINTS.md) | 从合法全局状态推出根理想被阶≤p^(2M−2) 的正则射线字符消去；给实际尖锐深度证书，以及全部正则分量消失但不分歧目标仍非零的真实理想族，保留不规则块与因子耦合缺口 |
+| [Kummer 覆盖与全部符号相容的局部参数](research/KUMMER_COVERS_AND_LOCALLY_ADMISSIBLE_PARAMETERS.md) | 证明大剩余域确有非特殊参数同时通过奇符号、范数比和剩余费马方程；给非分裂实例、真实实域深精度提升及明确的全局理想幂失败证书，定位必须保留的全局环节 |
+| [互反分子与边界零点预算](research/RECIPROCAL_NUMERATORS_AND_BOUNDARY_ZERO_BUDGETS.md) | 精确计算 V−1 在 0、∞ 的共同零阶 t，以 deg V−2t 改善计根；给全整数搜索界及严格改善实例，核清这种节省尚不能统一解决大次数参数 |
+| [Frobenius 零极点几何与真实高度](research/FROBENIUS_DIVISOR_GEOMETRY_AND_EXACT_HEIGHTS.md) | 按参数乘法阶精确约分，给不限制整数系数的有界高度搜索；认证 67 的中心提升模型最小真实高度为 30 或 38，并将高阶参数的预算限制提升为真实高度下界 |
+| [通用 Frobenius 指数格与进位预算](research/FROBENIUS_EXPONENT_LATTICE_AND_CARRY_BOUNDS.md) | 刻画全部非平凡字符指数并证明进位规范形；将 67、29 的预算从 117 降至全局最优 38，接通一般状态一阶矩下降；完整指数族的标准预算仍受循环零串与支撑下界限制 |
+| [一般状态的 Frobenius 压缩与真实次数障碍](research/UNRESTRICTED_FROBENIUS_COMPRESSION_AND_CHARACTERISTIC_BARRIER.md) | 将非完全分裂处的压缩推广到全部后继理想状态，以正则矩直接接回下降；同时证明这套单余因子次数法只能处理 O(log²p) 的奇剩余次数，不能自动接通固定作用阶的大次数检测 |
+| [共同检测的真实 Artin 表示与导子成本](research/JOINT_ARTIN_CHARACTERS_AND_CONDUCTOR_COST.md) | 以两条 2a 维真实表示精确检测靶与单位同时非零，给保留真实留数的无 GRH 单素数界；证明同一框架内维数和导子均最小，凸性界仍不足以进入统一下降窗口 |
+| [原始射线投影与仿射迹格检测](research/RAY_CLASS_PROJECTION_AND_AFFINE_TRACE_DETECTION.md) | 给射线原始 p 块的精确阶及无循环性投影，把局部同余保留到迹格判据；实际构造普通主而射线非零的理想，明确小复合理想代表不能自动给出单素数共同检测 |
+| [原始理想投影与模 p 饱和检测](research/PRIMITIVE_IDEAL_PROJECTION_AND_SATURATED_DETECTION.md) | 用规范整数因子分离原始 p 类群块，给允许任意初等因子的完整模 p 迹格判据；以二十二维精确理想格认证 29 对指数 67 的全局检测，并接回一般状态严格下降，统一合格素数仍待证明 |
+| [原始字符块与类群长度界](research/PRIMITIVE_CHARACTER_BLOCKS_AND_CLASS_GROUP_LENGTHS.md) | 证明规范 Bernoulli 范数为整数，取得全部适用 φ(a)≤12 原始奇块的统一长度界及指标配额；保留 631 等真实非零块与全圆分域整性失败控制，尚未消去高作用阶障碍 |
+| [第一情形的短支撑湮灭与几何谱下界](research/FIRST_CASE_SHORT_SUPPORT_AND_GEOMETRIC_SPECTRA.md) | 由经典轨道独立性导出无条件支撑判据：完整奇谱关系若 2S≤p−1 即排除第一情形；反例须有 d_2≥floor(log_2(p+1))−1，去掉此前小谱第一情形分支的 GRH，并审计重复进展 |
+| [连续下标关系与多项式规模奇谱](research/CONSECUTIVE_INDEX_RELATIONS_AND_POLYNOMIAL_SPECTRA.md) | 给出按实际同余秩计费的连续下标格界及平方根素数幂删除；细化已有 O((r log p)^4) 成本阶与同阶 GRH 接口，保留明确未证的混合密度条件 |
+| [完整奇谱的整数关系成本与条件下降](research/SPECTRAL_ANNIHILATOR_COST_AND_CONDITIONAL_DESCENT.md) | 无条件证明任意系数维数的显式带权格关系界；增加系数将条件谱界推进到 d≤κ log p，κ<1/(6 log 2)，在实际 Hecke GRH 下接通两种情形，统一谱界及 GRH 仍未证明 |
+| [第一情形的圆分层检测与有限多项式证书](research/FIRST_CASE_CYCLOTOMIC_LAYER_AND_EXACT_LOCAL_CERTIFICATES.md) | 单位根方向可见时去掉正则单位检测；以保留零极点的精确有限判据补齐 631 的原失败组合，给出小整数 Bézout 证书；第一情形素数检测化为 Dirichlet 进展，条件成本界可增长，统一输入仍待证明 |
+| [第一情形的单项式修正与共同辅助条件](research/FIRST_CASE_MONOMIAL_CORRECTION_AND_COMMON_AUXILIARIES.md) | 保留完整奇伪单位谱和单位根修正，以字符 2 或 4 排除三个边界；固定二维单位块的合格素数可同时服务两种情形，给 16843、89209 的完整固定指数应用，统一存在性仍待证明 |
+| [消去留数的目标计数与有效尾界](research/POLE_FREE_TARGET_COUNTS_AND_EFFECTIVE_TAIL.md) | 相邻 Riesz 计数精确消去未知留数，以次数无关的能量逆界和显式尾界归约到 log H=(5/3)p log p+O(p) 的真实有限积分；核验十万内全部积分区间，所需统一小量仍待证明 |
+| [纯目标子域、留数与中心化理想计数](research/UNRAMIFIED_TARGET_FIELDS_AND_POLE_CONTROL.md) | 区分忠实 ζ 商与非忠实的全部驯扭曲；证明直线 1 的统一多项式界及忠实目标域的留数界，将其临界带质量接到中心化正系数计数能量，完整波动仍待证明 |
+| [线性维数单位块与目标项的最小权重](research/LINEAR_REGULAR_UNIT_BLOCKS_AND_TARGET_MASS.md) | 对所有 p≥13 构造每块至少 floor((p−1)/8) 维的正则单位，保留下降及权重 7，低支撑成本超多项式趋零；证明该非负框架总权重至少为 7、纯目标至少为 1，目标估计仍需独立解决 |
+| [主理想射线字符与理想类计数](research/PRINCIPAL_RAY_CHARACTERS_AND_IDEAL_CLASS_COUNTS.md) | 将主理想的单位字符写成单一截断对数坐标，有界实现全部单位 Artin 向量；证明完整周期抵消及 Gauss 尺度，保留一般计数的理想类与单位商，范数壳层的统一抵消仍待证明 |
 | [相关核与局部带符号 Artin 计数](research/RIESZ_CORRELATION_KERNEL_AND_LOCAL_ARTIN_COUNTS.md) | 证明相关的对数宽度不随平滑阶数缩窄；以带符号局部计数控制归一化能量，常数与次数、导子及块数无关，给无平滑阶数损失的质量接口，统一算术抵消仍待证明 |
 | [剥离乘子尾与有效有限能量](research/EULER_SIEVE_MULTIPLIERS_AND_EFFECTIVE_ENERGY.md) | 给新函数自己的显式能量上限与参数优化，证明右侧零点将强制异范数相关增长；核验 3500 颗实际保留素数，统一相关控制仍待证明 |
 | [对角能量与保留零点的 Euler 剥离](research/DIAGONAL_BOUNDS_AND_INVISIBLE_PRIME_FACTORS.md) | 证明单理想自配对趋零、范数对角次线性界及可见部分的几何控制；对七组保持右半带零点地剥离局部因子，使系数对角达到 p^(1/5) 预算，实际质量与异范数抵消仍待证明 |

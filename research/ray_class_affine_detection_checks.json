@@ -1,0 +1,583 @@
+{
+  "tame_local_filtration_checks": {
+    "exact_tame_local_ideal_models": 35,
+    "records": [
+      {
+        "a": 4,
+        "p": 13,
+        "s": 1,
+        "primitive_local_exponents": [
+          0,
+          0
+        ],
+        "rho": 0
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 2,
+        "primitive_local_exponents": [
+          1,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 3,
+        "primitive_local_exponents": [
+          1,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 4,
+        "primitive_local_exponents": [
+          1,
+          1
+        ],
+        "rho": 2
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 5,
+        "primitive_local_exponents": [
+          1,
+          1
+        ],
+        "rho": 2
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 6,
+        "primitive_local_exponents": [
+          2,
+          1
+        ],
+        "rho": 3
+      },
+      {
+        "a": 4,
+        "p": 13,
+        "s": 9,
+        "primitive_local_exponents": [
+          2,
+          2
+        ],
+        "rho": 4
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 1,
+        "primitive_local_exponents": [
+          0,
+          0
+        ],
+        "rho": 0
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 2,
+        "primitive_local_exponents": [
+          1,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 5,
+        "primitive_local_exponents": [
+          1,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 6,
+        "primitive_local_exponents": [
+          1,
+          1
+        ],
+        "rho": 2
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 7,
+        "primitive_local_exponents": [
+          1,
+          1
+        ],
+        "rho": 2
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 8,
+        "primitive_local_exponents": [
+          2,
+          1
+        ],
+        "rho": 3
+      },
+      {
+        "a": 6,
+        "p": 19,
+        "s": 13,
+        "primitive_local_exponents": [
+          2,
+          2
+        ],
+        "rho": 4
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 1,
+        "primitive_local_exponents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rho": 0
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 2,
+        "primitive_local_exponents": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 7,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "rho": 3
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 8,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 4
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 9,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 4
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 10,
+        "primitive_local_exponents": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "rho": 5
+      },
+      {
+        "a": 8,
+        "p": 41,
+        "s": 17,
+        "primitive_local_exponents": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "rho": 8
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 1,
+        "primitive_local_exponents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rho": 0
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 2,
+        "primitive_local_exponents": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 13,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "rho": 5
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 14,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 6
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 15,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 6
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 16,
+        "primitive_local_exponents": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 7
+      },
+      {
+        "a": 14,
+        "p": 43,
+        "s": 29,
+        "primitive_local_exponents": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "rho": 12
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 1,
+        "primitive_local_exponents": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rho": 0
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 2,
+        "primitive_local_exponents": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rho": 1
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 21,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "rho": 9
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 22,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 10
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 23,
+        "primitive_local_exponents": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 10
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 24,
+        "primitive_local_exponents": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rho": 11
+      },
+      {
+        "a": 22,
+        "p": 67,
+        "s": 45,
+        "primitive_local_exponents": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "rho": 20
+      }
+    ],
+    "global_ray_fields_realized_by_local_models_claimed": false
+  },
+  "actual_principal_but_ray_nontrivial_control": {
+    "p": 67,
+    "a": 22,
+    "kernel_order": 3,
+    "H": [
+      1,
+      37,
+      29
+    ],
+    "alpha_definition": "2+eta_0",
+    "gamma_definition": "alpha/bar(alpha)",
+    "cyclotomic_parameter_modulus_power": 6,
+    "gamma_mod_lambda_sixth": [
+      1,
+      0,
+      0,
+      40,
+      60,
+      3
+    ],
+    "gamma_squared_mod_lambda_sixth": [
+      1,
+      0,
+      0,
+      13,
+      53,
+      6
+    ],
+    "eta_zero_minus_eta_eleven_taylor": [
+      0,
+      0,
+      0,
+      66,
+      32,
+      15
+    ],
+    "v_lambda_gamma_minus_one": 3,
+    "v_P_gamma_minus_one": 1,
+    "ordinary_ideal_principal": true,
+    "ray_class_mod_P_principal": true,
+    "ray_class_mod_P_squared_order": 67,
+    "ordinary_minimum_trace": 22,
+    "ray_constrained_minimum_trace_strictly_above_22": true,
+    "last_two_trace_claims_proved_by_phase_generator_argument": true
+  },
+  "joint_prime_extraction_limits": {
+    "formal_models": [
+      {
+        "p": 3,
+        "atomic_labels": 4,
+        "classes_represented_by_at_most_two_atoms": 9,
+        "atoms_with_both_coordinates_nonzero": 0
+      },
+      {
+        "p": 5,
+        "atomic_labels": 8,
+        "classes_represented_by_at_most_two_atoms": 25,
+        "atoms_with_both_coordinates_nonzero": 0
+      },
+      {
+        "p": 7,
+        "atomic_labels": 12,
+        "classes_represented_by_at_most_two_atoms": 49,
+        "atoms_with_both_coordinates_nonzero": 0
+      },
+      {
+        "p": 11,
+        "atomic_labels": 20,
+        "classes_represented_by_at_most_two_atoms": 121,
+        "atoms_with_both_coordinates_nonzero": 0
+      }
+    ],
+    "bounded_composite_representatives_do_not_force_joint_prime": true,
+    "actual_prime_distributions_or_number_fields_claimed": false
+  },
+  "actual_primitive_ray_group_67": {
+    "p": 67,
+    "a": 22,
+    "s": 2,
+    "ordinary_primitive_length": 1,
+    "primitive_local_length": 1,
+    "primitive_ray_group_order": 4489,
+    "primitive_ray_invariant_factors": [
+      67,
+      67
+    ],
+    "elementary_structure_proved_from_distinct_characters": [
+      1,
+      3
+    ],
+    "equal_order_alone_used_to_deduce_structure": false,
+    "ell": 29,
+    "f_K_over_E": 3,
+    "regular_weight": 64,
+    "unit_symbol_over_K": 60,
+    "descended_unit_symbol_over_E": 20,
+    "target_coordinate_normalized_by_previously_certified_ideal": 1,
+    "ray_projector_scalar": 15,
+    "projected_joint_ray_coordinates": [
+      15,
+      32
+    ],
+    "trace_certificate_dependency": "primitive_ideal_projection_checks.json",
+    "new_exponent_range_claimed": false
+  },
+  "proved_in_companion_manuscript": {
+    "ray_primitive_p_projection_without_cyclicity": true,
+    "exact_ray_block_order_m_plus_local_length": true,
+    "affine_trace_equality_detects_ray_principality": true,
+    "complete_ray_mod_p_saturation_test": true
+  },
+  "GRH_assumed": false,
+  "Vandiver_assumed": false,
+  "bounded_joint_detection_prime_for_every_exponent_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "RAY_CLASS_PROJECTION_AND_AFFINE_TRACE_DETECTION.md": "28119c025183754a3ac1bd73b39ce68b5af3beb7ee423c0f5d8e14760eaf28eb",
+    "verify_ray_class_affine_detection.py": "d36e6bf5db755eb57d9288f93066884a232ad3010f255cd6bcb7eaefce5ba244",
+    "PRIMITIVE_IDEAL_PROJECTION_AND_SATURATED_DETECTION.md": "a3f80cc92a96b3edb34694d4a2e740ed4832c3f388f9ad947d1f134d5086ab3f",
+    "verify_primitive_ideal_projection.py": "a22bfb7ab23a3f3f8fee2f73ea2567c308e2b81fc1c86748b1b259fe03b36996",
+    "primitive_ideal_projection_checks.json": "9b3d411a1c16fc6d754e46bd7c9fcc87de9d4546601949402c257384662cd992",
+    "PRIMITIVE_CHARACTER_BLOCKS_AND_CLASS_GROUP_LENGTHS.md": "e6e37c967984eeb678cb840550a3da08a2544942aece26091ddabb35cfa02233",
+    "verify_primitive_character_blocks.py": "3e63721f84a62b6ca286609b822c0e88ef0ef2718b76215741b42cea20793af7",
+    "SECOND_CASE_SUBFIELD_RAY_AND_IDEAL.md": "4d8d75355af92d46a849e3ee8dd5439e4e8663dbbfc7d65a4fc09e9806dc5202",
+    "TARGET_ADAPTED_REGULAR_UNITS_AND_TAME_DESCENT.md": "7ed562a48f29ca257b517337fafc5505897d9ea413c8bba7f069c706233da65b",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392"
+  }
+}

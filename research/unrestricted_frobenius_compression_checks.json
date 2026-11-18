@@ -1,0 +1,1580 @@
+{
+  "arbitrary_state_compression": {
+    "complete_identity_points": 40868,
+    "actual_arithmetic_cases": [
+      {
+        "p": 9463,
+        "ell": 607,
+        "f": 3,
+        "unit_root_modulus": [
+          4,
+          1,
+          0,
+          1
+        ],
+        "unit_root": [
+          510,
+          314,
+          77
+        ],
+        "irregular_indices": [
+          3760
+        ],
+        "visible_odd_indices": [],
+        "frobenius_lifts": [
+          78,
+          31
+        ],
+        "C_f_exponents": [
+          0,
+          1
+        ],
+        "d": 39,
+        "W": 109,
+        "arbitrary_state_degree_bound_for_single_term": 4251,
+        "root_count_threshold": 9461,
+        "uncompressed_degree_bound": 23634,
+        "regular_weight": 4,
+        "regular_symbol": 6646,
+        "regular_U_fourier_coefficient": 1805,
+        "all_four_special_coordinate_norm_checks": 37848,
+        "square_moment_multiplier": 210,
+        "first_case_short_relation": [
+          [
+            1,
+            -3782
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "target_weight": 3760,
+        "target_symbol": 2408,
+        "exceptional_relative_sum_mod_p_cubed": 609018457569,
+        "arbitrary_coordinate_identity_profiles": [
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "w"
+              ],
+              [
+                2,
+                -2,
+                "w + 1"
+              ],
+              [
+                4,
+                1,
+                "w^2 + 2"
+              ]
+            ],
+            "verified_points": 9463,
+            "removed_points": 0,
+            "unit_value_points": 1,
+            "exact_reduced_base_degree": 981,
+            "exact_reduced_compressed_degree": 38259,
+            "unique_first_active_exponent": 31,
+            "nonzero_normalized_first_coefficient": "144*w^2 + 320*w + 548"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "0"
+              ],
+              [
+                2,
+                -2,
+                null
+              ],
+              [
+                4,
+                1,
+                "w + 1"
+              ]
+            ],
+            "verified_points": 9463,
+            "removed_points": 0,
+            "unit_value_points": 1,
+            "exact_reduced_base_degree": 671,
+            "exact_reduced_compressed_degree": 26169,
+            "unique_first_active_exponent": 124,
+            "nonzero_normalized_first_coefficient": "159*w^2 + 19*w + 41"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "1"
+              ],
+              [
+                2,
+                -2,
+                "606"
+              ],
+              [
+                4,
+                1,
+                "w^2 + 2"
+              ]
+            ],
+            "verified_points": 9463,
+            "removed_points": 0,
+            "unit_value_points": 1,
+            "exact_reduced_base_degree": 436,
+            "exact_reduced_compressed_degree": 17004,
+            "unique_first_active_exponent": 124,
+            "nonzero_normalized_first_coefficient": "264*w^2 + 437*w + 566"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "103*w^2 + 205*w + 287"
+              ],
+              [
+                2,
+                -2,
+                "214*w^2 + 332*w + 183"
+              ],
+              [
+                4,
+                1,
+                "56*w^2 + 491*w + 15"
+              ]
+            ],
+            "verified_points": 9457,
+            "removed_points": 6,
+            "unit_value_points": 1,
+            "exact_reduced_base_degree": 963,
+            "exact_reduced_compressed_degree": 37557,
+            "unique_first_active_exponent": 31,
+            "nonzero_normalized_first_coefficient": "590*w^2 + 316*w + 371"
+          }
+        ],
+        "fixed_exponent_already_covered": true,
+        "finite_coordinate_profiles_not_claimed_as_Fermat_states": true
+      },
+      {
+        "p": 757,
+        "ell": 3,
+        "f": 9,
+        "unit_root_modulus": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "unit_root": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "irregular_indices": [
+          514
+        ],
+        "visible_odd_indices": [],
+        "frobenius_lifts": [
+          28,
+          -1
+        ],
+        "C_f_exponents": [
+          0,
+          3
+        ],
+        "d": 1,
+        "W": 29,
+        "arbitrary_state_degree_bound_for_single_term": 29,
+        "root_count_threshold": 755,
+        "uncompressed_degree_bound": 26,
+        "regular_weight": 10,
+        "regular_symbol": 236,
+        "regular_U_fourier_coefficient": 570,
+        "all_four_special_coordinate_norm_checks": 3024,
+        "square_moment_multiplier": 89,
+        "first_case_short_relation": [
+          [
+            1,
+            306
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "target_weight": 514,
+        "target_symbol": 86,
+        "exceptional_relative_sum_mod_p_cubed": 18910617,
+        "arbitrary_coordinate_identity_profiles": [
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "w"
+              ],
+              [
+                2,
+                -2,
+                "w + 1"
+              ],
+              [
+                4,
+                1,
+                "w^2 + 2"
+              ]
+            ],
+            "verified_points": 757,
+            "removed_points": 0,
+            "unit_value_points": 1,
+            "exact_reduced_base_degree": 261,
+            "exact_reduced_compressed_degree": 261,
+            "unique_first_active_exponent": 1,
+            "nonzero_normalized_first_coefficient": "2*w^8 + 2*w^7 + w^6 + w^3 + 2*w^2 + 2*w + 1"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "0"
+              ],
+              [
+                2,
+                -2,
+                null
+              ],
+              [
+                4,
+                1,
+                "w + 1"
+              ]
+            ],
+            "verified_points": 757,
+            "removed_points": 0,
+            "unit_value_points": 3,
+            "exact_reduced_base_degree": 261,
+            "exact_reduced_compressed_degree": 261,
+            "unique_first_active_exponent": 4,
+            "nonzero_normalized_first_coefficient": "2*w^8 + w^7 + w^3 + 2*w"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "1"
+              ],
+              [
+                2,
+                -2,
+                "2"
+              ],
+              [
+                4,
+                1,
+                "w^2 + 2"
+              ]
+            ],
+            "verified_points": 757,
+            "removed_points": 0,
+            "unit_value_points": 3,
+            "exact_reduced_base_degree": 116,
+            "exact_reduced_compressed_degree": 116,
+            "unique_first_active_exponent": 4,
+            "nonzero_normalized_first_coefficient": "2*w^8 + 2*w^7 + 2*w^6 + w^4 + w^3 + w^2 + w"
+          },
+          {
+            "terms": [
+              [
+                1,
+                1,
+                "2*w^8 + w^7 + w^6 + 2*w^5 + 2*w^4 + w^2 + 2"
+              ],
+              [
+                2,
+                -2,
+                "2*w^7 + 2*w^5 + w^4 + w^2 + w + 1"
+              ],
+              [
+                4,
+                1,
+                "w^7 + 2*w^6 + w^4 + 2*w^3 + 2*w^2 + 2*w + 1"
+              ]
+            ],
+            "verified_points": 751,
+            "removed_points": 6,
+            "unit_value_points": 5,
+            "exact_reduced_base_degree": 243,
+            "exact_reduced_compressed_degree": 243,
+            "unique_first_active_exponent": 1,
+            "nonzero_normalized_first_coefficient": "w^7 + 2*w^6 + 2*w^3 + 2*w^2 + 2"
+          }
+        ],
+        "fixed_exponent_already_covered": true,
+        "finite_coordinate_profiles_not_claimed_as_Fermat_states": true
+      }
+    ]
+  },
+  "prime_power_characteristic_barrier": {
+    "prime_power_models": 106,
+    "all_centered_lift_pairs": 11639,
+    "exact_norm_digest": "4727a6242af162ea0581d69eac590db784a7f91c927a29281534323b50c4d2a9",
+    "records": [
+      {
+        "p": 7,
+        "ell": 2,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 1,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 3
+      },
+      {
+        "p": 7,
+        "ell": 11,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 11,
+        "d": 19,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 57
+      },
+      {
+        "p": 7,
+        "ell": 23,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 23,
+        "d": 79,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 237
+      },
+      {
+        "p": 7,
+        "ell": 37,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 201,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 603
+      },
+      {
+        "p": 11,
+        "ell": 3,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 3,
+        "d": 11,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 44
+      },
+      {
+        "p": 11,
+        "ell": 5,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 5,
+        "d": 71,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 213
+      },
+      {
+        "p": 11,
+        "ell": 31,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 86755,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 260265
+      },
+      {
+        "p": 11,
+        "ell": 37,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 175111,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 700444
+      },
+      {
+        "p": 11,
+        "ell": 47,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 453251,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 1813004
+      },
+      {
+        "p": 13,
+        "ell": 3,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 3,
+        "d": 1,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 4
+      },
+      {
+        "p": 13,
+        "ell": 29,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 29,
+        "d": 67,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 268
+      },
+      {
+        "p": 19,
+        "ell": 5,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 125,
+        "d": 829,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 4145
+      },
+      {
+        "p": 19,
+        "ell": 7,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 7,
+        "d": 3,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 15
+      },
+      {
+        "p": 19,
+        "ell": 11,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 11,
+        "d": 7,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 35
+      },
+      {
+        "p": 19,
+        "ell": 17,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 4913,
+        "d": 1270657,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 6353285
+      },
+      {
+        "p": 19,
+        "ell": 23,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 12167,
+        "d": 7792003,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 38960015
+      },
+      {
+        "p": 19,
+        "ell": 43,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 79507,
+        "d": 332707503,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 1663537515
+      },
+      {
+        "p": 19,
+        "ell": 47,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 103823,
+        "d": 567332587,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 2836662935
+      },
+      {
+        "p": 23,
+        "ell": 2,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 89,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 267
+      },
+      {
+        "p": 23,
+        "ell": 3,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 3,
+        "d": 3851,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 15404
+      },
+      {
+        "p": 23,
+        "ell": 13,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 6493334761,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 32466673805
+      },
+      {
+        "p": 23,
+        "ell": 29,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 29,
+        "d": 18944890940537,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 94724454702685
+      },
+      {
+        "p": 23,
+        "ell": 31,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 36823879560007,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 147295518240028
+      },
+      {
+        "p": 23,
+        "ell": 41,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 41,
+        "d": 598183730126357,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 3589102380758142
+      },
+      {
+        "p": 29,
+        "ell": 7,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 7,
+        "d": 4733,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 23665
+      },
+      {
+        "p": 29,
+        "ell": 23,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 23,
+        "d": 5336717,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 32020302
+      },
+      {
+        "p": 31,
+        "ell": 2,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 1,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 3
+      },
+      {
+        "p": 31,
+        "ell": 5,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 5,
+        "d": 1,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 6
+      },
+      {
+        "p": 31,
+        "ell": 47,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 160831,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 482493
+      },
+      {
+        "p": 37,
+        "ell": 7,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 343,
+        "d": 3189,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 22323
+      },
+      {
+        "p": 37,
+        "ell": 47,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 61,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 427
+      },
+      {
+        "p": 41,
+        "ell": 37,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 46981,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 234905
+      },
+      {
+        "p": 43,
+        "ell": 11,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 11,
+        "d": 45319,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 226595
+      },
+      {
+        "p": 43,
+        "ell": 41,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 41,
+        "d": 113229229,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 339687687
+      },
+      {
+        "p": 43,
+        "ell": 47,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 256128979,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 1280644895
+      },
+      {
+        "p": 47,
+        "ell": 2,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 178481,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 535443
+      },
+      {
+        "p": 47,
+        "ell": 3,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 3,
+        "d": 1001523179,
+        "minimum_centered_lift_W": 4,
+        "minimum_centered_dW": 4006092716
+      },
+      {
+        "p": 47,
+        "ell": 7,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 7,
+        "d": 97052295532201831,
+        "minimum_centered_lift_W": 8,
+        "minimum_centered_dW": 776418364257614648
+      },
+      {
+        "p": 47,
+        "ell": 17,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 17,
+        "d": 26552618219228090162977481,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 185868327534596631140842367
+      },
+      {
+        "p": 47,
+        "ell": 37,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 692212272557557726349195515994581,
+        "minimum_centered_lift_W": 8,
+        "minimum_centered_dW": 5537698180460461810793564127956648
+      },
+      {
+        "p": 53,
+        "ell": 13,
+        "f": 13,
+        "prime_base": 13,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 476218721057,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 2381093605285
+      },
+      {
+        "p": 53,
+        "ell": 47,
+        "f": 13,
+        "prime_base": 13,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 2239950658786129277,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 15679654611502904939
+      },
+      {
+        "p": 61,
+        "ell": 13,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 3,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 27
+      },
+      {
+        "p": 61,
+        "ell": 47,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 37,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 333
+      },
+      {
+        "p": 67,
+        "ell": 29,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 29,
+        "d": 13,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 117
+      },
+      {
+        "p": 67,
+        "ell": 37,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 21,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 189
+      },
+      {
+        "p": 71,
+        "ell": 5,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 5,
+        "d": 11,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 66
+      },
+      {
+        "p": 71,
+        "ell": 37,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 37140797,
+        "minimum_centered_lift_W": 5,
+        "minimum_centered_dW": 185703985
+      },
+      {
+        "p": 73,
+        "ell": 2,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 8,
+        "d": 1,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 9
+      },
+      {
+        "p": 73,
+        "ell": 37,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 50653,
+        "d": 35147631,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 316328679
+      },
+      {
+        "p": 79,
+        "ell": 23,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 23,
+        "d": 7,
+        "minimum_centered_lift_W": 10,
+        "minimum_centered_dW": 70
+      },
+      {
+        "p": 89,
+        "ell": 2,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 23,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 69
+      },
+      {
+        "p": 101,
+        "ell": 5,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 3125,
+        "d": 944534247401,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 6611739731807
+      },
+      {
+        "p": 101,
+        "ell": 19,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 2476099,
+        "d": 372178105333456625117701,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 2605246737334196375823907
+      },
+      {
+        "p": 101,
+        "ell": 31,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 28629151,
+        "d": 6651391606775693995140041005,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 46559741247429857965980287035
+      },
+      {
+        "p": 101,
+        "ell": 37,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 69343957,
+        "d": 228935485149578529575108937001,
+        "minimum_centered_lift_W": 7,
+        "minimum_centered_dW": 1602548396047049707025762559007
+      },
+      {
+        "p": 103,
+        "ell": 13,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 6998718381376487,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 62988465432388383
+      },
+      {
+        "p": 103,
+        "ell": 23,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 23,
+        "d": 62246266355102810647,
+        "minimum_centered_lift_W": 10,
+        "minimum_centered_dW": 622462663551028106470
+      },
+      {
+        "p": 109,
+        "ell": 3,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 19683,
+        "d": 3554497,
+        "minimum_centered_lift_W": 12,
+        "minimum_centered_dW": 42653964
+      },
+      {
+        "p": 109,
+        "ell": 5,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 1953125,
+        "d": 34997240539,
+        "minimum_centered_lift_W": 12,
+        "minimum_centered_dW": 419966886468
+      },
+      {
+        "p": 109,
+        "ell": 7,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 40353607,
+        "d": 14939574662973,
+        "minimum_centered_lift_W": 12,
+        "minimum_centered_dW": 179274895955676
+      },
+      {
+        "p": 127,
+        "ell": 2,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 2,
+        "d": 1,
+        "minimum_centered_lift_W": 3,
+        "minimum_centered_dW": 3
+      },
+      {
+        "p": 127,
+        "ell": 19,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 3,
+        "minimum_centered_lift_W": 13,
+        "minimum_centered_dW": 39
+      },
+      {
+        "p": 127,
+        "ell": 37,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 50653,
+        "d": 20202969,
+        "minimum_centered_lift_W": 13,
+        "minimum_centered_dW": 262638597
+      },
+      {
+        "p": 151,
+        "ell": 19,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 911,
+        "minimum_centered_lift_W": 9,
+        "minimum_centered_dW": 8199
+      },
+      {
+        "p": 151,
+        "ell": 29,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 20511149,
+        "d": 1172149568081449811279635051,
+        "minimum_centered_lift_W": 12,
+        "minimum_centered_dW": 14065794816977397735355620612
+      },
+      {
+        "p": 181,
+        "ell": 43,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 79507,
+        "d": 34925097,
+        "minimum_centered_lift_W": 15,
+        "minimum_centered_dW": 523876455
+      },
+      {
+        "p": 191,
+        "ell": 5,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 5,
+        "d": 24965296241,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 149791777446
+      },
+      {
+        "p": 199,
+        "ell": 43,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 79507,
+        "d": 31766043,
+        "minimum_centered_lift_W": 15,
+        "minimum_centered_dW": 476490645
+      },
+      {
+        "p": 229,
+        "ell": 17,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 17,
+        "d": 65249027206646103943,
+        "minimum_centered_lift_W": 18,
+        "minimum_centered_dW": 1174482489719629870974
+      },
+      {
+        "p": 229,
+        "ell": 43,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 43,
+        "d": 1129317045504306156675846817,
+        "minimum_centered_lift_W": 17,
+        "minimum_centered_dW": 19198389773573204663489395889
+      },
+      {
+        "p": 251,
+        "ell": 5,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 3125,
+        "d": 380071549751,
+        "minimum_centered_lift_W": 21,
+        "minimum_centered_dW": 7981502544771
+      },
+      {
+        "p": 271,
+        "ell": 5,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 1953125,
+        "d": 14076380881,
+        "minimum_centered_lift_W": 19,
+        "minimum_centered_dW": 267451236739
+      },
+      {
+        "p": 277,
+        "ell": 19,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 51710715592721164710835553,
+        "minimum_centered_lift_W": 20,
+        "minimum_centered_dW": 1034214311854423294216711060
+      },
+      {
+        "p": 307,
+        "ell": 17,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 17,
+        "d": 1,
+        "minimum_centered_lift_W": 18,
+        "minimum_centered_dW": 18
+      },
+      {
+        "p": 331,
+        "ell": 31,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 3,
+        "minimum_centered_lift_W": 21,
+        "minimum_centered_dW": 63
+      },
+      {
+        "p": 397,
+        "ell": 31,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 2133373375013,
+        "minimum_centered_lift_W": 19,
+        "minimum_centered_dW": 40534094125247
+      },
+      {
+        "p": 401,
+        "ell": 5,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 3125,
+        "d": 237900147101,
+        "minimum_centered_lift_W": 19,
+        "minimum_centered_dW": 4520102794919
+      },
+      {
+        "p": 409,
+        "ell": 5,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 5,
+        "d": 466344409,
+        "minimum_centered_lift_W": 6,
+        "minimum_centered_dW": 2798066454
+      },
+      {
+        "p": 419,
+        "ell": 7,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 7,
+        "d": 4534166740403,
+        "minimum_centered_lift_W": 8,
+        "minimum_centered_dW": 36273333923224
+      },
+      {
+        "p": 419,
+        "ell": 13,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 356436037,
+        "minimum_centered_lift_W": 14,
+        "minimum_centered_dW": 4990104518
+      },
+      {
+        "p": 419,
+        "ell": 47,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 47,
+        "d": 3054129487593622771996613243,
+        "minimum_centered_lift_W": 13,
+        "minimum_centered_dW": 39703683338717096035955972159
+      },
+      {
+        "p": 433,
+        "ell": 3,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 19683,
+        "d": 894781,
+        "minimum_centered_lift_W": 24,
+        "minimum_centered_dW": 21474744
+      },
+      {
+        "p": 433,
+        "ell": 17,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 118587876497,
+        "d": 32478255085880630179,
+        "minimum_centered_lift_W": 24,
+        "minimum_centered_dW": 779478122061135124296
+      },
+      {
+        "p": 443,
+        "ell": 13,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 1627241519823427,
+        "minimum_centered_lift_W": 14,
+        "minimum_centered_dW": 22781381277527978
+      },
+      {
+        "p": 461,
+        "ell": 23,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 23,
+        "d": 2058811674210995073393318173,
+        "minimum_centered_lift_W": 21,
+        "minimum_centered_dW": 43235045158430896541259681633
+      },
+      {
+        "p": 487,
+        "ell": 19,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 322687697779,
+        "d": 213813860981999854683,
+        "minimum_centered_lift_W": 23,
+        "minimum_centered_dW": 4917718802585996657709
+      },
+      {
+        "p": 487,
+        "ell": 41,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 68921,
+        "d": 9753949,
+        "minimum_centered_lift_W": 23,
+        "minimum_centered_dW": 224340827
+      },
+      {
+        "p": 521,
+        "ell": 29,
+        "f": 13,
+        "prime_base": 13,
+        "Frobenius_step": 1,
+        "L": 29,
+        "d": 703360893402701,
+        "minimum_centered_lift_W": 19,
+        "minimum_centered_dW": 13363856974651319
+      },
+      {
+        "p": 523,
+        "ell": 19,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 6859,
+        "d": 89967,
+        "minimum_centered_lift_W": 26,
+        "minimum_centered_dW": 2339142
+      },
+      {
+        "p": 541,
+        "ell": 41,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 327381934393961,
+        "d": 198112626557360650163193463,
+        "minimum_centered_lift_W": 25,
+        "minimum_centered_dW": 4952815663934016254079836575
+      },
+      {
+        "p": 571,
+        "ell": 31,
+        "f": 19,
+        "prime_base": 19,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 1265070765906035971670419,
+        "minimum_centered_lift_W": 31,
+        "minimum_centered_dW": 39217193743087115121782989
+      },
+      {
+        "p": 599,
+        "ell": 19,
+        "f": 13,
+        "prime_base": 13,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 3900295257119,
+        "minimum_centered_lift_W": 20,
+        "minimum_centered_dW": 78005905142380
+      },
+      {
+        "p": 601,
+        "ell": 2,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 32,
+        "d": 1801,
+        "minimum_centered_lift_W": 26,
+        "minimum_centered_dW": 46826
+      },
+      {
+        "p": 613,
+        "ell": 37,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 37,
+        "d": 20685514809952653407837,
+        "minimum_centered_lift_W": 33,
+        "minimum_centered_dW": 682621988728437562458621
+      },
+      {
+        "p": 617,
+        "ell": 31,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 31,
+        "d": 1372689189433,
+        "minimum_centered_lift_W": 23,
+        "minimum_centered_dW": 31571851356959
+      },
+      {
+        "p": 631,
+        "ell": 43,
+        "f": 3,
+        "prime_base": 3,
+        "Frobenius_step": 1,
+        "L": 43,
+        "d": 3,
+        "minimum_centered_lift_W": 29,
+        "minimum_centered_dW": 87
+      },
+      {
+        "p": 647,
+        "ell": 43,
+        "f": 17,
+        "prime_base": 17,
+        "Frobenius_step": 1,
+        "L": 43,
+        "d": 216177342546567307679383,
+        "minimum_centered_lift_W": 17,
+        "minimum_centered_dW": 3675014823291644230549511
+      },
+      {
+        "p": 701,
+        "ell": 13,
+        "f": 25,
+        "prime_base": 5,
+        "Frobenius_step": 5,
+        "L": 371293,
+        "d": 27111290957077992001,
+        "minimum_centered_lift_W": 13,
+        "minimum_centered_dW": 352446782442013896013
+      },
+      {
+        "p": 701,
+        "ell": 19,
+        "f": 7,
+        "prime_base": 7,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 70841,
+        "minimum_centered_lift_W": 20,
+        "minimum_centered_dW": 1416820
+      },
+      {
+        "p": 757,
+        "ell": 3,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 27,
+        "d": 1,
+        "minimum_centered_lift_W": 28,
+        "minimum_centered_dW": 28
+      },
+      {
+        "p": 811,
+        "ell": 7,
+        "f": 27,
+        "prime_base": 3,
+        "Frobenius_step": 9,
+        "L": 40353607,
+        "d": 2007908308587,
+        "minimum_centered_lift_W": 31,
+        "minimum_centered_dW": 62245157566197
+      },
+      {
+        "p": 829,
+        "ell": 5,
+        "f": 9,
+        "prime_base": 3,
+        "Frobenius_step": 3,
+        "L": 125,
+        "d": 19,
+        "minimum_centered_lift_W": 33,
+        "minimum_centered_dW": 627
+      },
+      {
+        "p": 829,
+        "ell": 11,
+        "f": 23,
+        "prime_base": 23,
+        "Frobenius_step": 1,
+        "L": 11,
+        "d": 108013298342006920657,
+        "minimum_centered_lift_W": 12,
+        "minimum_centered_dW": 1296159580104083047884
+      },
+      {
+        "p": 859,
+        "ell": 13,
+        "f": 11,
+        "prime_base": 11,
+        "Frobenius_step": 1,
+        "L": 13,
+        "d": 173861117,
+        "minimum_centered_lift_W": 14,
+        "minimum_centered_dW": 2434055638
+      },
+      {
+        "p": 911,
+        "ell": 19,
+        "f": 5,
+        "prime_base": 5,
+        "Frobenius_step": 1,
+        "L": 19,
+        "d": 151,
+        "minimum_centered_lift_W": 20,
+        "minimum_centered_dW": 3020
+      }
+    ],
+    "actual_joint_prime_67": {
+      "p": 67,
+      "ell": 29,
+      "f": 3,
+      "d": 13,
+      "optimal_centered_lifts": [
+        7,
+        2
+      ],
+      "W": 9,
+      "compressed_degree_budget": 117,
+      "root_threshold": 65,
+      "detected_but_not_admitted_by_this_degree_bound": true
+    },
+    "CZ_characteristic_term_dropped": false
+  },
+  "general_actual_degree_barrier": {
+    "exact_cyclotomic_bounds": 2000,
+    "all_values_digest": "52e36dea932598b2c97b3d7f98da112d0f32b7aa2c4bd97b473cfbf102bd2b13",
+    "large_degree_controls": [
+      {
+        "p": 11743,
+        "ell_for_lower_bound": 11,
+        "odd_residue_degree_parameter": 309,
+        "phi_f": 204,
+        "cofactor_strictly_greater_than_p": true,
+        "other_descent_methods_not_excluded": true,
+        "actual_order_claimed_for_this_ell": true
+      },
+      {
+        "p": 357787,
+        "ell_for_lower_bound": 23,
+        "odd_residue_degree_parameter": 16263,
+        "phi_f": 9936,
+        "cofactor_strictly_greater_than_p": true,
+        "other_descent_methods_not_excluded": true,
+        "actual_order_claimed_for_this_ell": true
+      },
+      {
+        "p": 3664249,
+        "ell_for_lower_bound": 2,
+        "odd_residue_degree_parameter": 458031,
+        "phi_f": 246144,
+        "cofactor_strictly_greater_than_p": true,
+        "other_descent_methods_not_excluded": true,
+        "actual_order_claimed_for_this_ell": false
+      }
+    ],
+    "barrier_applies_to_actual_reduced_degree_in_this_cofactor_construction": true
+  },
+  "general_state_root_count_theorem_proved_in_manuscript": true,
+  "prime_power_budget_barrier_proved_in_manuscript": true,
+  "new_uniform_admissible_auxiliary_prime_theorem_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "UNRESTRICTED_FROBENIUS_COMPRESSION_AND_CHARACTERISTIC_BARRIER.md": "6cfc0c2b114fc6735ef85ddb51bae43fe496b4799479f845d1a8807670b079a4",
+    "verify_unrestricted_frobenius_compression.py": "775e7d59bd93301a6ec0a25eb48764b56e25a48b44df1f2074f1d38a1e7770f2",
+    "SHORT_ODD_RELATIONS_AND_UNRESTRICTED_STATE_LOCALIZATION.md": "b517205f82d163dce2cba0cfa588751bea7c128d1e043fd3d0fba1d7f5122545",
+    "INTEGER_ANNIHILATORS_AND_WEIGHTED_LOCALIZATION.md": "0202d55631dfe7732ef9d1df0b113dd2d7ac67decfe52b17692ecdd8cfa087da",
+    "SECOND_CASE_FROBENIUS_COMPRESSED_DESCENT.md": "9c7b983beb2dc42feb5b87424cd4a98c40e124f326c6663f0f08f1eef69789b0",
+    "verify_second_case_frobenius_compressed.py": "46acdb20a3bc528183f6d22b00065c431a493ce0fe3d87ef73208a25d25cf3ad",
+    "second_case_frobenius_compressed_checks.json": "43fc110c814e9277abddab5884702382d687fde660e8b6b084a7eb671dd417bf",
+    "SINGLE_REGULAR_SYMBOL_AND_HIGHER_MOMENTS.md": "dc1260ccdb9f1eebe42cf9c1c0ebd3bc8fd07ae4f953754359ff9aaa392e5cbd",
+    "JOINT_ARTIN_CHARACTERS_AND_CONDUCTOR_COST.md": "e3281eb8bf803c89c34d39e9b9724f6dc06b1029f3f3e2d84ce536fff7ab219f",
+    "RAY_CLASS_PROJECTION_AND_AFFINE_TRACE_DETECTION.md": "28119c025183754a3ac1bd73b39ce68b5af3beb7ee423c0f5d8e14760eaf28eb",
+    "SECOND_CASE_LARGE_RESIDUE_SEEDS.md": "31b3c59008bc4bbfe169a94ec46983c7498178bba36a6c9393378b1e9fcff71f",
+    "FIRST_CASE_SHORT_SUPPORT_AND_GEOMETRIC_SPECTRA.md": "451a30852d528a4d3a22e2e44bb8124ac36f4f2b399216bbbec0ef51d68006ac",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_projected_prime_descent.py": "092a8cafff926f63475e252294bae87d764adcac44649bdd1632b631ad7a8713",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd"
+  }
+}

@@ -1,0 +1,811 @@
+{
+  "affine_involution_controls": {
+    "models": [
+      {
+        "p": 5,
+        "rank_model": 1,
+        "relative_degree": 5,
+        "real_embeddings": 2,
+        "complex_pairs": 4,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 2,
+        "relative_discriminant_exponent": 2,
+        "absolute_discriminant_exponent": 7,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 2,
+        "one_root_fraction_deep_primes_in_L": "1/5",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 7,
+        "rank_model": 1,
+        "relative_degree": 7,
+        "real_embeddings": 3,
+        "complex_pairs": 9,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 3,
+        "relative_discriminant_exponent": 3,
+        "absolute_discriminant_exponent": 17,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 3,
+        "one_root_fraction_deep_primes_in_L": "1/7",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 11,
+        "rank_model": 1,
+        "relative_degree": 11,
+        "real_embeddings": 5,
+        "complex_pairs": 25,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 5,
+        "relative_discriminant_exponent": 5,
+        "absolute_discriminant_exponent": 49,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 5,
+        "one_root_fraction_deep_primes_in_L": "1/11",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 13,
+        "rank_model": 1,
+        "relative_degree": 13,
+        "real_embeddings": 6,
+        "complex_pairs": 36,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 6,
+        "relative_discriminant_exponent": 6,
+        "absolute_discriminant_exponent": 71,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 6,
+        "one_root_fraction_deep_primes_in_L": "1/13",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 17,
+        "rank_model": 1,
+        "relative_degree": 17,
+        "real_embeddings": 8,
+        "complex_pairs": 64,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 8,
+        "relative_discriminant_exponent": 8,
+        "absolute_discriminant_exponent": 127,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 8,
+        "one_root_fraction_deep_primes_in_L": "1/17",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 19,
+        "rank_model": 1,
+        "relative_degree": 19,
+        "real_embeddings": 9,
+        "complex_pairs": 81,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 9,
+        "relative_discriminant_exponent": 9,
+        "absolute_discriminant_exponent": 161,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 9,
+        "one_root_fraction_deep_primes_in_L": "1/19",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 23,
+        "rank_model": 1,
+        "relative_degree": 23,
+        "real_embeddings": 11,
+        "complex_pairs": 121,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 11,
+        "relative_discriminant_exponent": 11,
+        "absolute_discriminant_exponent": 241,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 11,
+        "one_root_fraction_deep_primes_in_L": "1/23",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 29,
+        "rank_model": 1,
+        "relative_degree": 29,
+        "real_embeddings": 14,
+        "complex_pairs": 196,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 14,
+        "relative_discriminant_exponent": 14,
+        "absolute_discriminant_exponent": 391,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 14,
+        "one_root_fraction_deep_primes_in_L": "1/29",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 37,
+        "rank_model": 1,
+        "relative_degree": 37,
+        "real_embeddings": 18,
+        "complex_pairs": 324,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 18,
+        "relative_discriminant_exponent": 18,
+        "absolute_discriminant_exponent": 647,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 18,
+        "one_root_fraction_deep_primes_in_L": "1/37",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 41,
+        "rank_model": 1,
+        "relative_degree": 41,
+        "real_embeddings": 20,
+        "complex_pairs": 400,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 20,
+        "relative_discriminant_exponent": 20,
+        "absolute_discriminant_exponent": 799,
+        "one_root_deep_ramified_p_primes": 0,
+        "one_root_shallow_ramified_p_primes": 20,
+        "one_root_fraction_deep_primes_in_L": "1/41",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 5,
+        "rank_model": 2,
+        "relative_degree": 25,
+        "real_embeddings": 2,
+        "complex_pairs": 24,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 12,
+        "relative_discriminant_exponent": 12,
+        "absolute_discriminant_exponent": 37,
+        "one_root_deep_ramified_p_primes": 2,
+        "one_root_shallow_ramified_p_primes": 10,
+        "one_root_fraction_deep_primes_in_L": "1/5",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 7,
+        "rank_model": 2,
+        "relative_degree": 49,
+        "real_embeddings": 3,
+        "complex_pairs": 72,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 24,
+        "relative_discriminant_exponent": 24,
+        "absolute_discriminant_exponent": 122,
+        "one_root_deep_ramified_p_primes": 3,
+        "one_root_shallow_ramified_p_primes": 21,
+        "one_root_fraction_deep_primes_in_L": "1/7",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 11,
+        "rank_model": 2,
+        "relative_degree": 121,
+        "real_embeddings": 5,
+        "complex_pairs": 300,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 60,
+        "relative_discriminant_exponent": 60,
+        "absolute_discriminant_exponent": 544,
+        "one_root_deep_ramified_p_primes": 5,
+        "one_root_shallow_ramified_p_primes": 55,
+        "one_root_fraction_deep_primes_in_L": "1/11",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 13,
+        "rank_model": 2,
+        "relative_degree": 169,
+        "real_embeddings": 6,
+        "complex_pairs": 504,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 84,
+        "relative_discriminant_exponent": 84,
+        "absolute_discriminant_exponent": 929,
+        "one_root_deep_ramified_p_primes": 6,
+        "one_root_shallow_ramified_p_primes": 78,
+        "one_root_fraction_deep_primes_in_L": "1/13",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      },
+      {
+        "p": 5,
+        "rank_model": 3,
+        "relative_degree": 125,
+        "real_embeddings": 2,
+        "complex_pairs": 124,
+        "p_primes_e1_f1": 1,
+        "p_primes_e2_f1": 62,
+        "relative_discriminant_exponent": 62,
+        "absolute_discriminant_exponent": 187,
+        "one_root_deep_ramified_p_primes": 12,
+        "one_root_shallow_ramified_p_primes": 50,
+        "one_root_fraction_deep_primes_in_L": "1/5",
+        "L_over_E_discriminant_norm_exponent": 1,
+        "actual_radical_rank_claimed": false
+      }
+    ],
+    "affine_involution_points_checked": 67287
+  },
+  "exact_local_controls": {
+    "records": [
+      {
+        "p": 5,
+        "quadratic_factor_product_equals_Phi_p": true,
+        "quadratic_discriminants_have_kappa_valuation_one": true,
+        "local_controls": [
+          {
+            "local_F_kappa_depth": 1,
+            "root_lambda_depths": [
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 3
+          },
+          {
+            "local_F_kappa_depth": 2,
+            "root_lambda_depths": [
+              4,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 4
+          },
+          {
+            "local_F_kappa_depth": 3,
+            "root_lambda_depths": [
+              6,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 5
+          },
+          {
+            "local_F_kappa_depth": 8,
+            "root_lambda_depths": [
+              16,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 10
+          }
+        ],
+        "local_controls_not_nontrivial_global_extensions": true
+      },
+      {
+        "p": 7,
+        "quadratic_factor_product_equals_Phi_p": true,
+        "quadratic_discriminants_have_kappa_valuation_one": true,
+        "local_controls": [
+          {
+            "local_F_kappa_depth": 1,
+            "root_lambda_depths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 4
+          },
+          {
+            "local_F_kappa_depth": 2,
+            "root_lambda_depths": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 5
+          },
+          {
+            "local_F_kappa_depth": 3,
+            "root_lambda_depths": [
+              6,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 6
+          },
+          {
+            "local_F_kappa_depth": 8,
+            "root_lambda_depths": [
+              16,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 11
+          }
+        ],
+        "local_controls_not_nontrivial_global_extensions": true
+      },
+      {
+        "p": 11,
+        "quadratic_factor_product_equals_Phi_p": true,
+        "quadratic_discriminants_have_kappa_valuation_one": true,
+        "local_controls": [
+          {
+            "local_F_kappa_depth": 1,
+            "root_lambda_depths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 6
+          },
+          {
+            "local_F_kappa_depth": 2,
+            "root_lambda_depths": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 7
+          },
+          {
+            "local_F_kappa_depth": 3,
+            "root_lambda_depths": [
+              6,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 8
+          },
+          {
+            "local_F_kappa_depth": 8,
+            "root_lambda_depths": [
+              16,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 13
+          }
+        ],
+        "local_controls_not_nontrivial_global_extensions": true
+      },
+      {
+        "p": 13,
+        "quadratic_factor_product_equals_Phi_p": true,
+        "quadratic_discriminants_have_kappa_valuation_one": true,
+        "local_controls": [
+          {
+            "local_F_kappa_depth": 1,
+            "root_lambda_depths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 7
+          },
+          {
+            "local_F_kappa_depth": 2,
+            "root_lambda_depths": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 8
+          },
+          {
+            "local_F_kappa_depth": 3,
+            "root_lambda_depths": [
+              6,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 9
+          },
+          {
+            "local_F_kappa_depth": 8,
+            "root_lambda_depths": [
+              16,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 14
+          }
+        ],
+        "local_controls_not_nontrivial_global_extensions": true
+      },
+      {
+        "p": 37,
+        "quadratic_factor_product_equals_Phi_p": true,
+        "quadratic_discriminants_have_kappa_valuation_one": true,
+        "local_controls": [
+          {
+            "local_F_kappa_depth": 1,
+            "root_lambda_depths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 19
+          },
+          {
+            "local_F_kappa_depth": 2,
+            "root_lambda_depths": [
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 20
+          },
+          {
+            "local_F_kappa_depth": 3,
+            "root_lambda_depths": [
+              6,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 21
+          },
+          {
+            "local_F_kappa_depth": 8,
+            "root_lambda_depths": [
+              16,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "norm_kappa_depth": 26
+          }
+        ],
+        "local_controls_not_nontrivial_global_extensions": true
+      }
+    ],
+    "branch_checks": 292,
+    "quadratic_discriminant_checks": 34
+  },
+  "actual_unramified_radical_37": {
+    "p": 37,
+    "global_unit_definition_source": "unit37_counterexample.json",
+    "global_non_p_power_witness": {
+      "ell": 149,
+      "xi": 16,
+      "u_mod_ell": 6,
+      "u_to_4_mod_ell": 104
+    },
+    "normalized_representatives_same_Kummer_class": true,
+    "relative_degree_E_over_F": 37,
+    "degree_E_over_Q": 666,
+    "signature": [
+      18,
+      324
+    ],
+    "p_primes_e1_f1": 1,
+    "p_primes_e2_f1": 18,
+    "relative_discriminant_exponent": 18,
+    "absolute_discriminant_exponent": 647,
+    "modular_coefficient_precision_p_power": 6,
+    "normalization_profiles": [
+      {
+        "binomial_cutoff": 2,
+        "first_prime_root_kappa_depth": 2,
+        "other_18_primes_root_valuation": 1,
+        "normalized_u_minus_one_kappa_depth": 20,
+        "norm_identity_kappa_depth": 20,
+        "residual_lambda_valuation": 40,
+        "lambda_coefficient_index_witness": 4,
+        "lambda_coefficient_residue_witness": 983036387,
+        "t_residue_mod_149": 130,
+        "normalized_p_power_symbol_mod_149": 104
+      },
+      {
+        "binomial_cutoff": 4,
+        "first_prime_root_kappa_depth": 4,
+        "other_18_primes_root_valuation": 1,
+        "normalized_u_minus_one_kappa_depth": 22,
+        "norm_identity_kappa_depth": 22,
+        "residual_lambda_valuation": 44,
+        "lambda_coefficient_index_witness": 8,
+        "lambda_coefficient_residue_witness": 236845695,
+        "t_residue_mod_149": 115,
+        "normalized_p_power_symbol_mod_149": 104
+      },
+      {
+        "binomial_cutoff": 8,
+        "first_prime_root_kappa_depth": 8,
+        "other_18_primes_root_valuation": 1,
+        "normalized_u_minus_one_kappa_depth": 26,
+        "norm_identity_kappa_depth": 26,
+        "residual_lambda_valuation": 52,
+        "lambda_coefficient_index_witness": 16,
+        "lambda_coefficient_residue_witness": 1954610433,
+        "t_residue_mod_149": 52,
+        "normalized_p_power_symbol_mod_149": 104
+      },
+      {
+        "binomial_cutoff": 12,
+        "first_prime_root_kappa_depth": 12,
+        "other_18_primes_root_valuation": 1,
+        "normalized_u_minus_one_kappa_depth": 30,
+        "norm_identity_kappa_depth": 30,
+        "residual_lambda_valuation": 60,
+        "lambda_coefficient_index_witness": 24,
+        "lambda_coefficient_residue_witness": 2553983460,
+        "t_residue_mod_149": 31,
+        "normalized_p_power_symbol_mod_149": 104
+      },
+      {
+        "binomial_cutoff": 18,
+        "first_prime_root_kappa_depth": 18,
+        "other_18_primes_root_valuation": 1,
+        "normalized_u_minus_one_kappa_depth": 36,
+        "norm_identity_kappa_depth": 36,
+        "residual_lambda_valuation": 72,
+        "lambda_coefficient_index_witness": 0,
+        "lambda_coefficient_residue_witness": 1994403008,
+        "t_residue_mod_149": 78,
+        "normalized_p_power_symbol_mod_149": 104
+      }
+    ],
+    "u_claimed_from_a_Fermat_state": false,
+    "field_signature_and_splitting_from_proved_theorem_not_black_box_field_solver": true
+  },
+  "CM_base_change_injectivity_proved_in_manuscript": true,
+  "mixed_real_field_signature_and_p_splitting_proved_in_manuscript": true,
+  "root_descent_fails_original_uniform_p_depth_condition": true,
+  "all_field_extension_strategies_claimed_impossible": false,
+  "curve_global_points_computed": false,
+  "prior_exact_cup_kernel_and_boundary_identified_as_preexisting": true,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "REAL_RADICAL_BASE_CHANGE_AND_CUSP_DEPTH.md": "5f361580e38efe7f7aa87ae156817657c4aa84f67e814d0788c6f26c17b4e7da",
+    "verify_radical_base_change_cusp_depth.py": "54ef697d8dc085e2511cf31766f340b6588994f0226bd8d34ee96183fbb663c1",
+    "UNIT37_GLOBAL_LOCAL_OBSTRUCTION.md": "fa168bf4ff9e5149aa8a924555347a7a8642ac69c45afb67a4870a3508014e1f",
+    "unit37_counterexample.json": "adc9e51f4f1ddc9fc677982be220ab2ddf34c684c7fcd9a75201fa1725675ec9",
+    "unit37_deep_congruence.json": "680006d71bcbb160b8fe6fb40d7eed030dbcf5e25c73099ab3f32e1ec2367d39",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md": "4bb0ccbbd45b7fc9925f36f1f65feac6a59558269cb5253a1f1a965781b8425d",
+    "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
+    "STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md": "018cc6b7e65c4a976e0338e2bc6cb47c02317dc35b8e712fbf9761c4ff52ba52",
+    "GENERAL_CYCLIC_CUP_RIGIDITY_AND_BLIND_SUBSPACE.md": "bdc66055ddf3f96b71589d8eb9755468082bfb86e174aac3501bce7fe2391277"
+  }
+}

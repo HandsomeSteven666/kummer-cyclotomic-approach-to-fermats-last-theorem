@@ -1,0 +1,1770 @@
+{
+  "exact_parameter_order_classes_67": {
+    "field_modulus": [
+      27,
+      2,
+      0,
+      1
+    ],
+    "full_multiplicative_generator": [
+      0,
+      1,
+      0
+    ],
+    "order_classes": [
+      {
+        "multiplicative_order_of_minus_r": 4,
+        "parameters_in_order_class": 2,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "65a08058b5f5a9359dc5631ae1e5e7cdc7ff42ace6f216a820a60a1d97e0d8ae",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          17,
+          0,
+          0
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 7,
+        "parameters_in_order_class": 6,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1362,
+        "height_search_digest": "1f711ab2860ef56a89a7953427bff1c31644c9baefb0a0e71c8cfb62955b009d",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          13,
+          0,
+          0
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 13,
+        "parameters_in_order_class": 12,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1620,
+        "height_search_digest": "93032588500320c679e9bb02435af719349b73da95bcb668c1a90141ab0758bb",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          14,
+          15,
+          28
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 14,
+        "parameters_in_order_class": 6,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          25,
+          0,
+          0
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 26,
+        "parameters_in_order_class": 12,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "67bbaaf9169773b466af9b7fa8ceaadcb0e4066864c765697397859d5d608492",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          20,
+          20,
+          26
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 28,
+        "parameters_in_order_class": 12,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          27,
+          0,
+          0
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 52,
+        "parameters_in_order_class": 24,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "67bbaaf9169773b466af9b7fa8ceaadcb0e4066864c765697397859d5d608492",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          28,
+          5,
+          12
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 67,
+        "parameters_in_order_class": 66,
+        "minimum_over_all_integer_character_exponents_and_n": 30,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1656,
+        "height_search_digest": "12b9eceace0116513b9d1c4836248d5c4a976000a50911908e4db962bcbdc02c",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 30,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          2,
+          3,
+          18
+        ],
+        "old_fixed_exponent_minimum_over_n": 91,
+        "new_witness_degree": 30
+      },
+      {
+        "multiplicative_order_of_minus_r": 91,
+        "parameters_in_order_class": 72,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1326,
+        "height_search_digest": "05255dd8a1bd2c1a55024d45b22f4860ad2c0b1eb99dfdb97b97fc7c6f8c3563",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          6,
+          17,
+          15
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 134,
+        "parameters_in_order_class": 66,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "220c681a083628d223d1c1c135ee9420572f74bcaa4c5b1221215089513a56ee",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          25,
+          8,
+          23
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 182,
+        "parameters_in_order_class": 72,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          18,
+          11,
+          7
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 268,
+        "parameters_in_order_class": 132,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "34f366741c1b52bc27dc87c1c452308e4cf34f58699159232891739aa9eb285d",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          22,
+          15,
+          21
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 364,
+        "parameters_in_order_class": 144,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          10,
+          10,
+          13
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 469,
+        "parameters_in_order_class": 396,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1362,
+        "height_search_digest": "11ac7dc49177e65e6086980e209ec3c2c80bcddc3a0baf4d97ac83536240d1e5",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          23,
+          3,
+          24
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 871,
+        "parameters_in_order_class": 792,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1620,
+        "height_search_digest": "faf266ce01b8a4bb7e5d2535db2dd384257c35371d44e6b9f258e10dbb36f4d6",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          6,
+          19,
+          3
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 938,
+        "parameters_in_order_class": 396,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          28,
+          3,
+          27
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 1742,
+        "parameters_in_order_class": 792,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "6b7704693966388995319aa89793b748005b7428a0b379e0675123c366849fcf",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          11,
+          6,
+          8
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 1876,
+        "parameters_in_order_class": 792,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          17,
+          8,
+          20
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 3484,
+        "parameters_in_order_class": 1584,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 408,
+        "height_search_digest": "6b7704693966388995319aa89793b748005b7428a0b379e0675123c366849fcf",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          21,
+          4,
+          8
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 6097,
+        "parameters_in_order_class": 4752,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 1326,
+        "height_search_digest": "05255dd8a1bd2c1a55024d45b22f4860ad2c0b1eb99dfdb97b97fc7c6f8c3563",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          0,
+          27,
+          2
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 12194,
+        "parameters_in_order_class": 4752,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          0,
+          0,
+          28
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      },
+      {
+        "multiplicative_order_of_minus_r": 24388,
+        "parameters_in_order_class": 9504,
+        "minimum_over_all_integer_character_exponents_and_n": 38,
+        "variable_exponents_fixed_to_centered_lifts": true,
+        "all_height_bounded_lattice_candidates": 324,
+        "height_search_digest": "93e6d6265fce8fe52d024498006394e7c2cabfda6b2f7c863b72fc434af801dd",
+        "attaining_vectors": [
+          {
+            "n": 2,
+            "digits": [
+              4,
+              -1,
+              -3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 60
+          },
+          {
+            "n": 2,
+            "digits": [
+              -4,
+              1,
+              3
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 7
+          },
+          {
+            "n": 7,
+            "digits": [
+              -3,
+              4,
+              -1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 65
+          },
+          {
+            "n": 7,
+            "digits": [
+              3,
+              -4,
+              1
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 2
+          },
+          {
+            "n": 9,
+            "digits": [
+              -1,
+              -3,
+              4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 9
+          },
+          {
+            "n": 9,
+            "digits": [
+              1,
+              3,
+              -4
+            ],
+            "exact_degree": 38,
+            "character_multiplier": 58
+          }
+        ],
+        "representative_r": [
+          0,
+          28,
+          0
+        ],
+        "old_fixed_exponent_minimum_over_n": 117,
+        "new_witness_degree": 38
+      }
+    ],
+    "all_nonzero_nonspecial_parameters": 24386,
+    "minimum_degree_distribution": {
+      "30": 66,
+      "38": 24320
+    },
+    "independent_dense_polynomial_gcd_checks": 748,
+    "all_integer_height_search_candidates": 15720,
+    "unbounded_integer_exponents_covered_by_recursive_height_bounds": true
+  },
+  "no_collision_and_high_order_controls": {
+    "large_degree_high_order_cases": [
+      {
+        "p": 11743,
+        "ell": 11,
+        "f": 309,
+        "field_group_order_bit_length": 1069,
+        "primitive_minus_r_exceeds_no_collision_threshold": true,
+        "true_degree_of_every_nontrivial_universal_exponent_at_least": 48575,
+        "specific_high_order_parameter_class_not_all_parameters": true
+      },
+      {
+        "p": 357787,
+        "ell": 23,
+        "f": 16263,
+        "field_group_order_bit_length": 73567,
+        "primitive_minus_r_exceeds_no_collision_threshold": true,
+        "true_degree_of_every_nontrivial_universal_exponent_at_least": 366796,
+        "specific_high_order_parameter_class_not_all_parameters": true
+      },
+      {
+        "p": 3664249,
+        "ell": 2,
+        "f": 152677,
+        "field_group_order_bit_length": 152677,
+        "primitive_minus_r_exceeds_no_collision_threshold": true,
+        "true_degree_of_every_nontrivial_universal_exponent_at_least": 24085270,
+        "specific_high_order_parameter_class_not_all_parameters": true
+      }
+    ],
+    "exact_binomial_collision_controls": 264
+  },
+  "single_parameter_nonconstancy_without_digit_normalization_proved": true,
+  "high_order_true_degree_equality_proved_in_manuscript": true,
+  "high_order_statement_extended_to_all_parameter_orders": false,
+  "noncentered_lift_true_height_optimality_claimed": false,
+  "height_lower_bound_claimed_for_numerator_of_V_minus_1": false,
+  "single_parameter_family_only": true,
+  "new_uniform_admissible_auxiliary_prime_theorem_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "FROBENIUS_DIVISOR_GEOMETRY_AND_EXACT_HEIGHTS.md": "2918088e88b93fdd258f1489fd037412c6000d4ac819e55f5884a2279b9e3db6",
+    "verify_frobenius_divisor_geometry.py": "2fd616128a7eeca958a90ba662e26d9662f80f4d43dc00a7754f2f1d77a1a5c1",
+    "FROBENIUS_EXPONENT_LATTICE_AND_CARRY_BOUNDS.md": "a920bc7e5608189ff36426a63d018dcca11d7d470502761c573b71a44b61fc80",
+    "frobenius_exponent_lattice_checks.json": "bf7b9fd42ea158ff7a43f472d8ad9bc685984124a94ac2a782d0aecdd3673f95",
+    "verify_frobenius_exponent_lattice.py": "bc09db1d76cde3c385dcd2bf17774c4568f345847700f3a2d7cdeab710bcd4cb",
+    "UNRESTRICTED_FROBENIUS_COMPRESSION_AND_CHARACTERISTIC_BARRIER.md": "6cfc0c2b114fc6735ef85ddb51bae43fe496b4799479f845d1a8807670b079a4",
+    "PRIMITIVE_IDEAL_PROJECTION_AND_SATURATED_DETECTION.md": "a3f80cc92a96b3edb34694d4a2e740ed4832c3f388f9ad947d1f134d5086ab3f",
+    "SECOND_CASE_LARGE_RESIDUE_SEEDS.md": "31b3c59008bc4bbfe169a94ec46983c7498178bba36a6c9393378b1e9fcff71f",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392"
+  }
+}

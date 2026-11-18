@@ -1,0 +1,434 @@
+{
+  "kernel_Mellin_checks": [
+    {
+      "k": 1,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77]",
+      "independent_kernel_Mellin_integral": "[-0.4166666666666666666666666666666666666666666666666666666666666667 +/- 3.40e-65] + [+/- 1.93e-133]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 1,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77] + 2.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.350190199149697918997538599239203401208324009845603043186395 +/- 3.55e-61] + [-0.151040501230700380398299395837995077198478406802416648019691 +/- 3.95e-61]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 1,
+      "s": "[1.400000000000000000000000000000000000000000000000000000000000000000000000000 +/- 2.08e-77] + 1.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.237086198624660163121701583240044778506316967855429393890932352471 +/- 8.57e-67] + [0.041979849672157364465056772749080441388133695826003518311210618903 +/- 7.45e-67]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 2,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77]",
+      "independent_kernel_Mellin_integral": "[-0.3205128205128205128205128205128205128205128205128205128205128205 +/- 6.30e-65] + [+/- 5.13e-133]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 2,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77] + 2.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.113088014001452384497583934265044365937673905575043608967518 +/- 5.27e-61] + [-0.203175780947809819150679484694645725489347932598046351528622 +/- 3.95e-61]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 2,
+      "s": "[1.400000000000000000000000000000000000000000000000000000000000000000000000000 +/- 2.08e-77] + 1.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.135043459394267821509369770026310937628919010594659786232544684284 +/- 6.99e-67] + [-0.015024635308809733111545948390632369074309299689015514591212778376 +/- 7.38e-67]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 13,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77]",
+      "independent_kernel_Mellin_integral": "[-0.1233237854913302487912041243529502092727241985310742180166164550 +/- 3.22e-65] + [+/- 3.94e-129]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 13,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77] + 2.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[-0.038163457035569688909671391256252155374032500610823230700028 +/- 7.04e-61] + [0.041533386333776704845687803682191112649295706663533834449057 +/- 6.41e-61]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 13,
+      "s": "[1.400000000000000000000000000000000000000000000000000000000000000000000000000 +/- 2.08e-77] + 1.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.002013075851136596021048829126198763437757460815120032131506790821 +/- 8.02e-67] + [-0.015165745238543020308467764138042074268184198627491930590585266700 +/- 7.89e-67]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 37,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77]",
+      "independent_kernel_Mellin_integral": "[-0.0673768675017018955360850629121737847039586750811902876762068372 +/- 5.24e-65] + [+/- 1.72e-121]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 37,
+      "s": "[0.6000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.39e-77] + 2.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[0.026656940810100418640809030207400591443863551143057984231833 +/- 7.09e-61] + [0.009189033018510403756927732668552437982654896592473664033405 +/- 5.63e-61]j",
+      "multiplier_identity_verified": true
+    },
+    {
+      "k": 37,
+      "s": "[1.400000000000000000000000000000000000000000000000000000000000000000000000000 +/- 2.08e-77] + 1.000000000000000000000000000000000000000000000000000000000000000000000000000j",
+      "independent_kernel_Mellin_integral": "[-0.00275841317497233107609546096565613850624888779884271347915863 +/- 6.58e-63] + [-0.00253862318255523324483217509244223486577091387477472416529096 +/- 7.01e-63]j",
+      "multiplier_identity_verified": true
+    }
+  ],
+  "absolute_count_error_models": [
+    {
+      "p": 13,
+      "density_error_exponent": "[0.9230769230769230769230769230769230769230769230769230769230769230769230769231 +/- 3.95e-77]",
+      "smoothed_defect_leading_coefficient": "[-0.00654486557056472389741947424329392112074322780542768513447376283056848425449 +/- 5.58e-78]",
+      "not_an_actual_number_field_count": true
+    },
+    {
+      "p": 37,
+      "density_error_exponent": "[0.9729729729729729729729729729729729729729729729729729729729729729729729729730 +/- 4.09e-77]",
+      "smoothed_defect_leading_coefficient": "[-0.00077624988295451845305389904524097866942241810892151168889407517122300317537 +/- 3.16e-78]",
+      "not_an_actual_number_field_count": true
+    },
+    {
+      "p": 631,
+      "density_error_exponent": "[0.9984152139461172741679873217115689381933438985736925515055467511885895404120 +/- 4.56e-77]",
+      "smoothed_defect_leading_coefficient": "[-2.531640344515896904954387760390445785087648382604947714145730491755268381e-6 +/- 6.77e-79]",
+      "not_an_actual_number_field_count": true
+    }
+  ],
+  "effective_tail_and_finite_cutoff_controls": [
+    {
+      "p": 13,
+      "delta": "[0.1949356226256400309087302352142532430064892574143291062639434804289595248009 +/- 2.78e-77]",
+      "left_line_growth_exponent": "[9.339227471507680370904762822571038916077871088971949275167321765147514297610 +/- 6.85e-76]",
+      "absolute_integral_convergence_gap": "[2.660772528492319629095237177428961083922128911028050724832678234852485702390 +/- 6.85e-76]",
+      "log_uniform_count_defect_tail_constant": "[112.8017641086038987349363795777757104809461000984516899518101548862979012776 +/- 3.04e-74]",
+      "log_minimum_tail_one_cutoff": "[144.1529686613327945002666441109380100970001178947417464476762533503107665662 +/- 6.97e-74]",
+      "rigorous_tail_one_cutoff_power_of_two": 208,
+      "log_H_over_p_log_p": "[4.32316133835865898673371199156843431006230138328063562014971091609136721894 +/- 2.72e-75]",
+      "normalized_tail_at_100000_log_upper": "[210.8805906467845306591378916140362693391783988878995958143559381260536972574 +/- 5.89e-74]",
+      "independent_archimedean_ratio_controls": [
+        {
+          "t": 0,
+          "actual_real_Gamma_ratio": "[0.06166302688682144642461727663263807799946904562497364078372683497213325023999 +/- 9.48e-78]",
+          "actual_complex_Gamma_ratio": "[0.01202708241771389468209040727941645417465043153557533574924928701723148502940 +/- 3.23e-78]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 1,
+          "actual_real_Gamma_ratio": "[0.276838117440583029944200844901869697676526621134843753286721968424088119211 +/- 5.18e-76]",
+          "actual_complex_Gamma_ratio": "[0.0822544341825804143611746991779399470766281418814309721940065579360609231263 +/- 7.31e-77]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 13,
+          "actual_real_Gamma_ratio": "[1.65769503458288870039466322415068166987844369571964923050623680831538337027 +/- 8.35e-75]",
+          "actual_complex_Gamma_ratio": "[2.7479528276807645726198158541609179263814568247065383174983941066166806467 +/- 2.73e-74]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 169,
+          "actual_real_Gamma_ratio": "[9.8526855099138944446755701765066386763371554263773560339850272767883954714 +/- 5.77e-74]",
+          "actual_complex_Gamma_ratio": "[97.07541175726721818545638802476793105543149282972307648915709400153797131 +/- 6.14e-72]",
+          "claimed_uniform_majorants_verified": true
+        }
+      ],
+      "actual_target_existence_assumed_for_field_interpretation": true,
+      "global_energy_smallness_inferred": false
+    },
+    {
+      "p": 37,
+      "delta": "[0.1384689467044286881443523593976319773039310123997446694108707652234197702207 +/- 2.97e-77]",
+      "left_line_growth_exponent": "[23.98488208135943277319668493831475118294151644639080809879134754804311172794 +/- 4.60e-75]",
+      "absolute_integral_convergence_gap": "[12.01511791864056722680331506168524881705848355360919190120865245195688827206 +/- 4.60e-75]",
+      "log_uniform_count_defect_tail_constant": "[274.4769812659045550706990006123594693814990862496609899130158221346741901580 +/- 5.17e-74]",
+      "log_minimum_tail_one_cutoff": "[374.986618536739688456464175054517399995062505796080514252432921630797672014 +/- 1.31e-73]",
+      "rigorous_tail_one_cutoff_power_of_two": 541,
+      "log_H_over_p_log_p": "[2.806702816056093984024712587664459116623087322434587588196791301090028640587 +/- 7.76e-76]",
+      "normalized_tail_at_100000_log_upper": "[536.8280705549567845871598520243045491214755113297614992176109136642473454106 +/- 9.04e-74]",
+      "independent_archimedean_ratio_controls": [
+        {
+          "t": 0,
+          "actual_real_Gamma_ratio": "[0.04989805983361801658246913190836367014962039048124191759656658693493296530938 +/- 9.35e-78]",
+          "actual_complex_Gamma_ratio": "[0.01126599982649898773718282737044574115053622595497912618003617114535105525803 +/- 5.06e-78]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 1,
+          "actual_real_Gamma_ratio": "[0.302823539680929447611749178516120152032775090889999532939768050873902820920 +/- 4.50e-76]",
+          "actual_complex_Gamma_ratio": "[0.0991801283451165440062830824766556515564226033233280923909557040862785194751 +/- 4.39e-77]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 37,
+          "actual_real_Gamma_ratio": "[3.10198979671641570587267173435836263302567859181705810688260480857859909629 +/- 7.55e-75]",
+          "actual_complex_Gamma_ratio": "[9.6223406989327500351355814540955654871960893283019124868154684629363282186 +/- 6.23e-74]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 1369,
+          "actual_real_Gamma_ratio": "[31.10879220640239102001037362470480863114060619623230811814803699087182825 +/- 6.08e-72]",
+          "actual_complex_Gamma_ratio": "[967.756952541122143690288120643714828497149075755002327499868407719052050 +/- 6.77e-70]",
+          "claimed_uniform_majorants_verified": true
+        }
+      ],
+      "actual_target_existence_assumed_for_field_interpretation": true,
+      "global_energy_smallness_inferred": false
+    },
+    {
+      "p": 631,
+      "delta": "[0.07755177288935450231040842923638553728321401085468978690046363498134692984572 +/- 6.82e-78]",
+      "left_line_growth_exponent": "[364.8576169202933364555573104189228884884248268384545657472920900382485658028 +/- 1.18e-74]",
+      "absolute_integral_convergence_gap": "[265.1423830797066635444426895810771115115751731615454342527079099617514341972 +/- 1.18e-74]",
+      "log_uniform_count_defect_tail_constant": "[5701.914366311763286681082612593252255412147344405292785962233536473125680751 +/- 6.38e-73]",
+      "log_minimum_tail_one_cutoff": "[8421.62936812899922674360003885951287852545260101442523010671620378991198054 +/- 2.54e-72]",
+      "rigorous_tail_one_cutoff_power_of_two": 12150,
+      "log_H_over_p_log_p": "[2.070086491649629825533063377190809126258369549878984930514318876128796265075 +/- 6.61e-76]",
+      "normalized_tail_at_100000_log_upper": "[11396.57861186584834342305876563704884029704888317760825560124013845049765806 +/- 6.41e-72]",
+      "independent_archimedean_ratio_controls": [
+        {
+          "t": 0,
+          "actual_real_Gamma_ratio": "[0.03222679496182362889043638423465589736979304162349712160727882547716615074840 +/- 8.20e-78]",
+          "actual_complex_Gamma_ratio": "[0.00848334047274697292201230806677801001048542913209740215441641177638421855745 +/- 3.30e-78]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 1,
+          "actual_real_Gamma_ratio": "[0.334687239380102738916851741655723195125600903665803243020068522939595672416 +/- 1.91e-76]",
+          "actual_complex_Gamma_ratio": "[0.1218210479832243824538359319627395577854684792172912810294440734395965343617 +/- 7.52e-77]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 631,
+          "actual_real_Gamma_ratio": "[14.327543354682538014859076430122639419456951385836117979065140224564271921 +/- 6.85e-73]",
+          "actual_complex_Gamma_ratio": "[205.2784985803077553137588856476911044760759687188555030522993264025294599 +/- 6.31e-71]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 398161,
+          "actual_real_Gamma_ratio": "[593.3810095024259271797634386638005849100131720906890103762191424167699 +/- 4.46e-68]",
+          "actual_complex_Gamma_ratio": "[352101.0224381180884878089195337161593524377748302725231245556702862157 +/- 5.72e-65]",
+          "claimed_uniform_majorants_verified": true
+        }
+      ],
+      "actual_target_existence_assumed_for_field_interpretation": true,
+      "global_energy_smallness_inferred": false
+    },
+    {
+      "p": 89209,
+      "delta": "[0.04386450803922998394231402060458023134304492881548238073070333863430882037134 +/- 1.78e-78]",
+      "left_line_growth_exponent": "[48518.06503316362840752594915009339327765035200977155222022458343288942124769 +/- 5.06e-72]",
+      "absolute_integral_convergence_gap": "[40689.93496683637159247405084990660672234964799022844777977541656711057875231 +/- 5.06e-72]",
+      "log_uniform_count_defect_tail_constant": "[1239959.485447933554978030211600035748759006580888436878678354869773466763478 +/- 2.43e-70]",
+      "log_minimum_tail_one_cutoff": "[1925819.238903684458534183658812984484037370738506977274561265093725014644334 +/- 8.67e-70]",
+      "rigorous_tail_one_cutoff_power_of_two": 2778370,
+      "log_H_over_p_log_p": "[1.893869755002173233167938600143823922971683886458416643059393745288130959347 +/- 5.85e-76]",
+      "normalized_tail_at_100000_log_upper": "[2479918.488130229031440224087800020097268375220675551227916023090510355787480 +/- 8.61e-70]",
+      "independent_archimedean_ratio_controls": [
+        {
+          "t": 0,
+          "actual_real_Gamma_ratio": "[0.01974262025950557324663565832258002789549822789170444562831022259626564574127 +/- 6.47e-78]",
+          "actual_complex_Gamma_ratio": "[0.00564791834043196591347061877802015605412746199567329615256739129247177191161 +/- 1.72e-78]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 1,
+          "actual_real_Gamma_ratio": "[0.354251745453120167714938614041574282030080762985554002179027699376004975980 +/- 5.89e-76]",
+          "actual_complex_Gamma_ratio": "[0.1367176904316027512847029634783977551415903036369960091123967517981665508064 +/- 6.49e-77]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 89209,
+          "actual_real_Gamma_ratio": "[181.23825626426675657519416463490093738202574026099789639090192734073329 +/- 2.54e-69]",
+          "actual_complex_Gamma_ratio": "[32847.305533712028230766365150385573495005819060680161501297022841028583 +/- 7.33e-67]",
+          "claimed_uniform_majorants_verified": true
+        },
+        {
+          "t": 7958245681,
+          "actual_real_Gamma_ratio": "[89248.6080801843641660147113122644220281317170194557360725811658456 +/- 6.46e-62]",
+          "actual_complex_Gamma_ratio": "[7965314044.2503497767933200409909700978665257016738270537262906901 +/- 4.20e-56]",
+          "claimed_uniform_majorants_verified": true
+        }
+      ],
+      "actual_target_existence_assumed_for_field_interpretation": true,
+      "global_energy_smallness_inferred": false
+    }
+  ],
+  "actual_p37_field_coefficient_evidence": {
+    "p": 37,
+    "target_weight": 32,
+    "field_discriminant_exponent": 35,
+    "field_signature": [
+      1,
+      18
+    ],
+    "limit": 100000,
+    "actual_p_free_prime_ideals": 9522,
+    "actual_two_prime_ideals": 3924,
+    "actual_full_p_free_ideals": 13447,
+    "number_of_nonzero_nonbaseline_target_norm_coefficients": 267,
+    "fully_split_K_rational_primes": 264,
+    "first_fully_split_in_target_field_prime": 32783,
+    "all_norm_coefficients_checked_by_two_independent_constructions": 100000,
+    "full_coefficient_triples_sha256": "e81c8ee31e0e05be65a3b1ace00b1215a4da9d4acf531d18bc8563462ea85d88",
+    "Mobius_and_zeta_convolutions_exact": true,
+    "p_Euler_coefficients_first_three": [
+      2,
+      3,
+      4
+    ],
+    "actual_finite_Riesz_points": [
+      {
+        "Y": 1000,
+        "p_free_target_nonbaseline_Riesz_point": "[-0.002643238744342136249154529580298435215554085141157534654894293848628016466828 +/- 1.68e-79]",
+        "degree_p_field_uncentered_Riesz_point": "[26.13838453963484321701256012966780535810446543650712823786318875572764550561 +/- 2.31e-75]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 1016
+      },
+      {
+        "Y": 10000,
+        "p_free_target_nonbaseline_Riesz_point": "[-1.122721727360777598805284621797266994248063507248935010085335117618902158897 +/- 1.81e-76]",
+        "degree_p_field_uncentered_Riesz_point": "[267.1013454102395495046367383483957199102141119493019195251688651679461380810 +/- 3.25e-74]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 10097
+      },
+      {
+        "Y": 100000,
+        "p_free_target_nonbaseline_Riesz_point": "[-6.698573179009625027059609501141468717153064601573639361763588175026231840188 +/- 4.64e-76]",
+        "degree_p_field_uncentered_Riesz_point": "[2662.798387753327854833327626877454590670260942349639232545545043424177042809 +/- 2.88e-73]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 100700
+      }
+    ],
+    "finite_Mobius_operator_norms": [
+      {
+        "N": 10,
+        "exact_finite_Mobius_operator_norm_interval": "[3.461363485310729645472549897756319654430512674998791692772292966311376581484 +/- 2.83e-76]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 100,
+        "exact_finite_Mobius_operator_norm_interval": "[9.19031748271913965893100370501760411643316011117296473005045629853983033130 +/- 7.54e-75]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 1000,
+        "exact_finite_Mobius_operator_norm_interval": "[23.723631002109075726942076638832209194281461055046471456679382627547106451 +/- 4.63e-73]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 100000,
+        "exact_finite_Mobius_operator_norm_interval": "[151.632541195447617501259077960106514457138319032586945026935385602514810 +/- 5.40e-70]",
+        "actual_Hecke_value_inferred": false
+      }
+    ],
+    "actual_field_defined_by_class_field_target_not_minimal_polynomial": true,
+    "actual_residue_or_complete_pole_centered_energy_computed": false
+  },
+  "actual_p37_finite_pole_free_energies": [
+    {
+      "H": 100,
+      "actual_unscaled_finite_defect_energy": "[0.00267657504881060560883520608005124569470133205341388453866062740816326080914823410363961 +/- 7.85e-90]",
+      "actual_normalized_finite_defect_energy": "[0.51930577432935110353324772429364769657543060197662748447980321761780863858476859688759 +/- 2.90e-87]",
+      "full_infinite_energy_inferred": false
+    },
+    {
+      "H": 1000,
+      "actual_unscaled_finite_defect_energy": "[0.003449609711732695652066452040201467295374074124304414825194379585790035908284270373486 +/- 5.36e-88]",
+      "actual_normalized_finite_defect_energy": "[0.6692890017343043479210646758077752258624948145588000778288883049972586462224980428119 +/- 6.65e-86]",
+      "full_infinite_energy_inferred": false
+    },
+    {
+      "H": 10000,
+      "actual_unscaled_finite_defect_energy": "[0.00354010991480416598097139124496353773656428963231988612903795408814596816383949587818 +/- 9.00e-87]",
+      "actual_normalized_finite_defect_energy": "[0.68684773899215844090904711485160898065397201522099255245849715017758389475454620726 +/- 5.03e-84]",
+      "full_infinite_energy_inferred": false
+    },
+    {
+      "H": 100000,
+      "actual_unscaled_finite_defect_energy": "[0.003557863068889737773248510797284712340519316782695027183412706390885256976641493149 +/- 5.80e-85]",
+      "actual_normalized_finite_defect_energy": "[0.690292183949266199282187249208808708732540324916361793894467531511389003802238613 +/- 3.24e-82]",
+      "full_infinite_energy_inferred": false
+    }
+  ],
+  "independent_polynomial_cell_integrals": [
+    {
+      "interval_left": 1,
+      "energy_interval": "[4.220890666735006814049521038525930116981287147370020288734018895638366e-22 +/- 7.44e-92]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 37,
+      "energy_interval": "[3.9898552880996068572627598068325753850673064753585121755750654256200030078398692847222e-5 +/- 3.69e-91]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 149,
+      "energy_interval": "[3.464699633274319485809143456649709984924046130017045432352931747281667764937247317425e-6 +/- 2.51e-91]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 599,
+      "energy_interval": "[3.38768601010223146452703810665395564803178716261379767593934433991187604409719839721e-7 +/- 2.92e-91]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 1000,
+      "energy_interval": "[1.46181195106771854565774394865616586953044159003117406636230851320760019902297876849e-7 +/- 4.39e-91]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 5329,
+      "energy_interval": "[6.3151843789653897250863619538816407906533238895660123744936903708225875604613866e-10 +/- 1.12e-90]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 10000,
+      "energy_interval": "[1.9162958973167538033402826427952392660867307738050919920449476896609214869738e-13 +/- 3.76e-90]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 32783,
+      "energy_interval": "[2.8085531271484882856989184895498015238143203418152782222329441217198716332024100e-10 +/- 9.16e-90]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    },
+    {
+      "interval_left": 99999,
+      "energy_interval": "[1.682283579393970980137346925354915205332957297797099041292547434337046398072930e-10 +/- 5.58e-89]",
+      "independent_quadrature_agrees": true,
+      "direct_actual_count_derivative_agrees": true
+    }
+  ],
+  "proved_in_companion_manuscript": {
+    "unknown_residue_eliminated_exactly": true,
+    "weighted_Sobolev_energy_identity": true,
+    "inverse_bound_independent_of_p_and_smoothing_order": true,
+    "explicit_tail_requires_no_actual_residue_value": true,
+    "finite_cutoff_log_H_at_most_five_thirds_p_log_p_plus_O_p": true
+  },
+  "short_finite_energy_used_as_global_bound": false,
+  "actual_residue_value_or_critical_strip_zeros_computed": false,
+  "required_uniform_target_energy_smallness_proved": false,
+  "general_odd_state_and_all_first_case_closed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "POLE_FREE_TARGET_COUNTS_AND_EFFECTIVE_TAIL.md": "3a495103c5e7a3aa684bd1480749e58a7aadbc5ee96efd74476c67504d81bcb1",
+    "verify_pole_free_target_counts.py": "c8e7114e0380147652aa21bc71c7624a76d9f1f8cfcbbe733ff6c7f9bac9681d",
+    "UNRAMIFIED_TARGET_FIELDS_AND_POLE_CONTROL.md": "efe901308946366a7ff0a773ebf0e1c227b1dba269c27f7739f4c262450585b0",
+    "verify_unramified_target_fields.py": "7ab7df0885442e12da05e482711f59307756d267e32a6bebdef614547eee2c40",
+    "unramified_target_field_checks.json": "41690c9e16d6f2661dca2f8dd34336dbf07e530b595d663ae1799eaed292f61e",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "verify_critical_moment_transfer.py": "091f194185bd36cc869ba8c778e10af56ea614b6146bbf7e79c1c40d9d881aba",
+    "LINEAR_REGULAR_UNIT_BLOCKS_AND_TARGET_MASS.md": "d2e58f9e06f16ce556102a5e35f35918c3ef67a5dc4b4a8780e49e085ec3f319"
+  },
+  "external_pdf_sha256": {
+    "pelizzari_2610_32012v1.pdf": "10711c423f1c5d1209cf8da6787f6db86cbed52358552b7cc0f98f7bb0e70592",
+    "fehnker_2604_19681v1.pdf": "403365238c00451525eae17d3a208294b2873d95985945de300cbc98383ac9f9"
+  }
+}

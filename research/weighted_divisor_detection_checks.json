@@ -1,0 +1,121 @@
+{
+  "actual_quintic_prime_side_controls": {
+    "tested_split_rational_primes": 335,
+    "first_prime_records": [
+      {
+        "n": 0,
+        "modulus": 5,
+        "least_good_prime": 11,
+        "X": 12,
+        "threshold_ball": "[1.301963213749653047274659201119093541 +/- 7.02e-37]",
+        "twice_detection_sum_ball": "[0.253162766129066788356630882776062305 +/- 3.36e-37]",
+        "finite_height_tail_budget": 10000,
+        "tail_upper_bound_ball": "[0.017426611894102433424937220981975773896 +/- 8.84e-40]",
+        "zeros_below_this_height_not_certified": true,
+        "spectral_sum_inferred_by_proved_identity_ball": "[1.555125979878719835631290083895155847 +/- 5.75e-37]"
+      },
+      {
+        "n": 1,
+        "modulus": 25,
+        "least_good_prime": 101,
+        "X": 102,
+        "threshold_ball": "[-6.609245961864778843805991390070463091 +/- 5.01e-37]",
+        "twice_detection_sum_ball": "[0.048912588919984963695848413273852053 +/- 6.00e-37]",
+        "finite_height_tail_budget": 1000000,
+        "tail_upper_bound_ball": "[0.001487061603675062204553648802284001087 +/- 4.60e-40]",
+        "zeros_below_this_height_not_certified": true,
+        "spectral_sum_inferred_by_proved_identity_ball": "[-6.56033337294479388011014297679661104 +/- 2.54e-36]"
+      },
+      {
+        "n": 2,
+        "modulus": 125,
+        "least_good_prime": 251,
+        "X": 252,
+        "threshold_ball": "[-12.40103931183021655289317868588409863 +/- 4.34e-36]",
+        "twice_detection_sum_ball": "[0.06269794726686374931345106412225007 +/- 5.06e-36]",
+        "finite_height_tail_budget": 1000000,
+        "tail_upper_bound_ball": "[0.00994269262493302682415678318505580105 +/- 1.97e-39]",
+        "zeros_below_this_height_not_certified": true,
+        "spectral_sum_inferred_by_proved_identity_ball": "[-12.33834136456335280357972762176184855 +/- 3.93e-36]"
+      },
+      {
+        "n": 3,
+        "modulus": 625,
+        "least_good_prime": 11251,
+        "X": 11252,
+        "threshold_ball": "[-81.02649927903598402992808250662185325 +/- 7.47e-36]",
+        "twice_detection_sum_ball": "[0.00104736941740128746507368354599675 +/- 1.82e-36]",
+        "finite_height_tail_budget": 1000000000,
+        "tail_upper_bound_ball": "[0.0002559772178476864183475522667684657207 +/- 6.31e-41]",
+        "zeros_below_this_height_not_certified": true,
+        "spectral_sum_inferred_by_proved_identity_ball": "[-81.02545190961858274246300882307585650 +/- 9.61e-36]"
+      }
+    ],
+    "three_field_prime_power_coefficient_checks": 150,
+    "spectral_sum_not_independently_computed_from_zeros": true
+  },
+  "formal_sign_controls": {
+    "records": [
+      {
+        "R": 1,
+        "delta": "[0.20000000000000000000000000000000000000 +/- 1.33e-39]",
+        "height": "[6.2831853071795864769252867665590057684 +/- 2.12e-38]",
+        "quartet_weight_ball": "[-0.00405403540804372934678697146821127595 +/- 6.76e-39]",
+        "unweighted_pole_count_increment": 4
+      },
+      {
+        "R": 2,
+        "delta": "[0.16666666666666666666666666666666666667 +/- 4.56e-39]",
+        "height": "[3.1415926535897932384626433832795028842 +/- 1.06e-38]",
+        "quartet_weight_ball": "[-0.02253409099512900758720161258576883395 +/- 7.87e-39]",
+        "unweighted_pole_count_increment": 4
+      },
+      {
+        "R": 4,
+        "delta": "0.12500000000000000000000000000000000000",
+        "height": "[1.5707963267948966192313216916397514421 +/- 5.30e-39]",
+        "quartet_weight_ball": "[-0.1015049620554552085754775860313056449 +/- 3.57e-38]",
+        "unweighted_pole_count_increment": 4
+      },
+      {
+        "R": 8,
+        "delta": "[0.083333333333333333333333333333333333333 +/- 4.56e-40]",
+        "height": "[0.78539816339744830961566084581987572105 +/- 2.65e-39]",
+        "quartet_weight_ball": "[-0.3614037934895545914876904594552726749 +/- 4.14e-38]",
+        "unweighted_pole_count_increment": 4
+      },
+      {
+        "R": 16,
+        "delta": "[0.050000000000000000000000000000000000000 +/- 3.31e-40]",
+        "height": "[0.39269908169872415480783042290993786052 +/- 5.15e-39]",
+        "quartet_weight_ball": "[-1.042254947474152416191775082376500057 +/- 5.35e-37]",
+        "unweighted_pole_count_increment": 4
+      },
+      {
+        "R": 32,
+        "delta": "[0.027777777777777777777777777777777777778 +/- 3.66e-40]",
+        "height": "[0.19634954084936207740391521145496893026 +/- 2.58e-39]",
+        "quartet_weight_ball": "[-2.576097406638868887572657988036617052 +/- 6.80e-37]",
+        "unweighted_pole_count_increment": 4
+      }
+    ],
+    "formal_divisors_only": true,
+    "actual_L_function_divisor_modification_claimed": false
+  },
+  "weighted_identity_and_detection_equivalence_proved_in_manuscript": true,
+  "unweighted_pole_count_alone_claimed_sufficient": false,
+  "uniform_weighted_spectral_margin_proved": false,
+  "explicit_finite_height_tail_bound_proved_in_manuscript": true,
+  "tail_primitive_symbolically_differentiated": true,
+  "independent_zero_locations_computed": false,
+  "joint_unramified_target_detection_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "WEIGHTED_DIVISOR_IDENTITY_AND_DETECTION.md": "1d869308229864b8561175309678c0a03af82bc9e98445d2808c9d0615cac3e9",
+    "verify_weighted_divisor_detection.py": "916147bf43c31ef4cc699185448c865fbd52fc2a141b5adc6d8ece13797d9439",
+    "DEGREE_ZERO_QUOTIENT_AND_COMPULSORY_POLES.md": "74f4f5a0960fb5d7c842fc0cc08ff60c1e4bc71f71f91b5f76a7a3a5940d699f",
+    "degree_zero_compulsory_pole_checks.json": "111ea2387a69c16df07a496bcfc059c7221f31acf2ae41673b4dd4ef3150638d",
+    "HIGH_CONGRUENCE_DETECTORS_AND_REPRESENTATION_COST.md": "14ec7a4750272ee4ff4c583438e1fa267b31d22c71cf29b952e985c59703d56b"
+  }
+}

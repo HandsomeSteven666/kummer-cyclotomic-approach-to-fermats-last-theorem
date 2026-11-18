@@ -1,0 +1,921 @@
+{
+  "scope": "Finite certificates for the universal constant descent and all-specialization proof in manuscript. Complete third-layer rational radical retention for p>=11; no fourth-layer or full FLT claim.",
+  "raw_exterior_sums": {
+    "triples": 1032,
+    "records": [
+      {
+        "p": 7,
+        "triples": 6,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 11,
+        "triples": 60,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 13,
+        "triples": 120,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 17,
+        "triples": 336,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 19,
+        "triples": 504,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 37,
+        "triples": 3,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      },
+      {
+        "p": 59,
+        "triples": 3,
+        "all_raw_exterior_sum_coefficients": 0,
+        "linear_factor_product_relation_imposed": false
+      }
+    ]
+  },
+  "even_divisor_certificates": {
+    "basis_vectors_checked": 360,
+    "records": [
+      {
+        "p": 7,
+        "even_augmentation_dimension": 3,
+        "difference_ideal_dimension": 5,
+        "basis_checks": 9,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            1,
+            2,
+            4,
+            4,
+            5,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 5
+        }
+      },
+      {
+        "p": 11,
+        "even_augmentation_dimension": 5,
+        "difference_ideal_dimension": 9,
+        "basis_checks": 15,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            2,
+            2,
+            4,
+            5,
+            5,
+            7,
+            8,
+            8,
+            10,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 4
+        }
+      },
+      {
+        "p": 13,
+        "even_augmentation_dimension": 6,
+        "difference_ideal_dimension": 11,
+        "basis_checks": 18,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            1,
+            2,
+            4,
+            4,
+            5,
+            7,
+            7,
+            8,
+            10,
+            10,
+            11,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 9
+        }
+      },
+      {
+        "p": 19,
+        "even_augmentation_dimension": 9,
+        "difference_ideal_dimension": 17,
+        "basis_checks": 27,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            1,
+            2,
+            4,
+            4,
+            5,
+            7,
+            7,
+            8,
+            10,
+            10,
+            11,
+            13,
+            13,
+            14,
+            16,
+            16,
+            17,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 13
+        }
+      },
+      {
+        "p": 37,
+        "even_augmentation_dimension": 18,
+        "difference_ideal_dimension": 35,
+        "basis_checks": 54,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            1,
+            2,
+            4,
+            4,
+            5,
+            7,
+            7,
+            8,
+            10,
+            10,
+            11,
+            13,
+            13,
+            14,
+            16,
+            16,
+            17,
+            19,
+            19,
+            20,
+            22,
+            22,
+            23,
+            25,
+            25,
+            26,
+            28,
+            28,
+            29,
+            31,
+            31,
+            32,
+            34,
+            34,
+            35,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 25
+        }
+      },
+      {
+        "p": 59,
+        "even_augmentation_dimension": 29,
+        "difference_ideal_dimension": 57,
+        "basis_checks": 87,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            2,
+            2,
+            4,
+            5,
+            5,
+            7,
+            8,
+            8,
+            10,
+            11,
+            11,
+            13,
+            14,
+            14,
+            16,
+            17,
+            17,
+            19,
+            20,
+            20,
+            22,
+            23,
+            23,
+            25,
+            26,
+            26,
+            28,
+            29,
+            29,
+            31,
+            32,
+            32,
+            34,
+            35,
+            35,
+            37,
+            38,
+            38,
+            40,
+            41,
+            41,
+            43,
+            44,
+            44,
+            46,
+            47,
+            47,
+            49,
+            50,
+            50,
+            52,
+            53,
+            53,
+            55,
+            56,
+            56,
+            58,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 20
+        }
+      },
+      {
+        "p": 101,
+        "even_augmentation_dimension": 50,
+        "difference_ideal_dimension": 99,
+        "basis_checks": 150,
+        "saved_certificate": {
+          "even_divisor_vector": [
+            -2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quotient": [
+            2,
+            2,
+            4,
+            5,
+            5,
+            7,
+            8,
+            8,
+            10,
+            11,
+            11,
+            13,
+            14,
+            14,
+            16,
+            17,
+            17,
+            19,
+            20,
+            20,
+            22,
+            23,
+            23,
+            25,
+            26,
+            26,
+            28,
+            29,
+            29,
+            31,
+            32,
+            32,
+            34,
+            35,
+            35,
+            37,
+            38,
+            38,
+            40,
+            41,
+            41,
+            43,
+            44,
+            44,
+            46,
+            47,
+            47,
+            49,
+            50,
+            50,
+            52,
+            53,
+            53,
+            55,
+            56,
+            56,
+            58,
+            59,
+            59,
+            61,
+            62,
+            62,
+            64,
+            65,
+            65,
+            67,
+            68,
+            68,
+            70,
+            71,
+            71,
+            73,
+            74,
+            74,
+            76,
+            77,
+            77,
+            79,
+            80,
+            80,
+            82,
+            83,
+            83,
+            85,
+            86,
+            86,
+            88,
+            89,
+            89,
+            91,
+            92,
+            92,
+            94,
+            95,
+            95,
+            97,
+            98,
+            98,
+            100,
+            0,
+            0
+          ],
+          "constant_A_correction_exponent_mod_p": 34
+        }
+      }
+    ]
+  },
+  "zero_fiber_phase_identity": [
+    {
+      "p": 7,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 11,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 13,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 19,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 37,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 59,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    },
+    {
+      "p": 101,
+      "phase_assignments": 5,
+      "exact_integer_exponent_identity": true,
+      "root_D_zero_fiber_in_A_B_root_field": true
+    }
+  ],
+  "exact_cyclotomic_norm_and_depth": [
+    {
+      "p": 7,
+      "norm_A_B_E": [
+        1,
+        1,
+        1
+      ],
+      "depth_A_E": [
+        2,
+        4
+      ],
+      "P_AB_degree": 49,
+      "P_AB_rational_radical_kernel_zero_proved_in_manuscript": true,
+      "Artin_conductor_counts": {
+        "6": 42,
+        "4": 6
+      },
+      "relative_discriminant_norm_exponent": 276,
+      "rational_input_norms": [
+        {
+          "a": 2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 3,
+          "b": 2,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_reciprocity_quadratics": 21
+    },
+    {
+      "p": 11,
+      "norm_A_B_E": [
+        1,
+        1,
+        1
+      ],
+      "depth_A_E": [
+        2,
+        4
+      ],
+      "P_AB_degree": 121,
+      "P_AB_rational_radical_kernel_zero_proved_in_manuscript": true,
+      "Artin_conductor_counts": {
+        "10": 110,
+        "8": 10
+      },
+      "relative_discriminant_norm_exponent": 1180,
+      "rational_input_norms": [
+        {
+          "a": 2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 3,
+          "b": 2,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_reciprocity_quadratics": 33
+    },
+    {
+      "p": 13,
+      "norm_A_B_E": [
+        1,
+        1,
+        1
+      ],
+      "depth_A_E": [
+        2,
+        4
+      ],
+      "P_AB_degree": 169,
+      "P_AB_rational_radical_kernel_zero_proved_in_manuscript": true,
+      "Artin_conductor_counts": {
+        "12": 156,
+        "10": 12
+      },
+      "relative_discriminant_norm_exponent": 1992,
+      "rational_input_norms": [
+        {
+          "a": 2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 3,
+          "b": 2,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_reciprocity_quadratics": 39
+    },
+    {
+      "p": 37,
+      "norm_A_B_E": [
+        1,
+        1,
+        1
+      ],
+      "depth_A_E": [
+        2,
+        4
+      ],
+      "P_AB_degree": 1369,
+      "P_AB_rational_radical_kernel_zero_proved_in_manuscript": true,
+      "Artin_conductor_counts": {
+        "36": 1332,
+        "34": 36
+      },
+      "relative_discriminant_norm_exponent": 49176,
+      "rational_input_norms": [
+        {
+          "a": 2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 3,
+          "b": 2,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": -2,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "norm_c_c_minus_1": [
+            1,
+            1
+          ]
+        }
+      ],
+      "exact_reciprocity_quadratics": 111
+    }
+  ],
+  "proved_in_manuscript": {
+    "generic_diagonal_extension_elementary_abelian_over_K_X": true,
+    "generic_diagonal_extension_constant_over_second_field": true,
+    "constant_radical_class_in_span_A_B": true,
+    "all_admissible_specializations_covered": true,
+    "third_layer_rational_radical_kernel_zero_p_at_least_11_given_independent_rational_seed": true,
+    "actual_eta_determined": false,
+    "fourth_or_all_layers_rational_kernel_zero_proved": false,
+    "full_FLT_proved": false
+  },
+  "source_sha256": {
+    "verify_diagonal_constant_descent.py": "7a53320bdc8a2d38e3ed1c3d097f20a879c442edd71f6241a3e2b72ab8bd671b",
+    "DIAGONAL_CONSTANT_DESCENT_AND_THIRD_LAYER_RATIONAL_KERNEL.md": "98e776db8c85e4f3ab870806bda75c728512971505941605dcb86c6a3edba1b0",
+    "THIRD_LAYER_DIAGONAL_RELATION_AND_ABELIAN_INTERSECTION.md": "028c8e6b607a5523b1dee774d7f07c12c56d69b87e3fc6deb43a450bcabc1d7f",
+    "SINGLE_CIRCULAR_UNIT_CORRECTION_AND_SECOND_LAYER_ABELIANIZATION.md": "92db10d76c1f7257cfe06a78e44fc805a14c13a202c1b312f6c2874c718c72fd",
+    "verify_single_circular_unit_correction.py": "19e81d8f2bdda10864e771593cfac83b983129a77aaaec5abbc70ba7892de3cb",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "FIRST_LAYER_RAMIFICATION_AND_RATIONAL_RADICAL_KERNEL.md": "82ef322425906916f55e50559486d35285618bddc801020497d8c4aa6b24f147"
+  }
+}

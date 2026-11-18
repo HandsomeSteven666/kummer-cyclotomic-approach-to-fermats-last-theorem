@@ -1,0 +1,1374 @@
+{
+  "classical_relative_class_number_and_exact_Hadamard_controls": [
+    {
+      "p": 5,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "10",
+      "exact_relative_class_number": "1",
+      "irregular_indices": [],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "20",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 7,
+      "primitive_root": 3,
+      "odd_Fourier_resultant": "196",
+      "exact_relative_class_number": "1",
+      "irregular_indices": [],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "105",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 13,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "11881376",
+      "exact_relative_class_number": "1",
+      "irregular_indices": [],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "1716",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 37,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "2213813133058152955897896754085888",
+      "exact_relative_class_number": "37",
+      "irregular_indices": [
+        32
+      ],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "139860",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 59,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "424644390966573841351920765517593838750847127180229066585276416",
+      "exact_relative_class_number": "41241",
+      "irregular_indices": [
+        44
+      ],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "942761",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 67,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "99669823223377873503439895200461972313478952534046520880834224711457046528",
+      "exact_relative_class_number": "853513",
+      "irregular_indices": [
+        58
+      ],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "1580865",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 101,
+      "primitive_root": 2,
+      "odd_Fourier_resultant": "325182975449534933236088352820084160897685823072769210701846366151262642545335995940505591582182577585824130048565287321600000",
+      "exact_relative_class_number": "3547404378125",
+      "irregular_indices": [
+        68
+      ],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "8332500",
+      "Hadamard_bound_checked_after_fourth_power": true
+    },
+    {
+      "p": 631,
+      "primitive_root": 3,
+      "odd_Fourier_resultant": "294057789665810064500377694883105263867678169221136866614133512500959488340594032602033925823034720808382680798379887004582844314839948254740505121027655081781027135857637228468159104066422090134295212719428582344535855743509710327462792787315740046395438302199867680234684202623720917242444624587343883385248240675150598237384818543212601979763888054184327353999615819046854469919228401849062648466997408758884717710008744585227550123509260151780286794365724621705332310824065996288865312678242249744260556345317103164920551426968281474107940519649907007702375855747946308487905052723464792723309837071910626258012710810487372294824589978125687903946035479743294222820507437573779332929857161341748171170162912854691604392640492664285396264797050500814838722200707406028956896129484961754182636761933466540157475258917499915700700555248756043184689053812533898282417005254131932822754392756000834682437971651550168374878252857200443737964970878434704115723805154023800807725592195704186211720012212799918086401576952737042811858148208142258200508308643157173871831361770690807615599182128544504578488698661420565930191512748598507968517056743228692859219481722880000",
+      "exact_relative_class_number": "5442460018637534192393014531196567429798585725444268541858633442723753263887862747336139750828266633605554491770945812712423082869646388993096914974563278150835908439840017756918913500362373125",
+      "irregular_indices": [
+        80,
+        226
+      ],
+      "p_to_index_divides_hminus": true,
+      "exact_odd_Parseval_square_sum": "13127434425",
+      "Hadamard_bound_checked_after_fourth_power": true
+    }
+  ],
+  "actual_regular_partition_scan": {
+    "prime_range": [
+      13,
+      10000
+    ],
+    "primes_checked": 1224,
+    "smallest_dimension_minus_guarantee": 1,
+    "finite_scan_is_the_proof_of_all_prime_dimension_theorem": false
+  },
+  "actual_selected_regular_unit_partitions": [
+    {
+      "p": 13,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 5,
+      "block_dimensions": [
+        3,
+        2
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 1,
+      "order_of_four": 6,
+      "number_of_buckets": 5,
+      "maximum_bucket_size": 1,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "8def94e3cdc3c1d5e7f3061a10ba37be5faab075d47eef9f1502d2813dd1fe75",
+      "all_regular_weights_and_actual_partition": [
+        [
+          4,
+          6,
+          8
+        ],
+        [
+          2,
+          10
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 7,
+      "block_dimensions": [
+        4,
+        3
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 2,
+      "order_of_four": 4,
+      "number_of_buckets": 4,
+      "maximum_bucket_size": 2,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "60b5a31a80bd6fdcf3f3c5022745db53d5e94859c1f00d81dd1f578c68cf17a3",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          10,
+          12
+        ],
+        [
+          6,
+          8,
+          14
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 8,
+      "block_dimensions": [
+        4,
+        4
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 2,
+      "order_of_four": 9,
+      "number_of_buckets": 8,
+      "maximum_bucket_size": 1,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "66f97461f5b7f45582925a2bce855bb0235dee08b24b3d858ff7c45205fb936a",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          8,
+          14
+        ],
+        [
+          6,
+          10,
+          12,
+          16
+        ]
+      ]
+    },
+    {
+      "p": 23,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 10,
+      "block_dimensions": [
+        5,
+        5
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 2,
+      "order_of_four": 11,
+      "number_of_buckets": 10,
+      "maximum_bucket_size": 1,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "bddc81f91d242c1cfab75c7ccaf7624ccc7308edaaa7861b6cc29b559a251e37",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          10,
+          12,
+          14
+        ],
+        [
+          6,
+          8,
+          16,
+          18,
+          20
+        ]
+      ]
+    },
+    {
+      "p": 29,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 13,
+      "block_dimensions": [
+        7,
+        6
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 3,
+      "order_of_four": 14,
+      "number_of_buckets": 13,
+      "maximum_bucket_size": 1,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "758dea49cb3dd654e111dd8a1e9b70cb3685f58931c5c6c7105d078aa7d470cb",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          6,
+          8,
+          10,
+          14,
+          26
+        ],
+        [
+          12,
+          16,
+          18,
+          20,
+          22,
+          24
+        ]
+      ]
+    },
+    {
+      "p": 31,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 14,
+      "block_dimensions": [
+        8,
+        6
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 3,
+      "order_of_four": 5,
+      "number_of_buckets": 5,
+      "maximum_bucket_size": 3,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "b398b357df364b1e54d127c1a46da7d9db6640daea801d52f629acccc0bf9bec",
+      "all_regular_weights_and_actual_partition": [
+        [
+          6,
+          8,
+          10,
+          16,
+          18,
+          20,
+          26,
+          28
+        ],
+        [
+          2,
+          4,
+          12,
+          14,
+          22,
+          24
+        ]
+      ]
+    },
+    {
+      "p": 37,
+      "irregular_indices": [
+        32
+      ],
+      "all_regular_unit_dimension": 16,
+      "block_dimensions": [
+        8,
+        8
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 4,
+      "order_of_four": 18,
+      "number_of_buckets": 16,
+      "maximum_bucket_size": 1,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "7717921a333f30664eb77d2a4fd7c1cfb704293f1864699aba1f279aec372bf1",
+      "all_regular_weights_and_actual_partition": [
+        [
+          4,
+          6,
+          8,
+          10,
+          14,
+          16,
+          26,
+          30
+        ],
+        [
+          2,
+          12,
+          18,
+          20,
+          22,
+          24,
+          28,
+          34
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 19,
+      "block_dimensions": [
+        10,
+        9
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 5,
+      "order_of_four": 10,
+      "number_of_buckets": 10,
+      "maximum_bucket_size": 2,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "98d79c9cca4bdd9dc7bc9313690c4384e32fb1683b9729447737e772f704d067",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          6,
+          10,
+          18,
+          22,
+          24,
+          26,
+          30,
+          38
+        ],
+        [
+          8,
+          12,
+          14,
+          16,
+          20,
+          28,
+          32,
+          34,
+          36
+        ]
+      ]
+    },
+    {
+      "p": 43,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 20,
+      "block_dimensions": [
+        11,
+        9
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 5,
+      "order_of_four": 7,
+      "number_of_buckets": 7,
+      "maximum_bucket_size": 3,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "704dde627f07ff0b953d3bf58dff3f378879d363fff3f71221d5c26d59e714ab",
+      "all_regular_weights_and_actual_partition": [
+        [
+          2,
+          4,
+          10,
+          14,
+          16,
+          18,
+          24,
+          28,
+          30,
+          32,
+          38
+        ],
+        [
+          6,
+          8,
+          12,
+          20,
+          22,
+          26,
+          34,
+          36,
+          40
+        ]
+      ]
+    },
+    {
+      "p": 127,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 62,
+      "block_dimensions": [
+        35,
+        27
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 15,
+      "order_of_four": 7,
+      "number_of_buckets": 7,
+      "maximum_bucket_size": 9,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "0a6cc42ad647439906bd283928234bedeca5de3b2282961be58afed2225b7752"
+    },
+    {
+      "p": 631,
+      "irregular_indices": [
+        80,
+        226
+      ],
+      "all_regular_unit_dimension": 312,
+      "block_dimensions": [
+        159,
+        153
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 78,
+      "order_of_four": 45,
+      "number_of_buckets": 45,
+      "maximum_bucket_size": 7,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "de781a22669dd12247a414db273f05bad528e706f58dfeaa42992ba3d41bfad6"
+    },
+    {
+      "p": 8191,
+      "irregular_indices": [
+        7680
+      ],
+      "all_regular_unit_dimension": 4093,
+      "block_dimensions": [
+        1890,
+        2203
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 1023,
+      "order_of_four": 13,
+      "number_of_buckets": 13,
+      "maximum_bucket_size": 315,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "5e19d64592bcf9c6a7b9bcc39249299d9c94a8ae3ea0cdc565c32f5ac0cb3c92"
+    },
+    {
+      "p": 89209,
+      "irregular_indices": [
+        44606
+      ],
+      "all_regular_unit_dimension": 44602,
+      "block_dimensions": [
+        22301,
+        22301
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 11151,
+      "order_of_four": 22302,
+      "number_of_buckets": 22302,
+      "maximum_bucket_size": 2,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "a370b26d80f301d3c71851eea8af1987514f848705dad531b227fed2d6e9156d"
+    },
+    {
+      "p": 131071,
+      "irregular_indices": [],
+      "all_regular_unit_dimension": 65534,
+      "block_dimensions": [
+        34694,
+        30840
+      ],
+      "guaranteed_floor_p_minus_one_over_eight": 16383,
+      "order_of_four": 17,
+      "number_of_buckets": 17,
+      "maximum_bucket_size": 3855,
+      "cross_block_values_disjoint": true,
+      "full_partition_sha256": "57b81558ce7ca2168a41f96f106d74b2403c2b41569de4a95ba152177d425e7f"
+    }
+  ],
+  "independent_small_Bernoulli_base_cases": [
+    {
+      "p": 13,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "actual_block_dimensions": [
+        3,
+        2
+      ]
+    },
+    {
+      "p": 17,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "actual_block_dimensions": [
+        4,
+        3
+      ]
+    },
+    {
+      "p": 19,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          16
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "actual_block_dimensions": [
+        4,
+        4
+      ]
+    },
+    {
+      "p": 23,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          20,
+          15
+        ]
+      ],
+      "actual_block_dimensions": [
+        5,
+        5
+      ]
+    },
+    {
+      "p": 29,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          28
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          10,
+          26
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "actual_block_dimensions": [
+        7,
+        6
+      ]
+    },
+    {
+      "p": 31,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          26
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          28,
+          14
+        ]
+      ],
+      "actual_block_dimensions": [
+        8,
+        6
+      ]
+    },
+    {
+      "p": 37,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          31
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          32
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          34,
+          2
+        ]
+      ],
+      "actual_block_dimensions": [
+        8,
+        8
+      ]
+    },
+    {
+      "p": 41,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          10,
+          33
+        ],
+        [
+          12,
+          31
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          26,
+          36
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          32,
+          8
+        ],
+        [
+          34,
+          20
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          38,
+          31
+        ]
+      ],
+      "actual_block_dimensions": [
+        10,
+        9
+      ]
+    },
+    {
+      "p": 43,
+      "independent_exact_Bernoulli_residues": [
+        [
+          2,
+          36
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          6,
+          42
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          32
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          14,
+          37
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          24,
+          28
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          30,
+          8
+        ],
+        [
+          32,
+          9
+        ],
+        [
+          34,
+          24
+        ],
+        [
+          36,
+          12
+        ],
+        [
+          38,
+          11
+        ],
+        [
+          40,
+          15
+        ]
+      ],
+      "actual_block_dimensions": [
+        11,
+        9
+      ]
+    }
+  ],
+  "actual_low_support_weight_controls": [
+    {
+      "p": 13,
+      "block_dimensions": [
+        3,
+        2
+      ],
+      "log_total_low_support_weight_upper": "[1.59393372589813512044990528718374080364773286140132440830 +/- 6.64e-57]",
+      "total_low_support_weight_upper": "[4.9230769230769230769230769230769230769230769230769230769 +/- 3.21e-56]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "1/61",
+        "1/7"
+      ],
+      "exact_total_low_support_weight": "270/427"
+    },
+    {
+      "p": 17,
+      "block_dimensions": [
+        4,
+        3
+      ],
+      "log_total_low_support_weight_upper": "[0.60221024783529304554632292339754617314619642164316959790 +/- 3.93e-57]",
+      "total_low_support_weight_upper": "[1.82615058850886003590706042063903757515170069497516752804 +/- 7.38e-57]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "5/261",
+        "3/307"
+      ],
+      "exact_total_low_support_weight": "9242/80127"
+    },
+    {
+      "p": 19,
+      "block_dimensions": [
+        4,
+        4
+      ],
+      "log_total_low_support_weight_upper": "[-0.34370051385331844468019789211029452987075744771621560411 +/- 2.79e-57]",
+      "total_low_support_weight_upper": "[0.70914127423822714681440443213296398891966759002770083103 +/- 6.83e-57]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "14/905",
+        "14/905"
+      ],
+      "exact_total_low_support_weight": "100968/819025"
+    },
+    {
+      "p": 23,
+      "block_dimensions": [
+        5,
+        5
+      ],
+      "log_total_low_support_weight_upper": "[-1.60041091478336644226179298640190118342644957785879206791 +/- 5.11e-57]",
+      "total_low_support_weight_upper": "[0.20181357277357708599473068865384230188528922540107785201 +/- 1.18e-57]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "225/292561",
+        "225/292561"
+      ],
+      "exact_total_low_support_weight": "526508550/85591938721"
+    },
+    {
+      "p": 29,
+      "block_dimensions": [
+        7,
+        6
+      ],
+      "log_total_low_support_weight_upper": "[-3.17041568435996898737749488250396913572853739816567969556 +/- 8.50e-57]",
+      "total_low_support_weight_upper": "[0.041986141293205953503628685062938209848702283816474640207 +/- 5.01e-58]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "4005/88009573",
+        "8053/10621845"
+      ],
+      "exact_total_low_support_weight": "3005061817846/934824042922185"
+    },
+    {
+      "p": 31,
+      "block_dimensions": [
+        8,
+        6
+      ],
+      "log_total_low_support_weight_upper": "[-3.37048980785598564361517175904530595059481544783922337406 +/- 8.50e-57]",
+      "total_low_support_weight_upper": "[0.034372797153502735725554697727501594441274210331979456883 +/- 2.42e-58]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "15166/222107041",
+        "769/1232644"
+      ],
+      "exact_total_low_support_weight": "3867117594/1396831180849"
+    },
+    {
+      "p": 37,
+      "block_dimensions": [
+        8,
+        8
+      ],
+      "log_total_low_support_weight_upper": "[-6.12590548385755406446559722662766983869430873634748160513 +/- 8.56e-57]",
+      "total_low_support_weight_upper": "[0.0021855112767793161846821057529209070085227469785146526899 +/- 4.55e-59]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "3047/89022695",
+        "3047/89022695"
+      ],
+      "exact_total_low_support_weight": "2169998644902/7925040225063025"
+    },
+    {
+      "p": 41,
+      "block_dimensions": [
+        10,
+        9
+      ],
+      "log_total_low_support_weight_upper": "[-7.7001609528900960949764175997120387627123453656135390477 +/- 2.43e-56]",
+      "total_low_support_weight_upper": "[0.00045275430490811533203744078567276596841761867995681462670 +/- 6.83e-60]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "5988671/3050604388671",
+        "8199849/8184548359849"
+      ],
+      "exact_total_low_support_weight": "296116152813863304074/24967819145845394366870679"
+    },
+    {
+      "p": 43,
+      "block_dimensions": [
+        11,
+        9
+      ],
+      "log_total_low_support_weight_upper": "[-7.9144871733417418832037737311000162750346110852836810648 +/- 2.32e-56]",
+      "total_low_support_weight_upper": "[0.00036541123281662121504139016764250829686004978702133458957 +/- 6.26e-60]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "1462345973/22126041415981493",
+        "1053865/1329610084489"
+      ],
+      "exact_total_low_support_weight": "101048839276033582461678/29419007796510266102590362077"
+    },
+    {
+      "p": 127,
+      "block_dimensions": [
+        35,
+        27
+      ],
+      "log_total_low_support_weight_upper": "[-43.9089630698326775942062551389664737204572690078342449215 +/- 6.18e-56]",
+      "total_low_support_weight_upper": "[8.522747710218422972437240051517178698333468063850470004e-20 +/- 8.08e-75]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "2634792460883570747988690357946021907044919/48714881261105014559921888947105669362621166433539069545555246916082231",
+        "11977650435035455230739200220819/186623425427344461960204033129133755047448250463624851"
+      ],
+      "exact_total_low_support_weight": "2333961241775077455257363034324105960036421845923767724646703551681161850702485955861110117182831459710/9091338010233771823829638819605372248470438639959680945478212868750067285764134140859827773824135643030092780782583851122581"
+    },
+    {
+      "p": 631,
+      "block_dimensions": [
+        159,
+        153
+      ],
+      "log_total_low_support_weight_upper": "[-384.394791136491392953318016506484226221294465008098132406 +/- 5.39e-55]",
+      "total_low_support_weight_upper": "[1.146735710459174733067737866116838539042967522200016892e-167 +/- 4.51e-222]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7",
+      "exact_low_support_probabilities": [
+        "3428350634895306085727402699609254736696322216641976851804700408138784571365765806589702377097705130957858800133621040703258921622655704079317367069706381653197323663480316177844891050118052209578069678281939660214022236457131874125440366888852819258980661981452563/8476299930422804010237465443538008452264170181059799323947962187252430044625115780445644371344965295400871277217550748078394655716905462267666214633456564086802859419878529673543945530786739352797284315264095659977191124094033121379761658261516712614144977908266923331312665567947478723348479942091303471551609800574787689740534038979273610690128218713889039102418052209578069678281939660214022236457131874125440366888852819258980661981452563",
+        "3830727782778750741969481475635579388376911107628653371857400208943093615011640549398292562565740091681525967685377331063325318016983927955638970233153638322589207481276501697933638212046198402818975255121116585883065980405765910423792370389796613986083/2355891604457272849145809339763612248201836082986131392663728893578152187260566009395128332902147226477345862875583908136852457218636101540962105991324067819887987222641556172959740660275987660421078825568505007972669173589567676085702258807724097514143104371076010637600297573473523382241573634485969415799732929453399166232268901996431845456021533638212046198402818975255121116585883065980405765910423792370389796613986083"
+      ],
+      "exact_total_low_support_weight": "129881622861834820295771932749141935673380174029706061170168923977359392428273456891734511892164602398463254796336067877748198913696161698249178486477434194690600135005626833843575323986735972075230465524164763023307428789390159128757478893410383061994515524189902940229337109097339130551981290537558403638698569492779425119853623773064859876240387767572051632219399154378724627056255944763512139162134498645978452442762223529977943344482332277861978707449321088450340184047392610076033213905979026063622001789502870192140628684130312335697178494116053121681344683274598277739491370723266282780487751926102108615293329493492129180423752769836969028420459112082543469970964975394895917354840084374/19969243842944849957254835945494542647038365290589480303394893897596571673347304429196023043291037516727487880852666049674687880684111971496652867801453889267285328671066592092997067149733863159856594042760454715724674831910696170830569791634389068483367047766404312971707173316717237551098704772837573514023474736061582680105294770611309524357122098731282392196554290653057007452236969669757121867188401346680850533285237356618531330753785220711002780703121747312863084528033387338504963983459732511618481937763811027067345003018530171684767295478928921096925355267120907779257541490065511125881854618000103743113759594655415883234180597142560045026699215479966654354119170135943759005147366832946329099682217950178881567584322437626714524260327121706572179736793473764362958662263646317182248688196737292128306161504736743185347090578328494162565815986225806680729"
+    },
+    {
+      "p": 8191,
+      "block_dimensions": [
+        1890,
+        2203
+      ],
+      "log_total_low_support_weight_upper": "[-7202.37698971170751193616316117506790197538683404067461339 +/- 6.81e-54]",
+      "total_low_support_weight_upper": "[1.1153644066972846362110957057219111500915496914792875e-3128 +/- 3.44e-3181]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7"
+    },
+    {
+      "p": 89209,
+      "block_dimensions": [
+        22301,
+        22301
+      ],
+      "log_total_low_support_weight_upper": "[-111640.971401499245828946211331731057193489323344918348242 +/- 1.93e-52]",
+      "total_low_support_weight_upper": "[8.75318303854811157307046047865658743807257506091789e-48486 +/- 3.32e-48537]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7"
+    },
+    {
+      "p": 131071,
+      "block_dimensions": [
+        34694,
+        30840
+      ],
+      "log_total_low_support_weight_upper": "[-160322.052629080655063693687097985063811131576114036371506 +/- 3.67e-52]",
+      "total_low_support_weight_upper": "[1.040436998500594400097748436277008295549624529010105e-69627 +/- 5.31e-69679]",
+      "pure_target_original_weight": "1",
+      "total_nontrivial_support_weight": "7"
+    }
+  ],
+  "pure_target_axis_nonnegative_detector_Fourier_models": [
+    {
+      "p": 5,
+      "target_action_exponent": 1,
+      "nonnegative_conjugacy_invariant_detector": true,
+      "target_nonzero_but_single_orbit_only": false,
+      "detector_total": 64,
+      "exact_sum_of_target_axis_Fourier_numerators": -64,
+      "normalized_target_axis_absolute_mass": "1.000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "exact_Fourier_numerator_sum_by_nonempty_block_support": {
+        "1": -64,
+        "2": -64,
+        "3": 64,
+        "4": -64,
+        "5": 64,
+        "6": 64,
+        "7": -64
+      },
+      "total_normalized_nontrivial_absolute_mass": "7.000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "actual_number_field_or_Fermat_state_claimed": false
+    },
+    {
+      "p": 7,
+      "target_action_exponent": 3,
+      "nonnegative_conjugacy_invariant_detector": true,
+      "target_nonzero_but_single_orbit_only": true,
+      "detector_total": 72,
+      "exact_sum_of_target_axis_Fourier_numerators": -72,
+      "normalized_target_axis_absolute_mass": "[3.49395920743493412210001953601695924252909892358560842146219775638741460983 +/- 5.81e-75]",
+      "exact_Fourier_numerator_sum_by_nonempty_block_support": {
+        "1": -72,
+        "2": -72,
+        "3": 72,
+        "4": -72,
+        "5": 72,
+        "6": 72,
+        "7": -72
+      },
+      "total_normalized_nontrivial_absolute_mass": "[16.9758368297397364884000781440678369701163956943424336858487910255496584393 +/- 5.65e-74]",
+      "actual_number_field_or_Fermat_state_claimed": false
+    },
+    {
+      "p": 13,
+      "target_action_exponent": 3,
+      "nonnegative_conjugacy_invariant_detector": true,
+      "target_nonzero_but_single_orbit_only": true,
+      "detector_total": 576,
+      "exact_sum_of_target_axis_Fourier_numerators": -576,
+      "normalized_target_axis_absolute_mass": "[4.3021868178743506125064806755752308062648821514111933680375355806552084349 +/- 5.89e-74]",
+      "exact_Fourier_numerator_sum_by_nonempty_block_support": {},
+      "total_normalized_nontrivial_absolute_mass": null,
+      "actual_number_field_or_Fermat_state_claimed": false
+    }
+  ],
+  "actual_irregular_target_Galois_orbits": [
+    {
+      "p": 37,
+      "target_weight": 32,
+      "target_Artin_action_exponent": 5,
+      "nonzero_power_orbit_length": 36,
+      "number_of_nonzero_power_orbits": 1,
+      "one_L_function_after_Galois_transport": true,
+      "actual_continued_L_values_or_zeros_computed": false
+    },
+    {
+      "p": 631,
+      "target_weight": 80,
+      "target_Artin_action_exponent": 551,
+      "nonzero_power_orbit_length": 630,
+      "number_of_nonzero_power_orbits": 1,
+      "one_L_function_after_Galois_transport": true,
+      "actual_continued_L_values_or_zeros_computed": false
+    },
+    {
+      "p": 631,
+      "target_weight": 226,
+      "target_Artin_action_exponent": 405,
+      "nonzero_power_orbit_length": 14,
+      "number_of_nonzero_power_orbits": 45,
+      "one_L_function_after_Galois_transport": false,
+      "actual_continued_L_values_or_zeros_computed": false
+    },
+    {
+      "p": 89209,
+      "target_weight": 44606,
+      "target_Artin_action_exponent": 44603,
+      "nonzero_power_orbit_length": 89208,
+      "number_of_nonzero_power_orbits": 1,
+      "one_L_function_after_Galois_transport": true,
+      "actual_continued_L_values_or_zeros_computed": false
+    }
+  ],
+  "source_review": {
+    "url": "https://arxiv.org/abs/2007.02623v1",
+    "authors": [
+      "Stephane R. Louboutin",
+      "Marc Munsch"
+    ],
+    "title": "Second moment of Dirichlet L-functions, character sums over subgroups, and upper bounds on relative class numbers",
+    "version": "v1, July 2020",
+    "primary_pages_read": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "classical_p_over_24_bound_rederived_here": true,
+    "Dirichlet_L_one_moments_used_as_Kummer_critical_strip_moments": false
+  },
+  "proved_in_companion_manuscript": {
+    "all_prime_linear_regular_blocks_with_cross_value_separation": true,
+    "each_block_dimension_at_least_max_two_floor_p_minus_one_over_eight": true,
+    "total_character_support_weight_remains_seven": true,
+    "low_support_actual_log_mass_superpolynomially_suppressed": true,
+    "any_nonnegative_target_detector_pure_target_mass_at_least_one": true,
+    "minimum_total_nontrivial_character_mass_for_three_nonzero_blocks_is_seven": true,
+    "faithful_target_has_no_distinct_L_function_average": true
+  },
+  "required_bulk_Hecke_mass_bound_proved": false,
+  "required_pure_target_Hecke_mass_bound_proved": false,
+  "norm_shell_cancellation_deduced_from_linear_block_dimension": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "LINEAR_REGULAR_UNIT_BLOCKS_AND_TARGET_MASS.md": "d2e58f9e06f16ce556102a5e35f35918c3ef67a5dc4b4a8780e49e085ec3f319",
+    "verify_linear_unit_blocks.py": "97d2a821d4b3fd1370236698004f925cc2e8568bb803bd6c26b2261340c64820",
+    "PRINCIPAL_RAY_CHARACTERS_AND_IDEAL_CLASS_COUNTS.md": "5daa547e420974a01aa5b4ed1f7dc1094c2611703793b9017fec86decf2aac26",
+    "principal_ray_character_checks.json": "fe086bc35d29c4ac3bc6a7c50613183def991bdfe1609c3afa825c25ed203917",
+    "UNIT_BLOCK_DETECTION_AND_SUPPRESSED_AXES.md": "6797fe769a4676d652d0797b52b3db47c6a96aba4b7a3ca93697e79a54c7bd31",
+    "unit_block_detector_checks.json": "ca549e9f4774182d0b490db201fe72def2253b2ec42ee6e3345da13382f0f332",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "RIESZ_CORRELATION_KERNEL_AND_LOCAL_ARTIN_COUNTS.md": "875fc05f308f30cafc05b9ac5c4357bd83a42ea1fcf0b0efc2cda1330098a5e7",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md": "dacd87fec8ca99701a99a19a3019fe865d8373f1108932a4d4315190ed068b5f",
+    "FERMAT37_RECONSTRUCTION.md": "68c0afdcac70389216986c3456c71620e2f2d18011518bf7bc5b736f60343996"
+  }
+}

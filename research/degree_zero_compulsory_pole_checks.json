@@ -1,0 +1,729 @@
+{
+  "formal_field_invariant_controls": {
+    "models": 30,
+    "records": [
+      {
+        "p": 5,
+        "n": 0,
+        "c": 2,
+        "degrees": [
+          4,
+          1,
+          5
+        ],
+        "discriminant_exponents": [
+          3,
+          0,
+          5
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[761.2747006651932233907071446686683537 +/- 2.45e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 5,
+        "n": 0,
+        "c": 4,
+        "degrees": [
+          4,
+          1,
+          5
+        ],
+        "discriminant_exponents": [
+          3,
+          0,
+          7
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[1785.1407944306755685725511896552311833 +/- 6.82e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "c": 2,
+        "degrees": [
+          20,
+          5,
+          25
+        ],
+        "discriminant_exponents": [
+          35,
+          8,
+          45
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[8939.750332019916676419409866829682475 +/- 4.74e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "c": 4,
+        "degrees": [
+          20,
+          5,
+          25
+        ],
+        "discriminant_exponents": [
+          35,
+          8,
+          47
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[768.4659187635604878251010932170213160 +/- 7.94e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 5,
+        "n": 2,
+        "c": 2,
+        "degrees": [
+          100,
+          25,
+          125
+        ],
+        "discriminant_exponents": [
+          275,
+          68,
+          345
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[3677.987704636817812409144348709911974 +/- 4.12e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 5,
+        "n": 2,
+        "c": 4,
+        "degrees": [
+          100,
+          25,
+          125
+        ],
+        "discriminant_exponents": [
+          275,
+          68,
+          347
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[13923.253775484270812164946314879100544 +/- 5.02e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "c": 2,
+        "degrees": [
+          6,
+          1,
+          7
+        ],
+        "discriminant_exponents": [
+          5,
+          0,
+          7
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[874.3593111210335191058782414063866334 +/- 7.16e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "c": 6,
+        "degrees": [
+          6,
+          1,
+          7
+        ],
+        "discriminant_exponents": [
+          5,
+          0,
+          11
+        ],
+        "certified_height": 100,
+        "pole_lower_bound_ball": "[12.7710793843801807498456475499656927 +/- 4.31e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "c": 2,
+        "degrees": [
+          42,
+          7,
+          49
+        ],
+        "discriminant_exponents": [
+          77,
+          12,
+          91
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[9824.248763604932492691712045980268616 +/- 3.13e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "c": 6,
+        "degrees": [
+          42,
+          7,
+          49
+        ],
+        "discriminant_exponents": [
+          77,
+          12,
+          95
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[1202.288921891334139269534556564183357 +/- 4.59e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 2,
+        "c": 2,
+        "degrees": [
+          294,
+          49,
+          343
+        ],
+        "discriminant_exponents": [
+          833,
+          138,
+          973
+        ],
+        "certified_height": 100000,
+        "pole_lower_bound_ball": "[105351.63632062483566430239152384729685 +/- 3.12e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 7,
+        "n": 2,
+        "c": 6,
+        "degrees": [
+          294,
+          49,
+          343
+        ],
+        "discriminant_exponents": [
+          833,
+          138,
+          977
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[18993.66305003872127139782736181422358 +/- 4.53e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "c": 2,
+        "degrees": [
+          10,
+          1,
+          11
+        ],
+        "discriminant_exponents": [
+          9,
+          0,
+          11
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[959.0278398068630535279068368477242478 +/- 5.59e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "c": 10,
+        "degrees": [
+          10,
+          1,
+          11
+        ],
+        "discriminant_exponents": [
+          9,
+          0,
+          19
+        ],
+        "certified_height": 100,
+        "pole_lower_bound_ball": "[202.9300742906379474756060794115448478 +/- 5.79e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "c": 2,
+        "degrees": [
+          110,
+          11,
+          121
+        ],
+        "discriminant_exponents": [
+          209,
+          20,
+          231
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[8900.098430726729265312596921261714821 +/- 5.96e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "c": 10,
+        "degrees": [
+          110,
+          11,
+          121
+        ],
+        "discriminant_exponents": [
+          209,
+          20,
+          239
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[1390.034391189194388791944457812493155 +/- 4.74e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 2,
+        "c": 2,
+        "degrees": [
+          1210,
+          121,
+          1331
+        ],
+        "discriminant_exponents": [
+          3509,
+          350,
+          3861
+        ],
+        "certified_height": 100000,
+        "pole_lower_bound_ball": "[79919.40999964385181298141458144090664 +/- 3.92e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 11,
+        "n": 2,
+        "c": 10,
+        "degrees": [
+          1210,
+          121,
+          1331
+        ],
+        "discriminant_exponents": [
+          3509,
+          350,
+          3869
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[4985.18088815780056328758750922823002 +/- 4.45e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 0,
+        "c": 2,
+        "degrees": [
+          36,
+          1,
+          37
+        ],
+        "discriminant_exponents": [
+          35,
+          0,
+          37
+        ],
+        "certified_height": 1000,
+        "pole_lower_bound_ball": "[399.4052640646339341347140162943123573 +/- 5.46e-35]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 0,
+        "c": 36,
+        "degrees": [
+          36,
+          1,
+          37
+        ],
+        "discriminant_exponents": [
+          35,
+          0,
+          71
+        ],
+        "certified_height": 100,
+        "pole_lower_bound_ball": "[2249.288035763281956187296354716125870 +/- 2.05e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 1,
+        "c": 2,
+        "degrees": [
+          1332,
+          37,
+          1369
+        ],
+        "discriminant_exponents": [
+          2627,
+          72,
+          2701
+        ],
+        "certified_height": 100000,
+        "pole_lower_bound_ball": "[154962.04292204707008522649655251751983 +/- 4.66e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 1,
+        "c": 36,
+        "degrees": [
+          1332,
+          37,
+          1369
+        ],
+        "discriminant_exponents": [
+          2627,
+          72,
+          2735
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[340274.0112337281381086787889163642338 +/- 1.15e-32]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 2,
+        "c": 2,
+        "degrees": [
+          49284,
+          1369,
+          50653
+        ],
+        "discriminant_exponents": [
+          146483,
+          4068,
+          150553
+        ],
+        "certified_height": 10000000,
+        "pole_lower_bound_ball": "[20026637.057313744686403092655882612369 +/- 6.06e-31]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 37,
+        "n": 2,
+        "c": 36,
+        "degrees": [
+          49284,
+          1369,
+          50653
+        ],
+        "discriminant_exponents": [
+          146483,
+          4068,
+          150587
+        ],
+        "certified_height": 100000,
+        "pole_lower_bound_ball": "[1282967.953432732914120031954835333793 +/- 1.95e-31]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 0,
+        "c": 2,
+        "degrees": [
+          66,
+          1,
+          67
+        ],
+        "discriminant_exponents": [
+          65,
+          0,
+          67
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[23249.93383420545467073990339094884654 +/- 1.11e-33]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 0,
+        "c": 66,
+        "degrees": [
+          66,
+          1,
+          67
+        ],
+        "discriminant_exponents": [
+          65,
+          0,
+          131
+        ],
+        "certified_height": 100,
+        "pole_lower_bound_ball": "[5394.780048869024642923215983336471621 +/- 5.45e-34]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 1,
+        "c": 2,
+        "degrees": [
+          4422,
+          67,
+          4489
+        ],
+        "discriminant_exponents": [
+          8777,
+          132,
+          8911
+        ],
+        "certified_height": 100000,
+        "pole_lower_bound_ball": "[19551.5896783652776881755089567307153 +/- 2.40e-32]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 1,
+        "c": 66,
+        "degrees": [
+          4422,
+          67,
+          4489
+        ],
+        "discriminant_exponents": [
+          8777,
+          132,
+          8975
+        ],
+        "certified_height": 10000,
+        "pole_lower_bound_ball": "[639865.3950410954632870433927672813406 +/- 7.16e-32]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 2,
+        "c": 2,
+        "degrees": [
+          296274,
+          4489,
+          300763
+        ],
+        "discriminant_exponents": [
+          884333,
+          13398,
+          897733
+        ],
+        "certified_height": 10000000,
+        "pole_lower_bound_ball": "[8936007.46823497936825937459683535432 +/- 3.17e-30]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      },
+      {
+        "p": 67,
+        "n": 2,
+        "c": 66,
+        "degrees": [
+          296274,
+          4489,
+          300763
+        ],
+        "discriminant_exponents": [
+          884333,
+          13398,
+          897797
+        ],
+        "certified_height": 1000000,
+        "pole_lower_bound_ball": "[70817921.42725159939369871266200104445 +/- 5.00e-30]",
+        "actual_number_fields_not_asserted_for_all_models": true
+      }
+    ],
+    "positive_local_controls": [
+      {
+        "p": 5,
+        "n": 0,
+        "coefficients": [
+          1,
+          5,
+          15,
+          35,
+          70,
+          125,
+          205,
+          315,
+          460,
+          645,
+          875
+        ]
+      },
+      {
+        "p": 5,
+        "n": 1,
+        "coefficients": [
+          1,
+          25,
+          325,
+          2925,
+          20475,
+          118750,
+          593650,
+          2627950,
+          10503675,
+          38464725,
+          130534375
+        ]
+      },
+      {
+        "p": 7,
+        "n": 0,
+        "coefficients": [
+          1,
+          7,
+          28,
+          84,
+          210,
+          462,
+          924,
+          1715,
+          2996,
+          4977,
+          7924,
+          12166,
+          18102,
+          26208,
+          37044
+        ]
+      },
+      {
+        "p": 7,
+        "n": 1,
+        "coefficients": [
+          1,
+          49,
+          1225,
+          20825,
+          270725,
+          2869685,
+          25827165,
+          202927718,
+          1420493732,
+          8996453900,
+          52179336580,
+          279869873920,
+          1399338757180,
+          6566041482420,
+          29077563855921
+        ]
+      },
+      {
+        "p": 11,
+        "n": 0,
+        "coefficients": [
+          1,
+          11,
+          66,
+          286,
+          1001,
+          3003,
+          8008,
+          19448,
+          43758,
+          92378,
+          184756,
+          352715,
+          646635,
+          1144000,
+          1960970,
+          3267759,
+          5308732,
+          8428277,
+          13103662,
+          19986252,
+          29952637,
+          44167409,
+          64159524
+        ]
+      },
+      {
+        "p": 11,
+        "n": 1,
+        "coefficients": [
+          1,
+          121,
+          7381,
+          302621,
+          9381251,
+          234531275,
+          4925156775,
+          89356415775,
+          1429702652400,
+          20492404684400,
+          266401260897200,
+          3172596834321189,
+          34898565177531869,
+          357039166816220009,
+          3417374882381268369,
+          30756373941358181039,
+          261429178499841841775,
+          2106811614935927449275,
+          16152222380607878092275,
+          118166258460121745273400,
+          827163809105522869620200,
+          5553814145434464429271400,
+          35847345831820194753283455
+        ]
+      }
+    ]
+  },
+  "actual_quintic_control": {
+    "quintic_coefficients": [
+      1,
+      0,
+      5,
+      0,
+      5,
+      -1
+    ],
+    "irreducible_over_Q": true,
+    "polynomial_discriminant": 78125,
+    "field_discriminant": 78125,
+    "signature": [
+      1,
+      2
+    ],
+    "p": 5,
+    "t": 3,
+    "c": 4,
+    "height": 1000,
+    "strict_lower_bound_ball": "[1785.1407944306755685725511896552311833 +/- 6.82e-35]",
+    "at_least_poles_with_multiplicity": 1786,
+    "actual_zero_locations_computed": false,
+    "Fermat_state_claimed": false
+  },
+  "standard_zero_count_theorem_imported": {
+    "authors": "Hasanalizade, Shen, Wong",
+    "arxiv": "2102.04663v3",
+    "date": "2021-05-03",
+    "result": "Corollary 1.2",
+    "url": "https://arxiv.org/pdf/2102.04663",
+    "count": "both signs of imaginary height",
+    "accessed": "2026-11-16"
+  },
+  "infinite_critical_strip_poles_follow_from_proved_identity_and_imported_bound": true,
+  "all_poles_claimed_right_of_half": false,
+  "pole_contributions_controlled_in_descent_window": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "DEGREE_ZERO_QUOTIENT_AND_COMPULSORY_POLES.md": "74f4f5a0960fb5d7c842fc0cc08ff60c1e4bc71f71f91b5f76a7a3a5940d699f",
+    "verify_degree_zero_compulsory_poles.py": "277259f2009f7f58932feb05c384000de7817e8be354cbc1c963c3c02e0791cd",
+    "HIGH_CONGRUENCE_DETECTORS_AND_REPRESENTATION_COST.md": "14ec7a4750272ee4ff4c583438e1fa267b31d22c71cf29b952e985c59703d56b",
+    "high_congruence_representation_cost_checks.json": "4bb54b0c410b2d011cfda8e41a1d2969add3958d1de97c889a7b9455c68eadd7",
+    "POSITIVE_EULER_QUOTIENT_AND_MIXED_TRACE_GRAM.md": "7e0583110ce55c6db0dd0def6bdb8472ed822de2588be3e0ae1863169e0f617b"
+  }
+}

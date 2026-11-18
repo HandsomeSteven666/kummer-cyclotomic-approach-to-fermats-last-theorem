@@ -1,0 +1,1288 @@
+{
+  "exact_character_support": {
+    "complete_semidirect_models": 62,
+    "translation_points": 25934,
+    "nontranslation_power_checks": 3468,
+    "all_smaller_degree_reduced_pairs_excluded": 3784,
+    "complete_trace_digest": "210c0987b47e1b67e276f0b1a399a295035aae3ce0057a3c75e6e1ce6adce48e",
+    "records": [
+      {
+        "p": 5,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 5,
+        "a": 4,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 6,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 5,
+        "a": 4,
+        "target_weight": 1,
+        "unit_weight": 3,
+        "nonlinear_orbits": 6,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 5,
+        "a": 4,
+        "target_weight": 3,
+        "unit_weight": 1,
+        "nonlinear_orbits": 6,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 5,
+        "a": 4,
+        "target_weight": 3,
+        "unit_weight": 3,
+        "nonlinear_orbits": 6,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 7,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 24,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 7,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 8,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 7,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 5,
+        "nonlinear_orbits": 8,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 7,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 1,
+        "nonlinear_orbits": 8,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 7,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 5,
+        "nonlinear_orbits": 8,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 11,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 60,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 3,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 7,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 9,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 1,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 3,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 7,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 9,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 1,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 3,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 7,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 9,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 1,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 3,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 7,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 11,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 9,
+        "nonlinear_orbits": 12,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 13,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 84,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 13,
+        "a": 4,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 42,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 13,
+        "a": 4,
+        "target_weight": 1,
+        "unit_weight": 3,
+        "nonlinear_orbits": 42,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 13,
+        "a": 4,
+        "target_weight": 3,
+        "unit_weight": 1,
+        "nonlinear_orbits": 42,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 13,
+        "a": 4,
+        "target_weight": 3,
+        "unit_weight": 3,
+        "nonlinear_orbits": 42,
+        "genuine_pair_dimensions": [
+          8,
+          8
+        ]
+      },
+      {
+        "p": 13,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 28,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 13,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 5,
+        "nonlinear_orbits": 28,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 13,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 1,
+        "nonlinear_orbits": 28,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 13,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 5,
+        "nonlinear_orbits": 28,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 19,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 180,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 19,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 60,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 19,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 5,
+        "nonlinear_orbits": 60,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 19,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 1,
+        "nonlinear_orbits": 60,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 19,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 5,
+        "nonlinear_orbits": 60,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 31,
+        "a": 2,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 480,
+        "genuine_pair_dimensions": [
+          4,
+          4
+        ]
+      },
+      {
+        "p": 31,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 160,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 31,
+        "a": 6,
+        "target_weight": 1,
+        "unit_weight": 5,
+        "nonlinear_orbits": 160,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 31,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 1,
+        "nonlinear_orbits": 160,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 31,
+        "a": 6,
+        "target_weight": 5,
+        "unit_weight": 5,
+        "nonlinear_orbits": 160,
+        "genuine_pair_dimensions": [
+          12,
+          12
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 1,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 3,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 7,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 1,
+        "unit_weight": 9,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 1,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 3,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 7,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 3,
+        "unit_weight": 9,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 1,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 3,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 7,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 7,
+        "unit_weight": 9,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 1,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 3,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 7,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      },
+      {
+        "p": 31,
+        "a": 10,
+        "target_weight": 9,
+        "unit_weight": 9,
+        "nonlinear_orbits": 96,
+        "genuine_pair_dimensions": [
+          20,
+          20
+        ]
+      }
+    ],
+    "models_not_claimed_as_actual_global_extensions": true
+  },
+  "actual_ray_translation_67": {
+    "p": 67,
+    "a": 22,
+    "target_action_generator": 43,
+    "unit_action_generator": 8,
+    "Frobenius_coordinates_over_E": [
+      1,
+      20
+    ],
+    "genuine_pair_degree": 44,
+    "difference_coefficients": [
+      22,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "nonzero_reduced_cyclotomic_trace": [
+      23,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    "unit_conductor_exponent_over_E": 2,
+    "both_absolute_conductor_exponents": 44,
+    "ramified_p_Euler_factor_both": "(1-p^(-s))^(-1)",
+    "new_fixed_exponent_coverage_claimed": false
+  },
+  "conductor_cost_and_scope": {
+    "exact_conductor_models": 46,
+    "records": [
+      {
+        "a": 4,
+        "local_unit_index_m": 1,
+        "degree": 8,
+        "conductor_exponent": 8,
+        "half_conductor_exponent_numerator": 8,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 4,
+        "local_unit_index_m": 3,
+        "degree": 8,
+        "conductor_exponent": 10,
+        "half_conductor_exponent_numerator": 10,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 6,
+        "local_unit_index_m": 1,
+        "degree": 12,
+        "conductor_exponent": 12,
+        "half_conductor_exponent_numerator": 12,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 6,
+        "local_unit_index_m": 5,
+        "degree": 12,
+        "conductor_exponent": 16,
+        "half_conductor_exponent_numerator": 16,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 8,
+        "local_unit_index_m": 1,
+        "degree": 16,
+        "conductor_exponent": 16,
+        "half_conductor_exponent_numerator": 16,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 8,
+        "local_unit_index_m": 3,
+        "degree": 16,
+        "conductor_exponent": 18,
+        "half_conductor_exponent_numerator": 18,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 8,
+        "local_unit_index_m": 5,
+        "degree": 16,
+        "conductor_exponent": 20,
+        "half_conductor_exponent_numerator": 20,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 8,
+        "local_unit_index_m": 7,
+        "degree": 16,
+        "conductor_exponent": 22,
+        "half_conductor_exponent_numerator": 22,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 10,
+        "local_unit_index_m": 1,
+        "degree": 20,
+        "conductor_exponent": 20,
+        "half_conductor_exponent_numerator": 20,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 10,
+        "local_unit_index_m": 3,
+        "degree": 20,
+        "conductor_exponent": 22,
+        "half_conductor_exponent_numerator": 22,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 10,
+        "local_unit_index_m": 7,
+        "degree": 20,
+        "conductor_exponent": 26,
+        "half_conductor_exponent_numerator": 26,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 10,
+        "local_unit_index_m": 9,
+        "degree": 20,
+        "conductor_exponent": 28,
+        "half_conductor_exponent_numerator": 28,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 12,
+        "local_unit_index_m": 1,
+        "degree": 24,
+        "conductor_exponent": 24,
+        "half_conductor_exponent_numerator": 24,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 12,
+        "local_unit_index_m": 5,
+        "degree": 24,
+        "conductor_exponent": 28,
+        "half_conductor_exponent_numerator": 28,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 12,
+        "local_unit_index_m": 7,
+        "degree": 24,
+        "conductor_exponent": 30,
+        "half_conductor_exponent_numerator": 30,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 12,
+        "local_unit_index_m": 11,
+        "degree": 24,
+        "conductor_exponent": 34,
+        "half_conductor_exponent_numerator": 34,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 1,
+        "degree": 28,
+        "conductor_exponent": 28,
+        "half_conductor_exponent_numerator": 28,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 3,
+        "degree": 28,
+        "conductor_exponent": 30,
+        "half_conductor_exponent_numerator": 30,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 5,
+        "degree": 28,
+        "conductor_exponent": 32,
+        "half_conductor_exponent_numerator": 32,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 9,
+        "degree": 28,
+        "conductor_exponent": 36,
+        "half_conductor_exponent_numerator": 36,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 11,
+        "degree": 28,
+        "conductor_exponent": 38,
+        "half_conductor_exponent_numerator": 38,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 14,
+        "local_unit_index_m": 13,
+        "degree": 28,
+        "conductor_exponent": 40,
+        "half_conductor_exponent_numerator": 40,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 1,
+        "degree": 32,
+        "conductor_exponent": 32,
+        "half_conductor_exponent_numerator": 32,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 3,
+        "degree": 32,
+        "conductor_exponent": 34,
+        "half_conductor_exponent_numerator": 34,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 5,
+        "degree": 32,
+        "conductor_exponent": 36,
+        "half_conductor_exponent_numerator": 36,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 7,
+        "degree": 32,
+        "conductor_exponent": 38,
+        "half_conductor_exponent_numerator": 38,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 9,
+        "degree": 32,
+        "conductor_exponent": 40,
+        "half_conductor_exponent_numerator": 40,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 11,
+        "degree": 32,
+        "conductor_exponent": 42,
+        "half_conductor_exponent_numerator": 42,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 13,
+        "degree": 32,
+        "conductor_exponent": 44,
+        "half_conductor_exponent_numerator": 44,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 16,
+        "local_unit_index_m": 15,
+        "degree": 32,
+        "conductor_exponent": 46,
+        "half_conductor_exponent_numerator": 46,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 1,
+        "degree": 36,
+        "conductor_exponent": 36,
+        "half_conductor_exponent_numerator": 36,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 5,
+        "degree": 36,
+        "conductor_exponent": 40,
+        "half_conductor_exponent_numerator": 40,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 7,
+        "degree": 36,
+        "conductor_exponent": 42,
+        "half_conductor_exponent_numerator": 42,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 11,
+        "degree": 36,
+        "conductor_exponent": 46,
+        "half_conductor_exponent_numerator": 46,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 13,
+        "degree": 36,
+        "conductor_exponent": 48,
+        "half_conductor_exponent_numerator": 48,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 18,
+        "local_unit_index_m": 17,
+        "degree": 36,
+        "conductor_exponent": 52,
+        "half_conductor_exponent_numerator": 52,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 1,
+        "degree": 44,
+        "conductor_exponent": 44,
+        "half_conductor_exponent_numerator": 44,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 3,
+        "degree": 44,
+        "conductor_exponent": 46,
+        "half_conductor_exponent_numerator": 46,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 5,
+        "degree": 44,
+        "conductor_exponent": 48,
+        "half_conductor_exponent_numerator": 48,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 7,
+        "degree": 44,
+        "conductor_exponent": 50,
+        "half_conductor_exponent_numerator": 50,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 9,
+        "degree": 44,
+        "conductor_exponent": 52,
+        "half_conductor_exponent_numerator": 52,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 13,
+        "degree": 44,
+        "conductor_exponent": 56,
+        "half_conductor_exponent_numerator": 56,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 15,
+        "degree": 44,
+        "conductor_exponent": 58,
+        "half_conductor_exponent_numerator": 58,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 17,
+        "degree": 44,
+        "conductor_exponent": 60,
+        "half_conductor_exponent_numerator": 60,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 19,
+        "degree": 44,
+        "conductor_exponent": 62,
+        "half_conductor_exponent_numerator": 62,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      },
+      {
+        "a": 22,
+        "local_unit_index_m": 21,
+        "degree": 44,
+        "conductor_exponent": 64,
+        "half_conductor_exponent_numerator": 64,
+        "half_conductor_exponent_denominator": 2,
+        "inside_cubic_window_from_convexity_claimed": false
+      }
+    ],
+    "two_dimensional_action_target_excluded_by_prior_class_number_theorem": true,
+    "residue_lower_bound_deleted_from_prime_bound": false,
+    "CLOZ_single_rational_class_theorem_directly_applied_to_union": false
+  },
+  "proved_in_companion_manuscript": {
+    "two_genuine_characters_detect_exact_joint_nonzero_event": true,
+    "bad_Frobenius_has_identical_all_power_traces": true,
+    "residue_dependent_single_prime_bound_without_GRH": true,
+    "sharp_degree_and_conductor_in_specified_faithful_pair_class": true
+  },
+  "uniform_mixed_residue_lower_bound_proved": false,
+  "new_uniform_admissible_auxiliary_prime_theorem_proved": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "JOINT_ARTIN_CHARACTERS_AND_CONDUCTOR_COST.md": "e3281eb8bf803c89c34d39e9b9724f6dc06b1029f3f3e2d84ce536fff7ab219f",
+    "verify_joint_artin_characters.py": "d8b1d1c885eb70a44c84e5aa3b05f3fb5fc4536222b5a65638babbf39dd21786",
+    "RAY_CLASS_PROJECTION_AND_AFFINE_TRACE_DETECTION.md": "28119c025183754a3ac1bd73b39ce68b5af3beb7ee423c0f5d8e14760eaf28eb",
+    "ray_class_affine_detection_checks.json": "b71aa471df6d40699e47173e5a902edd6cbd4d0f8fce4d942a53f8988766f47c",
+    "PRIMITIVE_IDEAL_PROJECTION_AND_SATURATED_DETECTION.md": "a3f80cc92a96b3edb34694d4a2e740ed4832c3f388f9ad947d1f134d5086ab3f",
+    "TARGET_ADAPTED_REGULAR_UNITS_AND_TAME_DESCENT.md": "7ed562a48f29ca257b517337fafc5505897d9ea413c8bba7f069c706233da65b",
+    "SECOND_CASE_LOW_DEGREE_ARTIN_PAIR.md": "2dff02771e604345c3b5d4dc08093be3972f3af88a9dd98050589ebb41cf7fc1",
+    "SECOND_CASE_ACTION_KERNEL_DETECTION.md": "2268d233f5e54cff501f3593bc910071e35d5077eb6fa70e4aea0c536eeecd61",
+    "SECOND_CASE_EXACT_ORDER_DETECTION.md": "11ea7cbce1e11d9001e5a9d0499ef17099b44139842b70cf34cd740f37759407"
+  }
+}

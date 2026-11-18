@@ -1,0 +1,7120 @@
+{
+  "cyclotomic_layer_and_parameter_controls": {
+    "first_case_parameter_selections": 75773,
+    "all_special_value_phase_comparisons": 2724,
+    "weight_one_annihilating_relation_negative_control": [
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        -10
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "p_divides_E_negative_control": {
+      "p": 89209,
+      "E": 2676270,
+      "all_cyclotomic_layer_phases_zero": true,
+      "unit_free_branch_applied": false
+    }
+  },
+  "actual_631_all_parameter_polynomial_certificate": {
+    "p": 631,
+    "ell": 6311,
+    "E": 10,
+    "xi": 1200,
+    "full_Bernoulli_zero_set": [
+      80,
+      226
+    ],
+    "integer_annihilator": [
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        -7
+      ],
+      [
+        4,
+        -4
+      ]
+    ],
+    "distinguishing_weight_one_coefficient": -19,
+    "polynomial_degree_upper_in_rational_ratio_variable": 226,
+    "all_m_gcd_census": [
+      {
+        "m": 0,
+        "gcd_degree_path": [
+          24,
+          6,
+          2,
+          2,
+          2
+        ],
+        "final_polynomial_low_to_high": [
+          6310,
+          0,
+          1
+        ],
+        "all_affine_roots": [
+          1,
+          6310
+        ]
+      },
+      {
+        "m": 1,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 2,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 3,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 4,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 5,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 6,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 7,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 8,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 9,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 10,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 11,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 12,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 13,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 14,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 15,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 16,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 17,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 18,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 19,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 20,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 21,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 22,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 23,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 24,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 25,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 26,
+        "gcd_degree_path": [
+          16,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "m": 27,
+        "gcd_degree_path": [
+          9,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 28,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 29,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 30,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 31,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 32,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 33,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 34,
+        "gcd_degree_path": [
+          17,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 35,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 36,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 37,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 38,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 39,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 40,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 41,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 42,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 43,
+        "gcd_degree_path": [
+          15,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 44,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 45,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 46,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 47,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 48,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 49,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 50,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 51,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 52,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 53,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 54,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 55,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 56,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 57,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 58,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 59,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 60,
+        "gcd_degree_path": [
+          25,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 61,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 62,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 63,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 64,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 65,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 66,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 67,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 68,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 69,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 70,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 71,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 72,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 73,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 74,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 75,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 76,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 77,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 78,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 79,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 80,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 81,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 82,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 83,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 84,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 85,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 86,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 87,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 88,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 89,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 90,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 91,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 92,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 93,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 94,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 95,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 96,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 97,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 98,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 99,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 100,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 101,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 102,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 103,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 104,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 105,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 106,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 107,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 108,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 109,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 110,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 111,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 112,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 113,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 114,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 115,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 116,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 117,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 118,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 119,
+        "gcd_degree_path": [
+          13,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 120,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 121,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 122,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 123,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 124,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 125,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 126,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 127,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 128,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 129,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 130,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 131,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 132,
+        "gcd_degree_path": [
+          25,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 133,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 134,
+        "gcd_degree_path": [
+          21,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 135,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 136,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 137,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 138,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 139,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 140,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 141,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 142,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 143,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 144,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 145,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 146,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 147,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 148,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 149,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 150,
+        "gcd_degree_path": [
+          13,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 151,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 152,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 153,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 154,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 155,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 156,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 157,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 158,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 159,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 160,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 161,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 162,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 163,
+        "gcd_degree_path": [
+          9,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 164,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 165,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 166,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 167,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 168,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 169,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 170,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 171,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 172,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 173,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 174,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 175,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 176,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 177,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 178,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 179,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 180,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 181,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 182,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 183,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 184,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 185,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 186,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 187,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 188,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 189,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 190,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 191,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 192,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 193,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 194,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 195,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 196,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 197,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 198,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 199,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 200,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 201,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 202,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 203,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 204,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 205,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 206,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 207,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 208,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 209,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 210,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 211,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 212,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 213,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 214,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 215,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 216,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 217,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 218,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 219,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 220,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 221,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 222,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 223,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 224,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 225,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 226,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 227,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 228,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 229,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 230,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 231,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 232,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 233,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 234,
+        "gcd_degree_path": [
+          27,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 235,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 236,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 237,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 238,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 239,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 240,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 241,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 242,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 243,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 244,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 245,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 246,
+        "gcd_degree_path": [
+          26,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 247,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 248,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 249,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 250,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 251,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 252,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 253,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 254,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 255,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 256,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 257,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 258,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 259,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 260,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 261,
+        "gcd_degree_path": [
+          22,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 262,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 263,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 264,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 265,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 266,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 267,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 268,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 269,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 270,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 271,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 272,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 273,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 274,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 275,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 276,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 277,
+        "gcd_degree_path": [
+          27,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 278,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 279,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 280,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 281,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 282,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 283,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 284,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 285,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 286,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 287,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 288,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 289,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 290,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 291,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 292,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 293,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 294,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 295,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 296,
+        "gcd_degree_path": [
+          15,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "m": 297,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 298,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 299,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 300,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 301,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 302,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 303,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 304,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 305,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 306,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 307,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 308,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 309,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 310,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 311,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 312,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 313,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 314,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 315,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 316,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 317,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 318,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 319,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 320,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 321,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 322,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 323,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 324,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 325,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 326,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 327,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 328,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 329,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 330,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 331,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 332,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 333,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 334,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 335,
+        "gcd_degree_path": [
+          15,
+          4,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "m": 336,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 337,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 338,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 339,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 340,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 341,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 342,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 343,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 344,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 345,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 346,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 347,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 348,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 349,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 350,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 351,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 352,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 353,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 354,
+        "gcd_degree_path": [
+          27,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 355,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 356,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 357,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 358,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 359,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 360,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 361,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 362,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 363,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 364,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 365,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 366,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 367,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 368,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 369,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 370,
+        "gcd_degree_path": [
+          22,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 371,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 372,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 373,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 374,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 375,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 376,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 377,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 378,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 379,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 380,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 381,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 382,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 383,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 384,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 385,
+        "gcd_degree_path": [
+          26,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 386,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 387,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 388,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 389,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 390,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 391,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 392,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 393,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 394,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 395,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 396,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 397,
+        "gcd_degree_path": [
+          27,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 398,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 399,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 400,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 401,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 402,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 403,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 404,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 405,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 406,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 407,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 408,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 409,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 410,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 411,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 412,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 413,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 414,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 415,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 416,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 417,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 418,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 419,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 420,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 421,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 422,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 423,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 424,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 425,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 426,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 427,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 428,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 429,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 430,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 431,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 432,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 433,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 434,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 435,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 436,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 437,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 438,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 439,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 440,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 441,
+        "gcd_degree_path": [
+          17,
+          5,
+          1,
+          1,
+          1
+        ],
+        "final_polynomial_low_to_high": [
+          0,
+          1
+        ],
+        "all_affine_roots": [
+          0
+        ]
+      },
+      {
+        "m": 442,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 443,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 444,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 445,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 446,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 447,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 448,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 449,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 450,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 451,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 452,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 453,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 454,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 455,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 456,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 457,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 458,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 459,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 460,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 461,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 462,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 463,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 464,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 465,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 466,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 467,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 468,
+        "gcd_degree_path": [
+          9,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 469,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 470,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 471,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 472,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 473,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 474,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 475,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 476,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 477,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 478,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 479,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 480,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 481,
+        "gcd_degree_path": [
+          13,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 482,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 483,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 484,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 485,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 486,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 487,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 488,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 489,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 490,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 491,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 492,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 493,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 494,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 495,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 496,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 497,
+        "gcd_degree_path": [
+          21,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 498,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 499,
+        "gcd_degree_path": [
+          25,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 500,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 501,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 502,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 503,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 504,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 505,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 506,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 507,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 508,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 509,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 510,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 511,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 512,
+        "gcd_degree_path": [
+          13,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 513,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 514,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 515,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 516,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 517,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 518,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 519,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 520,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 521,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 522,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 523,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 524,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 525,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 526,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 527,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 528,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 529,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 530,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 531,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 532,
+        "gcd_degree_path": [
+          23,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 533,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 534,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 535,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 536,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 537,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 538,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 539,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 540,
+        "gcd_degree_path": [
+          22,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 541,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 542,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 543,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 544,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 545,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 546,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 547,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 548,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 549,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 550,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 551,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 552,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 553,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 554,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 555,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 556,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 557,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 558,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 559,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 560,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 561,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 562,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 563,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 564,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 565,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 566,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 567,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 568,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 569,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 570,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 571,
+        "gcd_degree_path": [
+          25,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 572,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 573,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 574,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 575,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 576,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 577,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 578,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 579,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 580,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 581,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 582,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 583,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 584,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 585,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 586,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 587,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 588,
+        "gcd_degree_path": [
+          15,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 589,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 590,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 591,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 592,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 593,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 594,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 595,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 596,
+        "gcd_degree_path": [
+          11,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 597,
+        "gcd_degree_path": [
+          17,
+          5,
+          0
+        ]
+      },
+      {
+        "m": 598,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 599,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 600,
+        "gcd_degree_path": [
+          19,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 601,
+        "gcd_degree_path": [
+          21,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 602,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 603,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 604,
+        "gcd_degree_path": [
+          9,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 605,
+        "gcd_degree_path": [
+          16,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "m": 606,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 607,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 608,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 609,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 610,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 611,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 612,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 613,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 614,
+        "gcd_degree_path": [
+          16,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 615,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 616,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 617,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 618,
+        "gcd_degree_path": [
+          14,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 619,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 620,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 621,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 622,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 623,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 624,
+        "gcd_degree_path": [
+          18,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 625,
+        "gcd_degree_path": [
+          17,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 626,
+        "gcd_degree_path": [
+          15,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 627,
+        "gcd_degree_path": [
+          12,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 628,
+        "gcd_degree_path": [
+          13,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 629,
+        "gcd_degree_path": [
+          20,
+          4,
+          0
+        ]
+      },
+      {
+        "m": 630,
+        "gcd_degree_path": [
+          10,
+          4,
+          0
+        ]
+      }
+    ],
+    "affine_survivors_after_five_indices": [
+      [
+        1,
+        0
+      ],
+      [
+        6310,
+        0
+      ],
+      [
+        0,
+        441
+      ]
+    ],
+    "projective_survivors_after_five_indices": [
+      [
+        0,
+        441
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        6310,
+        0
+      ],
+      [
+        null,
+        190
+      ]
+    ],
+    "independent_field_enumeration_candidates_tested": 10092,
+    "independent_field_enumeration_projective_r_values": 6312,
+    "all_rational_ratio_and_m_pairs_covered": 3982872,
+    "p_adic_parameter_three_index_Bezout_certificates": [
+      {
+        "t": 44,
+        "tau_xy": 87,
+        "balanced_m": -124,
+        "degree_path": [
+          11,
+          4,
+          0
+        ],
+        "exact_Euclidean_witnesses": [
+          {
+            "input_index": 1,
+            "input_polynomial_degree": 226,
+            "Frobenius_remainder_low_to_high": [
+              2090,
+              613,
+              4254,
+              4167,
+              2408,
+              1338,
+              1080,
+              2734,
+              5164,
+              5216,
+              499,
+              4551,
+              4179,
+              5916,
+              886,
+              1007,
+              410,
+              2326,
+              3946,
+              2646,
+              5824,
+              5806,
+              2337,
+              5404,
+              2147,
+              2206,
+              2244,
+              2958,
+              4166,
+              6216,
+              4474,
+              2517,
+              5577,
+              929,
+              5029,
+              5182,
+              5531,
+              3631,
+              427,
+              3866,
+              6117,
+              2200,
+              1631,
+              4140,
+              3832,
+              2923,
+              2793,
+              165,
+              5842,
+              1555,
+              39,
+              5353,
+              2196,
+              2047,
+              1271,
+              770,
+              5898,
+              1036,
+              667,
+              3442,
+              538,
+              3457,
+              1761,
+              2844,
+              522,
+              2514,
+              1394,
+              3565,
+              3264,
+              1217,
+              3692,
+              4747,
+              1034,
+              18,
+              3689,
+              6039,
+              3233,
+              809,
+              4229,
+              941,
+              420,
+              4700,
+              835,
+              2819,
+              2010,
+              153,
+              722,
+              1323,
+              2015,
+              2753,
+              151,
+              1051,
+              4175,
+              2869,
+              622,
+              440,
+              1789,
+              1797,
+              5693,
+              1322,
+              3071,
+              1020,
+              1922,
+              5654,
+              1376,
+              900,
+              157,
+              3725,
+              4893,
+              5316,
+              2275,
+              4606,
+              4122,
+              594,
+              369,
+              951,
+              2465,
+              1335,
+              1605,
+              2859,
+              3496,
+              5189,
+              5064,
+              1860,
+              4135,
+              6221,
+              3425,
+              32,
+              6110,
+              1191,
+              5149,
+              254,
+              5169,
+              6170,
+              6260,
+              6184,
+              1026,
+              5595,
+              462,
+              470,
+              6239,
+              3505,
+              1831,
+              1948,
+              151,
+              5511,
+              4363,
+              1531,
+              4956,
+              5075,
+              882,
+              600,
+              3356,
+              5672,
+              1088,
+              6012,
+              256,
+              1556,
+              2981,
+              5309,
+              5507,
+              5950,
+              792,
+              2469,
+              4358,
+              484,
+              1115,
+              2358,
+              2796,
+              4496,
+              4207,
+              827,
+              5549,
+              2169,
+              3164,
+              1549,
+              1181,
+              3985,
+              4340,
+              6064,
+              1438,
+              3130,
+              1156,
+              4969,
+              881,
+              2879,
+              218,
+              2988,
+              3557,
+              4664,
+              6057,
+              54,
+              4944,
+              472,
+              1749,
+              3912,
+              4348,
+              2572,
+              2030,
+              4093,
+              1653,
+              1872,
+              4174,
+              4462,
+              1067,
+              4352,
+              5540,
+              4721,
+              5206,
+              3578,
+              686,
+              1799,
+              3939,
+              4287,
+              3165,
+              2709,
+              5707,
+              5353,
+              6235,
+              5587,
+              3209,
+              6038,
+              3934,
+              4352,
+              1515,
+              3937
+            ],
+            "gcd_low_to_high": [
+              1998,
+              2677,
+              5097,
+              2552,
+              1975,
+              1022,
+              5246,
+              3918,
+              3331,
+              2883,
+              5915,
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              6034,
+              1487,
+              4290,
+              3783,
+              5025,
+              1950,
+              3797,
+              6161,
+              4405,
+              232,
+              30,
+              1807,
+              4722,
+              4925,
+              400,
+              2915,
+              4238,
+              4830,
+              1040,
+              2015,
+              6045,
+              5818,
+              1637,
+              3480,
+              656,
+              3507,
+              4073,
+              3140,
+              3437,
+              5203,
+              1167,
+              2065,
+              168,
+              5003,
+              592,
+              3820,
+              5708,
+              5955,
+              5028,
+              4569,
+              3410,
+              4333,
+              3029,
+              5694,
+              4365,
+              1839,
+              4552,
+              1349,
+              54,
+              1036,
+              2383,
+              4012,
+              1643,
+              1940,
+              1435,
+              3845,
+              1677,
+              4145,
+              2950,
+              1329,
+              5260,
+              5409,
+              6191,
+              1975,
+              2431,
+              4254,
+              1930,
+              5919,
+              701,
+              5968,
+              301,
+              4399,
+              4736,
+              3708,
+              6137,
+              2475,
+              544,
+              1014,
+              5517,
+              6004,
+              2848,
+              1505,
+              6239,
+              3138,
+              4513,
+              5798,
+              6063,
+              1312,
+              3916,
+              797,
+              1508,
+              1475,
+              2416,
+              2436,
+              909,
+              3396,
+              5550,
+              2728,
+              6159,
+              2119,
+              972,
+              1355,
+              3495,
+              4161,
+              1246,
+              599,
+              4523,
+              1285,
+              5556,
+              2267,
+              597,
+              5735,
+              1263,
+              1595,
+              5009,
+              2890,
+              5788,
+              4733,
+              674,
+              2150,
+              2249,
+              2648,
+              6274,
+              3367,
+              2132,
+              4477,
+              3320,
+              1845,
+              4439,
+              4333,
+              1006,
+              4184,
+              1131,
+              5788,
+              957,
+              1385,
+              6281,
+              3281,
+              1345,
+              4163,
+              1178,
+              6131,
+              1622,
+              3747,
+              2009,
+              5671,
+              5579,
+              5977,
+              2241,
+              1099,
+              5883,
+              117,
+              3690,
+              2143,
+              6003,
+              844,
+              692,
+              3861,
+              3988,
+              2995,
+              2306,
+              5754,
+              3986,
+              1701,
+              4885,
+              4264,
+              1829,
+              6265,
+              2996,
+              4731,
+              2902,
+              5961,
+              4951,
+              101,
+              5444,
+              5813,
+              2771,
+              4509,
+              2178,
+              4253,
+              3049,
+              3108,
+              61,
+              6021,
+              5245,
+              4223,
+              5325,
+              5748,
+              4456,
+              5843,
+              532,
+              1660,
+              2015,
+              5785,
+              1154,
+              5846,
+              4719,
+              1321,
+              3249,
+              846,
+              4069,
+              5537,
+              5520,
+              5311,
+              5067,
+              983,
+              4433,
+              2482,
+              1905,
+              1152,
+              2857,
+              1944,
+              1156,
+              1403
+            ],
+            "Bezout_B_low_to_high": [
+              4517,
+              2749,
+              4246,
+              6283,
+              3027,
+              2506,
+              1107,
+              1864,
+              6202,
+              5311,
+              5629,
+              4084,
+              4422,
+              3579,
+              2653,
+              5175,
+              2063,
+              5176,
+              1967,
+              2322,
+              5034,
+              6109,
+              700,
+              3223,
+              5455,
+              1227,
+              2857,
+              4895,
+              2814,
+              1535,
+              1710,
+              4296,
+              5856,
+              4133,
+              5249,
+              911,
+              2156,
+              5608,
+              3092,
+              5576,
+              3724,
+              2176,
+              1768,
+              1446,
+              1874,
+              2021,
+              3117,
+              3234,
+              188,
+              819,
+              4966,
+              2811,
+              600,
+              4077,
+              4235,
+              3005,
+              2054,
+              3971,
+              882,
+              4601,
+              3556,
+              1021,
+              3109,
+              5699,
+              5356,
+              5349,
+              1853,
+              5578,
+              741,
+              5815,
+              3571,
+              2731,
+              4761,
+              1067,
+              2335,
+              3488,
+              6064,
+              5548,
+              3003,
+              5288,
+              1798,
+              3419,
+              2391,
+              4298,
+              5113,
+              2679,
+              948,
+              854,
+              2546,
+              1258,
+              5552,
+              4600,
+              1976,
+              1011,
+              777,
+              4604,
+              3840,
+              5391,
+              4335,
+              3369,
+              3079,
+              62,
+              3688,
+              952,
+              3793,
+              90,
+              4667,
+              1476,
+              2141,
+              4691,
+              3022,
+              2166,
+              2726,
+              2861,
+              2941,
+              5824,
+              3800,
+              2146,
+              605,
+              5957,
+              6067,
+              1864,
+              4355,
+              2241,
+              3681,
+              3607,
+              4267,
+              6294,
+              4348,
+              1435,
+              4222,
+              4998,
+              3795,
+              2413,
+              4811,
+              5177,
+              4618,
+              857,
+              5140,
+              5305,
+              836,
+              1876,
+              6254,
+              1865,
+              3158,
+              5783,
+              6245,
+              3065,
+              181,
+              1294,
+              2816,
+              1496,
+              1020,
+              5195,
+              5734,
+              298,
+              1054,
+              1608,
+              11,
+              1310,
+              4480,
+              3646,
+              5350,
+              1530,
+              4795,
+              2166,
+              878,
+              2877,
+              6024,
+              2988,
+              3903,
+              1461,
+              4747,
+              242,
+              4001,
+              4399,
+              3885,
+              2465,
+              1924,
+              1412,
+              5852,
+              5480,
+              3697,
+              3957,
+              1506,
+              6228,
+              1456,
+              6220,
+              888,
+              1676,
+              1342,
+              4422,
+              2446,
+              2853,
+              4382,
+              1754,
+              2422,
+              1117,
+              2926,
+              2428,
+              5484,
+              3473,
+              620,
+              4517,
+              3366,
+              4668,
+              3131,
+              4695,
+              5107,
+              2453,
+              3629,
+              685,
+              2823,
+              5523,
+              2101
+            ]
+          },
+          {
+            "input_index": 2,
+            "input_polynomial_degree": 226,
+            "previous_gcd_low_to_high": [
+              1998,
+              2677,
+              5097,
+              2552,
+              1975,
+              1022,
+              5246,
+              3918,
+              3331,
+              2883,
+              5915,
+              1
+            ],
+            "reduced_remainder_low_to_high": [
+              738,
+              1924,
+              4801,
+              2453,
+              3912,
+              2963,
+              5780,
+              4445,
+              544,
+              6115,
+              5455
+            ],
+            "gcd_low_to_high": [
+              1,
+              3338,
+              3712,
+              3338,
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              467,
+              748,
+              1354,
+              2232,
+              3486,
+              3605
+            ],
+            "Bezout_B_low_to_high": [
+              4850,
+              5764,
+              4290,
+              6112,
+              1452,
+              5100,
+              277
+            ]
+          },
+          {
+            "input_index": 3,
+            "input_polynomial_degree": 226,
+            "previous_gcd_low_to_high": [
+              1,
+              3338,
+              3712,
+              3338,
+              1
+            ],
+            "reduced_remainder_low_to_high": [
+              5499,
+              4478,
+              2950,
+              1730
+            ],
+            "gcd_low_to_high": [
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              3109,
+              3934,
+              5925
+            ],
+            "Bezout_B_low_to_high": [
+              3921,
+              3771,
+              6217,
+              2386
+            ]
+          }
+        ],
+        "r_at_infinity_fails_phase_equation": true
+      },
+      {
+        "t": 588,
+        "tau_xy": 544,
+        "balanced_m": 124,
+        "degree_path": [
+          11,
+          4,
+          0
+        ],
+        "exact_Euclidean_witnesses": [
+          {
+            "input_index": 1,
+            "input_polynomial_degree": 226,
+            "Frobenius_remainder_low_to_high": [
+              1094,
+              4192,
+              5920,
+              6257,
+              2117,
+              659,
+              1290,
+              5712,
+              3632,
+              934,
+              4158,
+              5284,
+              3092,
+              378,
+              4369,
+              4992,
+              3885,
+              5920,
+              2230,
+              4527,
+              3148,
+              3991,
+              3491,
+              1348,
+              3184,
+              5595,
+              335,
+              2870,
+              4614,
+              441,
+              5976,
+              2163,
+              298,
+              781,
+              5151,
+              1247,
+              2915,
+              5240,
+              1329,
+              1320,
+              4120,
+              6301,
+              101,
+              3911,
+              932,
+              1221,
+              2813,
+              5971,
+              567,
+              4941,
+              4004,
+              4374,
+              6069,
+              1162,
+              4133,
+              5024,
+              3415,
+              4724,
+              5599,
+              3543,
+              6002,
+              2817,
+              3161,
+              2132,
+              3774,
+              1627,
+              4175,
+              4714,
+              2798,
+              4808,
+              2069,
+              2388,
+              4380,
+              2288,
+              2011,
+              168,
+              6092,
+              4447,
+              3035,
+              960,
+              613,
+              2020,
+              3069,
+              4846,
+              4885,
+              2023,
+              4776,
+              3361,
+              4329,
+              3302,
+              557,
+              4011,
+              6212,
+              1061,
+              4112,
+              3250,
+              2719,
+              2336,
+              5638,
+              1929,
+              2382,
+              2085,
+              5957,
+              5883,
+              4635,
+              3537,
+              1857,
+              1795,
+              2692,
+              2649,
+              1224,
+              3618,
+              6101,
+              3009,
+              3076,
+              1208,
+              1257,
+              5863,
+              4288,
+              4654,
+              4929,
+              846,
+              3724,
+              6059,
+              5426,
+              1059,
+              5825,
+              5276,
+              820,
+              148,
+              3602,
+              5043,
+              5237,
+              2172,
+              3085,
+              3600,
+              1766,
+              4817,
+              3012,
+              1379,
+              3223,
+              1997,
+              1892,
+              3218,
+              2220,
+              2251,
+              1322,
+              4515,
+              5419,
+              5869,
+              4883,
+              5947,
+              5980,
+              3037,
+              788,
+              1837,
+              1514,
+              4505,
+              4226,
+              719,
+              1087,
+              6045,
+              4110,
+              2106,
+              3712,
+              1057,
+              962,
+              5693,
+              3800,
+              1476,
+              1812,
+              5138,
+              2765,
+              1638,
+              1268,
+              2093,
+              3399,
+              748,
+              3223,
+              1239,
+              3041,
+              3974,
+              5495,
+              103,
+              3630,
+              2093,
+              775,
+              5317,
+              2153,
+              3244,
+              3449,
+              1200,
+              208,
+              2227,
+              2947,
+              5223,
+              2104,
+              3643,
+              5620,
+              3437,
+              2000,
+              3389,
+              5358,
+              1541,
+              5067,
+              4977,
+              5781,
+              590,
+              3725,
+              2944,
+              300,
+              6157,
+              4489,
+              601,
+              4447,
+              136,
+              5920,
+              1977,
+              139,
+              4287,
+              4443,
+              2537,
+              6282,
+              1646,
+              4870,
+              1869
+            ],
+            "gcd_low_to_high": [
+              2827,
+              3866,
+              2740,
+              725,
+              381,
+              5903,
+              5067,
+              4401,
+              1031,
+              1206,
+              990,
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              4708,
+              4500,
+              1649,
+              669,
+              5340,
+              5955,
+              3057,
+              203,
+              2096,
+              6093,
+              1601,
+              4611,
+              1870,
+              3361,
+              1393,
+              4633,
+              3437,
+              5344,
+              3322,
+              4862,
+              5815,
+              2581,
+              6220,
+              5112,
+              3247,
+              336,
+              3004,
+              5743,
+              2123,
+              5276,
+              1008,
+              2734,
+              4382,
+              1508,
+              4055,
+              245,
+              326,
+              2609,
+              3896,
+              857,
+              3416,
+              1205,
+              3652,
+              1979,
+              4483,
+              2499,
+              3432,
+              5842,
+              3084,
+              767,
+              2277,
+              4582,
+              191,
+              5381,
+              1740,
+              3528,
+              4443,
+              4249,
+              4239,
+              3185,
+              4319,
+              743,
+              3626,
+              1291,
+              4954,
+              4809,
+              1272,
+              5622,
+              201,
+              3254,
+              2187,
+              1030,
+              3023,
+              355,
+              4761,
+              2014,
+              4580,
+              617,
+              403,
+              5428,
+              1030,
+              1806,
+              3031,
+              2473,
+              3679,
+              4827,
+              3248,
+              3828,
+              2877,
+              2932,
+              4969,
+              2676,
+              2453,
+              5163,
+              4369,
+              4493,
+              4205,
+              5425,
+              1600,
+              6215,
+              2309,
+              405,
+              2530,
+              5781,
+              4275,
+              2645,
+              4439,
+              5119,
+              4376,
+              2462,
+              1323,
+              4874,
+              2544,
+              4055,
+              3016,
+              21,
+              3106,
+              4074,
+              3400,
+              838,
+              1267,
+              3281,
+              6036,
+              4320,
+              3320,
+              3815,
+              5046,
+              2503,
+              3012,
+              3591,
+              4769,
+              5705,
+              4347,
+              4032,
+              5277,
+              3716,
+              275,
+              1724,
+              4008,
+              2031,
+              5195,
+              803,
+              2619,
+              2704,
+              1947,
+              494,
+              3760,
+              3721,
+              3795,
+              176,
+              6019,
+              2985,
+              5346,
+              2821,
+              929,
+              1380,
+              4021,
+              4665,
+              466,
+              4907,
+              2375,
+              2287,
+              5659,
+              5331,
+              598,
+              496,
+              3329,
+              4208,
+              1841,
+              5232,
+              1754,
+              4068,
+              2981,
+              5385,
+              6143,
+              1017,
+              3021,
+              1719,
+              2284,
+              2327,
+              4865,
+              1843,
+              3419,
+              2511,
+              4880,
+              576,
+              5479,
+              2756,
+              461,
+              3996,
+              1189,
+              2549,
+              2287,
+              2800,
+              2811,
+              5582,
+              1232,
+              884,
+              4846,
+              2636,
+              5961,
+              2981,
+              1977,
+              4179,
+              605,
+              2983,
+              1955,
+              437,
+              5879,
+              5125,
+              1256,
+              1195,
+              1609,
+              5067
+            ],
+            "Bezout_B_low_to_high": [
+              3942,
+              3120,
+              1750,
+              4136,
+              3935,
+              513,
+              889,
+              5584,
+              42,
+              1132,
+              4083,
+              711,
+              1296,
+              2947,
+              5279,
+              944,
+              3516,
+              3185,
+              6308,
+              3190,
+              365,
+              1631,
+              2095,
+              4255,
+              5217,
+              5844,
+              4498,
+              163,
+              4980,
+              2070,
+              1410,
+              892,
+              5119,
+              230,
+              2284,
+              1386,
+              2286,
+              3000,
+              4032,
+              258,
+              746,
+              4538,
+              552,
+              2507,
+              6041,
+              2256,
+              2439,
+              1525,
+              4048,
+              562,
+              5253,
+              4512,
+              6006,
+              4617,
+              1641,
+              2671,
+              4695,
+              5665,
+              1560,
+              4442,
+              4192,
+              564,
+              3907,
+              3261,
+              2314,
+              4963,
+              3724,
+              1977,
+              3611,
+              3366,
+              1899,
+              5579,
+              3106,
+              2433,
+              603,
+              5373,
+              5620,
+              2178,
+              4429,
+              3289,
+              6228,
+              174,
+              3186,
+              3464,
+              5101,
+              621,
+              5841,
+              3213,
+              1599,
+              727,
+              4758,
+              2409,
+              1966,
+              3175,
+              3811,
+              4968,
+              2853,
+              321,
+              586,
+              2432,
+              4467,
+              2544,
+              4764,
+              2618,
+              5531,
+              5978,
+              3119,
+              68,
+              5335,
+              5670,
+              861,
+              2804,
+              92,
+              5503,
+              1736,
+              2900,
+              3996,
+              3087,
+              2935,
+              2050,
+              5236,
+              5426,
+              3569,
+              4375,
+              4926,
+              4094,
+              3235,
+              2158,
+              3494,
+              2936,
+              5973,
+              6119,
+              252,
+              5013,
+              1315,
+              3418,
+              5198,
+              2253,
+              4549,
+              607,
+              128,
+              4318,
+              4390,
+              5270,
+              499,
+              3342,
+              2114,
+              5450,
+              2165,
+              1091,
+              1479,
+              3698,
+              1386,
+              1883,
+              2126,
+              4243,
+              5251,
+              1386,
+              1345,
+              2876,
+              6086,
+              938,
+              5937,
+              2422,
+              4447,
+              3768,
+              3066,
+              1926,
+              5749,
+              4758,
+              526,
+              711,
+              2810,
+              3755,
+              4340,
+              4321,
+              708,
+              1638,
+              1008,
+              4001,
+              498,
+              59,
+              141,
+              5883,
+              4116,
+              1011,
+              3123,
+              5045,
+              3246,
+              5763,
+              1201,
+              154,
+              4217,
+              5763,
+              3558,
+              5626,
+              2864,
+              3681,
+              641,
+              5212,
+              1546,
+              3776,
+              1034,
+              5274,
+              5193,
+              1650,
+              2197,
+              2348,
+              3517,
+              2695,
+              3087,
+              2320,
+              5042,
+              6059,
+              1282
+            ]
+          },
+          {
+            "input_index": 2,
+            "input_polynomial_degree": 226,
+            "previous_gcd_low_to_high": [
+              2827,
+              3866,
+              2740,
+              725,
+              381,
+              5903,
+              5067,
+              4401,
+              1031,
+              1206,
+              990,
+              1
+            ],
+            "reduced_remainder_low_to_high": [
+              1506,
+              5826,
+              5090,
+              6080,
+              3640,
+              184,
+              721,
+              2478,
+              3526,
+              5304,
+              5751
+            ],
+            "gcd_low_to_high": [
+              1,
+              3338,
+              3712,
+              3338,
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              6041,
+              4468,
+              309,
+              214,
+              4802,
+              731
+            ],
+            "Bezout_B_low_to_high": [
+              5766,
+              518,
+              2199,
+              1357,
+              5057,
+              1287,
+              1117
+            ]
+          },
+          {
+            "input_index": 3,
+            "input_polynomial_degree": 226,
+            "previous_gcd_low_to_high": [
+              1,
+              3338,
+              3712,
+              3338,
+              1
+            ],
+            "reduced_remainder_low_to_high": [
+              5366,
+              560,
+              2839,
+              1505
+            ],
+            "gcd_low_to_high": [
+              1
+            ],
+            "Bezout_A_low_to_high": [
+              3777,
+              1245,
+              3901
+            ],
+            "Bezout_B_low_to_high": [
+              4405,
+              219,
+              5187,
+              6061
+            ]
+          }
+        ],
+        "r_at_infinity_fails_phase_equation": true
+      }
+    ],
+    "actual_U2_U4_U80_U226_symbols_and_digits": [
+      [
+        6156,
+        28
+      ],
+      [
+        692,
+        260
+      ],
+      [
+        2463,
+        562
+      ],
+      [
+        4439,
+        554
+      ]
+    ],
+    "second_target_prime_embedding_root": 1092,
+    "target_digits_at_second_prime_embedding": [
+      484,
+      554
+    ],
+    "two_target_full_Galois_detection_determinant": 304,
+    "full_relative_class_number_certificate": {
+      "all_odd_sums_count": 315,
+      "counts_by_p_valuation": {
+        "0": 1,
+        "1": 312,
+        "2": 2
+      },
+      "all_mod_p_cubed_sums_nonzero": true,
+      "exceptional_sums_exponent_valuation_value": [
+        [
+          79,
+          2,
+          60520472
+        ],
+        [
+          225,
+          2,
+          106308987
+        ],
+        [
+          629,
+          0,
+          86411663
+        ]
+      ],
+      "full_odd_vector_little_endian_width_bytes": 4,
+      "full_odd_vector_sha256": "6ee1fd83e3deee4d0010a4a7ad5b14eab34d32d38b03d9638766e5690ca09d8d",
+      "all_irregular_sums_independently_checked_by_two_formulas": true,
+      "relative_class_number_p_valuation": 2,
+      "upper_bound_R_plus_dimension": 2,
+      "real_class_number_or_full_unit_index_used": false
+    },
+    "old_second_case_size_comparisons": [
+      [
+        195584760,
+        244140625
+      ],
+      [
+        3104520,
+        3944375
+      ]
+    ],
+    "new_first_case_actual_m_size_comparisons": [
+      [
+        254737224,
+        244140625
+      ],
+      [
+        4043448,
+        3944375
+      ]
+    ],
+    "first_case_uses_Corvaja_Zannier_size_bound": false,
+    "first_case_uses_regular_unit_symbol_nonvanishing": false,
+    "second_case_uses_prior_size_bound_and_two_regular_moments": true,
+    "both_cases_closed_relative_to_stated_foundations": true,
+    "Vandiver_or_known_FLT_bound_used": false,
+    "recursive_Lucas_certificates": {
+      "2": {
+        "prime": 2,
+        "base_case": true
+      },
+      "3": {
+        "prime": 3,
+        "full_n_minus_one_factors": {
+          "2": 1
+        },
+        "Lucas_witness_by_prime_factor": {
+          "2": 2
+        }
+      },
+      "5": {
+        "prime": 5,
+        "full_n_minus_one_factors": {
+          "2": 2
+        },
+        "Lucas_witness_by_prime_factor": {
+          "2": 2
+        }
+      },
+      "7": {
+        "prime": 7,
+        "full_n_minus_one_factors": {
+          "2": 1,
+          "3": 1
+        },
+        "Lucas_witness_by_prime_factor": {
+          "2": 3,
+          "3": 2
+        }
+      },
+      "631": {
+        "prime": 631,
+        "full_n_minus_one_factors": {
+          "2": 1,
+          "3": 2,
+          "5": 1,
+          "7": 1
+        },
+        "Lucas_witness_by_prime_factor": {
+          "2": 3,
+          "3": 2,
+          "5": 2,
+          "7": 3
+        }
+      },
+      "6311": {
+        "prime": 6311,
+        "full_n_minus_one_factors": {
+          "2": 1,
+          "5": 1,
+          "631": 1
+        },
+        "Lucas_witness_by_prime_factor": {
+          "2": 7,
+          "5": 2,
+          "631": 2
+        }
+      }
+    },
+    "number_of_primes_in_recursive_Lucas_check": 6
+  },
+  "conditional_Dirichlet_only_first_case_budget": {
+    "assumed_Dirichlet_density_exponent": "7/3",
+    "assumed_fixed_zero_boundary": "7/8",
+    "prime_window_exponent": "12/5",
+    "allowed_cost_exponent": "1/2",
+    "height_exponent": "1/200",
+    "density_epsilon": "1/100000",
+    "Mellin_decay_order": 1001,
+    "positive_rational_margins": {
+      "low_zero_saving": "39/200",
+      "high_zero_saving": "137299/20000000",
+      "height_tail_saving": "4",
+      "prime_power_saving": "1/5",
+      "weighted_annihilator_cubic_saving": "1/10",
+      "monomial_support_saving": "3/4",
+      "characteristic_degree_saving": "1/2",
+      "p_squared_progression_saving": "1"
+    },
+    "Dirichlet_zero_location_hypothesis_verified_here": false,
+    "uniform_distinguishing_annihilator_cost_proved": false,
+    "mixed_Hecke_positive_log_mass_needed_for_this_first_case_branch": false
+  },
+  "unit_free_first_case_fixed_examples": [
+    {
+      "p": 16843,
+      "ell": 370547,
+      "E": 22,
+      "xi": 118287,
+      "fresh_full_J": [
+        16840
+      ],
+      "annihilator": [
+        [
+          1,
+          -8
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "A1": -6,
+      "nonzero_cyclotomic_layer_scalar": 16711,
+      "first_size_comparison": [
+        47155077612,
+        4774730797719
+      ],
+      "second_size_comparison": [
+        1746484356,
+        6239640933
+      ],
+      "first_case_regular_unit_symbols_used": false,
+      "first_case_proved_relative_to_stated_foundations": true
+    },
+    {
+      "p": 89209,
+      "ell": 892091,
+      "E": 10,
+      "xi": 1024,
+      "fresh_full_J": [
+        44606
+      ],
+      "annihilator": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -2
+        ]
+      ],
+      "A1": -3,
+      "nonzero_cyclotomic_layer_scalar": 89179,
+      "first_size_comparison": [
+        1290666534264,
+        709851644290125
+      ],
+      "second_size_comparison": [
+        47802464232,
+        79578977655
+      ],
+      "first_case_regular_unit_symbols_used": false,
+      "first_case_proved_relative_to_stated_foundations": true
+    }
+  ],
+  "unit_free_examples_recursive_Lucas_certificates": {
+    "2": {
+      "prime": 2,
+      "base_case": true
+    },
+    "3": {
+      "prime": 3,
+      "full_n_minus_one_factors": {
+        "2": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "7": {
+      "prime": 7,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2
+      }
+    },
+    "5": {
+      "prime": 5,
+      "full_n_minus_one_factors": {
+        "2": 2
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "401": {
+      "prime": 401,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "5": 2
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "5": 2
+      }
+    },
+    "16843": {
+      "prime": 16843,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "7": 1,
+        "401": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "7": 2,
+        "401": 2
+      }
+    },
+    "11": {
+      "prime": 11,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "5": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "5": 2
+      }
+    },
+    "370547": {
+      "prime": 370547,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "11": 1,
+        "16843": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "11": 2,
+        "16843": 2
+      }
+    },
+    "29": {
+      "prime": 29,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "7": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "7": 2
+      }
+    },
+    "59": {
+      "prime": 59,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "29": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "29": 2
+      }
+    },
+    "89209": {
+      "prime": 89209,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "3": 3,
+        "7": 1,
+        "59": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 11,
+        "3": 2,
+        "7": 2,
+        "59": 2
+      }
+    },
+    "892091": {
+      "prime": 892091,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "5": 1,
+        "89209": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "5": 2,
+        "89209": 2
+      }
+    }
+  },
+  "proved_in_companion_manuscript": {
+    "no_extra_regular_unit_symbol_required_when_E_A1_nonzero": true,
+    "exact_projective_local_polynomial_criterion_without_size_hypothesis": true,
+    "zero_poles_retained_as_permitted_points_not_discarded": true,
+    "first_case_prime_detection_reduced_to_Dirichlet_progressions": true,
+    "conditional_cost_exponent_less_than_three_minus_max_two_A": true
+  },
+  "all_prime_odd_spectral_cost_bound_proved": false,
+  "all_prime_first_case_closed": false,
+  "all_prime_second_case_Hecke_estimate_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "external_html_sha256": {
+    "chen_gupta_li_2507_08296v2.html": "c71da30f48ac7e1e18ef183af0d18263a1c36e1815144a68a7bbb9d8a88ab067",
+    "naslund_linnik399_v1.html": "0ac2e490a9fa0f549d9fb97fc07d843f21709e3a92e9147b04e151bb3769d508"
+  },
+  "source_sha256": {
+    "FIRST_CASE_CYCLOTOMIC_LAYER_AND_EXACT_LOCAL_CERTIFICATES.md": "682147b24b348a490088f3255c8be0f542d02f252ab92299a35967015762d8c0",
+    "verify_first_case_cyclotomic_layer.py": "b2b9ab862922152ed9bb1b19aa0b449185b0eff941a4a135f9bec4f72a8e23ea",
+    "FIRST_CASE_MONOMIAL_CORRECTION_AND_COMMON_AUXILIARIES.md": "5ddbbb4882b4b722540636939f6d27961026a7cf12f464838bda8ea227596be6",
+    "verify_first_case_monomial.py": "374b7c195780ee2a151696cb48ab0913dbeafa2cb31825ab1ab3f781c1132753",
+    "first_case_monomial_checks.json": "ad259b63b8471bb3016e4009f76c5d1f582a06b8c2e03921e3ccf9f77469aa15",
+    "INTEGER_ANNIHILATORS_AND_WEIGHTED_LOCALIZATION.md": "0202d55631dfe7732ef9d1df0b113dd2d7ac67decfe52b17692ecdd8cfa087da",
+    "SHORT_ODD_RELATIONS_AND_UNRESTRICTED_STATE_LOCALIZATION.md": "b517205f82d163dce2cba0cfa588751bea7c128d1e043fd3d0fba1d7f5122545",
+    "verify_short_odd_state_localization.py": "baeb8c36b297eba491e2f8d2448741eba9bd01c18387ae778560e69d87f725b7",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "PRINCIPAL_RAY_CHARACTERS_AND_IDEAL_CLASS_COUNTS.md": "5daa547e420974a01aa5b4ed1f7dc1094c2611703793b9017fec86decf2aac26",
+    "verify_principal_ray_characters.py": "4343ba13ed8d0b6523f4d9d498dd7f39be8954b9ee42b8a24ef5d8b23eb1c128",
+    "ALL_CASE_REGULAR_TWISTS_AND_QUADRATIC_POINTS.md": "b54ccb362df8f4a9bd9cc77f04361d443fbd962aff902b637533f26dff0763b1",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "STRIP_LOGARITHMIC_MASS_AND_UNIT_EULER_FACTORS.md": "925908aa2881b34cbc3a1bc937fed94c191b6b42fd0ee17838b01a8493529516"
+  }
+}

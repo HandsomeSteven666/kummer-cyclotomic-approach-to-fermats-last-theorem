@@ -1,0 +1,649 @@
+{
+  "finite_field_controls": {
+    "models": 48,
+    "nonzero_element_points": 21992,
+    "all_root_fibers_checked": 828,
+    "records": [
+      {
+        "p": 3,
+        "q": 7,
+        "a": 1,
+        "s": 1,
+        "generator": 3,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 7,
+        "a": 1,
+        "s": 2,
+        "generator": 3,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 7,
+        "a": 1,
+        "s": 3,
+        "generator": 3,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 7,
+        "a": 1,
+        "s": 4,
+        "generator": 3,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 19,
+        "a": 2,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 7,
+        "root_fibers": 6,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 3,
+        "q": 19,
+        "a": 2,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 7,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 19,
+        "a": 2,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 7,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 19,
+        "a": 2,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 7,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 109,
+        "a": 3,
+        "s": 1,
+        "generator": 6,
+        "zeta_p": 63,
+        "root_fibers": 36,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 3,
+        "q": 109,
+        "a": 3,
+        "s": 2,
+        "generator": 6,
+        "zeta_p": 63,
+        "root_fibers": 12,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 3,
+        "q": 109,
+        "a": 3,
+        "s": 3,
+        "generator": 6,
+        "zeta_p": 63,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 3,
+        "q": 109,
+        "a": 3,
+        "s": 4,
+        "generator": 6,
+        "zeta_p": 63,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 11,
+        "a": 1,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 4,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 11,
+        "a": 1,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 4,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 11,
+        "a": 1,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 4,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 11,
+        "a": 1,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 4,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 101,
+        "a": 2,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 95,
+        "root_fibers": 20,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 5,
+        "q": 101,
+        "a": 2,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 95,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 101,
+        "a": 2,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 95,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 101,
+        "a": 2,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 95,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 251,
+        "a": 3,
+        "s": 1,
+        "generator": 6,
+        "zeta_p": 219,
+        "root_fibers": 50,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 5,
+        "q": 251,
+        "a": 3,
+        "s": 2,
+        "generator": 6,
+        "zeta_p": 219,
+        "root_fibers": 10,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 5,
+        "q": 251,
+        "a": 3,
+        "s": 3,
+        "generator": 6,
+        "zeta_p": 219,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 5,
+        "q": 251,
+        "a": 3,
+        "s": 4,
+        "generator": 6,
+        "zeta_p": 219,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 29,
+        "a": 1,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 16,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 29,
+        "a": 1,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 16,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 29,
+        "a": 1,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 16,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 29,
+        "a": 1,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 16,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 197,
+        "a": 2,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 104,
+        "root_fibers": 28,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 7,
+        "q": 197,
+        "a": 2,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 104,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 197,
+        "a": 2,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 104,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 197,
+        "a": 2,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 104,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 1373,
+        "a": 3,
+        "s": 1,
+        "generator": 2,
+        "zeta_p": 333,
+        "root_fibers": 196,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 7,
+        "q": 1373,
+        "a": 3,
+        "s": 2,
+        "generator": 2,
+        "zeta_p": 333,
+        "root_fibers": 28,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 7,
+        "q": 1373,
+        "a": 3,
+        "s": 3,
+        "generator": 2,
+        "zeta_p": 333,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 7,
+        "q": 1373,
+        "a": 3,
+        "s": 4,
+        "generator": 2,
+        "zeta_p": 333,
+        "root_fibers": 4,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 23,
+        "a": 1,
+        "s": 1,
+        "generator": 5,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 23,
+        "a": 1,
+        "s": 2,
+        "generator": 5,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 23,
+        "a": 1,
+        "s": 3,
+        "generator": 5,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 23,
+        "a": 1,
+        "s": 4,
+        "generator": 5,
+        "zeta_p": 2,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 727,
+        "a": 2,
+        "s": 1,
+        "generator": 5,
+        "zeta_p": 662,
+        "root_fibers": 66,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 11,
+        "q": 727,
+        "a": 2,
+        "s": 2,
+        "generator": 5,
+        "zeta_p": 662,
+        "root_fibers": 6,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 727,
+        "a": 2,
+        "s": 3,
+        "generator": 5,
+        "zeta_p": 662,
+        "root_fibers": 6,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 727,
+        "a": 2,
+        "s": 4,
+        "generator": 5,
+        "zeta_p": 662,
+        "root_fibers": 6,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 2663,
+        "a": 3,
+        "s": 1,
+        "generator": 5,
+        "zeta_p": 56,
+        "root_fibers": 242,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 11,
+        "q": 2663,
+        "a": 3,
+        "s": 2,
+        "generator": 5,
+        "zeta_p": 56,
+        "root_fibers": 22,
+        "symbol_uniquely_recoverable": true
+      },
+      {
+        "p": 11,
+        "q": 2663,
+        "a": 3,
+        "s": 3,
+        "generator": 5,
+        "zeta_p": 56,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      },
+      {
+        "p": 11,
+        "q": 2663,
+        "a": 3,
+        "s": 4,
+        "generator": 5,
+        "zeta_p": 56,
+        "root_fibers": 2,
+        "symbol_uniquely_recoverable": false
+      }
+    ]
+  },
+  "weighted_phase_controls": {
+    "weight_vectors_checked": 1485,
+    "records": [
+      {
+        "p": 3,
+        "s": 1,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 27,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 3,
+        "s": 2,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 27,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 3,
+        "s": 3,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 27,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 5,
+        "s": 1,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 125,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 5,
+        "s": 2,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 125,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 5,
+        "s": 3,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 125,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 7,
+        "s": 1,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 343,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 7,
+        "s": 2,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 343,
+        "independent_local_phases_only": true
+      },
+      {
+        "p": 7,
+        "s": 3,
+        "norm_valuations": [
+          1,
+          2,
+          3
+        ],
+        "all_weight_vectors": 343,
+        "independent_local_phases_only": true
+      }
+    ],
+    "global_root_phases_claimed_independent": false
+  },
+  "actual_examples": {
+    "actual_biquadratic_unit_residue": 3,
+    "cube_residue": 6,
+    "all_cube_roots_mod_7": [
+      3,
+      5,
+      6
+    ],
+    "cubic_digits_with_zeta_2": [
+      1,
+      2,
+      0
+    ],
+    "recoverable_example_modulus": 19,
+    "roots_mod_19": [
+      2,
+      3,
+      14
+    ],
+    "all_root_symbols_mod_19": 1,
+    "existing_auxiliary_fields": [
+      {
+        "p": 67,
+        "ell": 29,
+        "f": 3,
+        "v_p_norm_minus_one": 1
+      },
+      {
+        "p": 37,
+        "ell": 47,
+        "f": 3,
+        "v_p_norm_minus_one": 1
+      }
+    ],
+    "real_unit_norm_pairing": 0,
+    "real_unit_anti_pairing": 1,
+    "all_four_prime_conjugation_pairs_checked": true,
+    "Fermat_state_claimed": false
+  },
+  "exact_local_threshold_proved_in_manuscript": true,
+  "saturated_units_transfer_automatically_to_factor_identity": false,
+  "global_phase_coupling_proved": false,
+  "norm_identity_alone_controls_real_unit_anti_pairing": false,
+  "all_root_supports_have_sufficient_p_valuation_proved": false,
+  "universal_real_norm_ratio_descent_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "SATURATED_UNITS_AND_RESIDUE_PHASE_THRESHOLD.md": "1617f5e23a2c13e0a17b502db52d466d82a7dfd148c24b797bf8dbbbe5b90b0a",
+    "verify_saturated_unit_phase_threshold.py": "2d5e11f0f2acb5145f3457a097a8869e3f5e746c4bec1dc94b9879ebc481b835",
+    "CIRCULAR_UNIT_BLINDNESS_AND_FACTOR_ORTHOGONALITY.md": "5fb8bc6e6729a9700ee45628e654e36ebeb3caf29a9448fb39c2dac6bd49a458",
+    "circular_unit_torsion_blindness_checks.json": "41964d03f072684ddd51a5f5a043ecfc2d1c8495f386c6dafb301ec83553d6f9",
+    "SECOND_CASE_CONJUGATE_PRIME_DESCENT.md": "57451f4ef531859e032547c4d0297048afac7ebc7a5c1436c23995b1d374c7f6",
+    "FACTOR_ARTIN_COUPLING_AND_RANK_ONE_TORSION.md": "c8fbf7be406eeeda3b0cd652fc008fbb48c6794ff5f166c1df618ed64188f433"
+  }
+}

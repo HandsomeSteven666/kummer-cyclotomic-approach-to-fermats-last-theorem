@@ -1,0 +1,1683 @@
+{
+  "finite_presentation_controls": {
+    "presentation_models": 102,
+    "torsion_reduction_points": 45372,
+    "records": [
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [],
+        "extension_coefficients": [],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          3
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          3,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          3,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          3,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          3
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          3
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 3,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          3,
+          3
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [],
+        "extension_coefficients": [],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          5
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          5,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          5,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          5,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          5
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          5
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 5,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          5,
+          5
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [],
+        "extension_coefficients": [],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1
+        ],
+        "extension_coefficients": [
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 0
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2
+        ],
+        "extension_coefficients": [
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          0,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          1,
+          7
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          7,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          7,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          1
+        ],
+        "extension_coefficients": [
+          7,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          7
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          1,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          0,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          0
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          1,
+          7
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          0
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          1
+        ],
+        "boundary_rank": 1,
+        "persistent_torsion_p_rank": 1
+      },
+      {
+        "p": 7,
+        "ordinary_exponent_powers": [
+          2,
+          2
+        ],
+        "extension_coefficients": [
+          7,
+          7
+        ],
+        "boundary_rank": 0,
+        "persistent_torsion_p_rank": 2
+      }
+    ],
+    "one_extra_level_always_suffices": true
+  },
+  "relative_class_numbers": [
+    {
+      "p": 5,
+      "primitive_root": 2,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 7,
+      "primitive_root": 3,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 11,
+      "primitive_root": 2,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 13,
+      "primitive_root": 2,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 17,
+      "primitive_root": 3,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 19,
+      "primitive_root": 2,
+      "relative_class_number": 1,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 23,
+      "primitive_root": 5,
+      "relative_class_number": 3,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 29,
+      "primitive_root": 2,
+      "relative_class_number": 8,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 31,
+      "primitive_root": 3,
+      "relative_class_number": 9,
+      "odd_p_class_length": 0
+    },
+    {
+      "p": 37,
+      "primitive_root": 2,
+      "relative_class_number": 37,
+      "odd_p_class_length": 1
+    },
+    {
+      "p": 59,
+      "primitive_root": 2,
+      "relative_class_number": 41241,
+      "odd_p_class_length": 1
+    },
+    {
+      "p": 67,
+      "primitive_root": 2,
+      "relative_class_number": 853513,
+      "odd_p_class_length": 1
+    },
+    {
+      "p": 101,
+      "primitive_root": 2,
+      "relative_class_number": 3547404378125,
+      "odd_p_class_length": 1
+    }
+  ],
+  "actual_irregular_boundary_at_67": {
+    "p": 67,
+    "ell": 29,
+    "residue_degree": 3,
+    "odd_weight": 9,
+    "finite_field_modulus": [
+      27,
+      2,
+      0,
+      1
+    ],
+    "xi": [
+      27,
+      26,
+      11
+    ],
+    "jacobi_sum_coefficients": [
+      327,
+      374,
+      346,
+      376,
+      356,
+      368,
+      392,
+      346,
+      370,
+      358,
+      374,
+      368,
+      342,
+      342,
+      356,
+      370,
+      368,
+      360,
+      380,
+      370,
+      376,
+      392,
+      374,
+      320,
+      360,
+      350,
+      360,
+      356,
+      370,
+      374,
+      402,
+      370,
+      390,
+      370,
+      362,
+      374,
+      370,
+      374,
+      402,
+      370,
+      392,
+      336,
+      342,
+      336,
+      376,
+      390,
+      356,
+      320,
+      362,
+      356,
+      336,
+      368,
+      362,
+      380,
+      350,
+      350,
+      368,
+      390,
+      346,
+      370,
+      358,
+      356,
+      368,
+      380,
+      320,
+      358,
+      402
+    ],
+    "period_coefficients": [
+      47,
+      19,
+      29,
+      43,
+      41,
+      63,
+      -7,
+      29,
+      23,
+      9,
+      43,
+      75,
+      31,
+      53,
+      43,
+      41,
+      47,
+      49,
+      65,
+      15,
+      33,
+      35
+    ],
+    "J_times_conjugate_exact": 24389,
+    "prime_evaluations_mod_29_to_4": [
+      439843,
+      326023,
+      609725,
+      241367,
+      513010,
+      402839,
+      336400,
+      332195,
+      17925,
+      379320,
+      620542,
+      326337,
+      146334,
+      10766,
+      703627,
+      31146,
+      603055,
+      636492,
+      339532,
+      243890,
+      317898,
+      200999
+    ],
+    "actual_ideal_valuations": [
+      2,
+      0,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      1,
+      1,
+      1,
+      3,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      2
+    ],
+    "Teichmuller_2_mod_p_squared": 1342,
+    "integral_anti_projector": [
+      1,
+      1996,
+      -2216,
+      -1471,
+      -310,
+      722,
+      143,
+      -1868,
+      1831,
+      630,
+      560,
+      -1,
+      -1996,
+      2216,
+      1471,
+      310,
+      -722,
+      -143,
+      1868,
+      -1831,
+      -630,
+      -560
+    ],
+    "projector_character_values_mod_p_squared": [
+      [
+        3,
+        0
+      ],
+      [
+        9,
+        22
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        27,
+        0
+      ],
+      [
+        33,
+        0
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        45,
+        0
+      ],
+      [
+        51,
+        0
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        63,
+        0
+      ]
+    ],
+    "Gamma_ideal_exponents": [
+      -5360,
+      -5762,
+      -9112,
+      10854,
+      -8308,
+      -402,
+      -3350,
+      2010,
+      7772,
+      -19028,
+      6030,
+      5360,
+      5762,
+      9112,
+      -10854,
+      8308,
+      402,
+      3350,
+      -2010,
+      -7772,
+      19028,
+      -6030
+    ],
+    "root_ideal_exponents": [
+      -80,
+      -86,
+      -136,
+      162,
+      -124,
+      -6,
+      -50,
+      30,
+      116,
+      -284,
+      90,
+      80,
+      86,
+      136,
+      -162,
+      124,
+      6,
+      50,
+      -30,
+      -116,
+      284,
+      -90
+    ],
+    "root_class_coordinate_normalized_at_q0": 49,
+    "Gamma_lambda_coefficients_through_9": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ],
+    "log_Gamma_lambda_coefficients_through_9": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ],
+    "normalized_boundary_at_q0": 21,
+    "ordinary_component_order": 67,
+    "persistent_weight_9_torsion_zero": true,
+    "ray_group_at_local_length_q": "C_(67^(q+1))",
+    "p_adic_log_starts_in_U2_verified": true,
+    "preceding_nonprincipal_ideal_certificate_reused": true
+  },
+  "persistent_torsion_obtained_with_one_extra_ray_level": true,
+  "universal_Vandiver_vanishing_proved": false,
+  "new_exponent_coverage_claimed": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "IRREGULAR_RAY_TORSION_AND_FINITE_STABILIZATION.md": "1cb43abab52a621b3d17837de14d665c2038816dba650b1fc9db3bd607545e64",
+    "verify_irregular_ray_stabilization.py": "def85b579b69e98f9189e511ab6c01e19393948f7545872f897f21fe5a5bad58",
+    "ROOT_IDEALS_AND_DEEP_REGULAR_RAY_CONSTRAINTS.md": "8ffbac0d9f95698c244cb494212907ea77653b5d321d5d57ed7a2fd7efe11003",
+    "PRIMITIVE_IDEAL_PROJECTION_AND_SATURATED_DETECTION.md": "a3f80cc92a96b3edb34694d4a2e740ed4832c3f388f9ad947d1f134d5086ab3f",
+    "primitive_ideal_projection_checks.json": "9b3d411a1c16fc6d754e46bd7c9fcc87de9d4546601949402c257384662cd992",
+    "verify_odd_residue_support_descent.py": "bb69500025e46f0d87c7e7beb42c56c481e543707f65504522832043a8887392",
+    "verify_second_case_involution_descent.py": "3731705af8801a058989d93235ad90c97d3760cf5d4ab6131889731ff898b5b8"
+  }
+}

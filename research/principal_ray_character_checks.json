@@ -1,0 +1,3383 @@
+{
+  "exact_truncated_log_coordinates": {
+    "independent_log_homomorphism_Galois_and_inverse_models": 24,
+    "genuine_real_circular_units_with_zero_higher_odd_coordinates": 103
+  },
+  "actual_principal_ideal_norms_and_symbols": [
+    {
+      "p": 13,
+      "a": 2,
+      "principal_norm": "2731",
+      "complete_norm_factors": {
+        "2731": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        6,
+        11,
+        7,
+        12,
+        6
+      ],
+      "conjugate_actual_symbols": [
+        7,
+        2,
+        6,
+        1,
+        7
+      ],
+      "log_coordinates_p_minus_k": [
+        12,
+        6,
+        11,
+        9,
+        9
+      ],
+      "independent_actual_Galois_symbol_transports": [
+        {
+          "r": 2,
+          "actual_transported_symbols": [
+            3,
+            3,
+            12,
+            7,
+            9
+          ]
+        },
+        {
+          "r": 3,
+          "actual_transported_symbols": [
+            2,
+            11,
+            8,
+            4,
+            6
+          ]
+        },
+        {
+          "r": 5,
+          "actual_transported_symbols": [
+            9,
+            3,
+            4,
+            8,
+            9
+          ]
+        }
+      ],
+      "prime_ideal_records": [
+        {
+          "ell": 2731,
+          "exponent": 1,
+          "zeta_residue": 2729,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            6,
+            11,
+            7,
+            12,
+            6
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 13,
+      "a": 3,
+      "principal_norm": "398581",
+      "complete_norm_factors": {
+        "398581": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        5,
+        5,
+        9,
+        12,
+        8
+      ],
+      "conjugate_actual_symbols": [
+        8,
+        8,
+        4,
+        1,
+        5
+      ],
+      "log_coordinates_p_minus_k": [
+        10,
+        11,
+        3,
+        9,
+        12
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 398581,
+          "exponent": 1,
+          "zeta_residue": 398578,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            5,
+            5,
+            9,
+            12,
+            8
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 13,
+      "a": 4,
+      "principal_norm": "13421773",
+      "complete_norm_factors": {
+        "53": 1,
+        "157": 1,
+        "1613": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        12,
+        3,
+        4,
+        11,
+        11
+      ],
+      "conjugate_actual_symbols": [
+        1,
+        10,
+        9,
+        2,
+        2
+      ],
+      "log_coordinates_p_minus_k": [
+        11,
+        4,
+        10,
+        5,
+        10
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 53,
+          "exponent": 1,
+          "zeta_residue": 49,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            9,
+            2,
+            10,
+            1,
+            12
+          ]
+        },
+        {
+          "ell": 157,
+          "exponent": 1,
+          "zeta_residue": 153,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            2,
+            6,
+            12,
+            8,
+            9
+          ]
+        },
+        {
+          "ell": 1613,
+          "exponent": 1,
+          "zeta_residue": 1609,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            1,
+            8,
+            8,
+            2,
+            3
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 13,
+      "a": 15,
+      "principal_norm": "121637191772461",
+      "complete_norm_factors": {
+        "79": 1,
+        "1539711288259": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        6,
+        11,
+        7,
+        12,
+        6
+      ],
+      "conjugate_actual_symbols": [
+        7,
+        2,
+        6,
+        1,
+        7
+      ],
+      "log_coordinates_p_minus_k": [
+        12,
+        6,
+        11,
+        9,
+        9
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 79,
+          "exponent": 1,
+          "zeta_residue": 64,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            3,
+            10,
+            11,
+            9,
+            11
+          ]
+        },
+        {
+          "ell": 1539711288259,
+          "exponent": 1,
+          "zeta_residue": 1539711288244,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            3,
+            1,
+            9,
+            3,
+            8
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 13,
+      "a": 16,
+      "principal_norm": "264917625139441",
+      "complete_norm_factors": {
+        "858001": 1,
+        "308761441": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        5,
+        5,
+        9,
+        12,
+        8
+      ],
+      "conjugate_actual_symbols": [
+        8,
+        8,
+        4,
+        1,
+        5
+      ],
+      "log_coordinates_p_minus_k": [
+        10,
+        11,
+        3,
+        9,
+        12
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 858001,
+          "exponent": 1,
+          "zeta_residue": 857985,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            6,
+            8,
+            7,
+            11,
+            0
+          ]
+        },
+        {
+          "ell": 308761441,
+          "exponent": 1,
+          "zeta_residue": 308761425,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            12,
+            10,
+            2,
+            1,
+            8
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 13,
+      "a": 28,
+      "principal_norm": "224210738706825781",
+      "complete_norm_factors": {
+        "547": 1,
+        "2237": 1,
+        "114661": 1,
+        "1598039": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "principal_actual_symbols": [
+        6,
+        11,
+        7,
+        12,
+        6
+      ],
+      "conjugate_actual_symbols": [
+        7,
+        2,
+        6,
+        1,
+        7
+      ],
+      "log_coordinates_p_minus_k": [
+        12,
+        6,
+        11,
+        9,
+        9
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 547,
+          "exponent": 1,
+          "zeta_residue": 519,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            9,
+            9,
+            10,
+            10,
+            9
+          ]
+        },
+        {
+          "ell": 2237,
+          "exponent": 1,
+          "zeta_residue": 2209,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            9,
+            2,
+            7,
+            5,
+            8
+          ]
+        },
+        {
+          "ell": 114661,
+          "exponent": 1,
+          "zeta_residue": 114633,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            9,
+            7,
+            10,
+            12,
+            3
+          ]
+        },
+        {
+          "ell": 1598039,
+          "exponent": 1,
+          "zeta_residue": 1598011,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "actual_unit_symbols": [
+            5,
+            6,
+            6,
+            11,
+            12
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 37,
+      "a": 2,
+      "principal_norm": "45812984491",
+      "complete_norm_factors": {
+        "1777": 1,
+        "25781083": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "principal_actual_symbols": [
+        27,
+        10,
+        26,
+        8,
+        25,
+        36,
+        15,
+        8,
+        36,
+        11,
+        0,
+        2,
+        25,
+        3,
+        13,
+        0,
+        32
+      ],
+      "conjugate_actual_symbols": [
+        10,
+        27,
+        11,
+        29,
+        12,
+        1,
+        22,
+        29,
+        1,
+        26,
+        0,
+        35,
+        12,
+        34,
+        24,
+        0,
+        5
+      ],
+      "log_coordinates_p_minus_k": [
+        18,
+        7,
+        20,
+        10,
+        2,
+        3,
+        22,
+        26,
+        2,
+        14,
+        0,
+        19,
+        31,
+        1,
+        16,
+        11,
+        16
+      ],
+      "independent_actual_Galois_symbol_transports": [
+        {
+          "r": 2,
+          "actual_transported_symbols": [
+            32,
+            29,
+            17,
+            7,
+            2,
+            17,
+            1,
+            10,
+            2,
+            13,
+            0,
+            30,
+            29,
+            19,
+            36,
+            0,
+            34
+          ]
+        },
+        {
+          "r": 3,
+          "actual_transported_symbols": [
+            9,
+            36,
+            3,
+            2,
+            12,
+            33,
+            19,
+            31,
+            34,
+            16,
+            0,
+            23,
+            34,
+            34,
+            15,
+            0,
+            13
+          ]
+        },
+        {
+          "r": 5,
+          "actual_transported_symbols": [
+            35,
+            6,
+            32,
+            21,
+            35,
+            18,
+            4,
+            36,
+            5,
+            20,
+            0,
+            26,
+            13,
+            18,
+            12,
+            0,
+            4
+          ]
+        }
+      ],
+      "prime_ideal_records": [
+        {
+          "ell": 1777,
+          "exponent": 1,
+          "zeta_residue": 1775,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            28,
+            17,
+            36,
+            25,
+            26,
+            30,
+            8,
+            30,
+            10,
+            8,
+            18,
+            31,
+            20,
+            21,
+            11,
+            34,
+            14
+          ]
+        },
+        {
+          "ell": 25781083,
+          "exponent": 1,
+          "zeta_residue": 25781081,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            36,
+            30,
+            27,
+            20,
+            36,
+            6,
+            7,
+            15,
+            26,
+            3,
+            19,
+            8,
+            5,
+            19,
+            2,
+            3,
+            18
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 37,
+      "a": 3,
+      "principal_norm": "112570976472749341",
+      "complete_norm_factors": {
+        "107671": 1,
+        "18427": 1,
+        "56737873": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "principal_actual_symbols": [
+        29,
+        0,
+        7,
+        33,
+        22,
+        5,
+        14,
+        29,
+        6,
+        34,
+        15,
+        32,
+        21,
+        28,
+        25,
+        0,
+        22
+      ],
+      "conjugate_actual_symbols": [
+        8,
+        0,
+        30,
+        4,
+        15,
+        32,
+        23,
+        8,
+        31,
+        3,
+        22,
+        5,
+        16,
+        9,
+        12,
+        0,
+        15
+      ],
+      "log_coordinates_p_minus_k": [
+        7,
+        0,
+        31,
+        32,
+        21,
+        22,
+        23,
+        11,
+        25,
+        13,
+        14,
+        8,
+        29,
+        34,
+        8,
+        34,
+        11
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 107671,
+          "exponent": 1,
+          "zeta_residue": 107668,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            35,
+            16,
+            15,
+            14,
+            32,
+            15,
+            8,
+            4,
+            18,
+            9,
+            1,
+            23,
+            27,
+            6,
+            33,
+            27,
+            19
+          ]
+        },
+        {
+          "ell": 18427,
+          "exponent": 1,
+          "zeta_residue": 18424,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            29,
+            23,
+            22,
+            24,
+            7,
+            9,
+            2,
+            13,
+            27,
+            23,
+            36,
+            19,
+            24,
+            16,
+            4,
+            17,
+            29
+          ]
+        },
+        {
+          "ell": 56737873,
+          "exponent": 1,
+          "zeta_residue": 56737870,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            2,
+            35,
+            7,
+            32,
+            20,
+            18,
+            4,
+            12,
+            35,
+            2,
+            15,
+            27,
+            7,
+            6,
+            25,
+            30,
+            11
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 37,
+      "a": 4,
+      "principal_norm": "3777893186295716170957",
+      "complete_norm_factors": {
+        "149": 1,
+        "593": 1,
+        "184481113": 1,
+        "231769777": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "principal_actual_symbols": [
+        23,
+        6,
+        4,
+        35,
+        1,
+        28,
+        6,
+        27,
+        17,
+        3,
+        21,
+        18,
+        13,
+        36,
+        12,
+        0,
+        32
+      ],
+      "conjugate_actual_symbols": [
+        14,
+        31,
+        33,
+        2,
+        36,
+        9,
+        31,
+        10,
+        20,
+        34,
+        16,
+        19,
+        24,
+        1,
+        25,
+        0,
+        5
+      ],
+      "log_coordinates_p_minus_k": [
+        3,
+        19,
+        23,
+        16,
+        6,
+        27,
+        31,
+        23,
+        3,
+        24,
+        27,
+        23,
+        25,
+        12,
+        29,
+        4,
+        16
+      ],
+      "independent_actual_Galois_symbol_transports": [],
+      "prime_ideal_records": [
+        {
+          "ell": 149,
+          "exponent": 1,
+          "zeta_residue": 145,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            35,
+            9,
+            15,
+            14,
+            11,
+            19,
+            8,
+            10,
+            8,
+            17,
+            16,
+            10,
+            20,
+            36,
+            20,
+            9,
+            12
+          ]
+        },
+        {
+          "ell": 593,
+          "exponent": 1,
+          "zeta_residue": 589,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            21,
+            12,
+            10,
+            20,
+            13,
+            11,
+            2,
+            34,
+            27,
+            9,
+            9,
+            14,
+            8,
+            3,
+            14,
+            14,
+            16
+          ]
+        },
+        {
+          "ell": 184481113,
+          "exponent": 1,
+          "zeta_residue": 184481109,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            5,
+            8,
+            14,
+            15,
+            7,
+            4,
+            9,
+            13,
+            15,
+            30,
+            11,
+            24,
+            26,
+            13,
+            17,
+            28,
+            35
+          ]
+        },
+        {
+          "ell": 231769777,
+          "exponent": 1,
+          "zeta_residue": 231769773,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34
+          ],
+          "actual_unit_symbols": [
+            36,
+            14,
+            2,
+            23,
+            7,
+            31,
+            24,
+            7,
+            4,
+            21,
+            22,
+            7,
+            33,
+            21,
+            35,
+            23,
+            6
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    },
+    {
+      "p": 59,
+      "a": 2,
+      "principal_norm": "192153584101141163",
+      "complete_norm_factors": {
+        "2833": 1,
+        "37171": 1,
+        "1824726041": 1
+      },
+      "weight_order": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "principal_actual_symbols": [
+        55,
+        40,
+        46,
+        46,
+        4,
+        3,
+        51,
+        29,
+        17,
+        14,
+        19,
+        23,
+        49,
+        35,
+        9,
+        29,
+        26,
+        44,
+        30,
+        8,
+        3,
+        0,
+        32,
+        36,
+        49,
+        44,
+        37,
+        47
+      ],
+      "conjugate_actual_symbols": [
+        4,
+        19,
+        13,
+        13,
+        55,
+        56,
+        8,
+        30,
+        42,
+        45,
+        40,
+        36,
+        10,
+        24,
+        50,
+        30,
+        33,
+        15,
+        29,
+        51,
+        56,
+        0,
+        27,
+        23,
+        10,
+        15,
+        22,
+        12
+      ],
+      "log_coordinates_p_minus_k": [
+        37,
+        16,
+        6,
+        55,
+        3,
+        42,
+        21,
+        1,
+        16,
+        43,
+        19,
+        24,
+        53,
+        20,
+        6,
+        12,
+        1,
+        41,
+        57,
+        42,
+        26,
+        55,
+        38,
+        17,
+        27,
+        10,
+        40,
+        51
+      ],
+      "independent_actual_Galois_symbol_transports": [
+        {
+          "r": 2,
+          "actual_transported_symbols": [
+            57,
+            5,
+            42,
+            40,
+            6,
+            38,
+            14,
+            50,
+            47,
+            1,
+            33,
+            3,
+            42,
+            37,
+            50,
+            37,
+            50,
+            3,
+            28,
+            53,
+            40,
+            0,
+            7,
+            37,
+            13,
+            27,
+            4,
+            22
+          ]
+        },
+        {
+          "r": 3,
+          "actual_transported_symbols": [
+            38,
+            43,
+            15,
+            41,
+            46,
+            53,
+            28,
+            51,
+            4,
+            37,
+            51,
+            11,
+            16,
+            20,
+            9,
+            36,
+            28,
+            33,
+            32,
+            11,
+            57,
+            0,
+            33,
+            41,
+            53,
+            58,
+            23,
+            30
+          ]
+        },
+        {
+          "r": 5,
+          "actual_transported_symbols": [
+            11,
+            31,
+            36,
+            51,
+            5,
+            9,
+            25,
+            48,
+            48,
+            56,
+            29,
+            6,
+            4,
+            49,
+            9,
+            46,
+            53,
+            31,
+            40,
+            2,
+            49,
+            0,
+            11,
+            12,
+            51,
+            42,
+            44,
+            34
+          ]
+        }
+      ],
+      "prime_ideal_records": [
+        {
+          "ell": 2833,
+          "exponent": 1,
+          "zeta_residue": 2831,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            38,
+            40,
+            42,
+            44,
+            46,
+            48,
+            50,
+            52,
+            54,
+            56
+          ],
+          "actual_unit_symbols": [
+            51,
+            50,
+            31,
+            32,
+            43,
+            12,
+            30,
+            17,
+            26,
+            34,
+            47,
+            3,
+            13,
+            35,
+            34,
+            19,
+            38,
+            34,
+            23,
+            56,
+            14,
+            45,
+            50,
+            25,
+            26,
+            42,
+            31,
+            14
+          ]
+        },
+        {
+          "ell": 37171,
+          "exponent": 1,
+          "zeta_residue": 37169,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            38,
+            40,
+            42,
+            44,
+            46,
+            48,
+            50,
+            52,
+            54,
+            56
+          ],
+          "actual_unit_symbols": [
+            36,
+            55,
+            31,
+            26,
+            20,
+            33,
+            58,
+            19,
+            1,
+            17,
+            46,
+            16,
+            16,
+            32,
+            31,
+            6,
+            50,
+            13,
+            25,
+            58,
+            2,
+            44,
+            30,
+            26,
+            21,
+            50,
+            25,
+            44
+          ]
+        },
+        {
+          "ell": 1824726041,
+          "exponent": 1,
+          "zeta_residue": 1824726039,
+          "weight_order": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            38,
+            40,
+            42,
+            44,
+            46,
+            48,
+            50,
+            52,
+            54,
+            56
+          ],
+          "actual_unit_symbols": [
+            27,
+            53,
+            43,
+            47,
+            0,
+            17,
+            22,
+            52,
+            49,
+            22,
+            44,
+            4,
+            20,
+            27,
+            3,
+            4,
+            56,
+            56,
+            41,
+            12,
+            46,
+            29,
+            11,
+            44,
+            2,
+            11,
+            40,
+            48
+          ]
+        }
+      ],
+      "primitive_and_conjugate_coprime_from_exact_difference": true,
+      "all_unramified_targets_zero_by_principality": true
+    }
+  ],
+  "calibrated_character_constants": {
+    "13": {
+      "2": 7,
+      "4": 4,
+      "6": 3,
+      "8": 10,
+      "10": 5
+    },
+    "37": {
+      "2": 20,
+      "4": 12,
+      "6": 5,
+      "8": 23,
+      "10": 31,
+      "12": 12,
+      "14": 36,
+      "16": 6,
+      "18": 18,
+      "20": 14,
+      "24": 4,
+      "26": 2,
+      "28": 3,
+      "30": 17,
+      "32": 0,
+      "34": 2,
+      "22": 9
+    },
+    "59": {
+      "2": 27,
+      "4": 32,
+      "6": 47,
+      "8": 18,
+      "10": 21,
+      "12": 38,
+      "14": 53,
+      "16": 29,
+      "18": 49,
+      "20": 36,
+      "22": 1,
+      "24": 28,
+      "26": 41,
+      "28": 46,
+      "30": 31,
+      "32": 27,
+      "34": 26,
+      "36": 50,
+      "38": 44,
+      "40": 3,
+      "42": 16,
+      "44": 0,
+      "46": 35,
+      "48": 16,
+      "50": 4,
+      "52": 28,
+      "54": 26,
+      "56": 31
+    }
+  },
+  "actual_principal_residue_period_checks": {
+    "p": 13,
+    "independent_complete_factorization_period_pairs": [
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        28
+      ],
+      [
+        3,
+        16
+      ]
+    ]
+  },
+  "bounded_global_integral_lifts": [
+    {
+      "p": 13,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        -1,
+        -4,
+        -6,
+        5,
+        3,
+        1,
+        -1,
+        -3,
+        -5,
+        6,
+        4,
+        2
+      ],
+      "exact_principal_norm": "1802784240167",
+      "uniform_norm_upper": "19408409961765342806016",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 13,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        -5,
+        1,
+        -2,
+        1,
+        0,
+        -2,
+        -2,
+        3,
+        3,
+        1,
+        0,
+        3
+      ],
+      "exact_principal_norm": "104287581243",
+      "uniform_norm_upper": "19408409961765342806016",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 13,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "centered_integral_zeta_coefficients": [
+        0,
+        6,
+        -5,
+        -1,
+        -4,
+        -5,
+        6,
+        -6,
+        -5,
+        0,
+        6,
+        -4
+      ],
+      "exact_principal_norm": "21182185947781",
+      "uniform_norm_upper": "19408409961765342806016",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 13,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "centered_integral_zeta_coefficients": [
+        4,
+        -1,
+        5,
+        -5,
+        -5,
+        -1,
+        0,
+        1,
+        1,
+        3,
+        0,
+        -1
+      ],
+      "exact_principal_norm": "1134388237347",
+      "uniform_norm_upper": "19408409961765342806016",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 37,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        -12,
+        11,
+        -2,
+        -15,
+        9,
+        -4,
+        -17,
+        7,
+        -6,
+        18,
+        5,
+        -8,
+        16,
+        3,
+        -10,
+        14,
+        1,
+        -12,
+        12,
+        -1,
+        -14,
+        10,
+        -3,
+        -16,
+        8,
+        -5,
+        -18,
+        6,
+        -7,
+        17,
+        4,
+        -9,
+        15,
+        2,
+        -11,
+        13
+      ],
+      "exact_principal_norm": "7710105875409855073456621338828036229468734878848206131",
+      "uniform_norm_upper": "164702507591045084463554778128177575896320357577827177929978692542387658736207236058065482016972865536",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 37,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        -17,
+        1,
+        -14,
+        14,
+        14,
+        -11,
+        16,
+        -13,
+        16,
+        -5,
+        1,
+        0,
+        -5,
+        -11,
+        -15,
+        -14,
+        -5,
+        15,
+        12,
+        -11,
+        -14,
+        6,
+        15,
+        16,
+        12,
+        6,
+        1,
+        0,
+        6,
+        -15,
+        14,
+        -15,
+        12,
+        -13,
+        -13,
+        15
+      ],
+      "exact_principal_norm": "43092378469383708633530260828551846565971488477700126154676113",
+      "uniform_norm_upper": "164702507591045084463554778128177575896320357577827177929978692542387658736207236058065482016972865536",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 37,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "centered_integral_zeta_coefficients": [
+        -6,
+        -14,
+        -16,
+        -8,
+        -14,
+        11,
+        7,
+        0,
+        0,
+        -16,
+        9,
+        -18,
+        -17,
+        2,
+        -14,
+        -18,
+        14,
+        -2,
+        -1,
+        -13,
+        -12,
+        9,
+        4,
+        0,
+        -16,
+        3,
+        4,
+        14,
+        2,
+        -14,
+        -14,
+        16,
+        12,
+        0,
+        -6,
+        2
+      ],
+      "exact_principal_norm": "318627277036354050418186459598141680828869046081743363671729",
+      "uniform_norm_upper": "164702507591045084463554778128177575896320357577827177929978692542387658736207236058065482016972865536",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 37,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "centered_integral_zeta_coefficients": [
+        7,
+        12,
+        -4,
+        -4,
+        -1,
+        6,
+        -9,
+        -10,
+        1,
+        5,
+        11,
+        -9,
+        15,
+        8,
+        -6,
+        -10,
+        8,
+        -6,
+        14,
+        -2,
+        18,
+        4,
+        -15,
+        18,
+        4,
+        -3,
+        -16,
+        1,
+        7,
+        11,
+        -15,
+        -16,
+        6,
+        13,
+        16,
+        16
+      ],
+      "exact_principal_norm": "5761262744834088022489156147802147459191453463114185833429853",
+      "uniform_norm_upper": "164702507591045084463554778128177575896320357577827177929978692542387658736207236058065482016972865536",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 59,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        25,
+        -11,
+        13,
+        -22,
+        2,
+        26,
+        -9,
+        15,
+        -20,
+        4,
+        28,
+        -7,
+        17,
+        -18,
+        6,
+        -29,
+        -5,
+        19,
+        -16,
+        8,
+        -27,
+        -3,
+        21,
+        -14,
+        10,
+        -25,
+        -1,
+        23,
+        -12,
+        12,
+        -23,
+        1,
+        25,
+        -10,
+        14,
+        -21,
+        3,
+        27,
+        -8,
+        16,
+        -19,
+        5,
+        29,
+        -6,
+        18,
+        -17,
+        7,
+        -28,
+        -4,
+        20,
+        -15,
+        9,
+        -26,
+        -2,
+        22,
+        -13,
+        11,
+        -24
+      ],
+      "exact_principal_norm": "86808982055568028794383358628043204991905440751749689203383533935447550577951397136628673781562692533",
+      "uniform_norm_upper": "12528743117438055616137610155358297658547378700272959139305443693950478195503961473571872270716672779747731291614277428139945030980727240139241028550850479153355809409742386834486144794624",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 59,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "centered_integral_zeta_coefficients": [
+        -3,
+        -8,
+        23,
+        6,
+        -24,
+        27,
+        17,
+        -19,
+        13,
+        -29,
+        8,
+        -18,
+        -13,
+        -1,
+        -6,
+        7,
+        14,
+        -9,
+        -27,
+        -5,
+        -26,
+        4,
+        2,
+        3,
+        -17,
+        -23,
+        20,
+        29,
+        -20,
+        26,
+        25,
+        12,
+        22,
+        -28,
+        15,
+        9,
+        -11,
+        -10,
+        -12,
+        18,
+        -3,
+        19,
+        1,
+        -22,
+        -15,
+        -2,
+        -7,
+        5,
+        10,
+        -16,
+        21,
+        -21,
+        11,
+        -25,
+        24,
+        16,
+        -14,
+        28
+      ],
+      "exact_principal_norm": "6064207168835282277528875934588314463214076153795239842050618045243068969551552819830072175651692477076939453590269",
+      "uniform_norm_upper": "12528743117438055616137610155358297658547378700272959139305443693950478195503961473571872270716672779747731291614277428139945030980727240139241028550850479153355809409742386834486144794624",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 59,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "centered_integral_zeta_coefficients": [
+        -14,
+        29,
+        1,
+        23,
+        -8,
+        0,
+        -23,
+        9,
+        10,
+        23,
+        6,
+        24,
+        -2,
+        -9,
+        5,
+        -26,
+        -11,
+        24,
+        25,
+        -15,
+        -18,
+        -20,
+        19,
+        4,
+        14,
+        -13,
+        -3,
+        -21,
+        0,
+        -9,
+        -21,
+        29,
+        -9,
+        -27,
+        -17,
+        15,
+        25,
+        10,
+        -10,
+        -12,
+        -15,
+        4,
+        5,
+        -19,
+        -4,
+        24,
+        -21,
+        -28,
+        5,
+        23,
+        6,
+        19,
+        20,
+        -7,
+        29,
+        -22,
+        6,
+        28
+      ],
+      "exact_principal_norm": "3872835577330343788920300054121931610498966918981577720490697953488628077382096325814396074555155583765028499168887111",
+      "uniform_norm_upper": "12528743117438055616137610155358297658547378700272959139305443693950478195503961473571872270716672779747731291614277428139945030980727240139241028550850479153355809409742386834486144794624",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    },
+    {
+      "p": 59,
+      "weights": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "requested_unit_vector": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "centered_integral_zeta_coefficients": [
+        12,
+        22,
+        29,
+        18,
+        -3,
+        -6,
+        4,
+        -14,
+        11,
+        13,
+        11,
+        18,
+        -26,
+        -19,
+        -3,
+        -25,
+        17,
+        -5,
+        -21,
+        -20,
+        -6,
+        -24,
+        22,
+        -25,
+        -28,
+        27,
+        -10,
+        -17,
+        -2,
+        -3,
+        25,
+        24,
+        -20,
+        -27,
+        -5,
+        -9,
+        -12,
+        0,
+        -13,
+        28,
+        -17,
+        -16,
+        27,
+        5,
+        -12,
+        25,
+        -18,
+        -11,
+        4,
+        11,
+        9,
+        11,
+        -23,
+        18,
+        28,
+        25,
+        4,
+        -7
+      ],
+      "exact_principal_norm": "15238008917732700808798021264683710967055871656243680757879080638801550675243797015237193230359452426401873677512529",
+      "uniform_norm_upper": "12528743117438055616137610155358297658547378700272959139305443693950478195503961473571872270716672779747731291614277428139945030980727240139241028550850479153355809409742386834486144794624",
+      "verified_by_log_coordinates_and_calibrated_character_theorem": true,
+      "full_prime_factorization_of_this_lift_claimed": false
+    }
+  ],
+  "exact_finite_Gauss_transform_controls": [
+    {
+      "p": 3,
+      "conductor_length": 2,
+      "ring_cardinality": 9,
+      "exact_Gauss_squared_absolute_value": 9,
+      "all_additive_Fourier_arguments_checked": 9,
+      "last_coordinate_complete_cancellation_fibers": 2,
+      "finite_ring_model_is_claimed_actual_Fermat_state": false
+    },
+    {
+      "p": 5,
+      "conductor_length": 3,
+      "ring_cardinality": 125,
+      "exact_Gauss_squared_absolute_value": 125,
+      "all_additive_Fourier_arguments_checked": 125,
+      "last_coordinate_complete_cancellation_fibers": 20,
+      "finite_ring_model_is_claimed_actual_Fermat_state": false
+    },
+    {
+      "p": 5,
+      "conductor_length": 4,
+      "ring_cardinality": 625,
+      "exact_Gauss_squared_absolute_value": 625,
+      "all_additive_Fourier_arguments_checked": 625,
+      "last_coordinate_complete_cancellation_fibers": 100,
+      "finite_ring_model_is_claimed_actual_Fermat_state": false
+    },
+    {
+      "p": 7,
+      "conductor_length": 3,
+      "ring_cardinality": 343,
+      "exact_Gauss_squared_absolute_value": 343,
+      "all_additive_Fourier_arguments_checked": 343,
+      "last_coordinate_complete_cancellation_fibers": 42,
+      "finite_ring_model_is_claimed_actual_Fermat_state": false
+    }
+  ],
+  "actual_composite_detector_does_not_force_prime_detector": {
+    "p": 37,
+    "weight_order": [
+      2,
+      4,
+      6,
+      8,
+      32
+    ],
+    "actual_prime_ideals": [
+      {
+        "ell": 21017,
+        "zeta_residue": 2389,
+        "Artin_digits": [
+          0,
+          0,
+          14,
+          7,
+          3
+        ]
+      },
+      {
+        "ell": 32783,
+        "zeta_residue": 20857,
+        "Artin_digits": [
+          19,
+          1,
+          11,
+          15,
+          0
+        ]
+      }
+    ],
+    "product_ideal_norm": 689000311,
+    "product_Artin_digits": [
+      19,
+      1,
+      25,
+      22,
+      3
+    ],
+    "prime_factor_event_values": [
+      false,
+      false
+    ],
+    "product_event_value": true,
+    "primitive_from_distinct_rational_prime_support": true,
+    "prime_detector_inferred_from_composite_detector": false
+  },
+  "recursive_complete_factor_Lucas_prime_certificates": {
+    "2": {
+      "prime": 2,
+      "base_case": true
+    },
+    "3": {
+      "prime": 3,
+      "full_n_minus_one_factors": {
+        "2": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "13": {
+      "prime": 13,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "5": {
+      "prime": 5,
+      "full_n_minus_one_factors": {
+        "2": 2
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2
+      }
+    },
+    "7": {
+      "prime": 7,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2
+      }
+    },
+    "2731": {
+      "prime": 2731,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "7": 1,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "5": 3,
+        "7": 3,
+        "13": 2
+      }
+    },
+    "73": {
+      "prime": 73,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "3": 2
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 2
+      }
+    },
+    "398581": {
+      "prime": 398581,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "7": 1,
+        "13": 1,
+        "73": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "5": 2,
+        "7": 2,
+        "13": 2,
+        "73": 2
+      }
+    },
+    "53": {
+      "prime": 53,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "13": 2
+      }
+    },
+    "157": {
+      "prime": 157,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 1,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "13": 2
+      }
+    },
+    "31": {
+      "prime": 31,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "5": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 3,
+        "5": 2
+      }
+    },
+    "1613": {
+      "prime": 1613,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "13": 1,
+        "31": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "13": 2,
+        "31": 3
+      }
+    },
+    "79": {
+      "prime": 79,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2,
+        "13": 2
+      }
+    },
+    "11": {
+      "prime": 11,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "5": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "5": 2
+      }
+    },
+    "7561": {
+      "prime": 7561,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "3": 3,
+        "5": 1,
+        "7": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 13,
+        "3": 2,
+        "5": 2,
+        "7": 2
+      }
+    },
+    "163": {
+      "prime": 163,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 4
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "18257": {
+      "prime": 18257,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "7": 1,
+        "163": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "7": 2,
+        "163": 2
+      }
+    },
+    "1539711288259": {
+      "prime": 1539711288259,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "11": 1,
+        "13": 2,
+        "7561": 1,
+        "18257": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 7,
+        "11": 2,
+        "13": 2,
+        "7561": 2,
+        "18257": 2
+      }
+    },
+    "858001": {
+      "prime": 858001,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "3": 1,
+        "5": 3,
+        "11": 1,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 17,
+        "3": 5,
+        "5": 3,
+        "11": 3,
+        "13": 2
+      }
+    },
+    "17": {
+      "prime": 17,
+      "full_n_minus_one_factors": {
+        "2": 4
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3
+      }
+    },
+    "103": {
+      "prime": 103,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "17": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2,
+        "17": 2
+      }
+    },
+    "1237": {
+      "prime": 1237,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 1,
+        "103": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "103": 2
+      }
+    },
+    "49481": {
+      "prime": 49481,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "5": 1,
+        "1237": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "5": 2,
+        "1237": 2
+      }
+    },
+    "308761441": {
+      "prime": 308761441,
+      "full_n_minus_one_factors": {
+        "2": 5,
+        "3": 1,
+        "5": 1,
+        "13": 1,
+        "49481": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 11,
+        "3": 3,
+        "5": 3,
+        "13": 2,
+        "49481": 3
+      }
+    },
+    "547": {
+      "prime": 547,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "7": 1,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "7": 2,
+        "13": 2
+      }
+    },
+    "43": {
+      "prime": 43,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "7": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "7": 2
+      }
+    },
+    "2237": {
+      "prime": 2237,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "13": 1,
+        "43": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "13": 2,
+        "43": 2
+      }
+    },
+    "114661": {
+      "prime": 114661,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 2,
+        "5": 1,
+        "7": 2,
+        "13": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "5": 2,
+        "7": 2,
+        "13": 2
+      }
+    },
+    "97": {
+      "prime": 97,
+      "full_n_minus_one_factors": {
+        "2": 5,
+        "3": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 2
+      }
+    },
+    "389": {
+      "prime": 389,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "97": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "97": 2
+      }
+    },
+    "61463": {
+      "prime": 61463,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "79": 1,
+        "389": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "79": 2,
+        "389": 2
+      }
+    },
+    "1598039": {
+      "prime": 1598039,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "13": 1,
+        "61463": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 7,
+        "13": 2,
+        "61463": 2
+      }
+    },
+    "37": {
+      "prime": 37,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 2
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2
+      }
+    },
+    "1777": {
+      "prime": 1777,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "3": 1,
+        "37": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 3,
+        "37": 2
+      }
+    },
+    "116131": {
+      "prime": 116131,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "7": 2,
+        "79": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "5": 2,
+        "7": 2,
+        "79": 2
+      }
+    },
+    "25781083": {
+      "prime": 25781083,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "37": 1,
+        "116131": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 5,
+        "37": 2,
+        "116131": 3
+      }
+    },
+    "107671": {
+      "prime": 107671,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "37": 1,
+        "97": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2,
+        "5": 2,
+        "37": 2,
+        "97": 2
+      }
+    },
+    "41": {
+      "prime": 41,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "5": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "5": 2
+      }
+    },
+    "83": {
+      "prime": 83,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "41": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "41": 2
+      }
+    },
+    "18427": {
+      "prime": 18427,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "37": 1,
+        "83": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "37": 2,
+        "83": 2
+      }
+    },
+    "23": {
+      "prime": 23,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "11": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "11": 2
+      }
+    },
+    "463": {
+      "prime": 463,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "7": 1,
+        "11": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2,
+        "7": 2,
+        "11": 2
+      }
+    },
+    "56737873": {
+      "prime": 56737873,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "3": 2,
+        "23": 1,
+        "37": 1,
+        "463": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 2,
+        "23": 2,
+        "37": 2,
+        "463": 2
+      }
+    },
+    "149": {
+      "prime": 149,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "37": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "37": 2
+      }
+    },
+    "593": {
+      "prime": 593,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "37": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "37": 2
+      }
+    },
+    "139": {
+      "prime": 139,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 1,
+        "23": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "23": 2
+      }
+    },
+    "2503": {
+      "prime": 2503,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 2,
+        "139": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "3": 2,
+        "139": 2
+      }
+    },
+    "184481113": {
+      "prime": 184481113,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "3": 1,
+        "37": 1,
+        "83": 1,
+        "2503": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 3,
+        "37": 2,
+        "83": 3,
+        "2503": 3
+      }
+    },
+    "181": {
+      "prime": 181,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "3": 2,
+        "5": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 2,
+        "5": 2
+      }
+    },
+    "231769777": {
+      "prime": 231769777,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "3": 1,
+        "7": 1,
+        "37": 1,
+        "103": 1,
+        "181": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 3,
+        "7": 3,
+        "37": 2,
+        "103": 3,
+        "181": 3
+      }
+    },
+    "29": {
+      "prime": 29,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "7": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "7": 2
+      }
+    },
+    "59": {
+      "prime": 59,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "29": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "29": 2
+      }
+    },
+    "2833": {
+      "prime": 2833,
+      "full_n_minus_one_factors": {
+        "2": 4,
+        "3": 1,
+        "59": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "3": 3,
+        "59": 2
+      }
+    },
+    "37171": {
+      "prime": 37171,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "3": 2,
+        "5": 1,
+        "7": 1,
+        "59": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "3": 3,
+        "5": 3,
+        "7": 3,
+        "59": 2
+      }
+    },
+    "653": {
+      "prime": 653,
+      "full_n_minus_one_factors": {
+        "2": 2,
+        "163": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "163": 2
+      }
+    },
+    "20897": {
+      "prime": 20897,
+      "full_n_minus_one_factors": {
+        "2": 5,
+        "653": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "653": 2
+      }
+    },
+    "1824726041": {
+      "prime": 1824726041,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "5": 1,
+        "37": 1,
+        "59": 1,
+        "20897": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "5": 3,
+        "37": 3,
+        "59": 2,
+        "20897": 3
+      }
+    },
+    "71": {
+      "prime": 71,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "5": 1,
+        "7": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 7,
+        "5": 2,
+        "7": 2
+      }
+    },
+    "21017": {
+      "prime": 21017,
+      "full_n_minus_one_factors": {
+        "2": 3,
+        "37": 1,
+        "71": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 3,
+        "37": 2,
+        "71": 2
+      }
+    },
+    "443": {
+      "prime": 443,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "13": 1,
+        "17": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 2,
+        "13": 2,
+        "17": 2
+      }
+    },
+    "32783": {
+      "prime": 32783,
+      "full_n_minus_one_factors": {
+        "2": 1,
+        "37": 1,
+        "443": 1
+      },
+      "Lucas_witness_by_prime_factor": {
+        "2": 5,
+        "37": 2,
+        "443": 2
+      }
+    }
+  },
+  "number_of_primes_with_verified_recursive_certificates": 61,
+  "source_review": {
+    "url": "https://www.mathi.uni-heidelberg.de/~otmar/papervenjakob/explizitreciprocityLaw.pdf",
+    "title": "Explicit reciprocity laws in Iwasawa theory",
+    "author": "Otmar Venjakob",
+    "source_date": "2024-02-03",
+    "sections_checked": [
+      "3.1",
+      "4.1",
+      "4.2",
+      "7.1.1"
+    ],
+    "page9_Hilbert_formulas_visually_inspected": true,
+    "pdf_sha256": "cf1a700d890b254e68d439a2ee573b0c98259be4dc08d7d2f02dbe78d525634e",
+    "universal_Hilbert_sign_or_Bernoulli_normalization_used_without_proof": false
+  },
+  "proved_in_companion_manuscript": {
+    "principal_ray_characters_are_single_truncated_log_coordinates": true,
+    "arbitrary_regular_unit_Artin_vectors_have_bounded_global_principal_lifts": true,
+    "primitive_version_preserves_unit_vector_and_zero_unramified_target": true,
+    "exact_complete_generator_period_cancellation": true,
+    "finite_Gauss_norm_and_true_conductor_scale": true,
+    "local_count_expansion_retains_all_ideal_classes_and_unit_quotients": true
+  },
+  "universal_explicit_Bernoulli_formula_for_gamma_claimed": false,
+  "norm_shell_cancellation_deduced_from_complete_periods": false,
+  "required_uniform_actual_local_count_estimate_proved": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "PRINCIPAL_RAY_CHARACTERS_AND_IDEAL_CLASS_COUNTS.md": "5daa547e420974a01aa5b4ed1f7dc1094c2611703793b9017fec86decf2aac26",
+    "verify_principal_ray_characters.py": "4343ba13ed8d0b6523f4d9d498dd7f39be8954b9ee42b8a24ef5d8b23eb1c128",
+    "RIESZ_CORRELATION_KERNEL_AND_LOCAL_ARTIN_COUNTS.md": "875fc05f308f30cafc05b9ac5c4357bd83a42ea1fcf0b0efc2cda1330098a5e7",
+    "local_artin_energy_checks.json": "ea76e150dbc2cb707a8e500e9dd112e807f6b30ecc98d731940d7607a804fc60",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "KUMMER_TWIST_DENSITY_AND_CUBIC_DETECTOR_BRIDGE.md": "2000ed858a7fbfa24130dc1cbf2df8335d7c2e2315e076b9f853bc960eb3e682",
+    "REAL_KUMMER_ROOT_NUMBERS_AND_ANALYTIC_CENTERING.md": "dacd87fec8ca99701a99a19a3019fe865d8373f1108932a4d4315190ed068b5f",
+    "PRIMITIVE_RIESZ_ENERGY_NEAR_IDENTITY.md": "683e96b2d27207d6c2a04a7de6532a49a84804ff87ad2d3e8a94af2f4111e540",
+    "FERMAT37_RECONSTRUCTION.md": "68c0afdcac70389216986c3456c71620e2f2d18011518bf7bc5b736f60343996",
+    "fermat37_reconstruction_audit.json": "f8fcad07e408d6f46fa8c482544a559c4c8656acf995c88c7216c59db38f4736"
+  }
+}

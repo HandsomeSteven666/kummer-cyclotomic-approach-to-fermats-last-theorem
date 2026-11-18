@@ -1,0 +1,903 @@
+{
+  "scope": "Uniform local independence for all rational p-adic parameters, fixed labels 1,2,3 and p>=11. No FLT nonexistence claim.",
+  "symbolic_identities": {
+    "general_det_2_4": "(I - J)*(I - T)*(J - T)*(12*q + 1)**3/3456",
+    "general_critical_det_4_8": "-(I - J)*(I - T)*(J - T)*(I + J + T)**3/27648000",
+    "general_near_1_det_4_8": "-I*J*T*(I - J)*(I - T)*(J - T)/27648000",
+    "critical_det_4_6": 0,
+    "near_1_det_4_6": 0,
+    "fixed_critical_det_4_8": "343/28800",
+    "fixed_near_1_det_4_8": "1/6400",
+    "fixed_near_1_joint_A_B_f_g_determinant": "-1/2764800",
+    "general_log_coefficients": {
+      "2": {
+        "f": "-(I - J)*(12*q + 1)/12",
+        "g": "(J - T)*(12*q + 1)/12"
+      },
+      "4": {
+        "f": "-(I - J)*(720*I*q**2 + 120*I*q - I + 720*J*q**2 + 120*J*q - J - 6*T)/1440",
+        "g": "(J - T)*(-6*I + 720*J*q**2 + 120*J*q - J + 720*T*q**2 + 120*T*q - T)/1440"
+      },
+      "6": {
+        "f": "-(I - J)*(30240*I**2*q**3 + 7560*I**2*q**2 + 252*I**2*q + I**2 + 30240*I*J*q**3 + 7560*I*J*q**2 + 252*I*J*q + I*J + 15*I*T + 30240*J**2*q**3 + 7560*J**2*q**2 + 252*J**2*q + J**2 + 15*J*T + 15*T**2)/90720",
+        "g": "(J - T)*(15*I**2 + 15*I*J + 15*I*T + 30240*J**2*q**3 + 7560*J**2*q**2 + 252*J**2*q + J**2 + 30240*J*T*q**3 + 7560*J*T*q**2 + 252*J*T*q + J*T + 30240*T**2*q**3 + 7560*T**2*q**2 + 252*T**2*q + T**2)/90720"
+      },
+      "8": {
+        "f": "-(I - J)*(1209600*I**3*q**4 + 403200*I**3*q**3 + 30240*I**3*q**2 + 240*I**3*q - I**3 + 1209600*I**2*J*q**4 + 403200*I**2*J*q**3 + 30240*I**2*J*q**2 + 240*I**2*J*q - I**2*J - 28*I**2*T + 1209600*I*J**2*q**4 + 403200*I*J**2*q**3 + 30240*I*J**2*q**2 + 240*I*J**2*q - I*J**2 - 28*I*J*T - 70*I*T**2 + 1209600*J**3*q**4 + 403200*J**3*q**3 + 30240*J**3*q**2 + 240*J**3*q - J**3 - 28*J**2*T - 70*J*T**2 - 28*T**3)/4838400",
+        "g": "(J - T)*(-28*I**3 - 70*I**2*J - 70*I**2*T - 28*I*J**2 - 28*I*J*T - 28*I*T**2 + 1209600*J**3*q**4 + 403200*J**3*q**3 + 30240*J**3*q**2 + 240*J**3*q - J**3 + 1209600*J**2*T*q**4 + 403200*J**2*T*q**3 + 30240*J**2*T*q**2 + 240*J**2*T*q - J**2*T + 1209600*J*T**2*q**4 + 403200*J*T**2*q**3 + 30240*J*T**2*q**2 + 240*J*T**2*q - J*T**2 + 1209600*T**3*q**4 + 403200*T**3*q**3 + 30240*T**3*q**2 + 240*T**3*q - T**3)/4838400"
+      }
+    }
+  },
+  "finite_parameter_checks": {
+    "q_values": 450,
+    "projective_parameters": 462,
+    "records": [
+      {
+        "p": 11,
+        "q_values_checked": 11,
+        "projective_residue_parameters": 12,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 5,
+        "critical_det_4_8": 1,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 13,
+        "q_values_checked": 13,
+        "projective_residue_parameters": 14,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 10,
+        "critical_det_4_8": 1,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 17,
+        "q_values_checked": 17,
+        "projective_residue_parameters": 18,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 15,
+        "critical_det_4_8": 10,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 19,
+        "q_values_checked": 19,
+        "projective_residue_parameters": 20,
+        "actual_critical_r_residues": [
+          4,
+          5
+        ],
+        "near_one_det_4_8": 6,
+        "critical_det_4_8": 14,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 23,
+        "q_values_checked": 23,
+        "projective_residue_parameters": 24,
+        "actual_critical_r_residues": [
+          17,
+          19
+        ],
+        "near_one_det_4_8": 4,
+        "critical_det_4_8": 11,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 29,
+        "q_values_checked": 29,
+        "projective_residue_parameters": 30,
+        "actual_critical_r_residues": [
+          8,
+          11
+        ],
+        "near_one_det_4_8": 16,
+        "critical_det_4_8": 8,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 31,
+        "q_values_checked": 31,
+        "projective_residue_parameters": 32,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 20,
+        "critical_det_4_8": 2,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 37,
+        "q_values_checked": 37,
+        "projective_residue_parameters": 38,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 36,
+        "critical_det_4_8": 6,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 43,
+        "q_values_checked": 43,
+        "projective_residue_parameters": 44,
+        "actual_critical_r_residues": [
+          9,
+          24
+        ],
+        "near_one_det_4_8": 6,
+        "critical_det_4_8": 13,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 59,
+        "q_values_checked": 59,
+        "projective_residue_parameters": 60,
+        "actual_critical_r_residues": [],
+        "near_one_det_4_8": 19,
+        "critical_det_4_8": 6,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 67,
+        "q_values_checked": 67,
+        "projective_residue_parameters": 68,
+        "actual_critical_r_residues": [
+          10,
+          47
+        ],
+        "near_one_det_4_8": 23,
+        "critical_det_4_8": 26,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      },
+      {
+        "p": 101,
+        "q_values_checked": 101,
+        "projective_residue_parameters": 102,
+        "actual_critical_r_residues": [
+          18,
+          73
+        ],
+        "near_one_det_4_8": 71,
+        "critical_det_4_8": 70,
+        "near_1_joint_A_B_f_g_rank": 4,
+        "all_parameters_have_rank_two": true
+      }
+    ]
+  },
+  "exact_cyclotomic_models": [
+    {
+      "p": 11,
+      "exact_models": [
+        {
+          "a": 2,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            9,
+            0,
+            6,
+            0,
+            1,
+            0,
+            9
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            7,
+            0,
+            8,
+            0,
+            7,
+            0,
+            4
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 11,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            8,
+            0,
+            7
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            6,
+            0,
+            4,
+            0,
+            4,
+            0,
+            6
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            2,
+            0,
+            2
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 12,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            2,
+            0,
+            2
+          ],
+          "near_one_relative_error_depth": 18
+        },
+        {
+          "a": 122,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            2,
+            0,
+            2
+          ],
+          "near_one_relative_error_depth": 38
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "exact_models": [
+        {
+          "a": 2,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            3,
+            0,
+            7,
+            0,
+            8,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            8,
+            0,
+            3,
+            0,
+            6,
+            0,
+            5
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 13,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            10,
+            0,
+            7,
+            0,
+            0,
+            0,
+            12
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            5,
+            0,
+            3,
+            0,
+            11,
+            0,
+            5
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            7,
+            0,
+            5
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 14,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            7,
+            0,
+            5
+          ],
+          "near_one_relative_error_depth": 22
+        },
+        {
+          "a": 170,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            9,
+            0,
+            0
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            7,
+            0,
+            5
+          ],
+          "near_one_relative_error_depth": 46
+        }
+      ]
+    },
+    {
+      "p": 19,
+      "exact_models": [
+        {
+          "a": 2,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            11,
+            0,
+            15,
+            0,
+            7,
+            0,
+            11
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            7,
+            0,
+            8,
+            0,
+            1,
+            0,
+            2
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 19,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            5,
+            0,
+            11,
+            0,
+            1,
+            0,
+            17
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            17,
+            0,
+            0,
+            0,
+            1,
+            0,
+            9
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            6,
+            0,
+            5
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            14
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 20,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            6,
+            0,
+            5
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            14
+          ],
+          "near_one_relative_error_depth": 34
+        },
+        {
+          "a": 362,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            6,
+            0,
+            5
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            14
+          ],
+          "near_one_relative_error_depth": 70
+        },
+        {
+          "a": 4,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            7,
+            0,
+            8
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            1,
+            0,
+            8
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 5,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            7,
+            0,
+            8
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            1,
+            0,
+            8
+          ],
+          "near_one_relative_error_depth": null
+        }
+      ]
+    },
+    {
+      "p": 37,
+      "exact_models": [
+        {
+          "a": 2,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            34,
+            0,
+            36,
+            0,
+            3,
+            0,
+            9
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            5,
+            0,
+            31,
+            0,
+            19,
+            0,
+            11
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 37,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            28,
+            0,
+            22,
+            0,
+            19,
+            0,
+            20
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            15,
+            0,
+            30,
+            0,
+            31,
+            0,
+            6
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            17,
+            0,
+            7,
+            0,
+            11
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            27,
+            0,
+            22,
+            0,
+            0
+          ],
+          "near_one_relative_error_depth": null
+        },
+        {
+          "a": 38,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            17,
+            0,
+            7,
+            0,
+            11
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            27,
+            0,
+            22,
+            0,
+            0
+          ],
+          "near_one_relative_error_depth": 70
+        },
+        {
+          "a": 1370,
+          "b": 1,
+          "exact_log_coefficients_f": [
+            0,
+            0,
+            0,
+            0,
+            17,
+            0,
+            7,
+            0,
+            11
+          ],
+          "exact_log_coefficients_g": [
+            0,
+            0,
+            0,
+            0,
+            27,
+            0,
+            22,
+            0,
+            0
+          ],
+          "near_one_relative_error_depth": 142
+        }
+      ]
+    }
+  ],
+  "conductor_counts": [
+    {
+      "p": 11,
+      "case": "ordinary_r_2",
+      "depths": [
+        2,
+        4
+      ],
+      "conductor_counts": {
+        "10": 110,
+        "8": 10
+      },
+      "relative_local_discriminant_exponent": 1180
+    },
+    {
+      "p": 11,
+      "case": "near_one",
+      "depths": [
+        4,
+        8
+      ],
+      "conductor_counts": {
+        "8": 110,
+        "4": 10
+      },
+      "relative_local_discriminant_exponent": 920
+    },
+    {
+      "p": 19,
+      "case": "ordinary_r_2",
+      "depths": [
+        2,
+        4
+      ],
+      "conductor_counts": {
+        "18": 342,
+        "16": 18
+      },
+      "relative_local_discriminant_exponent": 6444
+    },
+    {
+      "p": 19,
+      "case": "near_one",
+      "depths": [
+        4,
+        8
+      ],
+      "conductor_counts": {
+        "16": 342,
+        "12": 18
+      },
+      "relative_local_discriminant_exponent": 5688
+    },
+    {
+      "p": 19,
+      "case": "critical_r_4",
+      "depths": [
+        4,
+        8
+      ],
+      "conductor_counts": {
+        "16": 342,
+        "12": 18
+      },
+      "relative_local_discriminant_exponent": 5688
+    },
+    {
+      "p": 37,
+      "case": "ordinary_r_2",
+      "depths": [
+        2,
+        4
+      ],
+      "conductor_counts": {
+        "36": 1332,
+        "34": 36
+      },
+      "relative_local_discriminant_exponent": 49176
+    },
+    {
+      "p": 37,
+      "case": "near_one",
+      "depths": [
+        4,
+        8
+      ],
+      "conductor_counts": {
+        "34": 1332,
+        "30": 36
+      },
+      "relative_local_discriminant_exponent": 46368
+    }
+  ],
+  "proved_in_manuscript": {
+    "first_pair_independent_for_all_rational_seeds_fixed_1_2_3": true,
+    "all_layer_theorem_independence_hypothesis_discharged_for_these_seeds": true,
+    "local_extension_degree_and_ramification_index": "p^2",
+    "all_local_normal_layers_totally_ramified": true,
+    "global_number_of_primes_above_p_at_most_p_squared": true,
+    "global_p_prime_unique_and_totally_ramified_when_r_mod_p_is_1": true,
+    "general_original_field_strict_descent_proved": false,
+    "full_FLT_proved": false
+  },
+  "source_sha256": {
+    "verify_uniform_rational_seed_independence.py": "87f83858f5beb9300f2aa941ba5d437c0f19888300353adc7118e0d592a82f17",
+    "UNIFORM_RATIONAL_SEED_INDEPENDENCE_AND_LOCAL_CONDUCTORS.md": "5ebdc8e2b59ffad8aa24ec7a660370ceca01689902afea2860cd4eff02295c0f",
+    "ITERATED_BLOCK_RELATIONS_AND_UNIFORM_RATIONAL_RADICAL_RETENTION.md": "6dbf128c80bb41cc295be4b52da4189677a09432279421c0b0f1703a88c4b803",
+    "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
+    "verify_single_circular_unit_correction.py": "19e81d8f2bdda10864e771593cfac83b983129a77aaaec5abbc70ba7892de3cb",
+    "DIAGONAL_CONSTANT_DESCENT_AND_THIRD_LAYER_RATIONAL_KERNEL.md": "98e776db8c85e4f3ab870806bda75c728512971505941605dcb86c6a3edba1b0",
+    "SUCCESSOR_NORM_RAMIFICATION_AND_NORM_COLLAPSE.md": "e4a6408cd8c3753a9a3e51eab8546f11ca3434a6ace788625cbb37a3fdc8a2c7"
+  }
+}

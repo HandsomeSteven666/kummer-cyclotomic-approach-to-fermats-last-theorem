@@ -1,0 +1,347 @@
+{
+  "affine_field_and_row_column_representation_controls": [
+    {
+      "p": 13,
+      "Artin_action_exponent": 1,
+      "kernel_size": 1,
+      "quotient_degree": 12,
+      "all_affine_elements_checked": 156,
+      "degree_p_field_discriminant_exponent": 11,
+      "original_target_conductor_exponent": 11,
+      "all_row_tame_factor_conductor_exponents": [
+        11
+      ],
+      "p_local_row_Euler_exponent": 1,
+      "p_local_trivial_column_Euler_exponent": 1,
+      "row_as_single_zeta_quotient_mismatch_instances": 0,
+      "general_group_model_is_claimed_Fermat_state": false
+    },
+    {
+      "p": 13,
+      "Artin_action_exponent": 3,
+      "kernel_size": 3,
+      "quotient_degree": 4,
+      "all_affine_elements_checked": 156,
+      "degree_p_field_discriminant_exponent": 9,
+      "original_target_conductor_exponent": 11,
+      "all_row_tame_factor_conductor_exponents": [
+        3,
+        4,
+        4
+      ],
+      "p_local_row_Euler_exponent": 1,
+      "p_local_trivial_column_Euler_exponent": 3,
+      "row_as_single_zeta_quotient_mismatch_instances": 114,
+      "general_group_model_is_claimed_Fermat_state": false
+    },
+    {
+      "p": 31,
+      "Artin_action_exponent": 3,
+      "kernel_size": 3,
+      "quotient_degree": 10,
+      "all_affine_elements_checked": 930,
+      "degree_p_field_discriminant_exponent": 27,
+      "original_target_conductor_exponent": 29,
+      "all_row_tame_factor_conductor_exponents": [
+        9,
+        10,
+        10
+      ],
+      "p_local_row_Euler_exponent": 1,
+      "p_local_trivial_column_Euler_exponent": 3,
+      "row_as_single_zeta_quotient_mismatch_instances": 276,
+      "general_group_model_is_claimed_Fermat_state": false
+    },
+    {
+      "p": 37,
+      "Artin_action_exponent": 5,
+      "kernel_size": 1,
+      "quotient_degree": 36,
+      "all_affine_elements_checked": 1332,
+      "degree_p_field_discriminant_exponent": 35,
+      "original_target_conductor_exponent": 35,
+      "all_row_tame_factor_conductor_exponents": [
+        35
+      ],
+      "p_local_row_Euler_exponent": 1,
+      "p_local_trivial_column_Euler_exponent": 1,
+      "row_as_single_zeta_quotient_mismatch_instances": 0,
+      "general_group_model_is_claimed_Fermat_state": false
+    }
+  ],
+  "uniform_near_one_and_Gamma_Poisson_controls": {
+    "complete_near_one_bounds": [
+      {
+        "p": 13,
+        "delta": "[0.005917159763313609467455621301775147928994082840236686390532544378698224852071 +/- 7.07e-80]",
+        "generalized_R_interval": "[37.06117871767909372394112905981450785845789271727911145822569898833376545239 +/- 2.79e-75]",
+        "complete_log_zeta_K_upper": "[74.20114571168712657193525569754874917342086434385289221344230278506228398820 +/- 6.53e-75]",
+        "finite_p_free_Euler_prefix_norm_10000": "[1.1343460127134073840910044687832897380506279738605950764650447745786911267 +/- 5.85e-74]",
+        "general_nontrivial_Hecke_log_absolute_at_one_upper": "[74.5922024651949155104736378099720409969897727740995127965738246156803597837 +/- 4.54e-74]",
+        "faithful_target_log_residue_upper": "[74.5011391743974645020930406226975326441564496518003338456950419348284024582 +/- 1.21e-74]",
+        "faithful_target_existence_assumed_for_residue_interpretation": true,
+        "normalized_small_Y_pole_background_log_upper": "[147.9920918510566193993071376490347378829677550239311313596492407085002419718 +/- 4.48e-74]",
+        "actual_residue_or_L_value_computed": false
+      },
+      {
+        "p": 37,
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "generalized_R_interval": "[43.61095822746335363135031397185219795529343180024496815702674914300517513321 +/- 4.60e-75]",
+        "complete_log_zeta_K_upper": "[87.24924226078363648389011072655680034125501146752347944505909167450877108353 +/- 7.60e-75]",
+        "finite_p_free_Euler_prefix_norm_10000": "[0.7575872586255989878213336478162710719064188938932971912760739435415483203 +/- 2.04e-74]",
+        "general_nontrivial_Hecke_log_absolute_at_one_upper": "[87.42306447195594907864553936832905880509877157299116430549781986894838104211 +/- 8.85e-75]",
+        "faithful_target_log_residue_upper": "[87.3755870998393705249577192645463224654711591576741318358516486284359823457 +/- 5.16e-74]",
+        "faithful_target_existence_assumed_for_residue_interpretation": true,
+        "normalized_small_Y_pole_background_log_upper": "[172.9671002914116321940020944583960453372150032720971842683604573577117390368 +/- 6.23e-74]",
+        "actual_residue_or_L_value_computed": false
+      },
+      {
+        "p": 631,
+        "delta": "[2.511546836581181984172231835865391135746594970376305062524958496688525495968e-6 +/- 3.22e-82]",
+        "generalized_R_interval": "[66.20267289120200492849392355158761989998425419102866557938899902271624855031 +/- 6.44e-75]",
+        "complete_log_zeta_K_upper": "[132.4069317998571377626537241315774302855392427000479888787295661572828259336 +/- 4.53e-74]",
+        "finite_p_free_Euler_prefix_norm_10000": "[0.1830253245361568884648540876978550162186338206254660195494640368577179781 +/- 6.06e-74]",
+        "general_nontrivial_Hecke_log_absolute_at_one_upper": "[132.4219499505836030574347209339810385924118477225857978622768679896431688055 +/- 5.15e-74]",
+        "faithful_target_log_residue_upper": "[132.4168492467308889991905865198103773218795991865550455853733295591187248097 +/- 6.46e-74]",
+        "faithful_target_existence_assumed_for_residue_interpretation": true,
+        "normalized_small_Y_pole_background_log_upper": "[260.814026487632046362248356712189108714539726225379204092554884476016287680 +/- 2.20e-73]",
+        "actual_residue_or_L_value_computed": false
+      },
+      {
+        "p": 89209,
+        "delta": "[1.256558342232963290191744458661680263851608026274000625440103198040487838013e-10 +/- 2.76e-87]",
+        "generalized_R_interval": "[107.1857393968621540490635334773619361125707756285012174647459677802885629499 +/- 2.87e-74]",
+        "complete_log_zeta_K_upper": "[214.3714900034184356548685960744742858168911910410822829890054284510531483154 +/- 2.39e-74]",
+        "finite_p_free_Euler_prefix_norm_10000": "0",
+        "general_nontrivial_Hecke_log_absolute_at_one_upper": "[214.3716519581260280880356532315819306444989664586901074460079258322616400216 +/- 6.38e-74]",
+        "faithful_target_log_residue_upper": "[214.3715880710213934785550032043909008599558561882422104119467173010059456593 +/- 5.23e-74]",
+        "faithful_target_existence_assumed_for_residue_interpretation": true,
+        "normalized_small_Y_pole_background_log_upper": "[420.7644656109569687907869863131037366948173806948823523017265301323843772 +/- 5.16e-71]",
+        "actual_residue_or_L_value_computed": false
+      }
+    ],
+    "independent_Gamma_controls": [
+      {
+        "delta": "0.5000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "t": 0,
+        "actual_Gamma_ratio": "[0.2500000000000000000000000000000000000000000000000000000000000000000000000000 +/- 5.18e-78]",
+        "uniform_ratio_upper": "[180.7698323086890096683567668912354610728911705469873512994104080672896129028 +/- 3.06e-74]"
+      },
+      {
+        "delta": "0.5000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "t": 1,
+        "actual_Gamma_ratio": "[1.250000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.83e-76]",
+        "uniform_ratio_upper": "[321.3685907710026838548564744733074863518065254168664023100629476751815340495 +/- 3.38e-74]"
+      },
+      {
+        "delta": "0.5000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "t": 10,
+        "actual_Gamma_ratio": "[100.2500000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.12e-74]",
+        "uniform_ratio_upper": "[3394.455740018715848216921511624310324590956424715651374400039884819104953398 +/- 5.74e-73]"
+      },
+      {
+        "delta": "0.5000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "t": 100,
+        "actual_Gamma_ratio": "[10000.25000000000000000000000000000000000000000000000000000000000000000000000 +/- 3.06e-72]",
+        "uniform_ratio_upper": "[213087.4612180979670635107711054574451691447142592209788817161132428750559207 +/- 2.91e-71]"
+      },
+      {
+        "delta": "[0.1000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.95e-78]",
+        "t": 0,
+        "actual_Gamma_ratio": "[0.08902538065654993737338180563034060351119194220623130963171501113621071656862 +/- 6.47e-78]",
+        "uniform_ratio_upper": "[75.0635243520142205570772098816546485961624870750218621814100694472167874435 +/- 3.49e-74]"
+      },
+      {
+        "delta": "[0.1000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.95e-78]",
+        "t": 1,
+        "actual_Gamma_ratio": "[1.024319639058886509981203114213137953795216352871585699843986852078720433816 +/- 6.75e-76]",
+        "uniform_ratio_upper": "[106.0120994490687447319333136117248524595657189658957053166691411035609041090 +/- 1.72e-74]"
+      },
+      {
+        "delta": "[0.1000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.95e-78]",
+        "t": 10,
+        "actual_Gamma_ratio": "[15.8524214217090989951025061431095294114015783837878552513465603348680739611 +/- 3.45e-74]",
+        "uniform_ratio_upper": "[436.129504953298631498010772270675138811692509135547078863576582080668096733 +/- 5.44e-73]"
+      },
+      {
+        "delta": "[0.1000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.95e-78]",
+        "t": 100,
+        "actual_Gamma_ratio": "[251.189195770283534806784286430676747432764405792462458636196632666394453791 +/- 3.48e-73]",
+        "uniform_ratio_upper": "[5227.42866901584955418509660446044440336237774338122633620410042257502520816 +/- 5.91e-72]"
+      },
+      {
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "t": 0,
+        "actual_Gamma_ratio": "[0.0007298444769966917534316618798895659809138500224045330641653665880087487423146 +/- 7.11e-80]",
+        "uniform_ratio_upper": "[60.35339938230615471295587162753289350475252074357218432787759119533138693351 +/- 9.19e-75]"
+      },
+      {
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "t": 1,
+        "actual_Gamma_ratio": "[1.000138553013792933359217650323617137872468343291918160012516644700693502479 +/- 2.58e-76]",
+        "uniform_ratio_upper": "[80.50502676852919912293099810073284973081280352362576929737624262491889258085 +/- 8.44e-75]"
+      },
+      {
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "t": 10,
+        "actual_Gamma_ratio": "[10.0337078317006208750079364558301135934332483533766853974158746938573685770 +/- 1.69e-74]",
+        "uniform_ratio_upper": "[262.0922508454466004864613304048863970530638439237465846276926351497431512635 +/- 6.13e-74]"
+      },
+      {
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "t": 100,
+        "actual_Gamma_ratio": "[100.6750481658573070208709832728107984375230619812342952604637621696777067850 +/- 3.84e-74]",
+        "uniform_ratio_upper": "[2082.865686246939920800605499136105567231893042873774962442513657064570419684 +/- 6.05e-73]"
+      }
+    ],
+    "Poisson_mass_and_first_moment_models": [
+      {
+        "delta": "0.5000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "complete_left_boundary_mass": "0.2500000000000000000000000000000000000000000000000000000000000000000000000000",
+        "integrated_mass_prefix": "[0.2499999999999999999999999999999999999999999901525949449391 +/- 1.09e-59]",
+        "rigorous_mass_tail_upper": "[1.093771697606613385282534344233071568887214700320015042112959610220371023008e-44 +/- 6.67e-120]",
+        "first_absolute_moment_upper": "[0.21232435776403338188952572422927150201896326775799020339500 +/- 8.43e-60]",
+        "universal_moment_upper": "[0.3183098861837906715377675267450287240689192914809128974953346881177935952684 +/- 5.61e-77]"
+      },
+      {
+        "delta": "[0.1000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.95e-78]",
+        "complete_left_boundary_mass": "[0.08333333333333333333333333333333333333333333333333333333333333333333333333333 +/- 5.95e-78]",
+        "integrated_mass_prefix": "[0.0833333333333333333333333333333333333333333333333333333333 +/- 6.98e-59]",
+        "rigorous_mass_tail_upper": "[2.8517396765405735944836031928019100896144129256746847253625805567323296467e-74 +/- 4.29e-148]",
+        "first_absolute_moment_upper": "[0.0439450023610824005835003671570793203248908753972858823713 +/- 5.31e-59]",
+        "universal_moment_upper": "[0.06366197723675813430755350534900574481378385829618257949906693762355871905369 +/- 2.13e-78]"
+      },
+      {
+        "delta": "[0.0007304601899196493791088385682980277574872169466764061358655953250547845142440 +/- 4.02e-80]",
+        "complete_left_boundary_mass": "[0.0007293946024799416484318016046681254558716265499635302698760029175784099197666 +/- 4.14e-80]",
+        "integrated_mass_prefix": "[0.0007293946024799416484318016046681254558716265499635302699 +/- 4.85e-59]",
+        "rigorous_mass_tail_upper": "[9.360251000971491394444859575844870109823080734895888948136993102428117441e-91 +/- 1.30e-164]",
+        "first_absolute_moment_upper": "[0.0003223309430414131017174247113469040554464927122019704439 +/- 3.67e-59]",
+        "universal_moment_upper": "[0.0004650253998302274237220855029145781213570771241503475492992471703693113152205 +/- 4.06e-80]"
+      }
+    ]
+  },
+  "actual_p37_target_and_degree_p_field_coefficients": {
+    "p": 37,
+    "target_weight": 32,
+    "field_discriminant_exponent": 35,
+    "field_signature": [
+      1,
+      18
+    ],
+    "limit": 100000,
+    "actual_p_free_prime_ideals": 9522,
+    "actual_two_prime_ideals": 3924,
+    "actual_full_p_free_ideals": 13447,
+    "number_of_nonzero_nonbaseline_target_norm_coefficients": 267,
+    "fully_split_K_rational_primes": 264,
+    "first_fully_split_in_target_field_prime": 32783,
+    "all_norm_coefficients_checked_by_two_independent_constructions": 100000,
+    "full_coefficient_triples_sha256": "e81c8ee31e0e05be65a3b1ace00b1215a4da9d4acf531d18bc8563462ea85d88",
+    "Mobius_and_zeta_convolutions_exact": true,
+    "p_Euler_coefficients_first_three": [
+      2,
+      3,
+      4
+    ],
+    "actual_finite_Riesz_points": [
+      {
+        "Y": 1000,
+        "p_free_target_nonbaseline_Riesz_point": "[-0.002643238744342136249154529580298435215554085141157534654894293848628016466828 +/- 1.68e-79]",
+        "degree_p_field_uncentered_Riesz_point": "[26.13838453963484321701256012966780535810446543650712823786318875572764550561 +/- 2.31e-75]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 1016
+      },
+      {
+        "Y": 10000,
+        "p_free_target_nonbaseline_Riesz_point": "[-1.122721727360777598805284621797266994248063507248935010085335117618902158897 +/- 1.81e-76]",
+        "degree_p_field_uncentered_Riesz_point": "[267.1013454102395495046367383483957199102141119493019195251688651679461380810 +/- 3.25e-74]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 10097
+      },
+      {
+        "Y": 100000,
+        "p_free_target_nonbaseline_Riesz_point": "[-6.698573179009625027059609501141468717153064601573639361763588175026231840188 +/- 4.64e-76]",
+        "degree_p_field_uncentered_Riesz_point": "[2662.798387753327854833327626877454590670260942349639232545545043424177042809 +/- 2.88e-73]",
+        "field_centered_point_requires_actual_residue": true,
+        "ordinary_field_ideal_count": 100700
+      }
+    ],
+    "finite_Mobius_operator_norms": [
+      {
+        "N": 10,
+        "exact_finite_Mobius_operator_norm_interval": "[3.461363485310729645472549897756319654430512674998791692772292966311376581484 +/- 2.83e-76]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 100,
+        "exact_finite_Mobius_operator_norm_interval": "[9.19031748271913965893100370501760411643316011117296473005045629853983033130 +/- 7.54e-75]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 1000,
+        "exact_finite_Mobius_operator_norm_interval": "[23.723631002109075726942076638832209194281461055046471456679382627547106451 +/- 4.63e-73]",
+        "actual_Hecke_value_inferred": false
+      },
+      {
+        "N": 100000,
+        "exact_finite_Mobius_operator_norm_interval": "[151.632541195447617501259077960106514457138319032586945026935385602514810 +/- 5.40e-70]",
+        "actual_Hecke_value_inferred": false
+      }
+    ],
+    "actual_field_defined_by_class_field_target_not_minimal_polynomial": true,
+    "actual_residue_or_complete_pole_centered_energy_computed": false
+  },
+  "actual_p37_pure_target_finite_energies": [
+    {
+      "k": 1,
+      "finite_Y_upper": 100000,
+      "nonzero_target_norms": 267,
+      "actual_p_free_target_finite_energy": "[0.01284800091586564479337752012258496687098419234609757682329046666244261681604 +/- 3.96e-78]",
+      "norm_diagonal": "[0.004325859917617970558576798859894738775192679568141743241470793518603277423998 +/- 6.85e-80]",
+      "distinct_norm_term": "[0.008522140998247674234800721262690228095791512777955833581819673143839339392038 +/- 2.52e-79]",
+      "distinct_function_variance_is_zero_for_faithful_target": true,
+      "complete_energy_or_zero_freeness_inferred": false
+    },
+    {
+      "k": 37,
+      "finite_Y_upper": 100000,
+      "nonzero_target_norms": 267,
+      "actual_p_free_target_finite_energy": "[9.257518067142146952236747538507618130299989537527094371082412100178401595721e-5 +/- 1.56e-81]",
+      "norm_diagonal": "[2.378188232355135135803890736556456720952218837959657252084116578527039165384e-5 +/- 3.06e-81]",
+      "distinct_norm_term": "[6.879329834787011816432856801951161409347770699567437118998295521651362430337e-5 +/- 4.08e-81]",
+      "distinct_function_variance_is_zero_for_faithful_target": true,
+      "complete_energy_or_zero_freeness_inferred": false
+    }
+  ],
+  "proved_in_companion_manuscript": {
+    "degree_p_field_discriminant_p_to_n_minus_kernel_size": true,
+    "faithful_target_as_zeta_quotient_including_p": true,
+    "nonfaithful_target_keeps_all_tame_twists": true,
+    "uniform_polynomial_L_at_one_bound": true,
+    "faithful_target_field_residue_has_polynomial_upper": true,
+    "pole_background_has_only_logarithmic_cost": true,
+    "pure_target_log_mass_from_centered_positive_field_count_energy": true,
+    "finite_Mobius_inverse_operator_norm_has_no_uniform_N_bound": true
+  },
+  "pole_residue_bound_used_as_critical_strip_fluctuation_bound": false,
+  "required_uniform_pure_target_centered_energy_bound_proved": false,
+  "actual_continued_Hecke_values_residue_or_zeros_computed": false,
+  "new_continuous_exponent_range": false,
+  "full_FLT_proved": false,
+  "source_sha256": {
+    "UNRAMIFIED_TARGET_FIELDS_AND_POLE_CONTROL.md": "efe901308946366a7ff0a773ebf0e1c227b1dba269c27f7739f4c262450585b0",
+    "verify_unramified_target_fields.py": "7ab7df0885442e12da05e482711f59307756d267e32a6bebdef614547eee2c40",
+    "LINEAR_REGULAR_UNIT_BLOCKS_AND_TARGET_MASS.md": "d2e58f9e06f16ce556102a5e35f35918c3ef67a5dc4b4a8780e49e085ec3f319",
+    "linear_unit_block_checks.json": "6482dc0780d48b57ba993bec2338012f71edfb37d9100771899b88b95a962f1f",
+    "FINITE_INVERSE_EXPANSION_AND_CRITICAL_MOMENT_TRANSFER.md": "8e23e9ffecad2500b7a13c76174e4705e45963824eed27eb319795f90d435a85",
+    "verify_critical_moment_transfer.py": "091f194185bd36cc869ba8c778e10af56ea614b6146bbf7e79c1c40d9d881aba",
+    "TARGET_ADAPTED_REGULAR_UNITS_AND_TAME_DESCENT.md": "7ed562a48f29ca257b517337fafc5505897d9ea413c8bba7f069c706233da65b",
+    "GEOMETRIC_HECKE_MOMENTS_AND_ORBIT_OBSTRUCTIONS.md": "aa9d6331b364081c65b2335e05d129442c07f640b982c01721070859efa429cb",
+    "MELLIN_UNITARITY_AND_FINITE_RIESZ_ENERGY.md": "d6623668cd304b6069026ff669d30baf0558ae3ee0665714f98512298e35088b",
+    "verify_mellin_riesz_energy.py": "c2ab90ca46aef7bf410a9163be0edf62d22b79fb52a6a1756ac088178e603590",
+    "verify_second_case_sparse_dilation_seed.py": "e8fd35ad4f45ff436b1e2aa945613c7d4a6bc7ebd76cae18b74b891c4ec51ffd",
+    "FERMAT37_RECONSTRUCTION.md": "68c0afdcac70389216986c3456c71620e2f2d18011518bf7bc5b736f60343996",
+    "fermat37_reconstruction_audit.json": "f8fcad07e408d6f46fa8c482544a559c4c8656acf995c88c7216c59db38f4736"
+  }
+}
