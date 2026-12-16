@@ -1,0 +1,97 @@
+{
+  "previous_remaining_sha256": "bc7e8dfde5beb577fe40aebabd71d7ae936fcc0980ff3ef4396d3ebd618db1c9",
+  "additional": 1074,
+  "covered": 105095171,
+  "remaining": 2393,
+  "additional_ascii_lf_sha256": "266df56ddd2fadd184d4d69b1c4c8dbac98cf7784274962297c671f1219e1ee5",
+  "remaining_ascii_lf_sha256": "779b8f9dba63df3d5d8be51111dcefb07b43b15323c898b9fd04d87e9f5d82c2",
+  "by_rank": {
+    "4": {
+      "previous_remaining": 1833,
+      "additional": 838,
+      "remaining": 995,
+      "first_remaining": [
+        165245459,
+        139755428,
+        140207384,
+        162471890,
+        163445924
+      ]
+    },
+    "6": {
+      "previous_remaining": 410,
+      "additional": 1,
+      "remaining": 409,
+      "first_remaining": [
+        164624599,
+        3429502,
+        24993586,
+        44523906,
+        149683204,
+        159185614,
+        164178512
+      ]
+    },
+    "5": {
+      "previous_remaining": 1172,
+      "additional": 235,
+      "remaining": 937,
+      "first_remaining": [
+        165464371,
+        42089956,
+        105676828,
+        113234486,
+        118236736,
+        118684516
+      ]
+    },
+    "7": {
+      "previous_remaining": 47,
+      "additional": 0,
+      "remaining": 47,
+      "first_remaining": [
+        197456669,
+        1351380,
+        77085984,
+        87538180,
+        123202276,
+        135241876,
+        145541684,
+        167516180
+      ]
+    },
+    "8": {
+      "previous_remaining": 4,
+      "additional": 0,
+      "remaining": 4,
+      "first_remaining": [
+        381348997,
+        36147232,
+        54647460,
+        191244792,
+        195127002,
+        273763766,
+        276046000,
+        307602018,
+        319559938
+      ]
+    },
+    "9": {
+      "previous_remaining": 1,
+      "additional": 0,
+      "remaining": 1,
+      "first_remaining": [
+        1767218027,
+        63562190,
+        274233542,
+        290632386,
+        619227758,
+        902737892,
+        1279901568,
+        1337429618,
+        1603159110,
+        1692877044
+      ]
+    }
+  }
+}

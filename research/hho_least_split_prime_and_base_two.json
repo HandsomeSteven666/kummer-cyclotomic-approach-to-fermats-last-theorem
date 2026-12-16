@@ -1,0 +1,97 @@
+{
+  "lower": 163577856,
+  "upper": 2147483648,
+  "prime_count": 95933734,
+  "maximum_least_multiplier": 418,
+  "base_two_failures": [],
+  "slabs": [
+    {
+      "lower_inclusive": 163577856,
+      "upper_exclusive": 411566080,
+      "prime_count": 12755894,
+      "last_prime": 411566027,
+      "maximum_least_multiplier": 320,
+      "first_prime_at_maximum": 186668543,
+      "least_split_prime_at_maximum": 59733933761,
+      "rolling_checksum": "82337a26ef8785c7",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 411566080,
+      "upper_exclusive": 659554304,
+      "prime_count": 12344481,
+      "last_prime": 659554303,
+      "maximum_least_multiplier": 372,
+      "first_prime_at_maximum": 458121431,
+      "least_split_prime_at_maximum": 170421172333,
+      "rolling_checksum": "9e3df99c2598c7a7",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 659554304,
+      "upper_exclusive": 907542528,
+      "prime_count": 12110948,
+      "last_prime": 907542521,
+      "maximum_least_multiplier": 342,
+      "first_prime_at_maximum": 661106893,
+      "least_split_prime_at_maximum": 226098557407,
+      "rolling_checksum": "94c67375e807e361",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 907542528,
+      "upper_exclusive": 1155530752,
+      "prime_count": 11950535,
+      "last_prime": 1155530737,
+      "maximum_least_multiplier": 332,
+      "first_prime_at_maximum": 1062955433,
+      "least_split_prime_at_maximum": 352901203757,
+      "rolling_checksum": "434f62a01bd33d97",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 1155530752,
+      "upper_exclusive": 1403518976,
+      "prime_count": 11826693,
+      "last_prime": 1403518969,
+      "maximum_least_multiplier": 366,
+      "first_prime_at_maximum": 1226948297,
+      "least_split_prime_at_maximum": 449063076703,
+      "rolling_checksum": "345880fdd9da7933",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 1403518976,
+      "upper_exclusive": 1651507200,
+      "prime_count": 11727933,
+      "last_prime": 1651507199,
+      "maximum_least_multiplier": 410,
+      "first_prime_at_maximum": 1459411661,
+      "least_split_prime_at_maximum": 598358781011,
+      "rolling_checksum": "772070acc64bef73",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 1651507200,
+      "upper_exclusive": 1899495424,
+      "prime_count": 11643851,
+      "last_prime": 1899495347,
+      "maximum_least_multiplier": 378,
+      "first_prime_at_maximum": 1658141399,
+      "least_split_prime_at_maximum": 626777448823,
+      "rolling_checksum": "3b1415c8dd02aa7",
+      "trivial_base_two_roots": []
+    },
+    {
+      "lower_inclusive": 1899495424,
+      "upper_exclusive": 2147483648,
+      "prime_count": 11573399,
+      "last_prime": 2147483647,
+      "maximum_least_multiplier": 418,
+      "first_prime_at_maximum": 2140833967,
+      "least_split_prime_at_maximum": 894868598207,
+      "rolling_checksum": "16293001edddb8eb",
+      "trivial_base_two_roots": []
+    }
+  ]
+}

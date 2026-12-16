@@ -1,0 +1,42 @@
+{
+  "archive_url": "https://web.maths.unsw.edu.au/~davidharvey/research/twobillion.tar.bz2",
+  "archive_bytes": 583699318,
+  "archive_sha256": "5f65daf864e58adf3a7eaceed7a0fc6443de5250b607700d93b95c4d9206f5ca",
+  "exclusive_bound": 2147483648,
+  "indices_file": "twobillion/indices.txt",
+  "indices_bytes": 1620383972,
+  "indices_md5": "1058f8add5f70c71d578c7cd87e00a7e",
+  "indices_sha256": "b1fdc10a593fe3e37ed972813f860f35a045a7732065931c040a76e92c16d2f8",
+  "first_prime": 3,
+  "last_prime": 2147483647,
+  "odd_prime_rows_checked_by_segmented_sieve": 105097564,
+  "irregular_primes": 41346444,
+  "irregular_pairs": 52531027,
+  "rows_by_index_of_irregularity_starting_at_zero": [
+    63751120,
+    31873681,
+    7963496,
+    1326171,
+    165211,
+    16410,
+    1384,
+    86,
+    4,
+    1
+  ],
+  "matches_for_r_equal_to_p_minus_3": [
+    {
+      "p": 16843,
+      "indices": [
+        16840
+      ]
+    },
+    {
+      "p": 2124679,
+      "indices": [
+        701898,
+        2124676
+      ]
+    }
+  ]
+}

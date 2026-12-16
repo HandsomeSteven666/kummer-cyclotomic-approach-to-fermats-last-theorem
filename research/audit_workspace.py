@@ -30,7 +30,7 @@ def write_index():
     paths = manuscripts()
     lines = [
         '# 手稿目录', '',
-        '整理于 2026-11-18。目录仅整理原路径，不搬移、复制或改写历史手稿。', '',
+        '目录按工作区内专题的原路径生成。', '',
         '先读 [交接](HANDOFF.md) 与 [当前未完成事项](OPEN_PROBLEMS.md)。'
         '[研究状态](RESEARCH_STATUS.md)保留历史范围；下表按文件名排序，不表示结论优先级或独立审查通过。', '',
         f'收录 research/ 中全部 {len(paths)} 份 Markdown 专题；'
@@ -78,7 +78,7 @@ def audit():
 
     # Verify the navigation links in the newly organised entry documents.
     links = 0
-    for name in ('HANDOFF.md', 'OPEN_PROBLEMS.md', 'MANUSCRIPT_INDEX.md'):
+    for name in ('HANDOFF.md', 'OPEN_PROBLEMS.md', 'MANUSCRIPT_INDEX.md', 'KUMMER_PROOF_WORKING.md'):
         path = ROOT / name
         if not path.exists():
             errors.append(f'missing entry document: {name}')

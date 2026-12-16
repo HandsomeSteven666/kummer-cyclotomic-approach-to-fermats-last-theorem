@@ -279,7 +279,7 @@
   "global_cover_points_determined": false,
   "full_FLT_proved": false,
   "source_sha256": {
-    "NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md": "4bb0ccbbd45b7fc9925f36f1f65feac6a59558269cb5253a1f1a965781b8425d",
+    "NORM_PENCIL_COVERS_AND_LOCAL_TWISTS.md": "4f95927485a8196d4cd71d9963a161ce3644d2c7bb6e21f0cb75f091da0f5cdb",
     "verify_norm_pencil_covers.py": "d095ec70e928b58af6ae504beef86dbf486a551e2309fc92ce1aeeaec1b56d45",
     "GENERAL_JOINT_CUP_RADICAL.md": "f8e5976c2450477b8dec46ddfd1796a5bac109946539d109fce0cb0b0796cd9d",
     "STATE_PRODUCT_IDENTITY_AND_CUP_RADICAL_LIMIT.md": "018cc6b7e65c4a976e0338e2bc6cb47c02317dc35b8e712fbf9761c4ff52ba52",

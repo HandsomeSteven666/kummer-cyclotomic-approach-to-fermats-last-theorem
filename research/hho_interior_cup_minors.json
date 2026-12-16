@@ -1,0 +1,268 @@
+{
+  "archive_url": "https://web.maths.unsw.edu.au/~davidharvey/research/twobillion.tar.bz2",
+  "archive_bytes": 583699318,
+  "archive_sha256": "5f65daf864e58adf3a7eaceed7a0fc6443de5250b607700d93b95c4d9206f5ca",
+  "exclusive_bound": 2147483648,
+  "indices_bytes": 1620383972,
+  "indices_md5": "1058f8add5f70c71d578c7cd87e00a7e",
+  "all_primes_by_rank": [
+    63751120,
+    31873681,
+    7963496,
+    1326171,
+    165211,
+    16410,
+    1384,
+    86,
+    4,
+    1
+  ],
+  "old_contiguous_exclusive_bound": 163635007,
+  "baseline": 104978894,
+  "additional": 115203,
+  "covered": 105094097,
+  "remaining": 3467,
+  "by_rank": {
+    "4": {
+      "total": 165211,
+      "baseline": 59215,
+      "candidate": 105996,
+      "union": 104163,
+      "first_additional": {
+        "p": 163645439,
+        "indices": [
+          65632152,
+          93236110,
+          112134182,
+          134356078
+        ],
+        "tests": [
+          "extension",
+          "full_block",
+          "partial_block",
+          "separated"
+        ]
+      },
+      "first_remaining": {
+        "p": 163756669,
+        "indices": [
+          94888744,
+          134845474,
+          147974538,
+          159565544
+        ]
+      },
+      "additions": {
+        "raw": 38128,
+        "symmetric": 38128,
+        "extension": 100519,
+        "separated": 80697,
+        "one_head": 23401,
+        "full_separated": 23401,
+        "full_block": 103400,
+        "partial_block": 100519,
+        "five_extra": 0,
+        "adaptive_extra": 722
+      }
+    },
+    "5": {
+      "total": 16410,
+      "baseline": 4883,
+      "candidate": 11527,
+      "union": 10355,
+      "first_additional": {
+        "p": 163635503,
+        "indices": [
+          17556148,
+          48017142,
+          65229870,
+          83320956,
+          149894936
+        ],
+        "tests": [
+          "extension",
+          "full_block",
+          "partial_block",
+          "separated"
+        ]
+      },
+      "first_remaining": {
+        "p": 165464371,
+        "indices": [
+          42089956,
+          105676828,
+          113234486,
+          118236736,
+          118684516
+        ]
+      },
+      "additions": {
+        "raw": 1423,
+        "symmetric": 1423,
+        "extension": 9320,
+        "separated": 5527,
+        "one_head": 933,
+        "full_separated": 933,
+        "full_block": 4218,
+        "partial_block": 9320,
+        "five_extra": 818,
+        "adaptive_extra": 147
+      }
+    },
+    "6": {
+      "total": 1384,
+      "baseline": 313,
+      "candidate": 1071,
+      "union": 661,
+      "first_additional": {
+        "p": 164018381,
+        "indices": [
+          2061124,
+          30541058,
+          31066292,
+          32985800,
+          40094340,
+          149000208
+        ],
+        "tests": [
+          "partial_block"
+        ]
+      },
+      "first_remaining": {
+        "p": 164624599,
+        "indices": [
+          3429502,
+          24993586,
+          44523906,
+          149683204,
+          159185614,
+          164178512
+        ]
+      },
+      "additions": {
+        "raw": 0,
+        "symmetric": 0,
+        "extension": 0,
+        "separated": 250,
+        "one_head": 19,
+        "full_separated": 19,
+        "full_block": 120,
+        "partial_block": 592,
+        "five_extra": 55,
+        "adaptive_extra": 14
+      }
+    },
+    "7": {
+      "total": 86,
+      "baseline": 15,
+      "candidate": 71,
+      "union": 24,
+      "first_additional": {
+        "p": 241759951,
+        "indices": [
+          28478972,
+          34649672,
+          37759184,
+          87807034,
+          105128094,
+          132180452,
+          210730252
+        ],
+        "tests": [
+          "partial_block"
+        ]
+      },
+      "first_remaining": {
+        "p": 197456669,
+        "indices": [
+          1351380,
+          77085984,
+          87538180,
+          123202276,
+          135241876,
+          145541684,
+          167516180
+        ]
+      },
+      "additions": {
+        "raw": 0,
+        "symmetric": 0,
+        "extension": 0,
+        "separated": 3,
+        "one_head": 0,
+        "full_separated": 0,
+        "full_block": 0,
+        "partial_block": 15,
+        "five_extra": 9,
+        "adaptive_extra": 0
+      }
+    },
+    "8": {
+      "total": 4,
+      "baseline": 0,
+      "candidate": 4,
+      "union": 0,
+      "first_additional": null,
+      "first_remaining": {
+        "p": 381348997,
+        "indices": [
+          36147232,
+          54647460,
+          191244792,
+          195127002,
+          273763766,
+          276046000,
+          307602018,
+          319559938
+        ]
+      },
+      "additions": {
+        "raw": 0,
+        "symmetric": 0,
+        "extension": 0,
+        "separated": 0,
+        "one_head": 0,
+        "full_separated": 0,
+        "full_block": 0,
+        "partial_block": 0,
+        "five_extra": 0,
+        "adaptive_extra": 0
+      }
+    },
+    "9": {
+      "total": 1,
+      "baseline": 0,
+      "candidate": 1,
+      "union": 0,
+      "first_additional": null,
+      "first_remaining": {
+        "p": 1767218027,
+        "indices": [
+          63562190,
+          274233542,
+          290632386,
+          619227758,
+          902737892,
+          1279901568,
+          1337429618,
+          1603159110,
+          1692877044
+        ]
+      },
+      "additions": {
+        "raw": 0,
+        "symmetric": 0,
+        "extension": 0,
+        "separated": 0,
+        "one_head": 0,
+        "full_separated": 0,
+        "full_block": 0,
+        "partial_block": 0,
+        "five_extra": 0,
+        "adaptive_extra": 0
+      }
+    }
+  },
+  "additional_primes_ascii_lf_sha256": "9f01e9b90f772f21b827fa32af0224d8477c10b14b863a812a8f9b9b4c2d82c1",
+  "remaining_primes_ascii_lf_sha256": "bc7e8dfde5beb577fe40aebabd71d7ae936fcc0980ff3ef4396d3ebd618db1c9"
+}

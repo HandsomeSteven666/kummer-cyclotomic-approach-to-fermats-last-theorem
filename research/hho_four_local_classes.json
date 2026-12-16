@@ -1,0 +1,82 @@
+{
+  "source_author_md5": "1058f8add5f70c71d578c7cd87e00a7e",
+  "source_prime_count": 105097564,
+  "previous_remaining": 2393,
+  "additional": 2393,
+  "covered": 105097564,
+  "remaining": 0,
+  "remaining_ascii_lf_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "by_rank": {
+    "4": {
+      "previous_remaining": 995,
+      "additional": 995,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {}
+    },
+    "5": {
+      "previous_remaining": 937,
+      "additional": 937,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {}
+    },
+    "6": {
+      "previous_remaining": 409,
+      "additional": 409,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {
+        "3": 408,
+        "4": 1
+      }
+    },
+    "7": {
+      "previous_remaining": 47,
+      "additional": 47,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {
+        "4": 47
+      }
+    },
+    "8": {
+      "previous_remaining": 4,
+      "additional": 4,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {
+        "5": 4
+      }
+    },
+    "9": {
+      "previous_remaining": 1,
+      "additional": 1,
+      "remaining": 0,
+      "first_remaining": null,
+      "new_by_k": {
+        "6": 1
+      }
+    }
+  },
+  "dyadic_additions": [
+    {
+      "p": 717636389,
+      "rank": 8,
+      "certificate": [
+        5,
+        "disjoint_first_rows",
+        [
+          25373458,
+          196740568,
+          345122294,
+          508025222,
+          639776958
+        ],
+        285839751,
+        717636399
+      ]
+    }
+  ],
+  "remaining_rows": []
+}

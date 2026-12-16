@@ -3,6 +3,7 @@
 #include <iostream>
 #include <numeric>
 #include <stdexcept>
+#include <string>
 #include <vector>
 
 using Word = std::uint64_t;
@@ -42,25 +43,50 @@ bool prime_candidate(Word p, Word e) {
     return true;
 }
 
-int main() {
-    constexpr Word lower = 500000;
-    constexpr Word upper = 163577356;
+int main(int argc, char** argv) {
+    if (argc != 1 && argc != 3) {
+        throw std::runtime_error("Pass an inclusive lower bound and an exclusive upper bound");
+    }
+    const Word lower = argc == 3 ? std::stoull(argv[1]) : 500000;
+    const Word upper = argc == 3 ? std::stoull(argv[2]) : 163577356;
     constexpr Word cap = 1024;
-    static_assert(cap + 1 < lower);
-    std::vector<bool> composite((upper + 1) / 2);
-    for (Word p = 3; p * p < upper; p += 2) {
-        if (composite[p / 2]) continue;
-        for (Word q = p * p; q < upper; q += 2 * p) composite[q / 2] = true;
+    if (lower <= cap + 1 || lower >= upper || upper > (Word(1) << 31)) {
+        throw std::runtime_error("Expected 1025 < lower < upper <= 2^31");
+    }
+    const Word first = lower | 1;
+    std::vector<bool> composite((upper - first + 1) / 2);
+    std::vector<Word> base_primes;
+    for (Word divisor = 3; divisor * divisor < upper; divisor += 2) {
+        bool prime = true;
+        for (Word small : base_primes) {
+            if (small * small > divisor) break;
+            if (divisor % small == 0) {
+                prime = false;
+                break;
+            }
+        }
+        if (!prime) continue;
+        base_primes.push_back(divisor);
+        Word start = (first + divisor - 1) / divisor * divisor;
+        if (start < divisor * divisor) start = divisor * divisor;
+        if (start % 2 == 0) start += divisor;
+        for (Word q = start; q < upper; q += 2 * divisor) {
+            composite[(q - first) / 2] = true;
+        }
     }
 
     Word count = 0, max_e = 0, max_e_p = 0, last = 0;
+    std::vector<Word> trivial_roots;
     Word checksum = 14695981039346656037ULL;
-    for (Word p = lower + 1; p < upper; p += 2) {
-        if (composite[p / 2]) continue;
+    for (Word p = first; p < upper; p += 2) {
+        if (composite[(p - first) / 2]) continue;
         Word e = 2;
         while (e <= cap && !prime_candidate(p, e)) e += 2;
         if (e > cap || e % p == 0 || 120 * Wide(e) > Wide(p) * p) {
             throw std::runtime_error("Least split prime outside the certified range");
+        }
+        if (argc == 3 && power(2, e, e * p + 1) == 1) {
+            trivial_roots.push_back(p);
         }
         ++count;
         last = p;
@@ -76,5 +102,14 @@ int main() {
               << ",\n  \"maximum_least_multiplier\": " << max_e
               << ",\n  \"first_prime_at_maximum\": " << max_e_p
               << ",\n  \"least_split_prime_at_maximum\": " << max_e * max_e_p + 1
-              << ",\n  \"rolling_checksum\": \"" << std::hex << checksum << "\"\n}\n";
+              << ",\n  \"rolling_checksum\": \"" << std::hex << checksum << "\"" << std::dec;
+    if (argc == 3) {
+        std::cout << ",\n  \"trivial_base_two_roots\": [";
+        for (std::size_t i = 0; i < trivial_roots.size(); ++i) {
+            if (i) std::cout << ", ";
+            std::cout << trivial_roots[i];
+        }
+        std::cout << "]";
+    }
+    std::cout << "\n}\n";
 }

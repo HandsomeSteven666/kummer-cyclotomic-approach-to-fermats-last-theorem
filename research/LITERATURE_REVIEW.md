@@ -1,5 +1,46 @@
 # 相关成果与使用边界
 
+<a id="dedekind-erh-source-20261213"></a>
+
+## 2026 年 12 月 13 日 · 任意数域的零点定理和小素数
+
+[OpenAI 第 384 组的范围](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md)包括全体数域的 Dedekind 函数。[待比对的声明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L90-L111)量化到每个数域以及每个在一以外全纯、在实部大于一处等于 Dedekind 级数的函数。该声明文件中的占位符是比对用的。[主定理源码](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean#L14-L22)构造去极点后的整函数并给开临界带零点的实部，[与声明的衔接](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean)由解析延拓的唯一性得到全称版本。文件对象分别为 `0b5f25aea7dcdb6d6c84d5cec89698d67df3bf2e`、`647e16bc70d89ee5466093b564b7050b7d869db9`、`f6bed7af5853dd363e17084382ad94a6ee6f7b09`。
+
+[MIT 的独立检查](https://math.mit.edu/~drew/erh/)记录该提交全部项目通过，列出了独立内核重放及声明比较。本文没有在本地重编译外部代码。[Alpöge 与 Claude 工作的另一次复核](https://mrubinst.github.io/grh-lean-verification/)涉及有理数域和 Dirichlet 特征，单独不足以供给任意数域的输入。本文只引用上述数域零点结论，按 [对数权估计 (D1)–(D5)](SECOND_CASE_POSITIVE_AND_NEGATIVE_RESIDUE_PRIMES_IN_THE_TWO_CLASS_GROUPS.md#logarithmic-detector-at-both-signs) 另证所需常数。旧的同时检测 \(2\) 的定理还用 [Grenié–Molteni 定理 1.1](https://arxiv.org/pdf/1312.4465#page=2)。对于第一、第二情形需要的其他条件，例如 Vandiver、实塔稳定和非交换扩张中的指定 Frobenius，不能从数域零点定理直接推出。
+
+<a id="effective-abc-source-20261213"></a>
+
+## 2026 年 12 月 13 日 · 有效 \(abc\) 的声明、复核和使用范围
+
+[OpenAI 数学仓库的发布记录](https://github.com/openai/math/blob/main/history.md)列出 12 月 12 日的工作。对照了 [\(abc\) 英文稿定理 A](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L124-L155)、[配套 Vojta 手稿附录 A](https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L7887-L8227)与[有效定理的形式声明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean#L15-L57)。英文稿给六层塔界。形式声明以 \(\log c\) 为高度，在 \(0<\eta<1/2\) 下给三次迭代的显式门槛。两种常数不混用。
+
+[Andrew Sutherland 在 MIT 公布的复核表](https://math.mit.edu/~drew/abc/)对应提交 `0a7d702ba75db81ba09de7600adeefcd637588c1`。其中经典、有效及高维三项通过了表中全部检查，四项例外集声明有两项比较检查失败。本文只用有效三元组定理。检查对象是仓库所列声明和对应证明。本文比对了声明、[证明入口](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean)和[有理归约](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Rational/Deduction.lean)，未在本地重编译外部依赖。单点构造给的进一步改进属于[本稿的参数代入 (H168)–(H172)](INDEPENDENT_PROOF_GAP_AUDIT.md#a-finite-height-range-from-effective-abc)。这些算术输入把两种情形都限制到显式有限范围，仍须处理该范围内的整数点。
+
+**高次幂的进一步应用。** [两层显式计算 (H173)–(H189)](research/INDEPENDENT_PROOF_GAP_AUDIT.md#two-slot-pade-and-simple-zeros) 直接使用[已公开的单目标定理](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/OneTarget.lean)及其接口，长度参数取允许的最小值。本节新多项式和上界为本稿的数学推导，外部检查只覆盖所引 Lean 成果。
+
+<a id="scope-of-cyclotomic-sources-20261212"></a>
+
+## 2026 年 12 月 12 日 · 全指数路线的来源核对
+
+本次检索兼查 arXiv、机构手稿、GitHub、HAL 与 Zenodo。下表只记录读到的版本及可用范围。没有将下列全称主张当作 (H157)–(H167) 的前提，也没有声称重编译了外部 Lean 项目。
+
+| 核对对象 | 对本问题有影响的检查 |
+| --- | --- |
+| [Bartolomé–Mihăilescu，v4](https://arxiv.org/html/2108.08572v4) | 该稿直接声称圆分证明。对引理 5 的 \(\beta(t)-z^k=D\chi\)，在某个 \(n_g>k\) 的支撑上有 \(v_{\mathfrak P}(\chi)=k v_{\mathfrak P}(z)<v_{\mathfrak P}(\beta(t))\)。[分母的逐素计算](CANDIDATE_AUDIT.md)排除了所用整除步。由此不能引用主结论。 |
+| [Mihăilescu–Rassias](https://arxiv.org/abs/2108.08580) | 假想第二情形点的高度下界可作比较，要推出矛盾仍需独立上界。 |
+| [GitHub 的 Vandiver 路线](https://github.com/batchatco/flt-vandiver/blob/master/FltVandiver/Statement.lean) | 文件对象 `2053ba09d825b452eb1d239f520b5ce2dca19f1d`。按 `fermatLastTheorem_of_vandiver_caseI` 的实际签名，对每个素数 \(p>3\) 须有 `SmallWitnessCert p`，即同一辅助对 \((\ell,t)\) 通过所有偶指标的证书且 \(\ell<p^2-p\)。这蕴含 Vandiver，文件没有给出逆推。另需对所有奇素数成立的 `CaseIHolds`。个别素数的证书不足以供给这两个全称输入。 |
+| [Anthropic 的说明](https://www.anthropic.com/research/formalizing-fermats-last-theorem)及[证明路径](https://github.com/anthropics/fermats-last-theorem/blob/main/PROOF-PATH.md) | 路径文件 `5a5d69b8f946ddc7587e300632cf924d6bf3373c` 明列 Frey、Serre、Ribet、Wiles 与 Taylor–Wiles。按本项目路线不引用。另查 [Alpöge 文件的逐项记录](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)，12 月 7 日的 41 个声明所附文本无证明。[已算出的常数窗口](INDEPENDENT_PROOF_GAP_AUDIT.md#all-exponent-height-window)仍为条件推论。 |
+| [OpenAI 的手稿目录](https://github.com/openai/math/blob/main/overview.tex)及[版本说明](https://github.com/openai/math/blob/main/README.md) | 目录对象 `e3f2115a64fdd3c497ebf53717772b4d739239fd` 的第 020 项给出多项式值的无幂密度。即便按摘要接受该结论，正密度仍容许特殊参数上的单个完全幂。第 019 项的 \(p\) 进截面与局部有理点的对应也不排除本题的局部点。 |
+| Google DeepMind 的[形式证明搜索](https://arxiv.org/html/2605.22763v1)、[AlphaEvolve 手稿摘要](https://arxiv.org/abs/2511.02864)和[Deep Think 研究说明](https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/) | 可用于比较搜索、检验与证明的分工。本次所核材料没有给出可直接用于费马整数点的全支撑关系。 |
+
+## 此前核对
+
+第二情形三条原两两和的素因子计数使用 Mihăilescu–Rassias 定理 1：对 \(p\ge257\)，假想点高满足 \(H\ge p^{(5/2)^{p-1}}\)。该下界通过圆分域、Stickelberger 理想与局部近似得到，论文把有效 \(abc\) 作为其结果的应用背景。此处只用高度定理。处理 \(p<10000\) 可直接引用 Buhler 等在四百万以下的经典有限验证。GitHub 的历史路线列有正则指数和若干非正则指数的具体 Lean 入口，另一份全定理形式证明的依赖说明则明确使用 Frey 曲线、模性和降层。本轮核对了这两种源码说明；新计数由手稿中的不等式及其明确的外部输入推出。[高度定理原文](https://arxiv.org/pdf/2108.08580#page=2) · [有限验证](https://doi.org/10.2307/2152942) · [历史路线的指数目录](https://github.com/isomorphic-ai/fermat#exponent-specific-proofs) · [模性路线的证明依赖](https://github.com/anthropics/fermats-last-theorem/blob/main/PROOF-PATH.md)
+
+2026-12-03。已核对 Wake–Wang-Erickson 推论 5.1.2 的两条独立假设 \(X_\vartheta=0\) 与 \(X_\chi(1)\) 为循环模，其中 \(\vartheta=\omega\chi\)。两者保证从模符号到圆分 Iwasawa 模的整系数映射满射。Fukaya–Kato §0.12 把它在第一层的像明确写成 \(1-\zeta_p^u\) 与 \(1-\zeta_p^v\) 的杯积。合并底层控制与反射，已将此结果用于全部普通类秩二素数。这是本项目在库默尔推导外引用的模曲线与 Hecke 代数输入。[Wake–Wang-Erickson，§2.1、推论 5.1.2](https://arxiv.org/pdf/1510.01661#page=11) · [Fukaya–Kato，§0.12](https://math.ucla.edu/~sharifi/sharificonj.pdf#page=4) · [本项目的特征核对与反证](FERMAT_RANK_TWO_CONTRADICTION_FROM_CYCLOTOMIC_CUP_GENERATION.md)
+
+同轮参照了 GitHub 上正则素数的 Lean 手稿，以及采用 Vandiver 下降的固定指数实现。前者可核对经典正则情形的范围，后者列出已完成的指数和具体入口。本文的第七层可除性与秩二杯积推导另列于数学手稿，未作 Lean 机核。[正则素数的形式证明](https://github.com/leanprover-community/flt-regular) · [若干非正则固定指数的形式证明](https://github.com/isomorphic-ai/fermat) · [本轮几何证明](FERMAT_SEVENTH_KUMMER_LAYER_AND_FULL_RANK_TWO_INTERPOLATION.md)
+
 检索日期：2026-11-04。只以原始论文或作者项目说明为证据。下表是本轮重点阅读材料，不声称穷尽文献。
 
 2026-11-05 补充：核对 [Sharifi 圆分域讲义第 4.5 节](https://math.ucla.edu/~sharifi/notes/iwasawa-ch04.html) 中的 Stickelberger 消去定理，作为局部奇次系数判据的基础。另检索到 [Thaine 1985](https://doi.org/10.1016/0022-314X(85)90033-2) 的 Kummer–Mirimanoff 多项式同余研究，用于确认方法属于经典路线；未引用其费马判据作黑箱。自主推导见 FIRST_CASE_LOCAL_LOG.md。
@@ -136,3 +177,18 @@ CYCLIC_CUP_ELIMINATION_AND_ISOTROPIC_DEEP_SPACE.md仍从已明确的原始杯积
 2026-11-08 核对 [Granville–Monagan 第一情形有界结果的作者题录](https://research.ibm.com/publications/the-first-case-of-fermats-last-theorem-is-true-for-all-prime-exponents-up-to-714-591-416-091-389)。本项目 p≤100000 的独立筛与第三位推导未使用该历史结果或其数据。
 
 2026-11-08 核对 [Gras–Quême，Vandiver papers on cyclotomy revisited，推论 2.15–2.16](https://pmb.centre-mersenne.org/item/10.5802/pmb.a-146.pdf) 的 Furtwängler 型剩余相位。FIRST_CASE_FOURTH_TEICH_LIFT.md 从既有 χ₁ 消去独立重建所需版本，并转用于三组整数根的第四位提升。
+
+<a id="checking-the-short-vector-nonvanishing"></a>
+
+## 2026-12-13 · 第二情形的双指数下界与短解的非消失
+
+[arXiv 登记页](https://arxiv.org/abs/2108.08580)仅列 v1。Mihăilescu 与 Rassias 的[定理 1](https://arxiv.org/pdf/2108.08580#page=2)陈述了第二情形 \(p\ge257\) 下 \(\log z\ge(5/2)^{p-1}\log p\) 的结论，这里的 \(z\) 取最大绝对坐标。另有 [JNT 期刊记录](https://doi.org/10.1016/j.jnt.2021.10.014)。以下核查限于能读到的预印本，尚未把期刊全文与它逐行比对。
+
+在[预印本第 10–11 页，式 (25)–(26)](https://arxiv.org/pdf/2108.08580#page=10)，作者把一行加上选定的基向量 \(\Phi'\)，再对齐次方程 \(Aw=0\) 取 Siegel 箱原理给出的短非零解。式 (26) 还要求指定读数 \(\langle\Phi',w\rangle\ne0\)。即使该泛函在核上非零，齐次箱原理本身也不保证长度上界内有这样的向量。例如对 \(N\ge5,\ M>1\)，令
+\[
+ v=(0,M,0,\ldots,0),\quad\Phi'=e_1,\qquad
+ A=v+\Phi'=(1,M,0,\ldots,0).
+\]
+此时 \(\Phi'\) 与 \(v\) 独立，\(A\) 的核上 \(\Phi'\) 非零，且有长度一的非零整解。但凡 \(w_1\ne0\) 的整解，必有 \(\|w\|_\infty\ge M\)。此外，若展开使用有理行关系，其系数在 \(p\) 处可能有分母，仍须验证式 (26) 中括号确为单位。这个例子只检验所用推理的一般形式，未否定该特殊矩阵可能有更强性质或定理的结论。
+
+**对证明的影响。** 清单与专题中所有依赖这一双指数下界的加强结论，包括 (H172)、某些逐方向素数计数与大高度下的非消失，均须连同该输入引用。在本项目的独立证明中暂将它们列为采用定理 1 的条件推论。若要解除这项依赖，需证该特定系数矩阵在给定长度内有指定读数非零的整解，并控制后续进位，或核实另一个完整证明。[新的行列式证明 (H190)–(H202)](INDEPENDENT_PROOF_GAP_AUDIT.md#a-dyadic-determinant-in-both-cases)直接确定保留项及余项估计，给出的高度下界较弱。[普通总秩至多十三的覆盖](../OPEN_PROBLEMS.md#total-rank-thirteen-closed)、(H185) 的上界和 (H190)–(H202) 均不需要该双指数输入。
