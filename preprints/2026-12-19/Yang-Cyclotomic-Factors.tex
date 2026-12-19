@@ -1,0 +1,1233 @@
+% Three conjugate cyclotomic factors and Fermat's Last Theorem
+% Xiuzhi Yang
+% Compile twice with pdfLaTeX. All references are included in this file.
+% Equation numbers (1)--(25) agree with the manuscript of 19 December 2026.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{mathpazo}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype}
+\usepackage[width=153mm,height=238mm,top=29mm,headheight=14pt,
+            headsep=16pt,footskip=25pt]{geometry}
+\usepackage{booktabs,enumitem,fancyhdr,needspace}
+\usepackage{xcolor}
+\definecolor{linkink}{HTML}{174663}
+\usepackage[colorlinks=true,allcolors=linkink,bookmarksnumbered=true,
+            pdfencoding=auto,psdextra]{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+  pdftitle={Three conjugate cyclotomic factors and Fermat's Last Theorem},
+  pdfauthor={Xiuzhi Yang},
+  pdfsubject={Number theory},
+  pdfkeywords={Fermat's Last Theorem, cyclotomic fields, ideal classes,
+               spectral inequalities, Kummer descent},
+  pdfdisplaydoctitle=true, pdflang={en}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\linespread{1.045}
+\setlength{\parindent}{1.35em}
+\setlength{\emergencystretch}{1.35em}
+\setcounter{tocdepth}{2}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=6000
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Xiuzhi Yang}}
+\fancyhead[R]{\small\itshape Cyclotomic factors and Fermat's Last Theorem}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-2.8ex plus -.6ex minus -.3ex}{1.1ex plus .2ex}%
+  {\normalfont\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-2.05ex plus -.5ex minus -.2ex}{.72ex plus .2ex}%
+  {\normalfont\normalsize\bfseries}}
+\makeatother
+\setlist[enumerate]{label=\textup{(\roman*)},leftmargin=2.05em,
+                  itemsep=2pt,topsep=4pt,parsep=0pt}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{A}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}[lemma]{Theorem}
+\newtheorem{corollary}[lemma]{Corollary}
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{definition}
+\newtheorem{spectral}{Theorem}
+\renewcommand{\thespectral}{S}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\C}{\mathbf C}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\fl}{\mathfrak l}
+\newcommand{\fq}{\mathfrak q}
+\newcommand{\fQ}{\mathfrak Q}
+\newcommand{\fa}{\mathfrak a}
+\newcommand{\fb}{\mathfrak b}
+\newcommand{\fc}{\mathfrak c}
+\newcommand{\fd}{\mathfrak d}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\ind}{\mathbf{1}}
+\DeclareMathOperator{\Cl}{Cl}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\avg}{avg}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textup{doi:}\nolinkurl{#1}}}
+\newcommand{\oaisrc}[2]{\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/#1}{#2}}
+\newcommand{\bealsrc}[2]{\oaisrc{Beal/#1}{#2}}
+\newcommand{\sect}[1]{\S\ref{#1}}
+\newcommand{\thma}{Theorem~\ref{thm:main}}
+\newcommand{\thms}{Theorem~\ref{thm:spectral}}
+\newcommand{\thmm}{Theorem~\ref{thm:mult}}
+
+\title{Three conjugate cyclotomic factors\\and Fermat's Last Theorem}
+\author{Xiuzhi Yang}
+\date{19 December 2026}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}
+  \begingroup\centering
+  {\LARGE\bfseries\@title\par}
+  \vspace{1.05em}
+  {\large\@author\par}\vspace{.35em}
+  {\small\@date\par}
+  \endgroup\vspace{1.35em}}
+\makeatother
+
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent
+Let \(p\ge 37\) be prime, let \(\zeta_p\) be a primitive \(p\)th root of
+unity, and let \(a,b\) be coprime integers with \(0<|b|<|a|\).
+We prove that if every prime ideal away from \(p\) dividing
+\((a+\zeta_p b)\) occurs with multiplicity at least \(37\), then
+\(\log|a|<\frac{25}{2}(\log p+\frac75)\).
+The proof applies a spectral inequality of OpenAI to three conjugate
+cyclotomic factors. Their prime ideal divisors away from \(p\) have
+disjoint supports and equal total logarithmic weight. A trace calculation
+determines the archimedean contribution. For a putative Fermat solution,
+Kummer's factorization supplies the multiplicity condition, while the
+linear factors give an incompatible lower bound. Cyclotomic units and
+descent treat the smaller odd primes. Together with descent at exponent
+four, this gives the result for every integer exponent greater than two.
+\end{abstract}
+
+\noindent{\small\emph{2020 Mathematics Subject Classification.}
+Primary 11D41. Secondary 11R18, 11R29.\par}
+\noindent{\small\emph{Keywords.} Cyclotomic fields, prime ideal multiplicities,
+Kummer descent, spectral inequalities.\par}
+
+\pdfbookmark[1]{Introduction}{introduction}
+\section*{Introduction}
+For a putative primitive solution of \(x^p+y^p=z^p\) with \(p\)
+an odd prime, the factorization in \(\Q(\zeta_p)\) attaches an ideal
+class killed by \(p\) to each nonrational factor. In the regular case these classes vanish, and the
+resulting equations between generators lead to Kummer's descent
+\cite{best,conrad,washington}. For irregular primes the passage from
+ideals to generators can fail. We study the
+multiplicities of the prime ideals occurring in three of the factors.
+
+\begin{mainthm}[Fermat's Last Theorem]\label{thm:main}
+For every integer \(n>2\) and all \(x,y,z\in\Z\),
+\[
+                     x^n+y^n=z^n\quad\Longrightarrow\quad xyz=0.
+\]
+\end{mainthm}
+
+Wiles proved \thma{} by modularity, using his joint work with Taylor
+\cite{taylor,wiles}. The question here is how to deduce the theorem from
+the factorization in the prime cyclotomic field. The key estimate concerns
+one principal ideal and makes sense independently of the Fermat equation.
+For coprime integers \(a,b\) with \(0<|b|<|a|\), write
+\(f_i=a+\zeta_p^i b\). If \(p\ge37\) and every prime divisor of
+\((f_1)\) away from \(p\) has multiplicity at least \(37\), the estimate is
+\begin{equation}\label{eq:upper}
+                 \log|a|<\frac{25}{2}\left(\log p+\frac75\right).
+\end{equation}
+The more general form, \thmm, retains the contribution of prime ideals
+of multiplicity less than \(37\).
+
+The choice of conjugates comes from the identity
+\[
+                \zeta_p f_{j-1}+ f_{j+1}=(1+\zeta_p)f_j.
+\]
+At \(j=0\) this is the identity used in the descent in
+\sect{sec:caseii}. At \(j=2\) all three indices are nonzero, so all
+three factors are conjugate. They supply three directions for the
+spectral inequality and give each direction the same weight. The
+matrix in \eqref{eq:gram} uses the entire Galois orbit of a pair of
+these factors.
+
+\subsection*{Relation to other work}
+Mok and Zheng \cite[\S\S 3--5]{mok} use three rational directions on
+the band \([1,2)\) and a cover of degree six to study Fermat points
+over number fields. Roguski \cite[\S\S 2--3, 8]{roguski} studies a
+single cyclotomic norm equation. His power-difference bound gives a
+stronger numerical estimate under the full spectral hypothesis,
+as explained in \sect{sec:comparison}.
+Here the pair in \eqref{eq:point} is defined directly in
+\(\Q(\zeta_p)\). Our application concerns rational integer coordinates,
+and the estimate for \((f_1)\) requires no assumption on the
+\(p\)-rank of the class group.
+
+The external input for \eqref{eq:upper} is OpenAI's spectral inequality
+on the projective line \cite{openai}. We state its specialization as
+\thms{} in \sect{sec:spectral}. Sections~\ref{sec:inputs}
+and~\ref{sec:integral} construct the data, check the hypotheses and
+derive \thmm. The argument does not invoke modularity, the \(abc\) conjecture,
+Beal's conjecture or Fermat's Last Theorem.
+For the remaining odd primes, Sections~\ref{sec:small}
+and~\ref{sec:regular} give the unit and class group arguments and the
+descent. Section~\ref{sec:four} treats exponent four and completes
+the reduction.
+
+\section{Kummer's factorization and a lower bound}\label{sec:ideal}
+
+Suppose that \(xyz\ne0\). For even \(n\) we take absolute values.
+For odd \(n\), write the three signed powers on one side, reverse all
+signs if necessary, and move the unique negative term to the other
+side. Either way we obtain a solution in positive integers.
+If an odd prime \(p\) divides \(n\), raising each coordinate to the
+power \(n/p\) gives a solution of exponent \(p\). Otherwise \(4\mid n\),
+and the same reduction gives exponent four.
+
+In the odd prime case divide out the common divisor. The coordinates
+are now pairwise coprime. Equality \(x=y\) would give \(z^p=2\), so
+we may assume
+\begin{equation}\label{eq:fermat}
+          x^p+y^p=z^p,\qquad 0<y<x<z,\qquad \gcd(x,y)=1.
+\end{equation}
+We use \emph{Case I} for \(p\nmid xyz\) and \emph{Case II} for \(p\mid xyz\).
+
+Set \(\zeta=\zeta_p\), \(K=\Q(\zeta)\), \(\OO=\Z[\zeta]\),
+\(\lambda=1-\zeta\) and \(\fl=(\lambda)\).
+We use the standard cyclotomic facts in \cite{washington}.
+The ring of integers of \(K\) is \(\OO\). We have
+\((p)=\fl^{p-1}\) and \(\OO/\fl=\F_p\), and every rational prime
+other than \(p\) is unramified. The ramification at \(p\) is tame.
+For a prime ideal \(\fq\), let \(v_{\fq}\) be the discrete valuation
+that assigns \(1\) to a uniformizer. Write \(N\) for the absolute
+ideal norm. All logarithms are natural.
+
+\subsection{The ideals of the individual factors}\label{sec:roots}
+
+Let \(a,b,c\) be pairwise coprime nonzero integers of either sign
+satisfying \(a^p+b^p=c^p\). Put
+\[
+ f_i=a+\zeta^i b\quad(i\in\F_p),\qquad
+ \epsilon=\begin{cases}1&\text{if }p\mid a+b,\\
+                        0&\text{if }p\nmid a+b.\end{cases}
+\]
+Since \(a+b\equiv c\pmod p\), we have \(\epsilon=1\) exactly when
+\(p\mid c\). In the factorization \(\prod_{i\in\F_p} f_i=c^p\),
+a prime \(\fq\ne\fl\) cannot divide two factors. Indeed, their
+difference is a unit at \(\fq\) times \(b\), since
+\((1-\zeta^j)=\fl\) for \(j\ne0\) in \(\F_p\). Thus \(\fq\) would
+divide both \(b\) and \(a\). All multiplicities away from \(\fl\)
+in each factor are therefore divisible by \(p\).
+
+For \(i\ne0\) we have \(v_{\fl}(f_i)=\epsilon\). When \(\epsilon=1\),
+the two summands in \(f_i=(a+b)+(\zeta^i-1)b\) have valuations at least
+\(p-1\) and exactly \(1\), respectively. When \(\epsilon=0\), reduction
+modulo \(\fl\) suffices. Thus there are integral ideals \(\fa_i\) with
+\begin{equation}\label{eq:root}
+ (f_i)=\fl^\epsilon\fa_i^p,\qquad
+ (\fa_i,\fl)=1,\qquad [\fa_i]\in\Cl(K)[p]\qquad (i\ne0).
+\end{equation}
+The ideals \(\fa_i\) are conjugate. Since \(\fl\) is principal,
+\(\fa_i^p\) is principal, without any assumption that \(\fa_i\) is.
+
+The factor \(f_0\) contributes \((p-1)v_p(a+b)\) to the
+\(\fl\)-valuation of the product and the other factors contribute
+\((p-1)\epsilon\). Equating their sum to \(p(p-1)v_p(c)\) gives
+\begin{equation}\label{eq:vp}
+                    v_p(a+b)=p\,v_p(c)-\epsilon.
+\end{equation}
+Away from \(p\) the ramification indices are \(1\). It follows that
+if \(p\nmid c\), then \(a+b\) is the \(p\)th power of a rational integer.
+
+\subsection{The size of a putative solution}
+
+\begin{lemma}\label{lem:lower}
+If \eqref{eq:fermat} holds for a prime \(p\ge37\), then
+\begin{equation}\label{eq:lower}
+                        \log x>p\log6-\log2.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Apply \eqref{eq:vp} to the triples \((x,y,z)\), \((z,-x,y)\) and
+\((z,-y,x)\). In Case II, one of \(x+y,z-x,z-y\) is divisible by
+\(p^{p-1}\). All three numbers are positive and less than \(2x\),
+since \(z<x+y<2x\). Also \(p^{p-1}>6^p\), as
+\(p^{(p-1)/p}\ge37^{2/3}>6\).
+
+In Case I the same triples give positive integers \(u,v,w\) with
+\[
+                x+y=u^p,\qquad z-x=v^p,\qquad z-y=w^p.
+\]
+Since \(z<x+y\), both \(v\) and \(w\) are less than \(u\). If
+\(u\le5\), then \(v/u,w/u\le4/5\). As \(z>u^p/2\), both \(x/z\)
+and \(y/z\) exceed \(1-2(4/5)^p\). Bernoulli's inequality now gives
+\[
+       1=(x/z)^p+(y/z)^p>2\bigl(1-2p(4/5)^p\bigr)>1.
+\]
+The last inequality follows from \(4\cdot37\cdot4^{37}<5^{37}\)
+and the decrease of \(p(4/5)^p\) for integers \(p\ge37\).
+Consequently \(u\ge6\), and \(x>u^p/2\) proves the claim.
+\end{proof}
+
+\section{A multiplicity estimate for one ideal}\label{sec:mult}
+
+\begin{theorem}\label{thm:mult}
+Let \(p\ge37\) be prime, and let \(a,b\) be coprime integers with
+\(0<|b|<|a|\). Set \(f_i=a+\zeta^i b\) and define
+\[
+ \fb=\prod_{\substack{\fq\ne\fl\\1\le v_{\fq}(f_1)\le36}}
+            \fq^{v_{\fq}(f_1)},\qquad
+ H=\log|a|,\qquad R=\frac{\log N\fb}{p-1}.
+\]
+The empty product denotes the unit ideal. Then
+\begin{equation}\label{eq:mult}
+                  \frac{2}{25}H<\log p+\frac75+\frac{27}{25}R.
+\end{equation}
+In particular, if \(\fb=(1)\), then \eqref{eq:upper} holds.
+\end{theorem}
+
+The estimate applies whether or not \(a^p+b^p\) is a perfect power.
+We first give its consequence for Fermat's equation. The proof of
+\thmm{} occupies Sections~\ref{sec:inputs} and~\ref{sec:integral},
+using the external inequality in \sect{sec:spectral}.
+
+\begin{corollary}\label{cor:large}
+Equation \eqref{eq:fermat} has no solution for any prime \(p\ge37\).
+\end{corollary}
+\begin{proof}
+Take \(a=x\), \(b=y\). By \eqref{eq:root}, each positive multiplicity
+away from \(\fl\) is a multiple of \(p\). Thus \(R=0\).
+The upper bound \eqref{eq:upper} contradicts Lemma~\ref{lem:lower},
+since
+\begin{equation}\label{eq:gap}
+             \frac{2}{25}(p\log6-\log2)>\log p+\frac75
+                          \qquad(p\ge37).
+\end{equation}
+Indeed the difference has derivative \(2\log6/25-1/p>0\).
+At \(37\) the bounds \(\log6>1.79\), \(\log2<0.70\) and
+\(\log37<3.62\) suffice. They are verified in \sect{sec:constants}.
+\end{proof}
+
+\subsection{Three conjugate ideals}
+The identity used in the proof of \thmm{} is
+\begin{equation}\label{eq:three}
+                    \zeta f_1+f_3=(1+\zeta)f_2.
+\end{equation}
+Since \(1+\zeta\) is a unit, the three terms generate ideals of
+equal norm. The difference argument of \sect{sec:roots} applies to
+arbitrary coprime \(a,b\), so these ideals are pairwise coprime away
+from \(\fl\). The equality of norms will allow us to compare their
+multiplicities with the size of a single Galois orbit.
+
+There is also a description of \(R\) over \(\Q\).
+If \(\fq\ne\fl\) divides \(f_1\), then \(b\) is a unit at \(\fq\).
+Thus \(\zeta\equiv-a/b\pmod{\fq}\) lies in the prime field and has
+order \(p\). The rational prime \(\ell\) below \(\fq\) satisfies
+\(\ell\equiv1\pmod p\) and splits completely in \(K\).
+At most one prime over \(\ell\) divides \(f_1\), since otherwise a
+conjugation carrying one such prime to the other would contradict
+coprimality of the factors away from \(\fl\). Hence one can compute \(R\)
+from the integer \((a^p+b^p)/(a+b)\) by summing \(k\log\ell\) over
+its prime divisors \(\ell\ne p\) of multiplicity \(1\le k\le36\),
+then dividing by \(p-1\).
+
+\subsection{Comparison with the power-difference bound}\label{sec:comparison}
+
+This comparison is independent of the proof below. Let \(P_5(d)\)
+be the product, without repetition, of primes of multiplicity \(1\)
+through \(5\) in \(|d|\). The implication
+\href{https://github.com/gdroguski/strong-fermat/blob/925ba417a51442f2910eaf753d4a6291192915d7/lean-openai/VerifiedSpectral.lean\#L31-L36}{\texttt{power\_difference\_of\_spectral}}
+in the Lean supplement to \cite[\S 8]{roguski} takes the full
+\texttt{SpectralInequality} as a hypothesis. With
+\((x,y,n)=(a,-b,p)\), its conclusion reads
+\[
+ \frac{98p}{625}H
+ \le \log P_5(a^p+b^p)+\tfrac85\log 2+3.4332.
+\]
+Every prime in this product divides \(a+b\) or is counted by \(N\fb\).
+Indeed, \(p\mid a^p+b^p\) implies \(p\mid a+b\), and any prime
+outside \(a+b\) has the same multiplicity in the cyclotomic quotient.
+Thus \(P_5(a^p+b^p)\le 2|a|N\fb\), giving
+\[
+ R\ \ge\ \frac{(98p/625-1)H-(13/5)\log2-3.4332}{p-1}
+ \ >\ \frac{H}{8}-\frac3{20}\qquad(p\ge37).
+\]
+The last step follows from \(98p/625-1>(p-1)/8\) and
+\((13/5)\log2+3.4332<36\cdot3/20\). This implies \eqref{eq:mult}.
+Our purpose is to derive \eqref{eq:mult} directly from the band
+\([1,2)\) using three conjugates in \(K\).
+
+\section{The external spectral inequality}\label{sec:spectral}
+
+We use the theorem \texttt{OAI.NumberTheory.Beal.Spectral.inequality}
+in OpenAI's Lean development \cite{openai}. We state it on the band
+\([1,2)\), with the normalizations used below. The source of each
+part of the statement is given in \sect{sec:normalization}.
+
+Let \(E/\Q\) be a finite totally imaginary Galois extension. At a
+finite place \(v\mid\ell\), normalize the absolute value by
+\(|\ell|_v=\ell^{-1}\) and put
+\[
+ n_v=\frac{[E_v:\Q_\ell]}{[E:\Q]},\qquad
+ \nu_v(t)=-\log|t|_v\quad(t\ne0),\qquad \nu_v(0)=+\infty.
+\]
+At each \(v\) use the embedding \(E\hookrightarrow\overline{\Q}_\ell\)
+chosen in the cited theorem.
+Let \(\C_\ell\) be the completion of \(\overline{\Q}_\ell\).
+By an \emph{approximate derivation} we mean any map
+\(D\colon\overline{\Q}_\ell\longrightarrow\C_\ell\) such that
+for all \(s,t\in\overline{\Q}_\ell\),
+\begin{equation}\label{eq:jet}
+ \begin{aligned}
+  |D(s+t)-D(s)-D(t)|_\ell&\le\max\{|s|_\ell,|t|_\ell\},\\
+  |D(st)-sD(t)-tD(s)|_\ell&\le |s|_\ell\,|t|_\ell .
+ \end{aligned}
+\end{equation}
+No continuity assumption is imposed. In \(D(t)\) for \(t\in E\)
+we suppress the chosen embedding. We write \(\det(U,V)\) for the
+determinant of the matrix with rows \(U,V\).
+
+\begin{spectral}[OpenAI {\cite{openai}}, band \(\boldsymbol{[1,2)}\)]\label{thm:spectral}
+Fix a nonzero row \(X\in\OO_E^2\). At each finite place \(v\)
+choose \(\alpha_v,\beta_v\in\Z^2\) with
+\(\det(\alpha_v,\beta_v)=1\), and real numbers \(w_v,c_v,d_v\)
+with \(w_v,c_v\ge0\) and \(d_v\le c_v\). All three numbers must vanish
+outside a finite set. Assume the following two conditions.
+\begin{enumerate}
+\item \emph{Local bounds.} At each \(v\), suppose
+\(\det(X,\beta_v)\ne0\). For
+\(t_v=\det(\alpha_v,X)/\det(X,\beta_v)\) require
+\begin{equation}\label{eq:fits}
+   |t_v|_v\le e^{-c_v},\qquad |D(t_v)|_\ell\le e^{-d_v}
+                   \quad\text{for every \(D\) satisfying \eqref{eq:jet}.}
+\end{equation}
+\item \emph{Stability.} There is a single \(\rho>1/2\) such that
+for every nonzero \(Z\in E^2\),
+\begin{equation}\label{eq:stable}
+   \sum_{v\nmid\infty}n_v\frac{w_v}{2}
+       \bigl(1-2\ind_{\det(\alpha_v,Z)=0}\bigr)\ \ge\ \rho .
+\end{equation}
+\end{enumerate}
+Let \(L\) be a two-column matrix over \(\OO_E\) whose last two rows
+are zero. For each \(\tau\in\Gal(E/\Q)\) a designated row of \(L\)
+must equal \(\tau X\). Further rows are allowed.
+
+Write \(^{*}\) for conjugate transpose, and take the average over all
+embeddings \(\sigma\colon E\hookrightarrow\C\). Define
+\[
+ \begin{aligned}
+ \Xi_\sigma&=I_2+\sigma(L)^*\sigma(L),\qquad
+ J=\tfrac12\avg_\sigma\log\det\Xi_\sigma,\\
+ S_v&=\avg_\sigma\left(\tfrac14\log\det\Xi_\sigma+
+                  \tfrac12\log(\alpha_v\Xi_\sigma^{-1}\alpha_v^t)\right),\\
+ \delta_v&=-\log\max\{|X_1|_v,|X_2|_v\},\\
+ \psi_v&=\int_1^2\min\{u w_v,2c_v-u w_v,d_v\}\,\frac{du}{u^2}.
+ \end{aligned}
+\]
+Then
+\begin{equation}\label{eq:bound}
+ \sum_{v\nmid\infty} n_v(\psi_v+\delta_v-w_v S_v)
+      \ \le\ \tfrac12 J+\log2+2\theta ,
+\end{equation}
+where \(2\theta=-\gamma-\log(2\pi)+2\log2<0\) and
+\(\gamma\) is Euler's constant.
+\end{spectral}
+
+\subsection{Source and normalization}\label{sec:normalization}
+At the revision specified in \cite{openai}, the proof in
+\bealsrc{SpectralBound/Inequality.lean}{\texttt{SpectralBound/Inequality.lean}}
+has type \bealsrc{Spectral.lean}{\texttt{SpectralInequality}}.
+We spell out the translation of that type into \thms.
+
+\begin{enumerate}
+\item The definitions of \bealsrc{Jets.lean}{\texttt{Jet} and \texttt{JBound}}
+and of \bealsrc{Spectral.lean}{\texttt{Flag.Fits}} give
+\eqref{eq:jet} and \eqref{eq:fits}, since \(\ell^{-c_v/\log\ell}=e^{-c_v}\)
+and likewise for \(d_v\).
+For a prime \(\fq\) with ramification index \(e_v\) and residue degree
+\(f_v\), \oaisrc{Transcendence/Arith/Place/Defs.lean}{\texttt{Place.weight}}
+is \(e_v f_v/[E:\Q]\), since
+\oaisrc{Transcendence/Arith/Place/Padic.lean}{\texttt{PPlace.finrank}}
+identifies \(e_v f_v\) with the local degree.
+The equality
+\oaisrc{Transcendence/Arith/Place/FixedEmbedding.lean}{\texttt{FinPlace.norm\_embedding}}
+identifies the norm at the chosen embedding with
+\(|t|_v=\ell^{-v_{\fq}(t)/e_v}\) for \(t\ne0\).
+The estimates in \sect{sec:local} work for every embedding inducing \(v\).
+\item In \bealsrc{Band.lean}{\texttt{Band.lean}} the width is
+\(1-1/2=1/2\) and the logarithmic length is \(\log2\).
+The pushforward of Lebesgue measure by the exponential map is \(du/u\).
+Factoring \(1/u\) out of the minimum of \(w_v\), \(2c_v/u-w_v\)
+and \(d_v/u\) gives the displayed integral for \(\psi_v\).
+\item In \bealsrc{Spectral.lean}{\texttt{Spectral.lean}}, the width is
+the threshold in \texttt{Stable}. The matrix conditions are those of
+\texttt{Input}. Each \(\Xi_\sigma\) is positive definite, so the
+complex norms in the two logarithms equal the corresponding positive
+real numbers. In \texttt{Input.Bound} the coefficient of \(\delta_v\)
+is twice the width, and the right side is the width times
+\(J+2\log2+4\theta\). At band ratio \(2\) the two constant terms
+\(1\) and \(-\log(\exp 1)\) in \(2\theta\) cancel. Thus
+\(2\theta=\log(2/\pi)-\gamma<0\).
+\item The finite-support sums in \eqref{eq:stable} and \eqref{eq:bound}
+are ordinary finite sums. Outside the given finite set, both \(w_v\)
+and \(\psi_v\) vanish. Since \(X\) is integral and nonzero, \(\delta_v\)
+can be nonzero only at primes dividing a fixed nonzero coordinate of \(X\).
+\end{enumerate}
+In particular, \(d_v\) may be negative. A place with \(w_v=0\)
+can still make a negative contribution to \eqref{eq:bound}.
+
+\section{Spectral data from three cyclotomic factors}\label{sec:inputs}
+
+We now construct the data for \thms{} under the hypotheses of \thmm.
+In particular, \(a^p+b^p\) need not be a \(p\)th power.
+The arguments in \sect{sec:roots} give pairwise coprimality away from
+\(\fl\) and \(v_{\fl}(f_i)=\epsilon=\ind_{p\mid a+b}\) for
+\(i=1,2,3\). Take
+\begin{equation}\label{eq:point}
+         E=K,\qquad X=(\zeta f_1,f_3),\qquad
+              X_1+X_2=(1+\zeta)f_2.
+\end{equation}
+The field \(K\) is totally imaginary and Galois over \(\Q\). By
+\eqref{eq:three} the nonzero elements \(X_1,X_2,X_1+X_2\)
+generate \((f_1),(f_3),(f_2)\), respectively.
+
+Identify a finite place \(v\) with the corresponding prime ideal
+\(\fq\), and write \(q_v\) for the rational prime below it. Define
+the disjoint sets
+\[
+     \PP_i=\{\fq\ne\fl:v_{\fq}(f_i)\ge37\},\qquad i=1,2,3.
+\]
+For \(v\in\PP_i\) set
+\[
+   k_v=v_{\fq}(f_i),\qquad c_v=k_v\log q_v,\qquad
+   w_v=\tfrac23c_v,\qquad d_v=(1-1/k_v)c_v.
+\]
+On the complement put \(c_v=w_v=d_v=0\), with the single exception
+\(d_{\fl}=-\log p\). Thus \(w_v,c_v\ge0\), \(d_v\le c_v\), and
+only finitely many places have a nonzero parameter.
+
+\subsection{Local directions and approximate derivations}\label{sec:local}
+
+For \(v\) in the three sets, choose the rows in the following table.
+Their determinant is \(1\) in every case.
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Place & \(\alpha_v\) & \(\beta_v\) & \(t_v\)\\
+\midrule
+\(v\in\PP_1\) & \((0,1)\)  & \((-1,0)\) & \(-X_1/X_2\)\\
+\(v\in\PP_2\) & \((1,-1)\) & \((0,1)\)  & \((X_1+X_2)/X_1\)\\
+\(v\in\PP_3\) & \((1,0)\)  & \((0,1)\)  & \(X_2/X_1\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In all three rows the pivot is the displayed denominator. It is a
+unit on the indicated set by coprimality away from \(\fl\). Since
+\(q_v\ne p\) is unramified, \(\nu_v(t_v)=c_v\). At each remaining
+place choose the first or third pair of rows according to which
+denominator has greater absolute value, breaking ties arbitrarily.
+Then \(|t_v|_v\le1\) there, including at \(\fl\) when \(\epsilon=1\).
+All the pivots \(\det(X,\beta_v)\) are nonzero.
+
+Fix \(v\mid\ell\) and any \(D\) satisfying \eqref{eq:jet}. Restrict
+\(D\) to \(\OO_{K,\fq}\) and project its values to the quotient module
+\(\C_\ell/\OO_{\C_\ell}\). The two errors in \eqref{eq:jet} are
+integral on this ring. Its elements act on the quotient module
+because their absolute values are at most \(1\). The induced map is
+additive and satisfies the product rule. Evaluating the rule at
+\(1\cdot1\) shows that it vanishes on \(1\), hence on \(\Z\).
+Applying it to \(\zeta^p=1\) gives
+\[
+               p\zeta^{p-1}D(\zeta)\in\OO_{\C_\ell}.
+\]
+Every \(t\in K\) integral at \(v\) can be written
+\(P(\zeta)/Q(\zeta)\) with \(P,Q\in\Z[T]\) and \(Q(\zeta)\) a
+local unit. Differentiating \(Q(\zeta)t=P(\zeta)\) in the quotient
+module shows that
+\[
+   Q(\zeta)D(t)-\bigl(P'(\zeta)-tQ'(\zeta)\bigr)D(\zeta)
+                       \in\OO_{\C_\ell}.
+\]
+It follows that \(|D(t)|_\ell\le1\) if \(\ell\ne p\), and
+\(|D(t)|_p\le p\) if \(\ell=p\). This verifies \eqref{eq:fits}
+at all places of weight zero.
+
+For \(v\in\PP_i\), the equality \(v_{\fq}(\ell)=1\) gives
+\(t_v=\ell^{k_v}u_v\) with \(u_v\in K\) a local unit.
+We now use the full multiplicative error bound in
+\eqref{eq:jet}. Starting from \(|D(\ell)|_\ell\le1\), induction gives
+\[
+                    |D(\ell^k)|_\ell\le\ell^{1-k}\qquad(k\ge1).
+\]
+Indeed, for the product \(\ell^k\ell\) the two terms in the product
+rule and the error are bounded by \(\ell^{-k}\),
+\(\ell^{-1}\ell^{1-k}\) and \(\ell^{-k-1}\), respectively.
+Since \(|D(u_v)|_\ell\le1\), one further application to
+\(\ell^{k_v}u_v\) yields \(|D(t_v)|_\ell\le\ell^{1-k_v}=e^{-d_v}\).
+This completes the local verification.
+
+\subsection{Equal weights and stability}\label{sec:stability}
+
+Write
+\[
+ B=\frac{\log|N_{K/\Q}(f_1)|}{p-1},\qquad
+ \delta=\epsilon\,\frac{\log p}{p-1},\qquad W=B-\delta-R.
+\]
+For \(v\mid\ell\) away from \(\fl\), we have
+\(n_v\log\ell=(\log N\fq)/(p-1)\). In \(B\), the prime \(\fl\)
+contributes \(\delta\), and the primes of multiplicity between \(1\)
+and \(36\) outside \(\fl\) contribute \(R\). Galois conjugation
+preserves both norms and multiplicities, so
+\begin{equation}\label{eq:mass}
+       \sum_{v\in\PP_1}n_vc_v
+       =\sum_{v\in\PP_2}n_vc_v
+       =\sum_{v\in\PP_3}n_vc_v=W .
+\end{equation}
+The common ideal \((X_1,X_2)\) is \(\fl^\epsilon\).
+At \(\fl\), the local degree is \(p-1\) and the ramification index
+is also \(p-1\). Thus \(n_{\fl}=1\), whereas
+\(\delta_{\fl}=\epsilon(\log p)/(p-1)\). In particular
+\(\sum_v n_v\delta_v=\delta\).
+All sums over places in what follows are over finite places.
+
+The norm of \(f_1\) gives a lower bound on \(B\). In fact,
+\begin{equation}\label{eq:norm}
+\begin{aligned}
+ |N_{K/\Q}(f_1)|&=\frac{a^p+b^p}{a+b}
+      =|a|^{p-1}\frac{1+(b/a)^p}{1+b/a}
+      \ \ge\ \tfrac12|a|^{p-1},\\
+ B&\ge H-\xi,\qquad \xi=\frac{\log2}{p-1}.
+\end{aligned}
+\end{equation}
+For \(-1<b/a<0\) the last quotient is at least \(1\).
+For \(0<b/a<1\) its numerator is at least \(1\) and its denominator
+is less than \(2\).
+
+If \(W\le3/2\), then \eqref{eq:norm} implies
+\(H\le3/2+\delta+R+\xi<2+R\), which gives \eqref{eq:mult}.
+Here \(\xi<0.020\) and \(\delta\le(\log37)/36<0.101\), since
+\((\log t)/(t-1)\) decreases for \(t>1\).
+
+Assume henceforth that \(W>3/2\). A nonzero \(Z\in K^2\) is parallel
+to at most one of the three directions \(\alpha_v\) in the table.
+By \eqref{eq:mass}, each set \(\PP_i\) contributes \(W/3\) or
+\(-W/3\) to the left side of \eqref{eq:stable}, with at most one
+negative contribution. Thus \(\rho=W/3>1/2\) works for all \(Z\).
+
+\subsection{The Gram matrix of the conjugates}\label{sec:matrix}
+
+Set \(s=(a+b)^2\), \(T=p(a^2+b^2)\), and let \(L_0\) consist of the
+\(p-1\) rows \(\tau X\) indexed by \(\tau\in\Gal(K/\Q)\). Each complex
+embedding permutes these rows. Since \(\Tr_{K/\Q}(\zeta^i)=-1\)
+for \(p\nmid i\), we obtain
+\[
+ I_2+\sigma(L_0)^*\sigma(L_0)
+       =\begin{pmatrix}T-s+1&-s\\-s&T-s+1\end{pmatrix}.
+\]
+Indeed both sums of squared absolute values are
+\((p-1)(a^2+b^2)-2ab\). The off-diagonal entry is
+\[
+    \Tr_{K/\Q}\bigl(a^2\zeta^{-1}+ab(\zeta^2+\zeta^{-2})+b^2\zeta\bigr)=-s .
+\]
+
+Append \(T-3s+1\) copies of \((1,-1)\) to \(L_0\), followed by two
+zero rows, to form \(L\). The number of copies is a positive integer,
+since \(s\le2(a^2+b^2)\) and \(p\ge37\). In the notation of
+\texttt{Input}, take \(m=(p-1)+(T-3s+1)\), assign each \(\tau\)
+its row in \(L_0\), and reserve the last two rows for
+\texttt{Ldummy}. Each extra nonzero row adds
+\(\left(\begin{smallmatrix}1&-1\\-1&1\end{smallmatrix}\right)\)
+to the Gram matrix. Hence
+\begin{equation}\label{eq:gram}
+ \Xi_\sigma=C G,\qquad
+ G=\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad
+ C=T-2s+1,\qquad 0<C\le2p|a|^2 .
+\end{equation}
+Here \(s\ge1\) since \(a+b\ne0\), and \(T\le2p|a|^2\).
+Each of the three directions satisfies
+\(\alpha G^{-1}\alpha^t=2/3\), and \(\det G=3\). Consequently
+\begin{equation}\label{eq:fee}
+\begin{aligned}
+  S_v&=\tfrac14\log(4/3),\\
+  \tfrac12 J&=\tfrac12\log C+\tfrac14\log3
+          \le H+\tfrac12\log(2p)+\tfrac14\log3.
+\end{aligned}
+\end{equation}
+This supplies the last datum required by \thms.
+
+\section{Proof of the multiplicity estimate}\label{sec:integral}
+
+\begin{proof}[Completion of the proof of \thmm]
+The case \(W\le3/2\) was settled in \sect{sec:stability}. Suppose
+\(W>3/2\). At a place of positive weight, first replace \(d_v\)
+by \(c_v\) in \(\psi_v\) and divide by \(c_v\). The two affine
+functions in the minimum meet at \(u=3/2\) with value \(1\).
+The resulting integral equals
+\[
+ \int_1^{3/2}\frac{2u/3}{u^2}\,du+
+ \int_{3/2}^2\frac{2-2u/3}{u^2}\,du
+        =\frac13+\frac23\log(9/8).
+\]
+Restoring \(d_v/c_v=1-1/k_v\) affects the integral only where
+\(|u-3/2|\le3/(2k_v)\). On this interval the integrand decreases by
+at most \(1/k_v\), since \(u\ge1\). The loss is at most \(3/k_v^2\).
+Combining \(k_v\ge37\) with \eqref{eq:fee} now gives
+\begin{equation}\label{eq:gain}
+ \frac{\psi_v-w_vS_v}{c_v}
+  \ge \frac13+\frac23\log(9/8)-\frac16\log(4/3)-\frac{3}{37^2}
+  >\frac9{25}.
+\end{equation}
+For the strict inequality use
+\(\log(9/8)\ge1/8-1/128\) and
+\(\log(4/3)\le1/3-1/18+1/81\), from the alternating series.
+
+At \(\fl\), the parameters are \(w_{\fl}=c_{\fl}=0\) and
+\(d_{\fl}=-\log p\). Thus
+\(\psi_{\fl}=-(\log p)\int_1^2du/u^2=-\tfrac12\log p\).
+At every other place of weight zero the integral vanishes.
+Using \eqref{eq:mass}, \eqref{eq:fee}, \eqref{eq:gain} and
+\(2\theta<0\) in \eqref{eq:bound}, we find
+\[
+    \frac{27}{25}W+\delta-\tfrac12\log p
+             <H+\tfrac12\log(2p)+\tfrac14\log3+\log2 .
+\]
+The coefficient \(27/25\) is the sum of the three lower bounds
+\(9/25\) in \eqref{eq:gain}. Since \(W\ge H-\xi-\delta-R\),
+\[
+ \frac{2}{25}H
+ <\log p+\frac{27}{25}R+
+       \frac32\log2+\frac14\log3+\frac{27}{25}\xi+\frac{2}{25}\delta .
+\]
+The last four terms sum to less than \(7/5\) by
+\(\log2<0.70\), \(\log3<1.10\), \(\xi<0.020\) and
+\(\delta<0.101\). This proves \eqref{eq:mult}.
+\end{proof}
+
+\subsection{Rational bounds for the logarithms}\label{sec:constants}
+
+For completeness we give rational checks for the constants here and
+in \eqref{eq:gap}. If \(q>1\), put \(s=(q-1)/(q+1)\). Integrating a
+geometric series gives, for \(m\ge1\),
+\[
+ 0<\log q-2\sum_{j=0}^{m-1}\frac{s^{2j+1}}{2j+1}
+ \le \frac{2s^{2m+1}}{(2m+1)(1-s^2)} .
+\]
+The pairs \((q,m)=(2,3),(3,5),(37/32,1)\) yield, in order, the
+following lower and upper bounds for \(\log q\).
+\[
+ \left(\frac{842}{1215},\frac{23581}{34020}\right),\qquad
+ \left(\frac{88583}{80640},\frac{487259}{443520}\right),\qquad
+ \left(\frac{10}{69},\frac{71165}{490176}\right).
+\]
+In particular \(0.693<\log2<0.694\), \(1.098<\log3<1.10\) and
+\(\log(37/32)<0.146\). Hence \(\log6>1.79\) and
+\(\log37=5\log2+\log(37/32)<3.62\).
+
+\section{Cyclotomic units and ideal classes below 37}\label{sec:small}
+
+It remains to treat the primes
+\begin{equation}\label{eq:list}
+                   p\in\{3,5,7,11,13,17,19,23,29,31\}.
+\end{equation}
+We give the regularity and unit arguments for these primes to make
+explicit the hypotheses used in the descent. Set
+\(U=\OO^\times\), \(\Delta=\Gal(K/\Q)\), and let
+\(\sigma_a\in\Delta\) be given by \(\sigma_a(\zeta)=\zeta^a\)
+for \(a\in\F_p^\times\). We use Dirichlet's unit theorem, Kummer
+theory, the Hilbert class field theorem, the Chebotarev density
+theorem and Hilbert's Theorem~90 in their usual forms
+\cite{neukirch,washington}.
+
+\begin{proposition}\label{prop:reg}
+For each \(p\) in \eqref{eq:list} and all \(u\in U\), \(c\in\Z\), we have
+\begin{equation}\label{eq:reg}
+ \Cl(K)[p]=0 \qquad\text{and}\qquad
+ \bigl(u\equiv c\pmod{p\OO}\ \Longrightarrow\ u\in U^p\bigr).
+\end{equation}
+\end{proposition}
+
+We prove the unit assertion first. We then use auxiliary primes to
+eliminate the even part of the class group modulo \(p\), and apply
+the unit assertion to eliminate the odd part.
+
+\subsection{Logarithms of units modulo \texorpdfstring{\(p\)}{p}}\label{sec:log}
+
+In \(\OO/p\OO\) set \(T=\log\zeta\), using the truncated logarithm
+at \(\zeta-1\). Since \(\Phi_p(X)\equiv(X-1)^{p-1}\pmod p\),
+\[
+     \OO/p\OO=\F_p[T]/(T^{p-1}),\qquad \zeta=\exp T.
+\]
+The logarithm and exponential stop in degree \(p-2\), so all
+denominators are invertible. Divide the reduction of a unit by its
+nonzero constant term and take the logarithm. This gives a homomorphism
+\[
+                \LL\colon U/U^p\longrightarrow T\F_p[T]/(T^{p-1}),
+\]
+since the truncated logarithm takes products to sums and every
+\(p\)th power in this ring is constant.
+
+Define \(B_j\) by \(t/(e^t-1)=\sum_{j\ge0}B_jt^j/j!\). For
+\(1\le a\le p-1\) the element \(u_a=(1-\zeta^a)/(1-\zeta)\)
+is a unit. We have
+\begin{equation}\label{eq:unit}
+ \LL(\zeta)=T,\qquad
+ \LL(u_a)=\frac{a-1}{2}T+
+       \sum_{\substack{2\le j\le p-3\\j\ \mathrm{even}}}
+          \frac{B_j(a^j-1)}{j\,j!}T^j .
+\end{equation}
+To see this, take the logarithm in characteristic zero of the identity
+\[
+       \frac1a\sum_{h=0}^{a-1}e^{ht}
+      =\frac{(e^{at}-1)/(at)}{(e^t-1)/t}.
+\]
+The derivative of \(\log((e^t-1)/t)\) is
+\(1/2+\sum_{j\ge2} B_jt^{j-1}/j!\). The Bernoulli numbers of odd
+index greater than one vanish because \(t/(e^t-1)+t/2\) is even.
+Integrate, truncate and reduce modulo \(p\). Only the exponential
+series through degree \(p-1\) is needed, so all denominators at this
+precision are prime to \(p\).
+
+In order \(j=2,4,\ldots,28\), the reduced numerators of \(B_j\) are
+\[
+ \begin{gathered}
+ 1,-1,1,-1,5,-691,7,-3617,43867,-174611,\\
+ 854513,-236364091,8553103,-23749461029 .
+ \end{gathered}
+\]
+They follow from \(B_0=1\) and
+\(\sum_{i=0}^j\binom{j+1}{i}B_i=0\) for \(j\ge1\).
+Trial division shows that for every \(p\) in \eqref{eq:list} and
+every even \(j\) with \(2\le j\le p-3\), the corresponding numerator
+is prime to \(p\).
+
+For each such \(j\), choose integers \(r_a\equiv a^{-j}\pmod p\)
+and put \(C_j=\prod_{a=1}^{p-1}u_a^{r_a}\). For
+\(\ell=0,1,\ldots,p-3\), the sum
+\(\sum_{a\in\F_p^\times}a^{\ell-j}\) is zero unless \(\ell=j\),
+when it is \(-1\) in \(\F_p\). Applying this to \eqref{eq:unit} gives
+\begin{equation}\label{eq:proj}
+              \LL(C_j)=-\frac{B_j}{j\,j!}T^j\ne0 .
+\end{equation}
+Together with \(T\) these give \((p-1)/2\) independent vectors.
+By Dirichlet's unit theorem the dimension of \(U/U^p\) is
+\((p-3)/2+1\), the last summand coming from roots of unity.
+Thus \(\LL\) is injective. A unit congruent to a rational integer
+has zero logarithm, which proves the unit assertion of \eqref{eq:reg}.
+For \(p=3\) only \(T\) is needed.
+
+\subsection{Auxiliary primes and the even part}\label{sec:even}
+
+Write \(A=\Cl(K)/p\Cl(K)\) additively. Write \(A^+,A^-\) for the
+eigenspaces of complex conjugation and \(A_j\) for the subspace on
+which \(\sigma_a\) acts by \(a^j\), with \(j\) taken modulo \(p-1\).
+Since \(p\nmid|\Delta|\) and \(\F_p\) contains all the eigenvalues,
+\(A\) is the direct sum of the \(A_j\). The operator \(\sum_a\sigma_a\)
+takes the norm of an ideal and extends it back to \(K\). It therefore
+annihilates \(A\), whereas on \(A_0\) it acts by the invertible scalar
+\(p-1\). Thus \(A_0=0\).
+
+We use Thaine's auxiliary prime method \cite{thaine} at prime
+conductor. Suppose \(A_j\ne0\) for an even \(j\) with \(2\le j\le p-3\).
+In the additive notation for \(K^\times/K^{\times p}\), the congruence
+\(\sum_a r_a\equiv0\pmod p\) gives
+\[
+       [C_j]=\sum_a a^{-j}[1-\zeta^a],\qquad
+       \sigma_b[C_j]=b^j[C_j].
+\]
+By \eqref{eq:proj} this class is nonzero, since any \(p\)th root
+in \(K\) of a unit is itself a unit. Thus \(K(\sqrt[p]{C_j})/K\) is
+cyclic of degree \(p\), and the stability of the line generated by
+\([C_j]\) makes the field Galois over \(\Q\). In the Kummer pairing
+of the relative Galois group with this line, complex conjugation
+acts trivially on the line and by inversion on \(\mu_p\). Its action
+on the relative group is therefore multiplication by \(-1\).
+
+Project \(\Cl(K)\) onto \(A\) and then onto \(A_j\).
+Let \(H_j/K\) be the subextension of the Hilbert class field
+corresponding to the kernel of this composite. The Artin map
+intertwines the action on ideal classes with conjugation on
+automorphisms, as is seen on Frobenius elements. The kernel is
+\(\Delta\)-stable, so \(H_j/\Q\) is Galois. Complex conjugation
+acts on its relative group by \((-1)^j=1\).
+The two extensions intersect in \(K\), since conjugation would act
+with both signs on any common quotient of their relative groups.
+In the direct product over \(K\), choose an element nontrivial in
+both factors. Apply Chebotarev over \(\Q\) to its conjugacy class
+and choose a prime of the compositum with this Frobenius element.
+The Frobenius restricts to the identity on \(K\), so the underlying
+rational prime \(q\ne p\) splits completely there. Its residue
+degree in \(K\) is one, so the same element is the relative
+Frobenius at the prime of \(K\) below the chosen prime.
+For the resulting \(\fq\mid q\), the Artin map and the action of
+Frobenius on \(\sqrt[p]{C_j}\) give
+\begin{equation}\label{eq:aux}
+ [\fq]_j\ne0,\qquad \chi_{\fq}(C_j)\ne0,\qquad
+ z^{(q-1)/p}\equiv\zeta^{\chi_{\fq}(z)}\pmod{\fq}.
+\end{equation}
+Here \([\fq]_j\) is the projection to \(A_j\), and the last congruence
+defines the \(\F_p\)-valued character \(\chi_{\fq}\) on \(\fq\)-units.
+
+Let \(\xi_q\) be a primitive \(q\)th root of unity. Let \(M/K\) be
+the subextension of \(K(\xi_q)/K\) of degree \(p\), and let
+\(\tau\) generate \(\Gal(M/K)\). The extension \(M/K\) is totally
+and tamely ramified at every prime over \(q\), and unramified at
+the other finite places. Put
+\[
+           b_0=N_{K(\xi_q)/M}(1-\zeta\xi_q).
+\]
+Since \(\Phi_{pq}(1)=1\), this is a unit. Moreover,
+\(N_{M/K}(b_0)=(1-\zeta^q)/(1-\zeta)=1\), as \(q\equiv1\pmod p\).
+By Hilbert's Theorem~90 write \(b_0=\tau(\eta)/\eta\).
+The ideal \((\eta)\) is invariant. Away from \(q\) it is the
+extension of a fractional ideal of \(K\), since all ramification
+indices there are one. Denote by \(\fQ_a\) the unique prime of \(M\)
+above \(\sigma_a\fq\), and put \(n_a=v_{\fQ_a}(\eta)\).
+Explicitly, the valuations away from \(q\) are constant on each
+orbit. For a fractional ideal \(\fb_0\) of \(K\) we therefore have
+\[
+   (\eta)=\fb_0\OO_M\prod_a\fQ_a^{n_a},\qquad
+   (N_{M/K}\eta)=\fb_0^p\prod_a(\sigma_a\fq)^{n_a},
+\]
+where every \(\fQ_a\) has relative residue degree one. Taking
+classes modulo \(p\) gives
+\begin{equation}\label{eq:classes}
+                  \sum_a n_a\,\sigma_a[\fq]=0\qquad\text{in }A.
+\end{equation}
+
+At \(\fQ_1\) choose a uniformizer \(\varpi\).
+Faithfulness of the tame inertia character \cite[Chap.~IV]{serre}
+gives \(\tau(\varpi)/\varpi\equiv\zeta^\kappa\pmod{\fQ_1}\)
+for some \(\kappa\ne0\) in \(\F_p\). Lift \(\sigma_a\) to fix
+\(\xi_q\). It then commutes with \(\tau\), and
+\(\sigma_a\varpi\) is a uniformizer at \(\fQ_a\).
+Transport \(b_0=\tau(\eta)/\eta\) back by \(\sigma_a^{-1}\)
+to \(\fQ_1\). Write \(\sigma_a^{-1}\eta=\varpi^{n_a}u\) with \(u\)
+a local unit. Inertia fixes the residue of \(u\), so the right side
+reduces to \(\zeta^{\kappa n_a}\). To reduce the left side, work above
+\(\fQ_1\) in \(K(\xi_q)\). Each of the \((q-1)/p\) factors in the
+transported norm reduces to \(1-\zeta^{a^{-1}}\), since \(\xi_q\)
+reduces to one. Thus in \(\F_p\)
+\[
+    \kappa n_a=\chi_{\fq}(1-\zeta^{a^{-1}}),\qquad
+    \kappa\sum_a n_a a^j=\chi_{\fq}(C_j)\ne0 .
+\]
+For the second equality replace \(a\) by \(b^{-1}\) in the sum.
+The coefficient becomes \(b^{-j}\), and the denominator
+\(1-\zeta\) in the units \(u_b\) contributes zero because
+\(\sum_b b^{-j}=0\) in \(\F_p\).
+On the other hand the \(A_j\)-projection of \eqref{eq:classes}
+is \((\sum_a n_a a^j)[\fq]_j=0\), contrary to \eqref{eq:aux}.
+Hence \(A^+=0\).
+It follows that \(\Cl(K)[p]^+=0\) as well. Indeed the \(p\)-primary
+subgroup admits the projectors \((1\pm\sigma_{-1})/2\), and a
+nonzero finite abelian \(p\)-group has nonzero reduction modulo \(p\).
+
+\subsection{The odd part}\label{sec:odd}
+
+Suppose \(A^-\ne0\). A one-dimensional quotient gives a cyclic
+extension \(L/K\) of degree \(p\) inside the Hilbert class field.
+This quotient is stable under complex conjugation, which acts by
+\(-1\). Write \(L=K(\sqrt[p]{\alpha})\) by Kummer theory.
+The Kummer pairing shows that \([\alpha]\) is even, since conjugation
+acts by \(-1\) on both \(\Gal(L/K)\) and \(\mu_p\).
+
+For every \(\fQ\mid\fq\) in \(L/K\), unramifiedness gives
+\(v_{\fq}(\alpha)=p\,v_{\fQ}(\sqrt[p]{\alpha})\). Thus
+\((\alpha)=\fc^p\) for a fractional ideal \(\fc\).
+Replacing \(\alpha\) by \(\alpha t^p\) replaces \(\fc\) by
+\((t)\fc\), so the map \([\alpha]\mapsto[\fc]\) is well defined
+and commutes with conjugation. Hence \([\fc]\in\Cl(K)[p]^+=0\),
+and we may replace
+\(\alpha\) by a unit \(u\). At a prime over \(\fl\), the residue of
+\(r=\sqrt[p]{u}\) has \(p\)th power in \(\F_p\), so it belongs to
+\(\F_p\). Lift the residue to an integer \(c\). Since the local
+extension is unramified, \(\lambda\) is still a uniformizer.
+Write \(r=c+\lambda t\) with \(t\) locally integral. Each mixed
+term of its \(p\)th power contains a factor \(p\lambda\), of
+\(\lambda\)-valuation \(p\). The last term is divisible by
+\(\lambda^p\) as well. Thus \(u\equiv c^p\bmod\lambda^p\) locally.
+As \(\fl\) is the only prime of \(K\) over \(p\), this implies
+\(u\equiv c^p\pmod{p\OO}\). By \sect{sec:log}, \(u\in U^p\),
+contradicting \([L:K]=p\). Thus \(A^-=0\). Together with
+\sect{sec:even} this gives \(A=0\), hence \(\Cl(K)[p]=0\),
+and completes the proof of Proposition~\ref{prop:reg}.\qed
+
+\section{Descent for the smaller odd primes}\label{sec:regular}
+
+Throughout this section \(p\) belongs to \eqref{eq:list}.
+We apply Proposition~\ref{prop:reg} to the two cases of
+\eqref{eq:fermat}.
+
+\subsection{Case I}\label{sec:casei}
+
+\begin{proposition}\label{prop:first}
+For the primes in \eqref{eq:list}, equation \eqref{eq:fermat}
+has no solution with \(p\nmid xyz\).
+\end{proposition}
+\begin{proof}
+For \(p=3\), every integer prime to \(3\) has cube congruent to
+\(\pm1\) modulo \(9\). Three such cubes cannot sum to zero modulo \(9\).
+
+Suppose \(p\ge5\) and take any two entries \(a,b\) of the signed
+triple \(x,y,-z\). By \eqref{eq:root} and \eqref{eq:reg},
+\(a+\zeta b=ut^p\) with \(t\in\OO\) and \(u\in U\). The unit
+\(u/\bar u\) has absolute value \(1\) at every complex embedding
+and is a root of unity by Kronecker's theorem.
+The roots of unity in \(K\) are \(\pm\zeta^j\).
+Since \(u/\bar u\equiv1\pmod{\fl}\), we have \(u/\bar u=\zeta^j\).
+The reduction of \(t^p\) modulo \(p\OO\) is a rational integer residue
+and equals that of \(\bar t^p\). Comparing the factorization with its
+complex conjugate gives
+\[
+                   a+\zeta b\equiv\zeta^j(a+\zeta^{-1}b)
+                                      \pmod{p\OO}.
+\]
+Let \(j_0,j_1\) be the least nonnegative representatives of \(j,j-1\)
+modulo \(p\). The polynomial \(a+bX-aX^{j_0}-bX^{j_1}\)
+in \(\F_p[X]\) is divisible by \(\Phi_p(X)\). It has degree at most
+\(p-1\) and at most four nonzero coefficients. Since \(\Phi_p\) has
+\(p\) nonzero coefficients, the polynomial vanishes. Comparing
+supports gives \(\{0,1\}=\{j_0,j_1\}\), so \(j_0=1\) and
+\(a\equiv b\pmod p\). Thus all three entries are equal modulo \(p\),
+and their sum vanishes modulo \(p\) by \eqref{eq:fermat}.
+It follows that \(3x\equiv0\pmod p\), a contradiction.
+\end{proof}
+
+\subsection{Case II}\label{sec:caseii}
+
+\begin{proposition}\label{prop:second}
+For the primes in \eqref{eq:list}, equation \eqref{eq:fermat}
+has no solution with \(p\mid xyz\).
+\end{proposition}
+\begin{proof}
+Reorder \(x,y,-z\) so the coordinate divisible by \(p\) comes last.
+Since \(p/\lambda^{p-1}\) is a unit, a solution would give
+\begin{equation}\label{eq:descent}
+ \begin{gathered}
+            A^p+B^p+\eta\lambda^{pn} C^p=0,\\
+   A,B,C\in\OO,\qquad \fl\nmid ABC,\qquad \eta\in U,\qquad
+                         n\in\Z,\quad n\ge1 .
+ \end{gathered}
+\end{equation}
+Indeed, if the last coordinate is \(p^r c\) with \(p\nmid c\),
+take \(n=(p-1)r\) and absorb \((p/\lambda^{p-1})^{pr}\) into the unit.
+Among all cyclotomic integer solutions of \eqref{eq:descent}, choose
+one with \(n\) minimal. We allow a common ideal factor of the coordinates.
+
+Set \(g_i=A+\zeta^iB\) for \(i\in\F_p\).
+All \(g_i\) are nonzero, and \(A+B\equiv0\pmod{\fl}\).
+The congruence
+\[
+              g_i/\lambda\equiv(A+B)/\lambda-iB\pmod{\fl}
+\]
+shows that exactly one \(g_i\) has valuation greater than \(1\).
+Multiply \(B\) by a suitable power of \(\zeta\) so that this factor
+becomes \(g_0\). As \(\prod_i g_i=-\eta\lambda^{pn}C^p\), we have
+\(v_{\fl}(g_0)=p(n-1)+1\), whence \(n\ge2\).
+
+Let \(\fd=(A,B)\). At each \(\fq\ne\fl\), remove the common power of
+a local uniformizer from \(A\) and \(B\). Taking differences then
+shows that at most one \(g_i\) has any additional valuation at \(\fq\).
+The total valuation of the product and the total amount removed,
+\(p\,v_{\fq}(\fd)\), are both divisible by \(p\). We obtain integral
+ideals \(\fc_i\) prime to \(\fl\) such that
+\[
+     (g_i)=\fd\,\fl\,\fc_i^p\quad(i\ne0),\qquad
+     (g_0)=\fd\,\fl^{p(n-1)+1}\fc_0^p .
+\]
+Taking ratios cancels \(\fd\), even when it is nonprincipal. Indeed
+\[
+       (\fc_i/\fc_0)^p=(\lambda^{p(n-1)}g_i/g_0)\qquad(i\ne0).
+\]
+By \eqref{eq:reg}, \(\fc_i/\fc_0\) is principal. Choosing a generator
+\(t_i\) of this fractional ideal gives
+\[
+          \frac{g_i}{g_0}=\frac{u_i t_i^p}{\lambda^{p(n-1)}},
+    \qquad u_i\in U,\qquad t_i\in K^\times,\qquad v_{\fl}(t_i)=0 .
+\]
+
+Use the translate of \eqref{eq:three} with middle index zero,
+\[
+                       \zeta g_{-1}+g_1=(1+\zeta)g_0 .
+\]
+Divide by \(\zeta u_{-1}g_0\), substitute the two ratios and multiply
+by \(\lambda^{p(n-1)}\). Since \(t_{-1},t_1\in\OO_{K,\fl}\), there
+is a common denominator \(d_0\in\OO\setminus\fl\) with
+\(T_i=d_0t_i\in\OO\) for \(i=-1,1\). Clearing denominators gives
+\[
+       T_{-1}^p+v T_1^p+w\lambda^{p(n-1)}d_0^p=0,\qquad
+       v,w\in U,\qquad \fl\nmid T_{-1}T_1d_0 .
+\]
+Here \(v=u_1/(\zeta u_{-1})\) and \(w=-(1+\zeta)/(\zeta u_{-1})\).
+The last term vanishes modulo \(p\OO\) since \(p(n-1)\ge p-1\).
+In the ring of \sect{sec:log} the \(p\)th power of each \(T_i\)
+is its nonzero constant term. Hence \(v\) is congruent to a rational
+integer. By \eqref{eq:reg}, \(v=e^p\) for some \(e\in U\).
+The coordinates \(T_{-1},eT_1,d_0\) and unit \(w\) now satisfy
+\eqref{eq:descent} with \(n-1\ge1\), contrary to minimality.
+\end{proof}
+
+\section{Exponent four and the conclusion}\label{sec:four}
+
+\begin{lemma}\label{lem:four}
+There are no positive integers \(a,b,c\) such that \(a^4+b^4=c^2\).
+\end{lemma}
+
+\begin{proof}
+Choose a solution minimizing \(c\), so \(\gcd(a,b)=1\).
+Reduction modulo \(16\) rules out two odd entries. Interchange \(a,b\)
+if necessary so that \(a\) is odd and \(b\) even.
+The parametrization of primitive Pythagorean triples gives
+\[
+     a^2=m^2-n^2,\qquad b^2=2mn,\qquad c=m^2+n^2 ,
+\]
+where \(m>n>0\) are coprime and of opposite parity.
+Reduction modulo \(4\) makes \(m\) odd and \(n\) even.
+From \((b/2)^2=m(n/2)\) we get \(m=r^2\) and \(n=2s^2\).
+Thus \(a^2+(2s^2)^2=r^4\), with \(\gcd(a,2s^2)=1\).
+A second application of the parametrization gives coprime positive
+integers \(j,k\) satisfying \(s^2=jk\) and \(r^2=j^2+k^2\).
+Hence \(j=u^2\) and \(k=v^2\), so \(u^4+v^4=r^2\).
+But \(r<c=r^4+4s^4\), contradicting the choice of \(c\).
+\end{proof}
+
+\begin{proof}[Proof of \thma]
+Lemma~\ref{lem:four} excludes exponent four by taking \(c=z^2\).
+For the odd primes below \(37\), Propositions~\ref{prop:first}
+and~\ref{prop:second} exclude Cases I and II, respectively.
+Corollary~\ref{cor:large} excludes both cases for \(p\ge37\).
+The reduction in \sect{sec:ideal} covers all integers \(n>2\).
+\end{proof}
+
+\clearpage
+\pdfbookmark[1]{Scope of the checks}{checks}
+\section*{Scope of the checks}
+
+\noindent\emph{External theorem.}
+We use the Lean statement of \thms{} in \cite{openai}, whose
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md}{scope note}
+distinguishes the formal development from the accompanying papers.
+All \(774\) repository modules in the theorem's import graph appear
+in Sutherland's \href{https://math.mit.edu/~drew/beal/logs/replay-results.txt}{Lean}
+and \href{https://math.mit.edu/~drew/beal/logs/l4l-results.txt}{lean4lean}
+replay logs \cite{sutherland}. The graph excludes the main Beal
+theorem, its greatest common divisor formulation and the Fermat corollary.
+The seven modules under \texttt{ABC} concern the logarithmic root
+discriminant and Witt vectors. No modules were recompiled locally.
+
+\smallskip
+\noindent\emph{Calculations in this paper.}
+Exact checks covered the constants in \eqref{eq:mult}, \eqref{eq:gap}
+and \eqref{eq:gain}, \(148\) units in \eqref{eq:unit} and \(64\)
+projections in \eqref{eq:proj}. Sample checks covered \(200\) instances
+of \eqref{eq:gram} and \(8\,232\) local slopes in \(140\) split-prime
+samples, including multiplicities \(36,37,38,74\). The general claims
+rest on the proofs above.
+
+\needspace{5\baselineskip}
+\pdfbookmark[1]{AI disclosure}{disclosure}
+\section*{AI disclosure}
+GPT-6.3 Astra was used to assist with the derivations. This manuscript has not been formally verified or peer reviewed.
+
+\needspace{8\baselineskip}
+\pdfbookmark[1]{References}{references}
+\begingroup
+\small
+\urlstyle{same}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{.30\baselineskip}
+\setlength{\parsep}{0pt}
+\raggedright
+
+\bibitem{best}
+A.~J. Best, C.~Birkbeck, R.~Brasca, E.~Rodriguez Boidi,
+R.~Van de Velde and A.~Yang,
+A complete formalization of Fermat's Last Theorem for regular primes in Lean,
+\emph{Ann. Formalized Math.} \textbf{1} (2025), 103--132.
+\doi{10.46298/afm.14586}.
+
+\bibitem{conrad}
+K.~Conrad, \emph{Fermat's Last Theorem for regular primes},
+expository notes, University of Connecticut.
+\url{https://kconrad.math.uconn.edu/blurbs/gradnumthy/fltreg.pdf}.
+
+\bibitem{mok}
+C.~P. Mok and H.~Zheng,
+\emph{A spectral height bound and Fermat's equation over \(\Q(\zeta_p)\)},
+preprint, 16 December 2026.
+\href{https://hexagonmath.org/2612.02640v1}{Hexagon 2612.02640v1}.
+
+\bibitem{neukirch}
+J.~Neukirch, \emph{Algebraic Number Theory}, translated by N.~Schappacher,
+Grundlehren der mathematischen Wissenschaften, vol.~322,
+Springer, Berlin, 1999.
+\doi{10.1007/978-3-662-03983-0}.
+
+\bibitem{openai}
+OpenAI, \emph{Beal's conjecture and powerful progressions},
+\href{https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean}{\texttt{openai/math}},
+Lean development, family~385 (2026), revision
+\href{https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676}{\texttt{d8a83e95f2784780115951f4e26343f0de305676}}.
+See \bealsrc{Spectral.lean}{\texttt{Spectral.lean}}, lines 21--131,
+and \bealsrc{SpectralBound/Inequality.lean}{\texttt{SpectralBound/Inequality.lean}},
+lines 17--31.
+
+\bibitem{roguski}
+G.~Roguski, \emph{The Strong Fermat equation via cyclic heights and two
+Jacobians}, preprint, version 1.0.1, Zenodo, 2026.
+\doi{10.5281/zenodo.25251711}.
+
+\bibitem{serre}
+J.-P. Serre, \emph{Local Fields}, translated by M.~J. Greenberg,
+Graduate Texts in Mathematics, vol.~67, Springer, New York, 1979.
+\doi{10.1007/978-1-4757-5673-9}.
+
+\bibitem{sutherland}
+A.~V. Sutherland,
+\emph{Beal's conjecture and Fermat's Last Theorem},
+verification report for \texttt{openai/math}, family~385, MIT,
+15 December 2026. \url{https://math.mit.edu/~drew/beal/}.
+
+\bibitem{taylor}
+R.~Taylor and A.~Wiles, Ring-theoretic properties of certain Hecke algebras,
+\emph{Ann. of Math.} (2) \textbf{141} (1995), no.~3, 553--572.
+\doi{10.2307/2118560}.
+
+\bibitem{thaine}
+F.~Thaine, On the ideal class groups of real abelian number fields,
+\emph{Ann. of Math.} (2) \textbf{128} (1988), no.~1, 1--18.
+\doi{10.2307/1971460}.
+
+\bibitem{washington}
+L.~C. Washington, \emph{Introduction to Cyclotomic Fields}, 2nd ed.,
+Graduate Texts in Mathematics, vol.~83, Springer, New York, 1997.
+\doi{10.1007/978-1-4612-1934-7}.
+
+\bibitem{wiles}
+A.~Wiles, Modular elliptic curves and Fermat's Last Theorem,
+\emph{Ann. of Math.} (2) \textbf{141} (1995), no.~3, 443--551.
+\doi{10.2307/2118559}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

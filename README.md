@@ -1,5 +1,15 @@
 # Fermat’s Last Theorem via Kummer’s Cyclotomic Approach
 
+## 19 December 2026: English preprint
+
+**Three conjugate cyclotomic factors and Fermat's Last Theorem** · Xiuzhi Yang
+
+[PDF](preprints/2026-12-19/Yang-Cyclotomic-Factors.pdf) · [LaTeX source](preprints/2026-12-19/Yang-Cyclotomic-Factors.tex) · [Supporting materials](preprints/2026-12-19/Yang-Cyclotomic-Factors-support.zip)
+
+This manuscript presents an all-exponent candidate proof for integer solutions by combining cyclotomic ideal factorization with an external spectral inequality. The package includes computational checks and an internal review, not an external referee report. GPT-6.3 Astra was used to assist with the derivations. This manuscript has not been formally verified or peer reviewed.
+
+## Earlier working manuscript
+
 **Xiuzhi Yang · Working manuscript, 13 December 2026 · AI-assisted, not peer-reviewed**
 
 This project investigates how far Kummer’s cyclotomic route can be carried without invoking the known proof of Fermat’s Last Theorem. The [Chinese manuscript](KUMMER_PROOF_WORKING.md) is the source text. This edition is partial, not a complete proof by that route.
